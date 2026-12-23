@@ -1,0 +1,60 @@
+{
+  "id": "gp_061",
+  "specialty": "General Practice",
+  "phase": 2,
+  "conditionSlug": "carpal-tunnel-syndrome-primary-care",
+  "difficulty": "Medium",
+  "patient": {
+    "name": "Rekha Basnet",
+    "age": 45,
+    "sex": "Female",
+    "voicePitch": 1.1,
+    "voiceRate": 1.0,
+    "avatarSeed": "adult_female_41"
+  },
+  "vitals": {
+    "temp": "36.6°C",
+    "bp": "118/74 mmHg",
+    "hr": "76 bpm",
+    "allergies": ["None"],
+    "history": [
+      "4 months of numbness, tingling, and burning in the thumb, index, and middle fingers of both hands, right worse; wakes at night and shakes the hand for relief",
+      "Symptoms worse with prolonged keyboard use, sewing, and holding the phone; no neck pain, arm weakness, or leg symptoms",
+      "Positive Phalen and Tinel signs over the right wrist; reduced light touch in the median nerve distribution; no thenar wasting; normal pulses and shoulder movement",
+      "Hb 12.9, TSH normal, fasting glucose 92 mg/dL, HbA1c 5.4%; not pregnant; no rheumatoid arthritis, wrist fracture, or fluid retention; no known drug allergy"
+    ]
+  },
+  "dialogue": "Doctor, for four months my thumb, index, and middle fingers have gone numb and tingled, especially at night. I wake up and have to shake my hand to get relief. It is worse after typing or sewing. My neck does not hurt and I have no weakness in my legs. Please give me medicine for this.",
+  "dialogue_ne": "डाक्टर साब, चार महिनादेखि बुढी औंला, चोर औंला र माझी औंलामा सुन्निने र झमझम गर्ने हुन्छ, विशेषगरी राति। ब्युँझिएर हात हल्लाएपछि आराम हुन्छ। टाइपिङ वा सिलाई गरेपछि बढ्छ। घाँटी दुख्दैन र खुट्टामा कमजोरी छैन। यसका लागि औषधि दिनुहोस्।",
+  "options": {
+    "medications": [
+      {"id": "med_a", "label": "Ibuprofen 400mg", "tier": "optimal"},
+      {"id": "med_b", "label": "Methylprednisolone 4mg", "tier": "acceptable"},
+      {"id": "med_c", "label": "Amoxicillin 500mg", "tier": "wrong"},
+      {"id": "med_d", "label": "Colchicine 0.5mg", "tier": "wrong"},
+      {"id": "med_e", "label": "Pyridoxine 500mg", "tier": "dangerous"}
+    ],
+    "correctFrequency": "Three times daily",
+    "correctMealTiming": "With or after food",
+    "correctDuration": "14 days",
+    "requiredWarnings": [
+      "Avoid strenuous activity until reviewed",
+      "Complete full course even if feeling better",
+      "Seek emergency care if symptoms worsen"
+    ]
+  },
+  "outcomes": {
+    "optimal": "Ibuprofen 400mg three times daily with food for up to 14 days can ease mild carpal tunnel pain and inflammation alongside a neutral wrist splint worn at night, activity modification, and physiotherapy. If symptoms persist or weakness develops, refer for nerve-conduction studies and consideration of corticosteroid injection or surgery.",
+    "interactionWarning": "If she uses ibuprofen long-term without review, ignores progressive thumb weakness or thenar wasting, or relies on medication alone without night splinting, median nerve compression can worsen and recovery may be incomplete after surgery.",
+    "wrong": "Amoxicillin is an antibiotic and has no role in carpal tunnel syndrome, which is a compression neuropathy. Colchicine is for gout and does not relieve nerve compression; it can cause diarrhea and myelosuppression.",
+    "dangerous": "Pyridoxine 500mg daily is a high dose of vitamin B6 that can cause severe sensory peripheral neuropathy and gait unsteadiness while not treating carpal tunnel syndrome. High-dose B6 should never be used for this condition."
+  },
+  "outcomes_ne": {
+    "optimal": "आइबुप्रोफेन ४०० मिग्रा दिनको तीन पटक खानासँग १४ दिनसम्म लिँदा हल्का कार्पल टनेल दुखाइ र सुन्निने कम हुन सक्छ; साथै राति तटस्थ कलाई स्प्लिन्ट, गतिविधि परिवर्तन र फिजियोथेरापी गर्नुहोस्। लक्षण रहिरहे वा कमजोरी बढे नसा परीक्षण र स्टेरोइड इन्जेक्सन वा शल्यक्रियाका लागि रेफर गर्नुहोस्।",
+    "interactionWarning": "यदि उनले आइबुप्रोफेन लामो समय पुनरावलोकनबिना लिइन्, बुढी औंलाको कमजोरी वा तल्लो मासु सुक्दै गरेको बेवास्ता गरिन् वा रातको स्प्लिन्टबिना औषधिमा मात्र भर परिन् भने मिडियन नसामा दबाब बढ्न सक्छ र शल्यक्रियापछि पनि पूर्ण सुधार नहुन सक्छ।",
+    "wrong": "एमोक्सिसिलिन एन्टिबायोटिक हो र नसा दबिने कार्पल टनेल सिन्ड्रोममा यसको कुनै भूमिका छैन। कोल्चिसिन गाउटका लागि हो र नसाको दबाब कम गर्दैन; यसले पखाला र अस्थिमज्जा दबाउन सक्छ।",
+    "dangerous": "पाइरिडोक्सिन ५०० मिग्रा दैनिक भिटामिन बी६ को उच्च मात्रा हो, जसले गम्भीर संवेदी स्नायु रोग र हिँड्दा असन्तुलन गराउन सक्छ तर कार्पल टनेल सिन्ड्रोम उपचार गर्दैन। यस अवस्थामा उच्च मात्राको बी६ कहिल्यै प्रयोग गर्नु हुँदैन।"
+  },
+  "clinicalPearl": "Carpal tunnel syndrome is median nerve compression at the wrist, causing nocturnal numbness/tingling in the thumb, index, middle, and radial ring finger, positive Phalen/Tinel signs, and eventually thenar weakness or wasting. Conservative care includes a neutral wrist splint at night, activity modification, physiotherapy, and a short NSAID or oral corticosteroid course; local corticosteroid injection or surgical decompression is for persistent or severe disease. Screen for diabetes, thyroid disease, pregnancy, and fluid retention. Avoid high-dose vitamin B6 (neurotoxic). Red flags: rapidly progressive weakness, thenar wasting, bilateral symptoms with systemic disease, or acute onset after trauma—refer promptly; nerve-conduction studies help confirm diagnosis.",
+  "pearl_ne": "कार्पल टनेल सिन्ड्रोम नाडीमा मिडियन नसा दबिने अवस्था हो, जसमा बुढी, चोर, माझी र अनामिकाको बाहिरी भागमा राति सुन्निने/झमझम गर्ने, Phalen/Tinel टेस्ट पोजिटिभ र पछि बुढी औंलाको कमजोरी वा मासु सुक्ने हुन्छ। संरक्षणात्मक उपचारमा राति तटस्थ कलाई स्प्लिन्ट, गतिविधि परिवर्तन, फिजियोथेरापी र छोटो अवधिको NSAID वा मुखबाट स्टेरोइड समावेश हुन्छ; रहिरहे वा गम्भीर अवस्थामा स्थानीय स्टेरोइड इन्जेक्सन वा शल्यक्रियाद्वारा दबाब घटाइन्छ। मधुमेह, थाइरोइड रोग, गर्भावस्था र शरीरमा पानी जम्ने अवस्था जाँच्नुहोस्। उच्च मात्राको भिटामिन बी६ (स्नायु विषाक्तता) बाट बच्नुहोस्। खतराका लक्षण: छिटो बढ्ने कमजोरी, बुढी औंलाको मासु सुक्ने, शरीरभरि रोगसँग दुवै हातमा लक्षण वा चोटपछि अचानक सुरु—तुरुन्त रेफर गर्नुहोस्; निदान पुष्टि गर्न नसा परीक्षण उपयोगी हुन्छ।"
+}

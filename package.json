@@ -1,0 +1,16 @@
+{
+  "name": "dr-bishnu-clinic-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static vanilla-JS clinical consultation simulator with a free serverless feedback endpoint (api/feedback.js). No build step is required for the frontend.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "serve": "python -m http.server 8000",
+    "dev:api": "vercel dev"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  }
+}

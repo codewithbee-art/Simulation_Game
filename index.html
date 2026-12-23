@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dr. Bishnu's Clinic — an educational 2D clinical consultation simulator. Educational simulation only, not a substitute for professional medical advice." />
+  <title>Dr. Bishnu's Clinic — Clinical Consultation Simulator</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f766e'/%3E%3Cpath d='M26 14h12v12h12v12H38v12H26V38H14V26h12z' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app">
+
+    <!-- ============================ SCREEN A: START ============================ -->
+    <section id="screen-start" class="screen start-screen" aria-labelledby="gameTitle">
+      <div class="start-orb orb-a" aria-hidden="true"></div>
+      <div class="start-orb orb-b" aria-hidden="true"></div>
+
+      <header class="start-header">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="56" height="56">
+              <rect width="64" height="64" rx="18" fill="#0f766e"/>
+              <path d="M27 13h10v14h14v10H37v14H27V37H13V27h14z" fill="#fff"/>
+              <path d="M45 39c4.5 4.4 7 7.4 7 10.4A6.9 6.9 0 0 1 45 56a6.9 6.9 0 0 1-7-6.6c0-3 2.5-6 7-10.4z" fill="#5eead4"/>
+            </svg>
+          </div>
+          <div>
+            <p class="eyebrow" data-i18n="brand.eyebrow">Interactive Clinical Simulation</p>
+            <h1 id="gameTitle" data-i18n="brand.title">Dr. Bishnu's Clinic</h1>
+            <p class="brand-sub" data-i18n="brand.sub">Take histories. Read vitals. Prescribe with confidence — then live with the outcome.</p>
+          </div>
+        </div>
+        <div class="start-header-side">
+          <div class="lang-switch lang-switch--start" role="group" aria-label="Language" data-i18n-aria-label="lang.aria">
+            <button type="button" class="lang-btn active" data-lang-btn="en" aria-pressed="true" data-i18n="lang.en">English</button>
+            <span class="lang-sep" aria-hidden="true">|</span>
+            <button type="button" class="lang-btn" data-lang-btn="ne" aria-pressed="false" lang="ne" data-i18n="lang.ne">नेपाली</button>
+          </div>
+          <div class="disclaimer" role="note">
+            <span class="disclaimer-icon" aria-hidden="true">⚕</span>
+            <span><strong data-i18n="start.disclaimerStrong">Educational simulation only</strong><span data-i18n="start.disclaimerRest"> — not a substitute for professional medical advice.</span></span>
+          </div>
+        </div>
+      </header>
+
+      <main class="start-main">
+        <section class="panel roster-panel" aria-labelledby="rosterTitle">
+          <div class="panel-head">
+            <div>
+              <h2 id="rosterTitle" data-i18n="start.rosterTitle">Choose your doctor</h2>
+              <p data-i18n="start.rosterDesc">Pick who will run today's clinic. You can personalise the name of any doctor except Dr. Bishnu.</p>
+            </div>
+            <span class="pill pill-teal" id="rosterCount">5 doctors</span>
+          </div>
+          <div id="doctorRoster" class="doctor-roster" role="radiogroup" aria-label="Doctor roster" data-i18n-aria-label="start.rosterAria"></div>
+        </section>
+
+        <aside class="panel launch-panel" aria-labelledby="launchTitle">
+          <h2 id="launchTitle" class="sr-only" data-i18n="start.setupSr">Clinic setup</h2>
+          <div id="selectedDoctorPreview" class="selected-preview"></div>
+
+          <div class="form-group">
+            <label for="specialtyFilter" data-i18n="start.specialtyLabel">Specialty Override</label>
+            <div class="select-wrap">
+              <select id="specialtyFilter" aria-describedby="filterHint"></select>
+            </div>
+            <p class="hint" id="filterHint">All specialties · 18 cases loaded</p>
+          </div>
+
+          <div class="clinical-facts" aria-label="Clinic rules at a glance" data-i18n-aria-label="start.factsAria">
+            <div class="fact"><span class="fact-icon">🩺</span><div><strong id="factCases">18 realistic cases</strong><small id="factSpecialties">Across 9 specialties, 3 difficulty levels</small></div></div>
+            <div class="fact"><span class="fact-icon">🔊</span><div><strong data-i18n="start.factVoice">Voice + subtitles</strong><small data-i18n="start.factVoiceSub">Every patient speaks their history aloud</small></div></div>
+            <div class="fact"><span class="fact-icon">📋</span><div><strong data-i18n="start.factOutcomes">Real outcomes</strong><small data-i18n="start.factOutcomesSub">Track discharged patients day by day</small></div></div>
+          </div>
+
+          <button id="startBtn" class="btn btn-primary btn-xl" type="button">
+            <span data-i18n="start.startBtn">Start Clinic Shift</span>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="fine-print" data-i18n-html="start.tipHtml">Tip: click <strong>Inspect Chart &amp; Vitals</strong> before prescribing. Allergies and PMH change everything.</p>
+        </aside>
+      </main>
+
+     <footer class="start-footer">
+  <span data-i18n="start.footer">Built for curious minds and medical students · By</span>
+  &copy; <a href="https://krisfutech.com" target="_blank" rel="noopener noreferrer">Krisfu Technology</a>, London, UK
+</footer>
+
+    </section>
+
+    <!-- ============================ SCREEN B: CLINIC ============================ -->
+    <section id="screen-clinic" class="screen clinic-screen" hidden aria-label="Main clinic consultation room" data-i18n-aria-label="clinic.aria">
+      <header class="hud">
+        <div class="hud-doc">
+          <div id="hudAvatar" class="hud-avatar"></div>
+          <div class="hud-doc-text">
+            <span class="hud-label" data-i18n="hud.onDuty">On duty</span>
+            <div class="hud-name-row">
+              <strong id="hudDocName">Dr. Bishnu Acharya</strong>
+              <span id="hudRank" class="rank-chip">Attending</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hud-metrics">
+          <div class="metric metric-rep" title="Reputation falls with complications and fatalities. Reach 0% and your license is suspended." data-i18n-title="hud.repTitle">
+            <div class="metric-top"><span data-i18n="hud.reputation">Reputation</span><strong id="repValue">50%</strong></div>
+            <div class="rep-bar" role="progressbar" aria-label="Reputation" data-i18n-aria-label="hud.reputation" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" id="repBar">
+              <div id="repFill" class="rep-fill" style="width:50%"></div>
+            </div>
+          </div>
+
+          <div class="metric metric-funds" title="Clinic funds earned from good outcomes, lost after malpractice." data-i18n-title="hud.fundsTitle">
+            <span class="metric-label" data-i18n="hud.funds">Clinic Funds</span>
+            <strong id="fundsValue">Rs. 500</strong>
+          </div>
+
+          <div class="metric metric-stats" aria-label="Patient statistics" data-i18n-aria-label="hud.statsAria">
+            <div class="stat stat-cured"><span class="stat-dot"></span><span class="stat-label" data-i18n="hud.cured">Cured</span><strong id="curedValue">0</strong></div>
+            <div class="stat stat-comp"><span class="stat-dot"></span><span class="stat-label" data-i18n="hud.complications">Complications</span><strong id="compValue">0</strong></div>
+            <div class="stat stat-fat"><span class="stat-dot"></span><span class="stat-label" data-i18n="hud.fatalities">Fatalities</span><strong id="fatValue">0</strong></div>
+          </div>
+
+          <div class="lang-switch lang-switch--hud" role="group" aria-label="Language" data-i18n-aria-label="lang.aria">
+            <button type="button" class="lang-btn active" data-lang-btn="en" aria-pressed="true" data-i18n="lang.en">English</button>
+            <span class="lang-sep" aria-hidden="true">|</span>
+            <button type="button" class="lang-btn" data-lang-btn="ne" aria-pressed="false" lang="ne" data-i18n="lang.ne">नेपाली</button>
+          </div>
+
+          <button id="muteBtn" class="icon-btn hud-mute" type="button" aria-pressed="false" title="Mute audio" aria-label="Mute audio">
+            <svg class="icon-sound-on" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.6 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <svg class="icon-sound-off" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16.5 9.5l5 5M21.5 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+          <button id="quitBtn" class="btn btn-ghost btn-sm" type="button" title="End this shift and review your performance" data-i18n-title="hud.endShiftTitle"><span data-i18n="hud.endShift">End Shift</span></button>
+        </div>
+      </header>
+
+      <div class="clinic-layout">
+        <main class="stage-wrap">
+          <div class="clinic-stage" id="clinicStage">
+            <div id="sceneContainer" class="scene-container"></div>
+
+            <div class="stage-topline">
+              <div class="case-chip" id="caseChip" hidden>
+                <span class="case-chip-specialty" id="caseSpecialty"></span>
+                <span class="case-chip-dot">·</span>
+                <span class="case-chip-diff" id="caseDifficulty"></span>
+              </div>
+            </div>
+
+            <div class="pause-banner" id="pauseBanner" hidden>
+              <span class="pause-spinner" aria-hidden="true"></span>
+              <span id="pauseText">Next patient arriving…</span>
+            </div>
+
+            <div class="speech-area" id="speechArea" hidden>
+              <div class="speech-bubble" id="speechBubble">
+                <div class="speech-head">
+                  <span class="speech-patient" id="speechPatientName"></span>
+                  <span class="speaking-indicator" id="speakingIndicator"><span class="wave" aria-hidden="true"><i></i><i></i><i></i></span> Speaking…</span>
+                </div>
+                <p id="dialogueText" class="dialogue-text" aria-live="polite"></p>
+                <div class="speech-actions">
+                  <button id="replayBtn" class="btn btn-soft btn-sm" type="button" title="Replay the patient's voice" data-i18n-title="clinic.replayTitle">
+                    <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 9.5a4 4 0 0 1 0 5M18.3 7a7.5 7.5 0 0 1 0 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    <span data-i18n="clinic.replay">Replay voice</span>
+                  </button>
+                  <button id="chartToggleBtn" class="btn btn-soft btn-sm" type="button" aria-expanded="false" aria-controls="chartDrawer">
+                    <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M7 3h7l5 5v13H7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M14 3v5h5M10 13h6M10 17h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    <span data-i18n="clinic.inspectChart">Inspect Chart &amp; Vitals</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <aside class="chart-drawer" id="chartDrawer" hidden aria-label="Patient chart and vitals" data-i18n-aria-label="clinic.chartAria">
+              <div class="chart-head">
+                <h3 data-i18n="clinic.chartVitals">Chart &amp; Vitals</h3>
+                <button id="chartCloseBtn" class="icon-btn icon-btn-sm" type="button" aria-label="Close chart" data-i18n-aria-label="clinic.closeChart">×</button>
+              </div>
+              <div id="chartBody" class="chart-body"></div>
+            </aside>
+          </div>
+
+          <!-- Prescription pad -->
+          <section class="rx-panel" id="rxPanel" aria-label="Digital prescription pad" data-i18n-aria-label="rx.padAria">
+            <div class="rx-locked" id="rxLocked">
+              <span class="rx-lock-icon" aria-hidden="true">🔒</span>
+              <div>
+                <strong data-i18n="rx.lockedTitle">Prescription pad locked</strong>
+                <p data-i18n="rx.lockedDesc">Listen carefully to the patient's history. The pad unlocks when they finish describing their symptoms.</p>
+              </div>
+            </div>
+
+            <form id="rxForm" class="rx-form" hidden autocomplete="off" novalidate>
+              <div class="rx-head">
+                <div class="rx-title">
+                  <span class="rx-symbol" aria-hidden="true">℞</span>
+                  <div>
+                    <h2 data-i18n="rx.title">Digital Prescription Pad</h2>
+                    <p data-i18n="rx.subtitle">Select the medication, dosing schedule and every warning this patient needs.</p>
+                  </div>
+                </div>
+                <span class="rx-patient-chip" id="rxPatientChip"></span>
+              </div>
+
+              <fieldset class="rx-fieldset">
+                <legend><span class="step-num">1</span> <span data-i18n="rx.step1">Primary Medication / Intervention</span></legend>
+                <div id="medOptions" class="med-grid" role="radiogroup" aria-label="Primary medication or intervention" data-i18n-aria-label="rx.medAria"></div>
+              </fieldset>
+
+              <div class="rx-row">
+                <fieldset class="rx-fieldset">
+                  <legend><span class="step-num">2</span> <span data-i18n="rx.step2">Dosing Frequency</span></legend>
+                  <div class="select-wrap"><select id="freqSelect" aria-label="Dosing frequency" data-i18n-aria-label="rx.freqAria"></select></div>
+                </fieldset>
+                <fieldset class="rx-fieldset">
+                  <legend><span class="step-num">3</span> <span data-i18n="rx.step3">Meal / Administration Timing</span></legend>
+                  <div class="select-wrap"><select id="mealSelect" aria-label="Meal or administration timing" data-i18n-aria-label="rx.mealAria"></select></div>
+                </fieldset>
+                <fieldset class="rx-fieldset">
+                  <legend><span class="step-num">4</span> <span data-i18n="rx.step4">Course Duration</span></legend>
+                  <div class="select-wrap"><select id="durSelect" aria-label="Course duration" data-i18n-aria-label="rx.durAria"></select></div>
+                </fieldset>
+              </div>
+
+              <fieldset class="rx-fieldset">
+                <legend><span class="step-num">5</span> <span data-i18n="rx.step5">Crucial Contraindication / Lifestyle Warnings</span> <small data-i18n="rx.selectAll">(select all that apply)</small></legend>
+                <div id="warningOptions" class="warning-grid"></div>
+              </fieldset>
+
+              <div class="rx-actions">
+                <p class="rx-error" id="rxError" role="alert" hidden></p>
+                <button type="button" class="btn btn-primary btn-lg" id="prescribeBtn">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span data-i18n="rx.sign">Sign &amp; Dispense Prescription</span>
+                </button>
+              </div>
+            </form>
+
+            <div id="rxResult" class="rx-result" hidden aria-live="polite"></div>
+          </section>
+        </main>
+
+        <aside class="tracker" aria-label="Live patient outcome tracker" data-i18n-aria-label="tracker.aria">
+          <div class="tracker-head">
+            <div class="tracker-title-row">
+              <h2 data-i18n="tracker.title">Patient Outcome Tracker</h2>
+              <span class="pill pill-teal" id="trackerCount">0</span>
+            </div>
+            <p data-i18n-html="tracker.subHtml">Discharged patients are followed day by day. Click a <strong>completed</strong> card for its clinical pearl.</p>
+          </div>
+          <div class="tracker-list" id="trackerList"></div>
+          <div class="tracker-empty" id="trackerEmpty">
+            <div class="tracker-empty-art" aria-hidden="true">🩺</div>
+            <strong data-i18n="tracker.emptyTitle">No patients discharged yet</strong>
+            <p data-i18n="tracker.emptyDesc">Your first prescription will appear here and start its treatment course.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================ SCREEN C: REVIEW ============================ -->
+    <section id="screen-review" class="screen review-screen" hidden aria-labelledby="reviewTitle">
+      <div class="review-wrap">
+        <header class="review-header">
+          <div class="review-badge" id="reviewBadge" aria-hidden="true">⚖</div>
+          <p class="eyebrow" id="reviewEyebrow">Clinic Review</p>
+          <h1 id="reviewTitle">Medical License Suspended</h1>
+          <p class="review-reason" id="reviewReason"></p>
+          <div class="lang-switch lang-switch--review" role="group" aria-label="Language" data-i18n-aria-label="lang.aria">
+            <button type="button" class="lang-btn active" data-lang-btn="en" aria-pressed="true" data-i18n="lang.en">English</button>
+            <span class="lang-sep" aria-hidden="true">|</span>
+            <button type="button" class="lang-btn" data-lang-btn="ne" aria-pressed="false" lang="ne" data-i18n="lang.ne">नेपाली</button>
+          </div>
+        </header>
+
+        <div class="review-stats" id="reviewStats"></div>
+
+        <div class="review-actions">
+          <button id="playAgainBtn" class="btn btn-primary btn-lg" type="button">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.6-5.9M4 4v5h5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span data-i18n="review.playAgain">Play Again</span>
+          </button>
+          <span class="review-hint" data-i18n="review.hint">Every case is randomised — a new shift brings a new order of patients.</span>
+        </div>
+
+        <section class="postmortem" aria-labelledby="postmortemTitle">
+          <div class="postmortem-head">
+            <h2 id="postmortemTitle" data-i18n="review.postmortemTitle">Case-by-case post-mortem review</h2>
+            <p id="postmortemSub"></p>
+          </div>
+          <div id="reviewList" class="review-list"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- Clinical Pearl Modal -->
+    <div id="pearlModal" class="modal-backdrop" hidden>
+      <div class="modal pearl-modal" role="dialog" aria-modal="true" aria-labelledby="pearlTitle">
+        <button id="pearlCloseBtn" class="icon-btn modal-close" type="button" aria-label="Close clinical pearl" data-i18n-aria-label="pearl.close">×</button>
+        <div id="pearlContent"></div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </div>
+
+  <noscript>
+    <div style="padding:2rem;font-family:sans-serif;text-align:center">Dr. Bishnu's Clinic needs JavaScript enabled to run.</div>
+  </noscript>
+
+  <script type="module" src="js/app.js"></script>
+  <!-- Floating "Report Issue / Feedback" widget. To point it at an API hosted on
+       another origin, set window.CLINIC_FEEDBACK_ENDPOINT before this script. -->
+  <script type="module" src="js/feedback.js"></script>
+</body>
+</html>

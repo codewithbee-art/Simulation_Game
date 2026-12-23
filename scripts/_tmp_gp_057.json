@@ -1,0 +1,60 @@
+{
+  "id": "gp_057",
+  "specialty": "General Practice",
+  "phase": 2,
+  "conditionSlug": "anal-fissure-conservative-management",
+  "difficulty": "Medium",
+  "patient": {
+    "name": "Bimala Ghimire",
+    "age": 30,
+    "sex": "Female",
+    "voicePitch": 1.12,
+    "voiceRate": 1.0,
+    "avatarSeed": "adult_female_38"
+  },
+  "vitals": {
+    "temp": "36.6°C",
+    "bp": "110/70 mmHg",
+    "hr": "74 bpm",
+    "allergies": ["None"],
+    "history": [
+      "2 weeks of severe tearing pain during and after defecation with bright red blood on toilet paper; avoids passing stool because of pain",
+      "Hard stools every 2–3 days; low fiber and fluid intake; no fever, purulent discharge, perianal swelling, or weight loss",
+      "Posterior midline linear tear with mild surrounding spasm; no external skin tag, abscess, fistula, or thrombosed hemorrhoid",
+      "Not pregnant; no history of Crohn's disease, tuberculosis, or anorectal surgery; no known drug allergy; no NSAID use"
+    ]
+  },
+  "dialogue": "Doctor, for two weeks I have had terrible tearing pain when I pass stool, and a little bright red blood on the toilet paper. I avoid going because it hurts, and my stools are hard. I have no fever or discharge. Please give me a cream that will help it heal.",
+  "dialogue_ne": "डाक्टर साब, दुई हप्तादेखि दिसा गर्दा निकै चिरिएको जस्तो दुख्छ र टोइलेट पेपरमा अलिअलि रातो रगत देखिन्छ। दुखाइका कारण दिसा गर्न डर लाग्छ र दिसा कडा छ। ज्वरो वा स्राव छैन। घाउ निको हुने मलम दिनुहोस्।",
+  "options": {
+    "medications": [
+      {"id": "med_a", "label": "Diltiazem 2% topical cream", "tier": "optimal"},
+      {"id": "med_b", "label": "Glyceryl trinitrate 0.4% ointment", "tier": "acceptable"},
+      {"id": "med_c", "label": "Loperamide 2mg", "tier": "wrong"},
+      {"id": "med_d", "label": "Metronidazole 400mg", "tier": "wrong"},
+      {"id": "med_e", "label": "Hydrocortisone 2.5% cream", "tier": "dangerous"}
+    ],
+    "correctFrequency": "Twice daily",
+    "correctMealTiming": "Regardless of meals",
+    "correctDuration": "14 days",
+    "requiredWarnings": [
+      "Increase fluid intake",
+      "Complete full course even if feeling better",
+      "Seek emergency care if symptoms worsen"
+    ]
+  },
+  "outcomes": {
+    "optimal": "Diltiazem 2% topical cream applied thinly to the anal margin twice daily relaxes the internal sphincter and improves blood flow so the fissure can heal. Combine with psyllium or lactulose, 1.5–2 litres of fluid daily, warm sitz baths, and avoiding straining; review at 2–4 weeks.",
+    "interactionWarning": "If she keeps avoiding stool, takes the cream irregularly, or stops before the fissure heals, spasm and tearing pain return. Increasing pain, fever, pus, a firm swelling, or a fissure in an atypical position needs anorectal or gastroenterology review.",
+    "wrong": "Loperamide slows bowel transit and worsens constipation, causing harder stools and more tearing. Metronidazole is an antibiotic and is not indicated for a typical midline anal fissure without infection or Crohn's disease.",
+    "dangerous": "Hydrocortisone 2.5% cream is a potent topical steroid that does not heal an anal fissure and can cause perianal skin atrophy, striae, secondary infection, and delayed healing, especially with prolonged use. Steroids should not be used on an anal fissure."
+  },
+  "outcomes_ne": {
+    "optimal": "डिल्टियाजेम २% टपिकल क्रिम गुदा वरपर पातलो लगाएर दिनको दुई पटक लगाउँदा भित्री स्फिंक्टर नरम भई रक्तप्रवाह सुध्रन्छ र फिसर निको हुन्छ। प्सिलियम वा ल्याक्टुलोज, दैनिक १.५–२ लिटर पानी, तातो पानीले सिकाइ र जोर्ने बानी नगर्ने उपायसँगै अपनाउनुहोस्; २–४ हप्तामा पुनरावलोकन गर्नुहोस्।",
+    "interactionWarning": "यदि उनले दिसा गर्न डराइरहिन्, क्रिम अनियमित लगाइन् वा घाउ निको नभई बन्द गरिन् भने स्पाज्म र चिरिएको दुखाइ फेरि आउँछ। दुखाइ बढे, ज्वरो, पीप वा कडा सुन्निने आयो वा फिसर असामान्य ठाउँमा देखियो भने गुदा वा ग्यास्ट्रोएन्टेरोलोजी विशेषज्ञलाई देखाउनुपर्छ।",
+    "wrong": "लोपेरामाइडले आन्द्राको चाल घटाएर कब्जियत बढाउँछ, जसले दिसा झन् कडा र चिरिएको दुखाइ बढ्छ। मेट्रोनिडाजोल एन्टिबायोटिक हो र संक्रमण वा क्रोन्स रोग नभएको सामान्य मध्यरेखीय एनल फिसरमा यो आवश्यक हुँदैन।",
+    "dangerous": "हाइड्रोकोर्टिसोन २.५% क्रिम शक्तिशाली टपिकल स्टेरोइड हो, जसले एनल फिसर निको पार्दैन र लामो समय लगाउँदा गुदा वरपरको छाला पातलो हुने, दाग बस्ने, दोस्रो संक्रमण हुने र घाउ ढिलो सुक्ने समस्या गर्छ। एनल फिसरमा स्टेरोइड प्रयोग गर्नु हुँदैन।"
+  },
+  "clinicalPearl": "A typical anal fissure is a longitudinal tear in the posterior midline presenting with severe tearing pain during defecation and bright red bleeding. First-line therapy is conservative: adequate fiber and fluids, stool softeners, sitz baths, and a topical sphincter-relaxing agent—diltiazem 2% or glyceryl trinitrate 0.4% twice daily for 6–8 weeks (GTN often causes headache). Avoid topical steroids and constipating drugs such as loperamide or codeine. Atypical, multiple, painless, or non-healing fissures should prompt assessment for Crohn's disease, infection, or malignancy. Botulinum toxin injection or lateral internal sphincterotomy is reserved for refractory chronic fissures.",
+  "pearl_ne": "सामान्य एनल फिसर पछाडिको मध्यरेखामा हुने चिरा हो, जसले दिसा गर्दा कडा चिरिएको दुखाइ र रातो रगत आउने गराउँछ। पहिलो उपचार संरक्षणात्मक हो: पर्याप्त रेसा र पानी, दिसा नरम गर्ने औषधि, तातो पानीले सिकाइ र स्फिंक्टर खुकुलो गर्ने टपिकल औषधि—डिल्टियाजेम २% वा ग्लिसरिल ट्राइनाइट्रेट ०.४% दिनको दुई पटक ६–८ हप्तासम्म (GTN ले टाउको दुखाइ गर्न सक्छ)। टपिकल स्टेरोइड र लोपेरामाइड/कोडिनजस्ता कब्जियत गराउने औषधिबाट बच्नुहोस्। असामान्य, धेरै, दुखाइ नहुने वा निको नहुने फिसरमा क्रोन्स रोग, संक्रमण वा क्यान्सरको मूल्याङ्कन गर्नुपर्छ। दोहोरिने दीर्घकालीन फिसरमा बोटुलिनम टक्सिन वा ल्याटरल इन्टर्नल स्फिंक्टरोटोमी विशेषज्ञबाट गरिन्छ।"
+}

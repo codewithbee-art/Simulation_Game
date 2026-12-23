@@ -1,0 +1,1952 @@
+// Dr. Bishnu's Clinic — main state machine, scoring and timer loop.
+// 100% data-driven from js/data/cases.json + js/data/doctors.js.
+
+import { DOCTORS } from './data/doctors.js';
+import * as Renderer from './renderer.js';
+import { ClinicAudio } from './audio.js';
+import {
+  translate,
+  normalizeLanguage,
+  localizeSpecialty,
+  localizeDifficulty,
+  localizeSex,
+  localizeRank,
+  localizeFrequency,
+  localizeMealTiming,
+  localizeDuration,
+  localizeWarning,
+  localizeStatus,
+  getCaseDialogue,
+  getCasePearl
+} from './data/i18n.js';
+
+/* ------------------------------------------------------------------ */
+/*  Constants                                                          */
+/* ------------------------------------------------------------------ */
+
+const FREQUENCIES = ['Once daily', 'Twice daily', 'Three times daily', 'Every 6 hours as needed', 'Single stat dose'];
+const MEAL_TIMINGS = ['Before food / Empty stomach', 'With or after food', 'Regardless of meals'];
+const DURATIONS = ['Single dose', '3 days', '5 days', '7 days', '14 days', 'Ongoing / Refer to ER'];
+
+const WARNING_LIBRARY = [
+  'Strictly avoid alcohol',
+  'Avoid NSAIDs/Aspirin',
+  'Complete full course even if feeling better',
+  'Avoid driving/operating machinery',
+  'Increase fluid intake',
+  'Avoid dairy/antacids within 2 hours',
+  'Avoid known triggers (smoke, dust, cold air)',
+  'Avoid known triggers (stress, poor sleep, skipped meals)',
+  'Rinse mouth after inhaler',
+  'Seek emergency care if symptoms worsen',
+  'Monitor blood sugar closely',
+  'Avoid lying down within 3 hours of eating',
+  'Do not wear contact lenses until cleared',
+  'Avoid strenuous activity until reviewed',
+  'Do not stop therapy without medical advice',
+  'Avoid spicy/sour/fried foods (Pathya)',
+  'Avoid cold/fried foods (Pathya)',
+  'Take on an empty stomach with warm water',
+  'Avoid day-time sleeping and suppression of natural urges'
+];
+
+const WARNING_DISTRACTORS = {
+  'Infectious Disease': ['Strictly avoid alcohol', 'Avoid NSAIDs/Aspirin', 'Avoid dairy/antacids within 2 hours', 'Complete full course even if feeling better', 'Avoid driving/operating machinery'],
+  'ENT / Primary Care': ['Avoid dairy/antacids within 2 hours', 'Avoid driving/operating machinery', 'Strictly avoid alcohol', 'Seek emergency care if symptoms worsen', 'Monitor blood sugar closely'],
+  'Gastroenterology': ['Avoid driving/operating machinery', 'Complete full course even if feeling better', 'Avoid dairy/antacids within 2 hours', 'Increase fluid intake', 'Avoid strenuous activity until reviewed'],
+  'General Practice': ['Avoid dairy/antacids within 2 hours', 'Avoid strenuous activity until reviewed', 'Complete full course even if feeling better', 'Monitor blood sugar closely', 'Rinse mouth after inhaler'],
+  'Hematology': ['Strictly avoid alcohol', 'Avoid driving/operating machinery', 'Avoid NSAIDs/Aspirin', 'Seek emergency care if symptoms worsen', 'Avoid dairy/antacids within 2 hours'],
+  'Pediatrics': ['Strictly avoid alcohol', 'Avoid driving/operating machinery', 'Avoid dairy/antacids within 2 hours', 'Complete full course even if feeling better', 'Avoid lying down within 3 hours of eating'],
+  'Cardiology': ['Strictly avoid alcohol', 'Avoid dairy/antacids within 2 hours', 'Complete full course even if feeling better', 'Avoid known triggers (smoke, dust, cold air)', 'Avoid driving/operating machinery'],
+  'Endocrinology': ['Strictly avoid alcohol', 'Avoid NSAIDs/Aspirin', 'Complete full course even if feeling better', 'Increase fluid intake', 'Avoid driving/operating machinery'],
+  'Ayurveda': ['Take on an empty stomach with warm water', 'Avoid day-time sleeping and suppression of natural urges', 'Strictly avoid alcohol', 'Avoid dairy/antacids within 2 hours', 'Complete full course even if feeling better'],
+  default: ['Strictly avoid alcohol', 'Avoid NSAIDs/Aspirin', 'Avoid driving/operating machinery', 'Avoid dairy/antacids within 2 hours', 'Complete full course even if feeling better']
+};
+
+const TICK_MS = 4000; // Plan Section 6: one treatment day = 4 s of real time
+const TICK_POLL_MS = 500; // timer loop resolution (each entry is anchored to its own prescription time)
+const START_REPUTATION = 50;
+const START_FUNDS = 500;
+
+const RANKS = [
+  { min: 95, title: 'Chief of Medicine', cls: 'rank-top' },
+  { min: 80, title: 'Senior Consultant', cls: '' },
+  { min: 60, title: 'Attending Physician', cls: '' },
+  { min: 35, title: 'Junior Resident', cls: '' },
+  { min: 0, title: 'Doctor on Probation', cls: 'rank-low' }
+];
+
+const STATUS_META = {
+  improving: { badge: 'Improving', full: 'Improving', icon: '✔', resultTitle: 'Patient Improving' },
+  worsening: { badge: 'Worsening', full: 'Adverse Reaction / Worsening', icon: '⚠', resultTitle: 'Adverse Reaction / Worsening' },
+  critical: { badge: 'Critical', full: 'Critical / Fatal', icon: '✖', resultTitle: 'Critical / Fatal Outcome' }
+};
+
+/* ------------------------------------------------------------------ */
+/*  Helpers                                                            */
+/* ------------------------------------------------------------------ */
+
+const $id = (id) => document.getElementById(id);
+const clamp = (n, min, max) => Math.max(min, Math.min(max, n));
+
+function escapeHTML(value = '') {
+  return String(value).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+}
+
+function shuffle(array) {
+  const a = [...array];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function ageGroupOf(age) {
+  if (age < 13) return 'child';
+  if (age >= 60) return 'senior';
+  return 'adult';
+}
+
+function rankFor(reputation) {
+  return RANKS.find((r) => reputation >= r.min) || RANKS[RANKS.length - 1];
+}
+
+function durationToDays(duration) {
+  switch (duration) {
+    case 'Single dose': return 1;
+    case '3 days': return 3;
+    case '5 days': return 5;
+    case '7 days': return 7;
+    case '14 days': return 14;
+    case 'Ongoing / Refer to ER': return 5;
+    default: return 5;
+  }
+}
+
+function formatMoney(n) {
+  const v = Math.round(n);
+  const currency = state.lang === 'ne' ? 'रु.' : 'Rs.';
+  const amount = `${currency} ${Math.abs(v).toLocaleString('en-US')}`;
+  return v < 0 ? `-${amount}` : amount;
+}
+
+function t(key, vars) {
+  return translate(state.lang, key, vars);
+}
+
+/* ------------------------------------------------------------------ */
+/*  State                                                              */
+/* ------------------------------------------------------------------ */
+
+const state = {
+  lang: 'en',
+  cases: [],
+  doctorNames: Object.fromEntries(DOCTORS.map((d) => [d.id, d.name])),
+  selectedDoctorId: DOCTORS[0].id,
+  specialty: 'ALL',
+  doctor: null,
+  filteredCases: [],
+  bag: [],
+  lastCaseId: null,
+  reputation: START_REPUTATION,
+  funds: START_FUNDS,
+  cured: 0,
+  complications: 0,
+  fatalities: 0,
+  consultCount: 0,
+  tracker: [],
+  history: [],
+  current: null,
+  over: false,
+  speechToken: 0,
+  trackerSeq: 0,
+  audioMuted: false,
+  tickerId: null,
+  pauseTimeout: null,
+  pauseInterval: null,
+  pauseEnd: 0,
+  reviewTimeout: null,
+  toastTimeout: null,
+  chartCloseTimer: null,
+  patientLayer: null,
+  audio: null,
+  pauseKind: 'next',
+  lastResult: null,
+  openPearlId: null,
+  reviewReason: null,
+  reviewKind: 'quit',
+  loadError: null
+};
+
+const L = {
+  specialty: (v) => localizeSpecialty(v, state.lang),
+  difficulty: (v) => localizeDifficulty(v, state.lang),
+  sex: (v) => localizeSex(v, state.lang),
+  rank: (v) => localizeRank(v, state.lang),
+  freq: (v) => localizeFrequency(v, state.lang),
+  meal: (v) => localizeMealTiming(v, state.lang),
+  dur: (v) => localizeDuration(v, state.lang),
+  warn: (v) => localizeWarning(v, state.lang),
+  status: (status, field) => localizeStatus(status, field, state.lang)
+};
+
+const els = {};
+
+/* ------------------------------------------------------------------ */
+/*  Init + DOM cache                                                   */
+/* ------------------------------------------------------------------ */
+
+const ELEMENT_IDS = [
+  'screen-start', 'screen-clinic', 'screen-review',
+  'doctorRoster', 'selectedDoctorPreview', 'specialtyFilter', 'filterHint', 'startBtn', 'rosterCount',
+  'hudAvatar', 'hudDocName', 'hudRank', 'repValue', 'repBar', 'repFill', 'fundsValue', 'curedValue', 'compValue', 'fatValue', 'muteBtn', 'quitBtn',
+  'clinicStage', 'sceneContainer', 'caseChip', 'caseSpecialty', 'caseDifficulty', 'pauseBanner', 'pauseText',
+  'speechArea', 'speechBubble', 'speechPatientName', 'speakingIndicator', 'dialogueText', 'replayBtn', 'chartToggleBtn',
+  'chartDrawer', 'chartCloseBtn', 'chartBody',
+  'rxPanel', 'rxLocked', 'rxForm', 'rxPatientChip', 'medOptions', 'freqSelect', 'mealSelect', 'durSelect', 'warningOptions', 'rxError', 'prescribeBtn', 'rxResult',
+  'trackerList', 'trackerEmpty', 'trackerCount',
+  'pearlModal', 'pearlCloseBtn', 'pearlContent',
+  'toast',
+  'reviewBadge', 'reviewEyebrow', 'reviewTitle', 'reviewReason', 'reviewStats', 'playAgainBtn', 'postmortemSub', 'reviewList'
+];
+
+function cacheEls() {
+  for (const id of ELEMENT_IDS) els[id] = $id(id);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Language (English / नेपाली)                                         */
+/* ------------------------------------------------------------------ */
+
+function applyStaticLanguage() {
+  const lang = state.lang;
+  document.documentElement.lang = lang === 'ne' ? 'ne' : 'en';
+  document.body.dataset.lang = lang;
+  document.title = t('meta.title');
+  document.querySelectorAll('[data-i18n]').forEach((node) => { node.textContent = t(node.dataset.i18n); });
+  document.querySelectorAll('[data-i18n-html]').forEach((node) => { node.innerHTML = t(node.dataset.i18nHtml); });
+  document.querySelectorAll('[data-i18n-title]').forEach((node) => { node.title = t(node.dataset.i18nTitle); });
+  document.querySelectorAll('[data-i18n-aria-label]').forEach((node) => { node.setAttribute('aria-label', t(node.dataset.i18nAriaLabel)); });
+  document.querySelectorAll('[data-lang-btn]').forEach((btn) => {
+    const active = btn.dataset.langBtn === lang;
+    btn.classList.toggle('active', active);
+    btn.setAttribute('aria-pressed', String(active));
+  });
+  if (els.muteBtn) updateMuteUI();
+}
+
+function relocalizePad(caseData) {
+  // Update visible labels in place so option order, distractors and the current selection are preserved.
+  if (!els.medOptions.querySelector('input[name="medication"]')) return;
+  els.rxPatientChip.textContent = `${caseData.patient.name} · ${t('chart.ageValue', { age: caseData.patient.age })} · ${L.specialty(caseData.specialty)}`;
+  [[els.freqSelect, L.freq], [els.mealSelect, L.meal], [els.durSelect, L.dur]].forEach(([select, labelFor]) => {
+    select.querySelectorAll('option').forEach((opt) => {
+      opt.textContent = opt.value ? labelFor(opt.value) : t('rx.select');
+    });
+  });
+  els.warningOptions.querySelectorAll('input[name="warning"]').forEach((input) => {
+    const label = input.closest('.warning-option')?.querySelector('span:last-child');
+    if (label) label.textContent = L.warn(input.value);
+  });
+}
+
+function refreshClinicLanguage() {
+  updateHUD();
+  updateMuteUI();
+  if (!els.pauseBanner.hidden && state.pauseEnd) updatePauseText();
+
+  const cur = state.current;
+  if (cur) {
+    const c = cur.caseData;
+    els.caseSpecialty.textContent = L.specialty(c.specialty);
+    els.caseDifficulty.textContent = L.difficulty(c.difficulty);
+    renderChart(c);
+    els.dialogueText.textContent = getCaseDialogue(c, state.lang);
+    if (!cur.unlocked) {
+      if (!state.over) speakDialogue();
+    } else if (els.speakingIndicator.classList.contains('done')) {
+      els.speakingIndicator.textContent = t('clinic.historyComplete');
+    }
+    relocalizePad(c);
+    if (state.lastResult && state.lastResult.entry && state.lastResult.entry.caseData === c) {
+      renderResult(state.lastResult.entry, state.lastResult.overReason);
+    }
+  }
+  if (els.rxLocked) els.rxLocked.innerHTML = getRxLockedHTML();
+
+  if (state.tracker.length) {
+    els.trackerList.innerHTML = state.tracker.map(renderTrackerCard).join('');
+  }
+  if (state.openPearlId && !els.pearlModal.hidden) {
+    renderPearlContent(state.openPearlId);
+  }
+}
+
+function refreshDynamicLanguage() {
+  if (els.rosterCount) {
+    els.rosterCount.textContent = t(DOCTORS.length === 1 ? 'start.doctorCountOne' : 'start.doctorCount', { count: DOCTORS.length });
+  }
+  if (els.doctorRoster) renderDoctorRoster();
+  if (els.selectedDoctorPreview) renderSelectedPreview();
+  if (state.cases.length) {
+    populateSpecialtyFilter();
+  } else if (els.specialtyFilter) {
+    els.specialtyFilter.innerHTML = `<option value="ALL">${escapeHTML(t('start.loadingCases'))}</option>`;
+  }
+  if (state.loadError) showLoadError(state.loadError);
+
+  const screen = document.body.dataset.screen;
+  if (screen === 'clinic') refreshClinicLanguage();
+  else if (screen === 'review') renderReviewScreen();
+}
+
+function applyLanguage(lang, { announce = false } = {}) {
+  const next = normalizeLanguage(lang);
+  const changed = next !== state.lang;
+  state.lang = next;
+  applyStaticLanguage();
+  refreshDynamicLanguage();
+  if (changed && announce) {
+    showToast(t(next === 'ne' ? 'toast.langNe' : 'toast.langEn'), 2600);
+  }
+}
+
+async function init() {
+  cacheEls();
+  state.audio = new ClinicAudio();
+  applyStaticLanguage();
+  bindStartEvents();
+  bindClinicEvents();
+  bindGlobalEvents();
+
+  els.rosterCount.textContent = t(DOCTORS.length === 1 ? 'start.doctorCountOne' : 'start.doctorCount', { count: DOCTORS.length });
+  renderDoctorRoster();
+  renderSelectedPreview();
+  els.specialtyFilter.disabled = true;
+  els.specialtyFilter.innerHTML = `<option value="ALL">${escapeHTML(t('start.loadingCases'))}</option>`;
+  els.startBtn.disabled = true;
+
+  try {
+    const data = await loadCases();
+    validateCases(data);
+    state.cases = data;
+    state.loadError = null;
+    els.specialtyFilter.disabled = false;
+    els.startBtn.disabled = false;
+    populateSpecialtyFilter();
+  } catch (err) {
+    console.error('[Clinic] Failed to load cases:', err);
+    state.loadError = err;
+    showLoadError(err);
+  }
+}
+
+async function loadCases() {
+  const response = await fetch('js/data/cases.json', { cache: 'no-store' });
+  if (!response.ok) throw new Error(`HTTP ${response.status} while reading js/data/cases.json`);
+  return response.json();
+}
+
+function validateCases(data) {
+  if (!Array.isArray(data) || data.length === 0) throw new Error('cases.json must contain a non-empty array of cases');
+  const ids = new Set();
+  data.forEach((c, i) => {
+    const where = `Case #${i + 1}${c && c.id ? ` (${c.id})` : ''}`;
+    if (!c || typeof c !== 'object') throw new Error(`${where} is not an object`);
+    if (!c.id || !c.specialty || !c.difficulty) throw new Error(`${where} is missing id/specialty/difficulty`);
+    if (ids.has(c.id)) throw new Error(`Duplicate case id: ${c.id}`);
+    ids.add(c.id);
+    if (!c.patient || !c.patient.name || !Number.isFinite(Number(c.patient.age))) throw new Error(`${where} has an invalid patient block`);
+    if (!c.vitals || !c.vitals.temp || !c.vitals.bp || !c.vitals.hr || !Array.isArray(c.vitals.allergies) || !Array.isArray(c.vitals.history)) throw new Error(`${where} has an invalid vitals block`);
+    if (!c.dialogue) throw new Error(`${where} is missing dialogue`);
+    const o = c.options;
+    if (!o || !Array.isArray(o.medications) || o.medications.length < 4) throw new Error(`${where} needs at least 4 medication options`);
+    if (!FREQUENCIES.includes(o.correctFrequency)) throw new Error(`${where} has an unsupported correctFrequency`);
+    if (!MEAL_TIMINGS.includes(o.correctMealTiming)) throw new Error(`${where} has an unsupported correctMealTiming`);
+    if (!DURATIONS.includes(o.correctDuration)) throw new Error(`${where} has an unsupported correctDuration`);
+    if (!Array.isArray(o.requiredWarnings) || !o.requiredWarnings.length) throw new Error(`${where} has no requiredWarnings`);
+    // Any non-empty warning string is allowed (the library only supplies extra distractor choices).
+    o.requiredWarnings.forEach((w) => { if (typeof w !== 'string' || !w.trim()) throw new Error(`${where} has an invalid required warning`); });
+    o.medications.forEach((m) => { if (!m.id || !m.label || !['optimal', 'acceptable', 'wrong', 'dangerous'].includes(m.tier)) throw new Error(`${where} has an invalid medication option`); });
+    ['optimal', 'interactionWarning', 'wrong', 'dangerous'].forEach((key) => { if (!c.outcomes || !c.outcomes[key]) throw new Error(`${where} is missing outcomes.${key}`); });
+    if (!c.clinicalPearl) throw new Error(`${where} is missing clinicalPearl`);
+  });
+}
+
+function showLoadError(err) {
+  els.startBtn.disabled = true;
+  els.filterHint.textContent = t('start.loadErrorTitle');
+  document.querySelectorAll('.load-error').forEach((node) => node.remove());
+  const box = document.createElement('div');
+  box.className = 'load-error';
+  box.innerHTML = `<strong>${escapeHTML(t('start.loadErrorTitle'))}</strong><br />${escapeHTML(t('start.loadErrorIntro'))} ${escapeHTML(err && err.message ? err.message : (err || ''))}<br />
+    ${escapeHTML(t('start.loadErrorHelp'))}`;
+  els.filterHint.insertAdjacentElement('afterend', box);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Start screen (Screen A)                                            */
+/* ------------------------------------------------------------------ */
+
+function populateSpecialtyFilter() {
+  const counts = new Map();
+  state.cases.forEach((c) => counts.set(c.specialty, (counts.get(c.specialty) || 0) + 1));
+  const specialties = [...counts.keys()].sort((a, b) => a.localeCompare(b));
+  els.specialtyFilter.innerHTML =
+    `<option value="ALL">${escapeHTML(t('specialty.ALL'))} (${state.cases.length} ${escapeHTML(t('start.casesUnit'))})</option>` +
+    specialties.map((s) => `<option value="${escapeHTML(s)}">${escapeHTML(L.specialty(s))} (${counts.get(s)})</option>`).join('');
+  if (state.specialty !== 'ALL' && !specialties.includes(state.specialty)) state.specialty = 'ALL';
+  els.specialtyFilter.value = state.specialty;
+  // Keep the start-screen facts in sync with however many cases/specialties the dataset contains.
+  const factCases = $id('factCases');
+  const factSpecialties = $id('factSpecialties');
+  if (factCases) factCases.textContent = t('start.factCases', { count: state.cases.length });
+  if (factSpecialties) {
+    const difficulties = new Set(state.cases.map((c) => c.difficulty));
+    factSpecialties.textContent = t('start.factSpecialties', { specialties: specialties.length, difficulties: difficulties.size });
+  }
+  updateFilterHint();
+}
+
+function updateFilterHint() {
+  if (!state.cases.length) return;
+  if (state.specialty === 'ALL') {
+    els.filterHint.textContent = t('start.filterHintAll', { count: state.cases.length });
+  } else {
+    const count = state.cases.filter((c) => c.specialty === state.specialty).length;
+    els.filterHint.textContent = t('start.filterHintOne', { specialty: L.specialty(state.specialty), count, total: state.cases.length });
+  }
+}
+
+function doctorDisplayName(id) {
+  const doc = DOCTORS.find((d) => d.id === id) || DOCTORS[0];
+  return (state.doctorNames[id] || '').trim() || doc.name;
+}
+
+function renderDoctorRoster() {
+  els.doctorRoster.innerHTML = DOCTORS.map((d) => {
+    const selected = d.id === state.selectedDoctorId;
+    const name = state.doctorNames[d.id] ?? d.name;
+    const previewDoc = { ...d, name: doctorDisplayName(d.id) };
+    return `
+      <div class="doctor-card${selected ? ' selected' : ''}" role="radio" aria-checked="${selected}" tabindex="${selected ? '0' : '-1'}" data-doctor-id="${d.id}">
+        <div class="doctor-card-top">
+          <div class="doctor-card-avatar">${Renderer.renderDoctorAvatarSVG(previewDoc, { size: 66 })}</div>
+          <div class="doctor-check" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="15" height="15"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+        <div class="doctor-card-main">
+          ${d.id === 'bishnu' ? `<span class="doctor-card-badge">${escapeHTML(t('start.founder'))}</span>` : ''}
+          ${d.lockedName
+            ? `<div class="doctor-locked-name"><span class="doctor-card-name">${escapeHTML(d.name)}</span><span class="lock-chip" title="${escapeHTML(t('start.nameLocked'))}" aria-label="${escapeHTML(t('start.nameLocked'))}">🔒</span></div>`
+            : `<div class="doctor-name-edit">
+                 <input class="doctor-name-input" type="text" maxlength="34" value="${escapeHTML(name)}" data-doctor-input="${d.id}" aria-label="${escapeHTML(t('start.editNameAria', { name: d.name }))}" spellcheck="false" autocomplete="off" />
+                 <svg class="edit-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M4 20h4l11-11-4-4L4 16v4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+               </div>`}
+          <div class="doctor-card-tagline">${escapeHTML(t(`doctor.${d.id}.tagline`))}</div>
+          <div class="doctor-card-default">${escapeHTML(t('start.defaultSpecialty', { specialty: L.specialty(d.defaultSpecialty) }))}</div>
+        </div>
+      </div>`;
+  }).join('');
+}
+
+function selectDoctor(id) {
+  const doc = DOCTORS.find((d) => d.id === id) || DOCTORS[0];
+  state.selectedDoctorId = doc.id;
+  // Selecting a doctor automatically applies their default specialty; the override dropdown can still change it afterwards.
+  if (doc.defaultSpecialty) {
+    state.specialty = doc.defaultSpecialty;
+    if (els.specialtyFilter) els.specialtyFilter.value = state.specialty;
+    updateFilterHint();
+  }
+  els.doctorRoster.querySelectorAll('.doctor-card').forEach((card) => {
+    const selected = card.dataset.doctorId === doc.id;
+    card.classList.toggle('selected', selected);
+    card.setAttribute('aria-checked', String(selected));
+    card.setAttribute('tabindex', selected ? '0' : '-1');
+  });
+  renderSelectedPreview();
+}
+
+function renderSelectedPreview() {
+  const doc = DOCTORS.find((d) => d.id === state.selectedDoctorId) || DOCTORS[0];
+  const name = doctorDisplayName(doc.id);
+  els.selectedDoctorPreview.innerHTML = `
+    <div class="preview-avatar">${Renderer.renderDoctorAvatarSVG({ ...doc, name }, { size: 86 })}</div>
+    <div class="preview-info">
+      <div class="preview-label">${escapeHTML(t('start.selectedDoctor'))}</div>
+      <div class="preview-name">${escapeHTML(name)}</div>
+      <div class="preview-role">${escapeHTML(t(`doctor.${doc.id}.tagline`))}</div>
+      <div class="preview-default">${escapeHTML(t('start.defaultSpecialty', { specialty: L.specialty(doc.defaultSpecialty) }))}</div>
+    </div>`;
+}
+
+function bindStartEvents() {
+  els.startBtn.addEventListener('click', startGame);
+  els.specialtyFilter.addEventListener('change', () => {
+    state.specialty = els.specialtyFilter.value;
+    updateFilterHint();
+    state.audio.chime('click');
+  });
+
+  els.doctorRoster.addEventListener('click', (e) => {
+    const card = e.target.closest('.doctor-card');
+    if (!card) return;
+    if (e.target.matches('.doctor-name-input')) {
+      if (state.selectedDoctorId !== card.dataset.doctorId) selectDoctor(card.dataset.doctorId);
+      return;
+    }
+    if (state.selectedDoctorId !== card.dataset.doctorId) {
+      selectDoctor(card.dataset.doctorId);
+      state.audio.chime('click');
+    }
+  });
+
+  els.doctorRoster.addEventListener('input', (e) => {
+    if (!e.target.matches('.doctor-name-input')) return;
+    const id = e.target.dataset.doctorInput;
+    state.doctorNames[id] = e.target.value;
+    if (id === state.selectedDoctorId) renderSelectedPreview();
+  });
+
+  els.doctorRoster.addEventListener('focusin', (e) => {
+    if (!e.target.matches('.doctor-name-input')) return;
+    const id = e.target.dataset.doctorInput;
+    if (state.selectedDoctorId !== id) selectDoctor(id);
+  });
+
+  els.doctorRoster.addEventListener('focusout', (e) => {
+    if (!e.target.matches('.doctor-name-input')) return;
+    const id = e.target.dataset.doctorInput;
+    const doc = DOCTORS.find((d) => d.id === id);
+    if (!e.target.value.trim()) {
+      state.doctorNames[id] = doc.name;
+      e.target.value = doc.name;
+      if (id === state.selectedDoctorId) renderSelectedPreview();
+    }
+  });
+
+  els.doctorRoster.addEventListener('keydown', (e) => {
+    const card = e.target.closest('.doctor-card');
+    if (!card || e.target.matches('.doctor-name-input')) return;
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      selectDoctor(card.dataset.doctorId);
+      state.audio.chime('click');
+      return;
+    }
+    if (['ArrowDown', 'ArrowRight', 'ArrowUp', 'ArrowLeft'].includes(e.key)) {
+      e.preventDefault();
+      const idx = DOCTORS.findIndex((d) => d.id === card.dataset.doctorId);
+      const dir = (e.key === 'ArrowDown' || e.key === 'ArrowRight') ? 1 : -1;
+      const next = DOCTORS[(idx + dir + DOCTORS.length) % DOCTORS.length];
+      selectDoctor(next.id);
+      els.doctorRoster.querySelector(`[data-doctor-id="${next.id}"]`)?.focus();
+    }
+  });
+}
+
+/* ------------------------------------------------------------------ */
+/*  Screen switching                                                   */
+/* ------------------------------------------------------------------ */
+
+function showScreen(name) {
+  const map = { start: els['screen-start'], clinic: els['screen-clinic'], review: els['screen-review'] };
+  Object.entries(map).forEach(([key, node]) => { node.hidden = key !== name; });
+  document.body.dataset.screen = name;
+  try { window.scrollTo({ top: 0, behavior: 'auto' }); } catch { window.scrollTo(0, 0); }
+}
+
+/* ------------------------------------------------------------------ */
+/*  Clinic start + HUD                                                 */
+/* ------------------------------------------------------------------ */
+
+function clearPauseTimers() {
+  if (state.pauseTimeout) { clearTimeout(state.pauseTimeout); state.pauseTimeout = null; }
+  if (state.pauseInterval) { clearInterval(state.pauseInterval); state.pauseInterval = null; }
+  els.pauseBanner.hidden = true;
+}
+
+function clearAllClinicTimers() {
+  clearPauseTimers();
+  if (state.tickerId) { clearInterval(state.tickerId); state.tickerId = null; }
+  if (state.reviewTimeout) { clearTimeout(state.reviewTimeout); state.reviewTimeout = null; }
+  if (state.chartCloseTimer) { clearTimeout(state.chartCloseTimer); state.chartCloseTimer = null; }
+}
+
+function startGame() {
+  if (!state.cases.length) return;
+  clearAllClinicTimers();
+  state.audio.cancelSpeech();
+
+  const doc = DOCTORS.find((d) => d.id === state.selectedDoctorId) || DOCTORS[0];
+  state.doctor = { ...doc, name: doctorDisplayName(doc.id) };
+  state.filteredCases = state.cases.filter((c) => state.specialty === 'ALL' || c.specialty === state.specialty);
+  if (!state.filteredCases.length) state.filteredCases = [...state.cases];
+  state.bag = [];
+  state.lastCaseId = null;
+
+  state.reputation = START_REPUTATION;
+  state.funds = START_FUNDS;
+  state.cured = 0;
+  state.complications = 0;
+  state.fatalities = 0;
+  state.consultCount = 0;
+  state.tracker = [];
+  state.history = [];
+  state.current = null;
+  state.over = false;
+  state.speechToken = 0;
+  state.trackerSeq = 0;
+  state.lastResult = null;
+  state.openPearlId = null;
+  state.reviewReason = null;
+  state.reviewKind = 'quit';
+
+  els.hudAvatar.innerHTML = Renderer.renderDoctorAvatarSVG(state.doctor, { size: 46 });
+  els.hudDocName.textContent = state.doctor.name;
+  els.sceneContainer.innerHTML = Renderer.renderClinicScene(state.doctor);
+  state.patientLayer = $id('patientLayer');
+
+  els.caseChip.hidden = true;
+  els.speechArea.hidden = true;
+  closeChart({ immediate: true });
+  els.pauseBanner.hidden = true;
+  els.rxLocked.innerHTML = getRxLockedHTML();
+  els.rxLocked.hidden = false;
+  els.rxForm.hidden = true;
+  els.rxResult.hidden = true;
+  els.trackerList.innerHTML = '';
+  els.trackerEmpty.hidden = false;
+  els.trackerCount.textContent = '0';
+
+  updateHUD();
+  updateMuteUI();
+  showScreen('clinic');
+  state.audio.chime('start');
+
+  state.tickerId = setInterval(tickTracker, TICK_POLL_MS);
+  beginPause(1600, 'first');
+}
+
+function updateHUD(bumped) {
+  const rep = clamp(Math.round(state.reputation), 0, 100);
+  els.repValue.textContent = `${rep}%`;
+  els.repFill.style.width = `${rep}%`;
+  els.repBar.setAttribute('aria-valuenow', String(rep));
+  els.repBar.classList.toggle('low', rep < 40 && rep > 15);
+  els.repBar.classList.toggle('critical', rep <= 15);
+
+  els.fundsValue.textContent = formatMoney(state.funds);
+  els.curedValue.textContent = String(state.cured);
+  els.compValue.textContent = String(state.complications);
+  els.fatValue.textContent = String(state.fatalities);
+
+  const rank = rankFor(rep);
+  els.hudRank.textContent = L.rank(rank.title);
+  els.hudRank.className = `rank-chip ${rank.cls}`.trim();
+
+  if (bumped) {
+    const node = bumped === 'cured' ? els.curedValue.closest('.stat') : bumped === 'complications' ? els.compValue.closest('.stat') : els.fatValue.closest('.stat');
+    if (node) {
+      node.classList.remove('stat-bump');
+      void node.offsetWidth;
+      node.classList.add('stat-bump');
+    }
+  }
+}
+
+function updateMuteUI() {
+  const label = t(state.audioMuted ? 'hud.unmute' : 'hud.mute');
+  els.muteBtn.setAttribute('aria-pressed', String(state.audioMuted));
+  els.muteBtn.setAttribute('aria-label', label);
+  els.muteBtn.title = label;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Pause between patients                                             */
+/* ------------------------------------------------------------------ */
+
+function updatePauseText() {
+  const remaining = Math.max(0, Math.ceil((state.pauseEnd - Date.now()) / 1000));
+  const key = state.pauseKind === 'first' ? 'clinic.firstArriving' : 'clinic.nextArriving';
+  els.pauseText.textContent = t(key, { s: remaining });
+}
+
+function beginPause(delayMs, kind = 'next') {
+  clearPauseTimers();
+  els.pauseBanner.hidden = false;
+  state.pauseKind = kind;
+  state.pauseEnd = Date.now() + delayMs;
+  updatePauseText();
+  state.pauseInterval = setInterval(updatePauseText, 180);
+  state.pauseTimeout = setTimeout(() => {
+    clearPauseTimers();
+    if (!state.over) activateNextPatient();
+  }, delayMs);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Case selection + patient arrival                                   */
+/* ------------------------------------------------------------------ */
+
+function drawCase() {
+  if (!state.bag.length) {
+    state.bag = shuffle(state.filteredCases);
+    // Avoid repeating the immediately previous case when possible.
+    if (state.bag.length > 1 && state.bag[state.bag.length - 1].id === state.lastCaseId) {
+      [state.bag[0], state.bag[state.bag.length - 1]] = [state.bag[state.bag.length - 1], state.bag[0]];
+    }
+  }
+  const picked = state.bag.pop();
+  state.lastCaseId = picked.id;
+  return picked;
+}
+
+function getRxLockedHTML() {
+  return `
+  <span class="rx-lock-icon" aria-hidden="true">🔒</span>
+  <div>
+    <strong>${escapeHTML(t('rx.lockedTitle'))}</strong>
+    <p>${escapeHTML(t('rx.lockedDesc'))}</p>
+  </div>`;
+}
+
+function activateNextPatient() {
+  if (state.over) return;
+  try { window.scrollTo({ top: 0, behavior: 'auto' }); } catch { window.scrollTo(0, 0); }
+  const caseData = drawCase();
+  const cur = { caseData, unlocked: false, token: 0 };
+  state.current = cur;
+  state.lastResult = null;
+  state.openPearlId = null;
+  state.consultCount++;
+
+  // Case chip
+  els.caseSpecialty.textContent = L.specialty(caseData.specialty);
+  els.caseDifficulty.textContent = L.difficulty(caseData.difficulty);
+  els.caseDifficulty.dataset.level = caseData.difficulty;
+  els.caseChip.hidden = false;
+
+  // Patient enters and sits
+  state.patientLayer.innerHTML = Renderer.patientFigure(caseData);
+
+  // Speech bubble
+  els.speechPatientName.textContent = `${caseData.patient.name}, ${caseData.patient.age}`;
+  els.dialogueText.textContent = getCaseDialogue(caseData, state.lang);
+  els.speechBubble.classList.remove('speaking');
+  els.speakingIndicator.classList.remove('done');
+  els.speakingIndicator.innerHTML = `<span class="wave" aria-hidden="true"><i></i><i></i><i></i></span> ${escapeHTML(t('clinic.speaking'))}`;
+  els.speechArea.hidden = false;
+  els.speechArea.style.animation = 'none';
+  void els.speechArea.offsetWidth;
+  els.speechArea.style.animation = '';
+
+  // Reset chart, pad and result
+  closeChart();
+  renderChart(caseData);
+  els.rxLocked.innerHTML = getRxLockedHTML();
+  els.rxLocked.hidden = false;
+  els.rxForm.hidden = true;
+  els.rxResult.hidden = true;
+  els.rxPanel.classList.remove('unlocked-pulse');
+  buildPrescriptionPad(caseData);
+
+  speakDialogue();
+}
+
+/* ------------------------------------------------------------------ */
+/*  Speech + subtitles                                                 */
+/* ------------------------------------------------------------------ */
+
+async function speakDialogue() {
+  const cur = state.current;
+  if (!cur || state.over) return;
+  const token = ++state.speechToken;
+  cur.token = token;
+
+  els.speechBubble.classList.add('speaking');
+  els.speakingIndicator.classList.remove('done');
+  els.speakingIndicator.innerHTML = `<span class="wave" aria-hidden="true"><i></i><i></i><i></i></span> ${escapeHTML(t('clinic.speaking'))}`;
+
+  const p = cur.caseData.patient;
+  const ageGroup = ageGroupOf(Number(p.age));
+  await state.audio.speak(getCaseDialogue(cur.caseData, state.lang), {
+    caseId: cur.caseData.id,
+    pitch: Number(p.voicePitch) || 1,
+    rate: Number(p.voiceRate) || 1,
+    sex: p.sex,
+    ageGroup,
+    lang: state.lang
+  });
+
+  if (token !== state.speechToken || cur !== state.current || state.over) return;
+  finishSpeechUI(cur);
+}
+
+function finishSpeechUI(cur) {
+  els.speechBubble.classList.remove('speaking');
+  els.speakingIndicator.classList.add('done');
+  els.speakingIndicator.textContent = t('clinic.historyComplete');
+  if (!cur.unlocked) unlockPad(cur);
+}
+
+function unlockPad(cur) {
+  if (!cur || cur.unlocked) return;
+  cur.unlocked = true;
+  els.rxLocked.hidden = true;
+  els.rxForm.hidden = false;
+  els.rxPanel.classList.remove('unlocked-pulse');
+  void els.rxPanel.offsetWidth;
+  els.rxPanel.classList.add('unlocked-pulse');
+  state.audio.chime('unlock');
+  showToast(t('toast.padUnlocked'));
+}
+
+function replayDialogue() {
+  if (!state.current || state.over) return;
+  state.audio.chime('click');
+  speakDialogue();
+}
+
+/* ------------------------------------------------------------------ */
+/*  Chart & vitals drawer                                              */
+/* ------------------------------------------------------------------ */
+
+function renderChart(caseData) {
+  const p = caseData.patient;
+  const v = caseData.vitals;
+
+  const tempNum = parseFloat(v.temp);
+  const hrNum = parseInt(v.hr, 10);
+  const systolic = parseInt(String(v.bp).split('/')[0], 10);
+  const diastolic = parseInt(String(v.bp).split('/')[1], 10);
+  const tempAlert = Number.isFinite(tempNum) && (tempNum >= 38 || tempNum < 36);
+  const hrAlert = Number.isFinite(hrNum) && (hrNum > 100 || hrNum < 60);
+  const bpAlert = Number.isFinite(systolic) && (systolic >= 140 || (Number.isFinite(diastolic) && diastolic >= 90));
+
+  const allergies = (v.allergies && v.allergies.length ? v.allergies : ['None']);
+  const hasAllergy = allergies.some((a) => a && !/^none$/i.test(String(a).trim()));
+  const history = (v.history && v.history.length ? v.history : [t('chart.noHistory')]);
+  const weightRaw = p.weight || v.weight;
+  const weight = weightRaw || t('chart.notRecorded');
+  const displayAllergy = (a) => (/^none$/i.test(String(a).trim()) ? t('chart.none') : a);
+
+  els.chartBody.innerHTML = `
+    <div class="chart-patient">
+      <div class="chart-avatar">${Renderer.renderPatientAvatarSVG(caseData, { size: 44 })}</div>
+      <div>
+        <strong>${escapeHTML(p.name)}</strong>
+        <span>${escapeHTML(t('chart.meta', { age: p.age, sex: L.sex(p.sex), difficulty: L.difficulty(caseData.difficulty) }))}</span>
+      </div>
+    </div>
+    <div class="vital-grid">
+      <div class="vital-card"><span>${escapeHTML(t('chart.age'))}</span><strong>${escapeHTML(t('chart.ageValue', { age: p.age }))}</strong></div>
+      <div class="vital-card"><span>${escapeHTML(t('chart.sex'))}</span><strong>${escapeHTML(L.sex(p.sex))}</strong></div>
+      <div class="vital-card"><span>${escapeHTML(t('chart.weight'))}</span><strong>${escapeHTML(weight)}</strong></div>
+      <div class="vital-card${tempAlert ? ' alert' : ''}"><span>${escapeHTML(t('chart.temp'))}</span><strong>${escapeHTML(v.temp)}</strong></div>
+      <div class="vital-card${bpAlert ? ' alert' : ''}"><span>${escapeHTML(t('chart.bp'))}</span><strong>${escapeHTML(v.bp)}</strong></div>
+      <div class="vital-card${hrAlert ? ' alert' : ''}"><span>${escapeHTML(t('chart.hr'))}</span><strong>${escapeHTML(v.hr)}</strong></div>
+    </div>
+    <div class="chart-block">
+      <h4>${escapeHTML(t('chart.allergies'))}</h4>
+      <ul>${allergies.map((a) => `<li class="${hasAllergy ? 'allergy-alert' : 'allergy-none'}">${escapeHTML(displayAllergy(a))}</li>`).join('')}</ul>
+    </div>
+    <div class="chart-block">
+      <h4>${escapeHTML(t('chart.pmh'))}</h4>
+      <ul>${history.map((h) => `<li>${escapeHTML(h)}</li>`).join('')}</ul>
+    </div>
+    <div class="chart-note">${escapeHTML(t('chart.note'))}</div>`;
+}
+
+function openChart() {
+  if (!state.current) return;
+  if (state.chartCloseTimer) { clearTimeout(state.chartCloseTimer); state.chartCloseTimer = null; }
+  els.chartDrawer.hidden = false;
+  // Force a reflow so the closed transform is painted before the open class animates in.
+  void els.chartDrawer.offsetWidth;
+  els.chartDrawer.classList.add('is-open');
+  els.chartToggleBtn.setAttribute('aria-expanded', 'true');
+  state.audio.chime('click');
+}
+
+function closeChart({ immediate = false } = {}) {
+  els.chartToggleBtn.setAttribute('aria-expanded', 'false');
+  if (state.chartCloseTimer) { clearTimeout(state.chartCloseTimer); state.chartCloseTimer = null; }
+  if (els.chartDrawer.hidden) { els.chartDrawer.classList.remove('is-open'); return; }
+  els.chartDrawer.classList.remove('is-open');
+  if (immediate) { els.chartDrawer.hidden = true; return; }
+  state.chartCloseTimer = setTimeout(() => {
+    if (!els.chartDrawer.classList.contains('is-open')) els.chartDrawer.hidden = true;
+    state.chartCloseTimer = null;
+  }, 300);
+}
+
+function toggleChart() {
+  if (els.chartDrawer.hidden || !els.chartDrawer.classList.contains('is-open')) {
+    openChart();
+  } else {
+    closeChart();
+    state.audio.chime('click');
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/*  Prescription pad                                                   */
+/* ------------------------------------------------------------------ */
+
+function fillSelect(select, options, labelFor = (value) => value) {
+  select.innerHTML = `<option value="" selected disabled>${escapeHTML(t('rx.select'))}</option>` +
+    options.map((o) => `<option value="${escapeHTML(o)}">${escapeHTML(labelFor(o))}</option>`).join('');
+  select.value = '';
+}
+
+function buildPrescriptionPad(caseData) {
+  const o = caseData.options;
+  els.rxPatientChip.textContent = `${caseData.patient.name} · ${t('chart.ageValue', { age: caseData.patient.age })} · ${L.specialty(caseData.specialty)}`;
+
+  const meds = shuffle(o.medications);
+  els.medOptions.innerHTML = meds.map((m) => `
+    <label class="med-option">
+      <input type="radio" name="medication" value="${escapeHTML(m.id)}" />
+      <span class="med-radio" aria-hidden="true"></span>
+      <span class="med-label">${escapeHTML(m.label)}</span>
+    </label>`).join('');
+
+  fillSelect(els.freqSelect, FREQUENCIES, L.freq);
+  fillSelect(els.mealSelect, MEAL_TIMINGS, L.meal);
+  fillSelect(els.durSelect, DURATIONS, L.dur);
+
+  const required = [...o.requiredWarnings];
+  const available = (WARNING_DISTRACTORS[caseData.specialty] || WARNING_DISTRACTORS.default)
+    .filter((w) => WARNING_LIBRARY.includes(w) && !required.includes(w));
+  const distractors = shuffle(available).slice(0, 4);
+  const filler = shuffle(WARNING_LIBRARY.filter((w) => !required.includes(w) && !distractors.includes(w)));
+  while (distractors.length < 4 && filler.length) distractors.push(filler.pop());
+  const warningList = shuffle([...new Set([...required, ...distractors])]);
+
+  els.warningOptions.innerHTML = warningList.map((w) => `
+    <label class="warning-option">
+      <input type="checkbox" name="warning" value="${escapeHTML(w)}" />
+      <span class="warn-box" aria-hidden="true"></span>
+      <span>${escapeHTML(L.warn(w))}</span>
+    </label>`).join('');
+
+  clearRxError();
+}
+
+function syncOptionStyles(container) {
+  container.querySelectorAll('input').forEach((input) => {
+    input.closest('.med-option, .warning-option')?.classList.toggle('selected', input.checked);
+  });
+}
+
+function clearRxError() {
+  els.rxError.hidden = true;
+  els.rxError.textContent = '';
+}
+
+function showRxError(message) {
+  els.rxError.textContent = message;
+  els.rxError.hidden = false;
+}
+
+function handleOptionChange(e) {
+  syncOptionStyles(e.currentTarget);
+  clearRxError();
+  state.audio.chime('tick');
+}
+
+function readSelection() {
+  const medInput = els.rxForm.querySelector('input[name="medication"]:checked');
+  return {
+    medId: medInput ? medInput.value : null,
+    freq: els.freqSelect.value,
+    meal: els.mealSelect.value,
+    dur: els.durSelect.value,
+    warnings: Array.from(els.warningOptions.querySelectorAll('input[name="warning"]:checked')).map((i) => i.value)
+  };
+}
+
+function validateSelection(sel) {
+  if (!sel.medId) return { field: 'med', message: t('rx.error.med') };
+  if (!sel.freq) return { field: 'freq', message: t('rx.error.freq') };
+  if (!sel.meal) return { field: 'meal', message: t('rx.error.meal') };
+  if (!sel.dur) return { field: 'dur', message: t('rx.error.dur') };
+  if (!sel.warnings.length) return { field: 'warn', message: t('rx.error.warn') };
+  return null;
+}
+
+function focusField(field) {
+  if (field === 'med') els.medOptions.querySelector('input')?.focus();
+  else if (field === 'freq') els.freqSelect.focus();
+  else if (field === 'meal') els.mealSelect.focus();
+  else if (field === 'dur') els.durSelect.focus();
+  else if (field === 'warn') els.warningOptions.querySelector('input')?.focus();
+}
+
+function evaluatePrescription(caseData, med, sel) {
+  const o = caseData.options;
+  const outcomes = caseData.outcomes;
+  const freqOK = sel.freq === o.correctFrequency;
+  const mealOK = sel.meal === o.correctMealTiming;
+  const durOK = sel.dur === o.correctDuration;
+  const missingWarnings = o.requiredWarnings.filter((w) => !sel.warnings.includes(w));
+  const extraWarnings = sel.warnings.filter((w) => !o.requiredWarnings.includes(w));
+  const warningsOK = missingWarnings.length === 0;
+  // Plan Section 6: a complete care plan = all required warnings + correct meal timing + correct duration.
+  const carePlanOK = warningsOK && mealOK && durOK;
+
+  let status;
+  let outcomeKey;
+  let outcomeText;
+
+  if (med.tier === 'dangerous') {
+    // 1. Fatal outcome (dangerous drug selected)
+    status = 'critical';
+    outcomeKey = 'dangerous';
+    outcomeText = outcomes.dangerous;
+  } else if (med.tier === 'wrong') {
+    // 2. Wrong treatment / deterioration
+    status = 'worsening';
+    outcomeKey = 'wrong';
+    outcomeText = outcomes.wrong;
+  } else if (carePlanOK) {
+    // 4 / 5. Acceptable or optimal cure
+    status = 'improving';
+    outcomeKey = 'optimal';
+    outcomeText = med.tier === 'optimal'
+      ? outcomes.optimal
+      : `The patient improves on ${med.label}. This is a clinically acceptable alternative to first-line therapy for this presentation.`;
+  } else {
+    // 3. Adverse reaction / partial recovery (right drug, missed care plan)
+    status = 'worsening';
+    outcomeKey = 'interactionWarning';
+    outcomeText = outcomes.interactionWarning;
+  }
+
+  return {
+    status, outcomeKey, outcomeText, tier: med.tier,
+    freqOK, mealOK, durOK, warningsOK, carePlanOK,
+    missingWarnings, extraWarnings
+  };
+}
+
+/* ------------------------------------------------------------------ */
+/*  Outcome narrative (choice-accurate + bilingual)                    */
+/* ------------------------------------------------------------------ */
+
+function localizedCaseOutcome(caseData, key) {
+  const table = caseData && caseData.outcomes_ne;
+  return state.lang === 'ne' && table && table[key] ? table[key] : '';
+}
+
+function joinWithConjunction(parts) {
+  if (!parts.length) return '';
+  if (parts.length === 1) return parts[0];
+  const head = parts.slice(0, -1).join(', ');
+  const last = parts[parts.length - 1];
+  return state.lang === 'ne' ? `${head} र ${last}` : `${head} and ${last}`;
+}
+
+/** Describes exactly what was wrong with a right-drug / incomplete care plan. */
+function outcomeIssues(entry) {
+  const o = entry.caseData.options;
+  const sel = entry.selection;
+  const ne = state.lang === 'ne';
+  const issues = [];
+
+  if (!entry.warningsOK) {
+    const missing = (entry.missingWarnings || []).map((w) => L.warn(w));
+    if (missing.length === 1) {
+      issues.push(ne
+        ? `आवश्यक सावधानी “${missing[0]}” दिइएन`
+        : `the essential warning “${missing[0]}” was not given`);
+    } else if (missing.length > 1) {
+      issues.push(ne
+        ? `आवश्यक सावधानीहरू (${missing.join('; ')}) दिइएनन्`
+        : `essential warnings were missing (${missing.join('; ')})`);
+    }
+  }
+  if (!entry.freqOK) {
+    issues.push(ne
+      ? `औषधि सेवन आवृत्ति ${L.freq(sel.freq)} राखियो, तर सिफारिस ${L.freq(o.correctFrequency)} थियो`
+      : `the dosing frequency was ${L.freq(sel.freq)} instead of the recommended ${L.freq(o.correctFrequency)}`);
+  }
+  if (!entry.mealOK) {
+    issues.push(ne
+      ? `औषधि ${L.meal(sel.meal)} दिइयो, तर ${L.meal(o.correctMealTiming)} हुनुपर्थ्यो`
+      : `the medicine was taken ${L.meal(sel.meal)} instead of ${L.meal(o.correctMealTiming)}`);
+  }
+  if (!entry.durOK) {
+    issues.push(ne
+      ? `उपचार अवधि ${L.dur(sel.dur)} राखियो, तर ${L.dur(o.correctDuration)} आवश्यक थियो`
+      : `the course ran ${L.dur(sel.dur)} instead of ${L.dur(o.correctDuration)}`);
+  }
+  return issues;
+}
+
+/** Notes a dosing-frequency mismatch even when the overall care plan still succeeds. */
+function frequencyNote(entry) {
+  if (entry.freqOK) return '';
+  const o = entry.caseData.options;
+  const sel = entry.selection;
+  return state.lang === 'ne'
+    ? ` ध्यान दिनुहोस्: औषधि सेवन आवृत्ति ${L.freq(sel.freq)} राखियो, तर सिफारिस ${L.freq(o.correctFrequency)} थियो।`
+    : ` Note: the dosing frequency recorded was ${L.freq(sel.freq)} instead of the recommended ${L.freq(o.correctFrequency)}.`;
+}
+
+/** Builds the "What happened" narrative in the active language from the actual choices. */
+function buildOutcomeNarrative(entry) {
+  const caseData = entry.caseData;
+  const med = entry.med;
+  const ne = state.lang === 'ne';
+  const localized = localizedCaseOutcome(caseData, entry.outcomeKey);
+  if (localized) return localized + frequencyNote(entry);
+
+  if (entry.outcomeKey === 'dangerous') {
+    return ne
+      ? `${med.label} यो बिरामीका लागि खतरनाक वा निषेधित औषधि थियो। अवस्था छिट्टै बिग्रियो र बिरामीको मृत्यु भयो।`
+      : caseData.outcomes.dangerous;
+  }
+  if (entry.outcomeKey === 'wrong') {
+    return ne
+      ? `${med.label} यो अवस्थाका लागि प्रभावकारी उपचार थिएन। लक्षण बिग्रिए र जटिलता देखा पर्‍यो।`
+      : caseData.outcomes.wrong;
+  }
+  if (entry.outcomeKey === 'optimal') {
+    const base = entry.med.tier === 'acceptable'
+      ? t('result.acceptableOutcome', { med: med.label })
+      : (ne
+        ? `${med.label} ले राम्रो प्रतिक्रिया दियो: लक्षणहरू कम भए र पछिको जाँचले सुधार पुष्टि गर्‍यो।`
+        : caseData.outcomes.optimal);
+    return base + frequencyNote(entry);
+  }
+
+  // Right drug, incomplete care plan: name the real discrepancy instead of blaming warnings.
+  const detail = joinWithConjunction(outcomeIssues(entry));
+  return ne
+    ? `सही औषधि छानिए पनि उपचार योजना अपूर्ण रह्यो: ${detail}। बिरामी आंशिक रूपमा मात्र सुधार भए र जटिलता देखा पर्‍यो।`
+    : `The correct medication was chosen, but the care plan was incomplete: ${detail}. The patient improved only partially and returned with a complication.`;
+}
+
+function scoreFor(ev) {
+  // Plan Section 6 scoring matrix.
+  if (ev.status === 'critical') return { rep: -25, funds: -300 };       // dangerous drug
+  if (ev.status === 'worsening') {
+    return ev.tier === 'wrong'
+      ? { rep: -12, funds: -100 }                                        // wrong treatment
+      : { rep: -5, funds: 40 };                                          // right drug, missed care plan
+  }
+  return ev.tier === 'optimal'
+    ? { rep: 10, funds: 200 }                                            // optimal cure
+    : { rep: 6, funds: 120 };                                            // acceptable cure
+}
+
+function checkGameOver() {
+  // Plan Section 6 game-over conditions, checked immediately after each outcome resolves.
+  // Return a translation descriptor rather than a fixed-language string so the review screen can follow the language toggle.
+  if (state.reputation <= 0) return { key: 'gameover.rep' };
+  if (state.fatalities >= 3) return { key: 'gameover.fat' };
+  const resolved = state.cured + state.complications + state.fatalities;
+  if (resolved >= 5 && state.fatalities > state.cured) {
+    return { key: 'gameover.resolved', vars: { resolved, fatalities: state.fatalities, cured: state.cured } };
+  }
+  return null;
+}
+
+function handlePrescribe() {
+  const cur = state.current;
+  if (!cur || !cur.unlocked || state.over) return;
+
+  const sel = readSelection();
+  const problem = validateSelection(sel);
+  if (problem) {
+    showRxError(problem.message);
+    focusField(problem.field);
+    state.audio.chime('warning');
+    return;
+  }
+
+  const med = cur.caseData.options.medications.find((m) => m.id === sel.medId);
+  if (!med) return;
+
+  state.audio.chime('click');
+  const ev = evaluatePrescription(cur.caseData, med, sel);
+  applyOutcome(cur.caseData, med, sel, ev);
+}
+
+function applyOutcome(caseData, med, sel, ev) {
+  const cur = state.current;
+  if (!cur || state.over) return;
+
+  // Stop any replay still speaking.
+  state.speechToken++;
+  state.audio.cancelSpeech();
+  if (state.toastTimeout) { clearTimeout(state.toastTimeout); state.toastTimeout = null; }
+  els.toast.hidden = true;
+  els.speechBubble.classList.remove('speaking');
+  els.speakingIndicator.classList.add('done');
+  els.speakingIndicator.textContent = t('clinic.historyComplete');
+
+  const score = scoreFor(ev);
+  const prevRep = state.reputation;
+  const prevFunds = state.funds;
+  state.reputation = clamp(state.reputation + score.rep, 0, 100);
+  state.funds = Math.round(state.funds + score.funds);
+  const actualRep = Math.round(state.reputation - prevRep);
+  const actualFunds = Math.round(state.funds - prevFunds);
+
+  let bumped = null;
+  if (ev.status === 'improving') { state.cured++; bumped = 'cured'; }
+  else if (ev.status === 'worsening') { state.complications++; bumped = 'complications'; }
+  else { state.fatalities++; bumped = 'fatalities'; }
+  updateHUD(bumped);
+
+  // Patient facial expression reacts to the outcome.
+  const fig = state.patientLayer?.querySelector('.patient-figure');
+  if (fig) {
+    fig.classList.remove('leaving');
+    fig.dataset.expr = ev.status === 'improving' ? 'relieved' : ev.status === 'critical' ? 'distressed' : 'feverish';
+  }
+
+  const totalDays = durationToDays(sel.dur);
+  const entry = {
+    id: `entry_${++state.trackerSeq}`,
+    caseData,
+    patient: caseData.patient,
+    med,
+    selection: { ...sel, warnings: [...sel.warnings] },
+    status: ev.status,
+    outcomeKey: ev.outcomeKey,
+    outcomeText: ev.outcomeText,
+    pearl: caseData.clinicalPearl,
+    totalDays,
+    day: 1,
+    elapsed: 0,
+    complete: false,
+    freqOK: ev.freqOK,
+    mealOK: ev.mealOK,
+    durOK: ev.durOK,
+    warningsOK: ev.warningsOK,
+    missingWarnings: ev.missingWarnings,
+    extraWarnings: ev.extraWarnings,
+    repDelta: actualRep,
+    fundsDelta: actualFunds,
+    createdAt: Date.now()
+  };
+  entry.outcomeText = buildOutcomeNarrative(entry);
+
+  state.tracker.unshift(entry);
+  state.history.push(entry);
+  els.trackerEmpty.hidden = true;
+  els.trackerCount.textContent = String(state.tracker.length);
+  els.trackerList.insertAdjacentHTML('afterbegin', renderTrackerCard(entry));
+
+  closeChart();
+
+  const overReason = checkGameOver();
+  if (overReason) {
+    state.over = true;
+    clearPauseTimers();
+  }
+
+  state.lastResult = { entry, overReason };
+  renderResult(entry, overReason);
+  els.rxForm.hidden = true;
+  els.rxResult.hidden = false;
+  els.rxPanel.classList.remove('unlocked-pulse');
+  if (overReason) {
+    // Show the last outcome briefly, then transition to the review screen.
+    state.reviewTimeout = setTimeout(() => showReview(overReason, 'gameover'), 1700);
+  }
+  requestAnimationFrame(() => {
+    try { els.rxResult.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } catch { /* older browsers */ }
+  });
+}
+
+/* ------------------------------------------------------------------ */
+/*  Result panel                                                       */
+/* ------------------------------------------------------------------ */
+
+function statusText(status, field) {
+  return L.status(status, field);
+}
+
+/** Distinct concise tag for the result banner so it never repeats the main heading verbatim. */
+function resultBannerTag(entry) {
+  if (entry.status === 'critical') return t('result.tag.fatal');
+  if (entry.status === 'worsening') {
+    return entry.med.tier === 'wrong' ? t('result.tag.wrongDrug') : t('result.tag.suboptimalPlan');
+  }
+  return statusText(entry.status, 'full');
+}
+
+function renderResult(entry, overReason) {
+  const meta = STATUS_META[entry.status];
+  const medOK = entry.med.tier === 'optimal' || entry.med.tier === 'acceptable';
+  const tierText = t(`tier.${entry.med.tier}`);
+
+  let title = statusText(entry.status, 'resultTitle');
+  if (entry.status === 'improving') {
+    title = t(entry.med.tier === 'optimal' ? 'result.title.optimal' : 'result.title.acceptable');
+  }
+
+  const items = [];
+  items.push(`<div class="breakdown-item ${medOK ? 'ok' : 'bad'}"><span class="bd-icon" aria-hidden="true">${medOK ? '✓' : '✕'}</span><span><strong>${escapeHTML(t('result.medication'))}:</strong> ${escapeHTML(entry.med.label)} — ${escapeHTML(tierText)}</span></div>`);
+  items.push(`<div class="breakdown-item ${entry.freqOK ? 'ok' : 'bad'}"><span class="bd-icon" aria-hidden="true">${entry.freqOK ? '✓' : '✕'}</span><span><strong>${escapeHTML(t('result.frequency'))}:</strong> ${escapeHTML(L.freq(entry.selection.freq))}${entry.freqOK ? '' : ` — ${escapeHTML(t('result.correct'))} ${escapeHTML(L.freq(entry.caseData.options.correctFrequency))}`}</span></div>`);
+  items.push(`<div class="breakdown-item ${entry.mealOK ? 'ok' : 'bad'}"><span class="bd-icon" aria-hidden="true">${entry.mealOK ? '✓' : '✕'}</span><span><strong>${escapeHTML(t('result.meal'))}:</strong> ${escapeHTML(L.meal(entry.selection.meal))}${entry.mealOK ? '' : ` — ${escapeHTML(t('result.correct'))} ${escapeHTML(L.meal(entry.caseData.options.correctMealTiming))}`}</span></div>`);
+  items.push(`<div class="breakdown-item ${entry.durOK ? 'ok' : 'bad'}"><span class="bd-icon" aria-hidden="true">${entry.durOK ? '✓' : '✕'}</span><span><strong>${escapeHTML(t('result.duration'))}:</strong> ${escapeHTML(L.dur(entry.selection.dur))}${entry.durOK ? '' : ` — ${escapeHTML(t('result.correct'))} ${escapeHTML(L.dur(entry.caseData.options.correctDuration))}`}</span></div>`);
+  if (entry.warningsOK) {
+    items.push(`<div class="breakdown-item ok"><span class="bd-icon" aria-hidden="true">✓</span><span><strong>${escapeHTML(t('result.warnings'))}</strong> ${escapeHTML(t('result.warningsAll'))}</span></div>`);
+  } else {
+    const missedKey = entry.missingWarnings.length > 1 ? 'result.missedWarnings' : 'result.missedWarning';
+    items.push(`<div class="breakdown-item bad"><span class="bd-icon" aria-hidden="true">✕</span><span><strong>${escapeHTML(t(missedKey))}</strong> ${escapeHTML(entry.missingWarnings.map(L.warn).join('; '))}</span></div>`);
+  }
+  if (entry.extraWarnings.length) {
+    items.push(`<div class="breakdown-item info"><span class="bd-icon" aria-hidden="true">i</span><span><strong>${escapeHTML(t('result.extraWarnings'))}</strong> ${escapeHTML(entry.extraWarnings.map(L.warn).join('; '))}</span></div>`);
+  }
+
+  const repClass = entry.repDelta > 0 ? 'plus' : entry.repDelta < 0 ? 'minus' : 'neutral';
+  const fundsClass = entry.fundsDelta > 0 ? 'plus' : entry.fundsDelta < 0 ? 'minus' : 'neutral';
+  const statDelta = entry.status === 'improving'
+    ? `<span class="delta plus">${escapeHTML(t('result.curedPlus'))}</span>`
+    : entry.status === 'worsening'
+      ? `<span class="delta minus">${escapeHTML(t('result.compPlus'))}</span>`
+      : `<span class="delta minus">${escapeHTML(t('result.fatPlus'))}</span>`;
+
+  els.rxResult.innerHTML = `
+    <div class="result-card" data-status="${entry.status}">
+      <div class="result-top">
+        <div class="result-icon" aria-hidden="true">${meta.icon}</div>
+        <div class="result-heading">
+          <div class="result-kicker">${escapeHTML(t('result.discharged', { specialty: L.specialty(entry.caseData.specialty), med: entry.med.label }))}</div>
+          <div class="result-title-row">
+            <h2 class="result-title">${escapeHTML(title)}</h2>
+            <span class="result-badge" title="${escapeHTML(statusText(entry.status, 'full'))}">${escapeHTML(resultBannerTag(entry))}</span>
+          </div>
+        </div>
+      </div>
+      <p class="result-outcome">${escapeHTML(buildOutcomeNarrative(entry))}</p>
+      <div class="result-breakdown">${items.join('')}</div>
+      <div class="result-pearl"><strong>${escapeHTML(t('result.clinicalPearl'))}</strong>${escapeHTML(getCasePearl(entry.caseData, state.lang))}</div>
+      <div class="result-actions">
+        <div class="result-deltas">
+          <span class="delta ${repClass}">${escapeHTML(t('result.reputation'))} ${entry.repDelta > 0 ? '+' : ''}${entry.repDelta}%</span>
+          <span class="delta ${fundsClass}">${escapeHTML(t('result.funds'))} ${entry.fundsDelta >= 0 ? '+' : '-'}${formatMoney(Math.abs(entry.fundsDelta))}</span>
+          ${statDelta}
+        </div>
+        ${overReason
+          ? `<span class="pill pill-teal">${escapeHTML(t('result.preparingReview'))}</span>`
+          : `<button type="button" class="btn btn-primary btn-lg" id="nextPatientBtn">
+               ${escapeHTML(t('result.nextPatient'))}
+               <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+             </button>`}
+      </div>
+    </div>`;
+
+  const nextBtn = $id('nextPatientBtn');
+  if (nextBtn) nextBtn.addEventListener('click', continueToNextPatient);
+}
+
+function continueToNextPatient() {
+  if (state.over || !state.current) return;
+  state.audio.chime('click');
+  state.speechToken++;
+  state.audio.cancelSpeech();
+
+  const cur = state.current;
+  state.lastResult = null;
+  els.rxResult.hidden = true;
+  els.rxForm.hidden = true;
+  els.rxLocked.hidden = false;
+  els.rxLocked.innerHTML = getRxLockedHTML();
+  els.speechBubble.classList.remove('speaking');
+  els.speechArea.hidden = true;
+  els.caseChip.hidden = true;
+  closeChart();
+
+  const fig = state.patientLayer?.querySelector('.patient-figure');
+  if (fig) fig.classList.add('leaving');
+
+  setTimeout(() => {
+    if (state.over || state.current !== cur) return;
+    state.patientLayer.innerHTML = '';
+    state.current = null;
+  }, 620);
+
+  beginPause(3200 + Math.random() * 1400, 'next');
+}
+
+/* ------------------------------------------------------------------ */
+/*  Live patient outcome tracker                                       */
+/* ------------------------------------------------------------------ */
+
+function trackerPct(entry) {
+  if (entry.complete) return 100;
+  // One treatment day = 4 s of real time (TICK_MS), so a Day-X course completes after X ticks.
+  return clamp(Math.round(((entry.elapsed || 0) / entry.totalDays) * 100), 0, 100);
+}
+
+function renderTrackerCard(entry) {
+  const p = entry.patient;
+  const full = statusText(entry.status, 'full');
+  const badge = statusText(entry.status, 'badge');
+  const pct = trackerPct(entry);
+  const progressLabel = t('tracker.progressA11y', { day: entry.day, total: entry.totalDays });
+  const a11y = `${p.name}: ${full}. ${entry.complete ? t('tracker.completeA11y') : progressLabel}`;
+  return `
+    <article class="tracker-card${entry.complete ? ' complete' : ''}" data-entry-id="${entry.id}" data-status="${entry.status}"
+      ${entry.complete ? 'tabindex="0" role="button"' : ''} aria-label="${escapeHTML(a11y)}">
+      <div class="tracker-card-top">
+        <div class="tracker-avatar">${Renderer.renderPatientAvatarSVG(entry.caseData, { size: 42 })}</div>
+        <div class="tracker-who">
+          <div class="tracker-name">${escapeHTML(p.name)}</div>
+          <div class="tracker-drug">${escapeHTML(entry.med.label)}</div>
+        </div>
+        <span class="status-badge" title="${escapeHTML(full)}">${escapeHTML(badge)}</span>
+      </div>
+      <div class="tracker-progress-row">
+        <span class="day-label">${escapeHTML(t('tracker.dayOf', { day: entry.day, total: entry.totalDays }))}</span>
+        <span class="progress-pct">${pct}%</span>
+      </div>
+      <div class="progress-track" role="progressbar" aria-label="${escapeHTML(t('tracker.progressAria'))}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}">
+        <div class="progress-fill" style="width:${pct}%"></div>
+      </div>
+      <div class="tracker-footer-note">
+        <span>${escapeHTML(L.specialty(entry.caseData.specialty))}</span>
+        <span class="pearl-link">${escapeHTML(entry.complete ? t('tracker.pearlLink') : t('tracker.inProgress'))}</span>
+      </div>
+    </article>`;
+}
+
+function updateTrackerCard(entry) {
+  const card = els.trackerList.querySelector(`[data-entry-id="${entry.id}"]`);
+  if (!card) return;
+  const pct = trackerPct(entry);
+  const p = entry.patient;
+  const full = statusText(entry.status, 'full');
+
+  card.classList.toggle('complete', entry.complete);
+  const fill = card.querySelector('.progress-fill');
+  if (fill) fill.style.width = `${pct}%`;
+  const track = card.querySelector('.progress-track');
+  if (track) track.setAttribute('aria-valuenow', String(pct));
+  const dayLabel = card.querySelector('.day-label');
+  if (dayLabel) dayLabel.textContent = t('tracker.dayOf', { day: entry.day, total: entry.totalDays });
+  const pctLabel = card.querySelector('.progress-pct');
+  if (pctLabel) pctLabel.textContent = `${pct}%`;
+  const link = card.querySelector('.pearl-link');
+  const progressLabel = t('tracker.progressA11y', { day: entry.day, total: entry.totalDays });
+  const a11y = `${p.name}: ${full}. ${entry.complete ? t('tracker.completeA11y') : progressLabel}`;
+  card.setAttribute('aria-label', a11y);
+  if (entry.complete) {
+    card.setAttribute('tabindex', '0');
+    card.setAttribute('role', 'button');
+    if (link) link.textContent = t('tracker.pearlLink');
+  } else {
+    card.removeAttribute('tabindex');
+    card.removeAttribute('role');
+    if (link) link.textContent = t('tracker.inProgress');
+  }
+}
+
+function tickTracker() {
+  if (state.over || !state.tracker.length) return;
+  const completions = [];
+
+  for (const entry of state.tracker) {
+    if (entry.complete) continue;
+    // One treatment day = TICK_MS of real time, anchored to when this prescription was signed.
+    const elapsed = Math.min(entry.totalDays, Math.floor((Date.now() - entry.createdAt) / TICK_MS));
+    if (elapsed === (entry.elapsed || 0) && elapsed < entry.totalDays) continue;
+    entry.elapsed = elapsed;
+    entry.day = Math.min(entry.totalDays, elapsed + 1);
+    if (elapsed >= entry.totalDays) {
+      entry.complete = true;
+      entry.day = entry.totalDays;
+    }
+    updateTrackerCard(entry);
+    if (entry.complete) completions.push(entry);
+  }
+
+  if (completions.length) {
+    const last = completions[completions.length - 1];
+    const name = last.patient.name;
+    if (last.status === 'improving') {
+      state.audio.chime('correct');
+      showToast(t('tracker.toastCured', { name }));
+    } else if (last.status === 'worsening') {
+      state.audio.chime('warning');
+      showToast(t('tracker.toastComp', { name }));
+    } else {
+      state.audio.chime('danger');
+      showToast(t('tracker.toastFat', { name }));
+    }
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/*  Toast                                                              */
+/* ------------------------------------------------------------------ */
+
+function showToast(message, duration = 3200) {
+  if (state.toastTimeout) clearTimeout(state.toastTimeout);
+  els.toast.textContent = message;
+  els.toast.hidden = false;
+  els.toast.style.animation = 'none';
+  void els.toast.offsetWidth;
+  els.toast.style.animation = '';
+  state.toastTimeout = setTimeout(() => { els.toast.hidden = true; }, duration);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Clinical pearl modal                                               */
+/* ------------------------------------------------------------------ */
+
+function firstLineMed(caseData) {
+  return caseData.options.medications.find((m) => m.tier === 'optimal') || caseData.options.medications.find((m) => m.tier === 'acceptable');
+}
+
+function renderPearlContent(entryId) {
+  const entry = state.tracker.find((e) => e.id === entryId);
+  if (!entry) return false;
+  const c = entry.caseData;
+  const p = c.patient;
+  const firstLine = firstLineMed(c);
+  const selectedWarnings = entry.selection.warnings.length
+    ? entry.selection.warnings.map(L.warn).join('; ')
+    : t('pearl.noneSelected');
+  const correctWarnings = c.options.requiredWarnings.map(L.warn).join('; ');
+  const happenedTone = entry.status === 'improving' ? 'good' : entry.status === 'critical' ? 'bad' : 'warn';
+
+  els.pearlContent.innerHTML = `
+    <div class="pearl-top">
+      <div class="pearl-avatar">${Renderer.renderPatientAvatarSVG(c, { size: 62 })}</div>
+      <div>
+        <div class="pearl-kicker">${escapeHTML(t('pearl.kicker', { specialty: L.specialty(c.specialty) }))}</div>
+        <div class="pearl-name">${escapeHTML(p.name)}</div>
+        <div class="pearl-meta">${escapeHTML(t('pearl.meta', { age: p.age, sex: L.sex(p.sex), difficulty: L.difficulty(c.difficulty) }))}</div>
+      </div>
+    </div>
+    <div class="pearl-status">
+      <span class="status-badge">${escapeHTML(statusText(entry.status, 'full'))}</span>
+      <span class="pill pill-teal">${escapeHTML(entry.med.label)}</span>
+      <span class="pill pill-teal">${escapeHTML(t('pearl.courseComplete'))}</span>
+    </div>
+    <div class="pearl-section pearl-callout pearl-callout--happened" data-tone="${happenedTone}">
+      <h4>${escapeHTML(t('pearl.whatHappened'))}</h4>
+      <p>${escapeHTML(buildOutcomeNarrative(entry))}</p>
+    </div>
+    <div class="pearl-rx">
+      <div><span>${escapeHTML(t('pearl.yourMed'))}</span><strong>${escapeHTML(entry.med.label)}</strong></div>
+      <div><span>${escapeHTML(t('pearl.freq'))}</span><strong>${escapeHTML(L.freq(entry.selection.freq))}</strong></div>
+      <div><span>${escapeHTML(t('pearl.meal'))}</span><strong>${escapeHTML(L.meal(entry.selection.meal))}</strong></div>
+      <div><span>${escapeHTML(t('pearl.duration'))}</span><strong>${escapeHTML(L.dur(entry.selection.dur))}</strong></div>
+      <div><span>${escapeHTML(t('pearl.counselling'))}</span><strong>${escapeHTML(selectedWarnings)}</strong></div>
+      <div><span>${escapeHTML(t('pearl.repChange'))}</span><strong>${entry.repDelta > 0 ? '+' : ''}${entry.repDelta}% · ${escapeHTML(t('result.funds'))} ${entry.fundsDelta >= 0 ? '+' : '-'}${formatMoney(Math.abs(entry.fundsDelta))}</strong></div>
+    </div>
+    <div class="pearl-section pearl-callout pearl-callout--approach">
+      <h4>${escapeHTML(t('pearl.firstLine'))}</h4>
+      <p><strong>${escapeHTML(firstLine.label)}</strong> · ${escapeHTML(L.freq(c.options.correctFrequency))} · ${escapeHTML(L.meal(c.options.correctMealTiming))} · ${escapeHTML(L.dur(c.options.correctDuration))}.<br />
+      <strong>${escapeHTML(t('pearl.essentialWarnings'))}</strong> ${escapeHTML(correctWarnings)}.</p>
+    </div>
+    <div class="pearl-pearl"><strong>${escapeHTML(t('review.pearl'))}</strong>${escapeHTML(getCasePearl(c, state.lang))}</div>`;
+  return true;
+}
+
+function openPearl(entryId) {
+  const entry = state.tracker.find((e) => e.id === entryId);
+  if (!entry || !entry.complete) return;
+  state.lastPearlFocus = document.activeElement;
+  state.openPearlId = entryId;
+  renderPearlContent(entryId);
+  els.pearlModal.hidden = false;
+  document.body.style.overflow = 'hidden';
+  els.pearlCloseBtn.focus();
+}
+
+function closePearl() {
+  state.openPearlId = null;
+  if (els.pearlModal.hidden) return;
+  els.pearlModal.hidden = true;
+  document.body.style.overflow = '';
+  const focusTarget = state.lastPearlFocus;
+  if (focusTarget && document.contains(focusTarget) && typeof focusTarget.focus === 'function') {
+    try { focusTarget.focus(); } catch { /* ignore */ }
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/*  Review screen (Screen C)                                           */
+/* ------------------------------------------------------------------ */
+
+function reviewComponent({ label, value, ok, note = '' }) {
+  const markTitle = t(ok ? 'review.correct' : 'review.incorrect');
+  return `<li class="plan-component ${ok ? 'is-ok' : 'is-bad'}">
+    <span class="pc-mark ${ok ? 'ok' : 'bad'}" title="${escapeHTML(markTitle)}" aria-hidden="true">${ok ? '✓' : '✗'}</span>
+    <span class="pc-text">
+      <span class="sr-only">${escapeHTML(markTitle)} — </span>
+      <span class="pc-label">${escapeHTML(label)}</span>
+      <strong class="pc-value">${escapeHTML(value)}</strong>
+      ${note ? `<span class="pc-note">${escapeHTML(note)}</span>` : ''}
+    </span>
+  </li>`;
+}
+
+function renderReviewCard(entry) {
+  const c = entry.caseData;
+  const p = c.patient;
+  const o = c.options;
+  const firstLine = firstLineMed(c);
+  const medOK = entry.med.tier === 'optimal' || entry.med.tier === 'acceptable';
+  // An acceptable-tier drug that still cured the patient (warnings, meal timing and duration all followed)
+  // is a clinically safe alternative. Show it in green with a "Valid Alternative" badge and place the
+  // first-line reference directly below it for comparison.
+  const isValidAlternative = entry.status === 'improving' && entry.med.tier === 'acceptable';
+
+  // "Your prescription" box tone: green = cured, amber = partial care plan / complication, red = wrong drug or fatal.
+  let tone;
+  let toneIcon;
+  let rxHeadline;
+  let verdict;
+  if (entry.status === 'improving') {
+    tone = 'good';
+    toneIcon = '✓';
+    rxHeadline = t(entry.med.tier === 'optimal' ? 'review.rx.optimal' : 'review.rx.validAlt');
+    verdict = t(entry.med.tier === 'optimal' ? 'review.verdict.correct' : 'review.verdict.validAlt');
+  } else if (entry.status === 'critical') {
+    tone = 'bad';
+    toneIcon = '✗';
+    rxHeadline = t('review.rx.fatal');
+    verdict = t('review.verdict.fatal');
+  } else if (entry.med.tier === 'wrong') {
+    tone = 'bad';
+    toneIcon = '✗';
+    rxHeadline = t('review.rx.wrong');
+    verdict = t('review.verdict.wrong');
+  } else {
+    tone = 'warn';
+    toneIcon = '⚠';
+    rxHeadline = t('review.rx.partial');
+    verdict = t('review.verdict.partial');
+  }
+
+  const medNote = entry.med.tier === 'optimal'
+    ? t('review.medNote.optimal')
+    : entry.med.tier === 'acceptable'
+      ? t('review.medNote.acceptable')
+      : entry.med.tier === 'wrong'
+        ? t('review.medNote.wrong', { med: firstLine.label })
+        : t('review.medNote.dangerous', { med: firstLine.label });
+
+  // Your prescription — per-component ✓ / ✗ breakdown (the 4 structured choices).
+  const rxComponents = [
+    reviewComponent({ label: t('result.medication'), value: entry.med.label, ok: medOK, note: medNote }),
+    reviewComponent({ label: t('result.frequency'), value: L.freq(entry.selection.freq), ok: entry.freqOK, note: entry.freqOK ? '' : t('review.guideline', { value: L.freq(o.correctFrequency) }) }),
+    reviewComponent({ label: t('result.meal'), value: L.meal(entry.selection.meal), ok: entry.mealOK, note: entry.mealOK ? '' : t('review.guideline', { value: L.meal(o.correctMealTiming) }) }),
+    reviewComponent({ label: t('result.duration'), value: L.dur(entry.selection.dur), ok: entry.durOK, note: entry.durOK ? '' : t('review.guideline', { value: L.dur(o.correctDuration) }) })
+  ].join('');
+
+  // First-line plan — all components are correct by definition.
+  const firstLineComponents = [
+    reviewComponent({ label: t('result.medication'), value: firstLine.label, ok: true, note: firstLine.tier === 'optimal' ? t('review.medNote.optimal') : t('review.medNote.acceptable') }),
+    reviewComponent({ label: t('result.frequency'), value: L.freq(o.correctFrequency), ok: true }),
+    reviewComponent({ label: t('result.meal'), value: L.meal(o.correctMealTiming), ok: true }),
+    reviewComponent({ label: t('result.duration'), value: L.dur(o.correctDuration), ok: true })
+  ].join('');
+
+  // Warnings the player selected: ✓ if required for this case, ✗ if not required; missing essentials are shown as ✗ missed.
+  const selectedWarnings = entry.selection.warnings || [];
+  const warningChips = [];
+  for (const w of selectedWarnings) {
+    const required = o.requiredWarnings.includes(w);
+    warningChips.push(`<span class="plan-chip ${required ? 'ok' : 'bad'}" title="${escapeHTML(t(required ? 'review.chip.coveredTitle' : 'review.chip.notRequiredTitle'))}">
+        <span class="chip-mark" aria-hidden="true">${required ? '✓' : '✗'}</span>${escapeHTML(L.warn(w))}${required ? '' : `<em>${escapeHTML(t('review.chip.notRequired'))}</em>`}
+      </span>`);
+  }
+  if (!selectedWarnings.length) {
+    warningChips.push(`<span class="plan-chip bad" title="${escapeHTML(t('review.chip.missedTitle'))}"><span class="chip-mark" aria-hidden="true">✗</span>${escapeHTML(t('review.noWarningsSelected'))}<em>${escapeHTML(t('review.chip.missed'))}</em></span>`);
+  }
+  const missingWarnings = entry.missingWarnings || [];
+  for (const w of missingWarnings) {
+    warningChips.push(`<span class="plan-chip bad" title="${escapeHTML(t('review.chip.missedTitle'))}"><span class="chip-mark" aria-hidden="true">✗</span>${escapeHTML(L.warn(w))}<em>${escapeHTML(t('review.chip.missed'))}</em></span>`);
+  }
+  const coveredCount = o.requiredWarnings.length - missingWarnings.length;
+  const essentialChips = o.requiredWarnings
+    .map((w) => `<span class="plan-chip ok"><span class="chip-mark" aria-hidden="true">✓</span>${escapeHTML(L.warn(w))}</span>`)
+    .join('');
+
+  return `
+    <article class="review-card" data-status="${entry.status}">
+      <div class="review-card-head">
+        <div class="review-avatar">${Renderer.renderPatientAvatarSVG(c, { size: 44 })}</div>
+        <div class="review-who">
+          <div class="review-card-name">${escapeHTML(p.name)} <small>· ${escapeHTML(t('review.ageSex', { age: p.age, sex: L.sex(p.sex) }))}</small></div>
+          <div class="review-card-meta">${escapeHTML(t('review.meta', { specialty: L.specialty(c.specialty), difficulty: L.difficulty(c.difficulty), med: entry.med.label }))}</div>
+        </div>
+        <span class="status-badge">${escapeHTML(statusText(entry.status, 'full'))}</span>
+      </div>
+      <p class="review-card-outcome">${escapeHTML(buildOutcomeNarrative(entry))}</p>
+      <div class="review-boxes${isValidAlternative ? ' review-boxes--stacked' : ''}">
+        <section class="review-plan-box plan-box--rx${isValidAlternative ? ' plan-box--valid-alt' : ''}" data-tone="${tone}" aria-label="${escapeHTML(`${t('review.rx.kicker')}: ${rxHeadline}`)}">
+          <header class="plan-box-head">
+            <span class="plan-box-icon" aria-hidden="true">${toneIcon}</span>
+            <span class="plan-box-titles">
+              <span class="plan-box-kicker">${escapeHTML(t('review.rx.kicker'))}</span>
+              <strong class="plan-box-title">${escapeHTML(rxHeadline)}</strong>
+            </span>
+            <span class="plan-verdict${isValidAlternative ? ' plan-verdict--alt' : ''}">${escapeHTML(verdict)}</span>
+          </header>
+          <ul class="plan-components" aria-label="${escapeHTML(t('review.planComponentsAria'))}">${rxComponents}</ul>
+          <div class="plan-warnings">
+            <div class="plan-warnings-head">
+              <span class="pc-label">${escapeHTML(t('review.warningsSelected'))}</span>
+              <span class="plan-warn-count ${entry.warningsOK ? 'ok' : 'bad'}">${escapeHTML(t('review.essentialCovered', { covered: coveredCount, total: o.requiredWarnings.length }))}</span>
+            </div>
+            <div class="plan-warning-list">${warningChips.join('')}</div>
+          </div>
+        </section>
+
+        <section class="review-plan-box plan-box--first" aria-label="${escapeHTML(`${t('review.first.title')}: ${t('review.first.kicker')}`)}">
+          <header class="plan-box-head">
+            <span class="plan-box-icon" aria-hidden="true">✓</span>
+            <span class="plan-box-titles">
+              <span class="plan-box-kicker">${escapeHTML(t('review.first.kicker'))}</span>
+              <strong class="plan-box-title">${escapeHTML(t('review.first.title'))}</strong>
+            </span>
+            <span class="plan-verdict">${escapeHTML(t('review.first.reference'))}</span>
+          </header>
+          <ul class="plan-components" aria-label="${escapeHTML(t('review.firstComponentsAria'))}">${firstLineComponents}</ul>
+          <div class="plan-warnings">
+            <div class="plan-warnings-head">
+              <span class="pc-label">${escapeHTML(t('review.essentialWarnings'))}</span>
+              <span class="plan-warn-count ok">${escapeHTML(t('review.covered', { total: o.requiredWarnings.length }))}</span>
+            </div>
+            <div class="plan-warning-list">${essentialChips}</div>
+          </div>
+        </section>
+      </div>
+      <div class="review-pearl"><strong>${escapeHTML(t('review.pearl'))}</strong>${escapeHTML(getCasePearl(c, state.lang))}</div>
+    </article>`;
+}
+
+function reviewStat(label, value, cls = '') {
+  return `<div class="review-stat ${cls}"><span>${escapeHTML(label)}</span><strong>${escapeHTML(value)}</strong></div>`;
+}
+
+function resolveReasonText(reason) {
+  if (!reason) return '';
+  if (typeof reason === 'string') return reason;
+  return t(reason.key, reason.vars || {});
+}
+
+function renderReviewScreen() {
+  const gameover = state.reviewKind === 'gameover';
+  els.reviewBadge.textContent = gameover ? '⚖' : '📋';
+  els.reviewEyebrow.textContent = t(gameover ? 'review.gameOverEyebrow' : 'review.eyebrow');
+  els.reviewTitle.textContent = t(gameover ? 'review.title.suspended' : 'review.title.shiftEnded');
+  els.reviewReason.textContent = resolveReasonText(state.reviewReason);
+
+  const repCls = state.reputation >= 65 ? 'good' : state.reputation >= 40 ? 'warn' : 'bad';
+  els.reviewStats.innerHTML = [
+    reviewStat(t('review.stat.rep'), `${Math.round(state.reputation)}%`, repCls),
+    reviewStat(t('review.stat.funds'), formatMoney(state.funds), 'good'),
+    reviewStat(t('review.stat.cured'), String(state.cured), 'good'),
+    reviewStat(t('review.stat.comp'), String(state.complications), 'warn'),
+    reviewStat(t('review.stat.fat'), String(state.fatalities), 'bad'),
+    reviewStat(t('review.stat.consults'), String(state.consultCount))
+  ].join('');
+
+  const prescribed = state.history.length;
+  els.postmortemSub.textContent = t(prescribed === 1 ? 'review.subOne' : 'review.subMany', { prescribed, seen: state.consultCount });
+  els.reviewList.innerHTML = prescribed
+    ? state.history.map(renderReviewCard).join('')
+    : `<div class="review-empty">${escapeHTML(t('review.empty'))}</div>`;
+}
+
+function showReview(reason, kind = 'gameover') {
+  clearAllClinicTimers();
+  state.over = true;
+  state.speechToken++;
+  state.audio.cancelSpeech();
+  closePearl();
+  if (state.toastTimeout) { clearTimeout(state.toastTimeout); state.toastTimeout = null; }
+  els.toast.hidden = true;
+
+  state.reviewReason = reason;
+  state.reviewKind = kind;
+  renderReviewScreen();
+  showScreen('review');
+  if (kind === 'gameover') state.audio.chime('gameover'); else state.audio.chime('warning');
+}
+
+function endShiftEarly() {
+  if (state.over) return;
+  state.over = true;
+  clearAllClinicTimers();
+  state.speechToken++;
+  state.audio.cancelSpeech();
+  showReview({ key: 'review.reason.quit' }, 'quit');
+}
+
+/* ------------------------------------------------------------------ */
+/*  Mute, reset, events                                                */
+/* ------------------------------------------------------------------ */
+
+function toggleMute() {
+  state.audioMuted = !state.audioMuted;
+  state.audio.setMuted(state.audioMuted);
+  updateMuteUI();
+
+  if (state.audioMuted) {
+    const cur = state.current;
+    if (cur && !cur.unlocked) {
+      // Stop the voice mid-sentence but still unlock the pad: the subtitle is already on screen.
+      state.speechToken++;
+      finishSpeechUI(cur);
+    } else {
+      els.speechBubble.classList.remove('speaking');
+      if (state.current) {
+        els.speakingIndicator.classList.add('done');
+        els.speakingIndicator.textContent = t('clinic.historyComplete');
+      }
+    }
+    showToast(t('toast.muted'));
+  } else {
+    state.audio.chime('click');
+    showToast(t('toast.audioOn'));
+  }
+}
+
+function resetToStart() {
+  clearAllClinicTimers();
+  if (state.speechToken) state.speechToken++;
+  state.audio.cancelSpeech();
+  closePearl();
+  closeChart();
+  state.over = true;
+  state.current = null;
+  state.tracker = [];
+  state.history = [];
+  state.bag = [];
+  state.lastCaseId = null;
+  state.consultCount = 0;
+  state.reputation = START_REPUTATION;
+  state.funds = START_FUNDS;
+  state.cured = 0;
+  state.complications = 0;
+  state.fatalities = 0;
+  state.lastResult = null;
+  state.openPearlId = null;
+  state.reviewReason = null;
+  state.reviewKind = 'quit';
+  state.pauseEnd = 0;
+  els.pauseBanner.hidden = true;
+  els.toast.hidden = true;
+  if (state.patientLayer) state.patientLayer.innerHTML = '';
+  state.patientLayer = null;
+  els.rxLocked.innerHTML = getRxLockedHTML();
+  updateMuteUI();
+  renderDoctorRoster();
+  renderSelectedPreview();
+  if (state.cases.length) populateSpecialtyFilter();
+  showScreen('start');
+}
+
+function bindClinicEvents() {
+  els.muteBtn.addEventListener('click', toggleMute);
+  els.quitBtn.addEventListener('click', () => {
+    if (state.over) return;
+    state.audio.chime('click');
+    endShiftEarly();
+  });
+  els.replayBtn.addEventListener('click', replayDialogue);
+  els.chartToggleBtn.addEventListener('click', toggleChart);
+  els.chartCloseBtn.addEventListener('click', () => { state.audio.chime('click'); closeChart(); });
+
+  // Any interaction with the prescription pad dismisses the chart drawer.
+  ['pointerdown', 'focusin'].forEach((type) => {
+    els.rxPanel.addEventListener(type, () => {
+      if (!els.chartDrawer.hidden || els.chartDrawer.classList.contains('is-open')) closeChart();
+    }, true);
+  });
+
+  els.medOptions.addEventListener('change', handleOptionChange);
+  els.warningOptions.addEventListener('change', handleOptionChange);
+  [els.freqSelect, els.mealSelect, els.durSelect].forEach((select) => {
+    select.addEventListener('change', () => { clearRxError(); state.audio.chime('click'); });
+  });
+  els.rxForm.addEventListener('submit', (e) => { e.preventDefault(); handlePrescribe(); });
+  els.prescribeBtn.addEventListener('click', (e) => { e.preventDefault(); handlePrescribe(); });
+
+  els.trackerList.addEventListener('click', (e) => {
+    const card = e.target.closest('.tracker-card');
+    if (card && card.classList.contains('complete')) openPearl(card.dataset.entryId);
+  });
+  els.trackerList.addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    const card = e.target.closest('.tracker-card');
+    if (card && card.classList.contains('complete')) {
+      e.preventDefault();
+      openPearl(card.dataset.entryId);
+    }
+  });
+
+  els.pearlCloseBtn.addEventListener('click', closePearl);
+  els.pearlModal.addEventListener('click', (e) => { if (e.target === els.pearlModal) closePearl(); });
+  els.playAgainBtn.addEventListener('click', resetToStart);
+}
+
+function bindGlobalEvents() {
+  document.querySelectorAll('[data-lang-btn]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const next = btn.dataset.langBtn;
+      if (next === state.lang) return;
+      state.audio.chime('click');
+      closeChart({ immediate: true });
+      applyLanguage(next, { announce: true });
+    });
+  });
+
+  // Clicking anywhere outside the chart drawer (or its toggle) slides it shut.
+  document.addEventListener('click', (e) => {
+    if (els.chartDrawer.hidden) return;
+    if (e.target.closest && (e.target.closest('#chartDrawer') || e.target.closest('#chartToggleBtn'))) return;
+    closeChart();
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    if (!els.pearlModal.hidden) closePearl();
+    else if (!els.chartDrawer.hidden) closeChart();
+  });
+  window.addEventListener('beforeunload', () => {
+    try { state.audio?.cancelSpeech(); } catch { /* ignore */ }
+  });
+}
+
+/* ------------------------------------------------------------------ */
+/*  Boot                                                               */
+/* ------------------------------------------------------------------ */
+
+// Read-only snapshot for the floating feedback widget (js/feedback.js).
+// Keeps `state` module-private while still exposing the active case context
+// (caseId, specialty, language, phase, screen) for bug reports.
+window.__clinicState = () => {
+  const caseData = state.current?.caseData || null;
+  return {
+    screen: document.body.dataset.screen || 'start',
+    caseId: caseData?.id ?? null,
+    lastCaseId: state.lastCaseId ?? null,
+    specialty: caseData?.specialty ?? (state.specialty && state.specialty !== 'ALL' ? state.specialty : null),
+    filterSpecialty: state.specialty || 'ALL',
+    language: state.lang,
+    phase: caseData?.phase ?? null,
+    doctor: state.doctor?.name || null
+  };
+};
+
+init();

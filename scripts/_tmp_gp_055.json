@@ -1,0 +1,61 @@
+{
+  "id": "gp_055",
+  "specialty": "General Practice",
+  "phase": 2,
+  "conditionSlug": "irritable-bowel-syndrome-constipation-primary-care",
+  "difficulty": "Medium",
+  "patient": {
+    "name": "Anjali Poudel",
+    "age": 32,
+    "sex": "Female",
+    "voicePitch": 1.12,
+    "voiceRate": 1.0,
+    "avatarSeed": "adult_female_37"
+  },
+  "vitals": {
+    "temp": "36.6°C",
+    "bp": "112/72 mmHg",
+    "hr": "74 bpm",
+    "allergies": ["None"],
+    "history": [
+      "8 months of recurrent crampy lower abdominal pain related to defecation, bloating, and hard lumpy stools 2–3 times weekly with straining; worse during work stress",
+      "No rectal bleeding, weight loss, fever, nocturnal diarrhea, or family history of inflammatory bowel disease or colorectal cancer",
+      "Hb 12.8 g/dL, TSH normal, celiac serology negative, electrolytes normal; abdomen soft with no mass; rectal examination normal",
+      "No prior abdominal surgery; not pregnant; symptoms not explained by another organic disease; no known drug allergy"
+    ]
+  },
+  "dialogue": "Doctor, for about eight months I have had crampy lower belly pain and bloating along with hard stools only two or three times a week. It gets worse when I am stressed, and I have to strain. I have no blood in stool, weight loss, or fever.",
+  "dialogue_ne": "डाक्टर साब, करिब आठ महिनादेखि तल्लो पेटमा बाटो दुख्ने र पेट फुल्ने समस्या छ र हप्तामा दुई-तीन पटक मात्र कडा दिसा हुन्छ, जोर्न लाग्छ। कामको तनाव बढ्दा झन् गाह्रो हुन्छ। दिसामा रगत, तौल घट्ने वा ज्वरो छैन।",
+  "options": {
+    "medications": [
+      {"id": "med_a", "label": "Psyllium husk 5g", "tier": "optimal"},
+      {"id": "med_b", "label": "Lactulose 15mL", "tier": "acceptable"},
+      {"id": "med_c", "label": "Docusate sodium 100mg", "tier": "wrong"},
+      {"id": "med_d", "label": "Loperamide 2mg", "tier": "wrong"},
+      {"id": "med_e", "label": "Codeine 30mg", "tier": "dangerous"}
+    ],
+    "correctFrequency": "Twice daily",
+    "correctMealTiming": "Regardless of meals",
+    "correctDuration": "14 days",
+    "requiredWarnings": [
+      "Increase fluid intake",
+      "Avoid known triggers (stress, poor sleep, skipped meals)",
+      "Do not stop therapy without medical advice",
+      "Seek emergency care if symptoms worsen"
+    ]
+  },
+  "outcomes": {
+    "optimal": "Psyllium husk 5g twice daily with a full glass of water bulks the stool and improves constipation and pain in IBS-C; start with one dose daily if bloating occurs and build up over 1–2 weeks. Combine with 1.5–2 litres of fluid daily, regular meals, exercise, and stress management; review after 2–4 weeks.",
+    "interactionWarning": "Taking psyllium with too little water can worsen bloating or cause obstruction. If she stops early, skips meals, or ignores worsening pain, vomiting, rectal bleeding, or weight loss, symptoms persist or a serious bowel disease may be missed.",
+    "wrong": "Docusate sodium is a stool softener with weak evidence in IBS-C and does not reliably improve pain or stool frequency. Loperamide slows bowel transit and would worsen her constipation and abdominal discomfort.",
+    "dangerous": "Codeine is an opioid that causes constipation, abdominal cramping, dependence, and sedation; it can precipitate fecal impaction or ileus and is inappropriate for IBS-C. Opioids should be avoided in functional bowel disorders."
+  },
+  "outcomes_ne": {
+    "optimal": "प्सिलियम बोक्रा ५ ग्राम दिनको दुई पटक पूरा गिलास पानीसँग लिँदा दिसा नरम हुन्छ र IBS-C मा पेट दुखाइ तथा कब्जियत सुधार हुन्छ; पेट फुल्ने समस्या भए दैनिक एक मात्राबाट सुरु गरी १–२ हप्तामा बढाउनुहोस्। दैनिक १.५–२ लिटर पानी, नियमित खाना, व्यायाम र तनाव व्यवस्थापनसँगै अपनाउनुहोस्; २–४ हप्तामा पुनरावलोकन गर्नुहोस्।",
+    "interactionWarning": "प्सिलियम कम पानीसँग लिँदा पेट फुल्ने समस्या बढ्न वा आन्द्रामा अवरोध हुन सक्छ। औषधि चाँडै बन्द गरे, खाना छुटाए वा बढ्दै गरेको पेट दुखाइ, बान्ता, दिसामा रगत वा तौल घट्ने बेवास्ता गरे लक्षण रहिरहन वा गम्भीर आन्द्रा रोग छुट्न सक्छ।",
+    "wrong": "डोकुसेट सोडियम दिसा नरम गर्ने औषधि हो, IBS-C मा यसको प्रमाण कमजोर छ र दुखाइ वा दिसा हुने पटक भरपर्दो रूपमा सुधार्दैन। लोपेरामाइडले आन्द्राको चाल घटाउँछ र कब्जियत तथा पेट असजिलो झन् बिगार्छ।",
+    "dangerous": "कोडिन अफियोइड हो, जसले कब्जियत, पेट बाटो दुख्ने, लत र निद्रा लाग्ने समस्या गर्छ; यसले दिसा जम्ने वा आन्द्रा बन्द हुने अवस्था निम्त्याउन सक्छ र IBS-C मा अनुपयुक्त छ। कार्यात्मक आन्द्रा रोगमा अफियोइड प्रयोग गर्नु हुँदैन।"
+  },
+  "clinicalPearl": "IBS is diagnosed clinically with recurrent abdominal pain related to defecation and a change in stool frequency or form; IBS-C is dominated by hard/lumpy stools. Screen for alarm features before treating: age over 50 with new symptoms, rectal bleeding, iron-deficiency anemia, unintentional weight loss, nocturnal symptoms, fever, or family history of colorectal cancer/IBD. Psyllium is first-line for IBS-C; osmotic laxatives such as PEG or lactulose, antispasmodics, peppermint oil, and gut-directed behavioural therapy are adjuncts. Avoid opioids, antidiarrheals, and unnecessary antibiotics. Red flags need colonoscopy or urgent review.",
+  "pearl_ne": "IBS को निदान दिसासँग सम्बन्धित दोहोरिने पेट दुखाइ र दिसाको पटक वा स्वरूपमा परिवर्तनका आधारमा क्लिनिकल रूपमा गरिन्छ; IBS-C मा कडा/गाँठो दिसा प्रमुख हुन्छ। उपचारअघि खतराका लक्षण जाँच्नुहोस्: ५० वर्षपछि नयाँ लक्षण, दिसामा रगत, आइरनको कमीले हुने रक्तअल्पता, अनजानमा तौल घट्ने, राति लक्षण, ज्वरो वा कोलोरेक्टल क्यान्सर/IBD को पारिवारिक इतिहास। IBS-C मा प्सिलियम पहिलो रोजाइ हो; पीईजी वा ल्याक्टुलोजजस्ता ओस्मोटिक जुलाब, एन्टिस्पाज्मोडिक, पुदिनाको तेल र आन्द्रा-मस्तिष्क व्यवहार उपचार सहायक हुन्। अफियोइड, दिसा रोक्ने औषधि र अनावश्यक एन्टिबायोटिकबाट बच्नुहोस्। खतराका लक्षण भए कोलोनोस्कोपी वा तुरुन्त मूल्याङ्कन आवश्यक।"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "gp_063",
+  "specialty": "General Practice",
+  "phase": 2,
+  "conditionSlug": "orthostatic-hypotension-primary-care",
+  "difficulty": "Hard",
+  "patient": {
+    "name": "Krishna Bahadur KC",
+    "age": 68,
+    "sex": "Male",
+    "voicePitch": 0.88,
+    "voiceRate": 0.9,
+    "avatarSeed": "senior_male_9"
+  },
+  "vitals": {
+    "temp": "36.6°C",
+    "bp": "150/85 mmHg",
+    "hr": "68 bpm",
+    "allergies": ["None"],
+    "history": [
+      "3 months of dizziness and lightheadedness on standing, with one near-syncope after getting out of bed; no chest pain, palpitations, melena, or fever",
+      "Type 2 diabetes for 10 years with peripheral neuropathy; supine BP 150/85 mmHg, standing at 1 minute 100/62 mmHg, heart rate rise only 6 bpm",
+      "No vomiting, diarrhea, diuretic use, or poor oral intake; Hb 13.1 g/dL, sodium 137, creatinine 1.1, eGFR 68, glucose 142; ECG normal sinus rhythm",
+      "No Parkinson's disease, adrenal disease, or recent antidepressant/alpha-blocker use; not taking nitrates or antihypertensives; no known drug allergy"
+    ]
+  },
+  "dialogue": "Doctor, for three months I have felt dizzy and nearly fainted when standing up, especially after getting out of bed. I have diabetes and some numbness in my feet. I do not have chest pain, black stool, or vomiting. My blood pressure is high when lying down but drops when I stand. Please help me.",
+  "dialogue_ne": "डाक्टर साब, तीन महिनादेखि उभिँदा रिंगटा लाग्छ र विशेषगरी ओछ्यानबाट उठ्दा बेहोस हुन लाग्छ। मलाई मधुमेह छ र खुट्टामा अलिअलि सुन्निने समस्या छ। छाती दुखाइ, कालो दिसा वा वाकवाकी छैन। पल्टिँदा रक्तचाप उच्च हुन्छ तर उभिँदा घट्छ। सहयोग गर्नुहोस्।",
+  "options": {
+    "medications": [
+      {"id": "med_a", "label": "Midodrine 2.5mg", "tier": "optimal"},
+      {"id": "med_b", "label": "Fludrocortisone 0.1mg", "tier": "acceptable"},
+      {"id": "med_c", "label": "Amlodipine 5mg", "tier": "wrong"},
+      {"id": "med_d", "label": "Furosemide 40mg", "tier": "wrong"},
+      {"id": "med_e", "label": "Atenolol 50mg", "tier": "dangerous"}
+    ],
+    "correctFrequency": "Three times daily",
+    "correctMealTiming": "Regardless of meals",
+    "correctDuration": "Ongoing / Refer to ER",
+    "requiredWarnings": [
+      "Avoid driving/operating machinery",
+      "Strictly avoid alcohol",
+      "Do not stop therapy without medical advice",
+      "Seek emergency care if symptoms worsen"
+    ]
+  },
+  "outcomes": {
+    "optimal": "Midodrine 2.5mg three times daily raises standing blood pressure in neurogenic orthostatic hypotension; take the last dose at least 4 hours before bedtime to reduce supine hypertension. Combine with slow position changes, adequate fluid and salt, compression stockings, and head-of-bed elevation; monitor supine and standing BP.",
+    "interactionWarning": "If he takes midodrine close to bedtime, lies flat after doses, or has untreated supine hypertension, severe high blood pressure, headache, or blurred vision can occur. Stopping abruptly or ignoring falls, chest pain, or black stool needs medical review.",
+    "wrong": "Amlodipine lowers blood pressure further and would worsen orthostatic dizziness; it is not appropriate for his symptomatic postural drop. Furosemide depletes volume and aggravates orthostatic hypotension.",
+    "dangerous": "Atenolol is a beta-blocker that can worsen orthostatic hypotension and cause bradycardia, fatigue, and masked hypoglycemia in a patient with diabetic autonomic neuropathy. It would increase fall and syncope risk and is not a treatment for orthostatic hypotension."
+  },
+  "outcomes_ne": {
+    "optimal": "मिडोड्रिन २.५ मिग्रा दिनको तीन पटकले न्यूरोजेनिक अर्थोस्टाटिक हाइपोटेन्सनमा उभिँदाको रक्तचाप बढाउँछ; सुत्दा रक्तचाप बढ्ने जोखिम घटाउन अन्तिम मात्रा सुत्नुभन्दा कम्तीमा ४ घण्टाअघि लिनुहोस्। बिस्तारै उठबस गर्ने, पर्याप्त पानी र नुन, कम्प्रेसन मोजा र ओछ्यानको टाउको उचाल्ने उपायसँगै अपनाउनुहोस्; सुतेको र उभिएको रक्तचाप निगरानी गर्नुहोस्।",
+    "interactionWarning": "यदि उनले मिडोड्रिन सुत्ने बेलामा नजिक लिए, औषधि लिएपछि सीधा पल्टे वा सुत्दा उच्च रक्तचापको उपचार नगरे गम्भीर उच्च रक्तचाप, टाउको दुखाइ वा धमिलो दृष्टि हुन सक्छ। अचानक बन्द गर्दा वा लड्ने, छाती दुख्ने वा कालो दिसा भए पुनरावलोकन आवश्यक छ।",
+    "wrong": "एम्लोडिपिनले रक्तचाप अझ घटाउँछ र उनको उभिँदा हुने रिंगटा बिगार्छ; लक्षण भएको पोस्चरल रक्तचाप घटाइमा यो उपयुक्त हुँदैन। फुरोसेमाइडले शरीरमा पानी र नुन घटाएर अर्थोस्टाटिक हाइपोटेन्सन बिगार्छ।",
+    "dangerous": "एटेनोलोल बिटा-ब्लकर हो, जसले अर्थोस्टाटिक हाइपोटेन्सन बिगार्न, नाडी ढिलो बनाउन, थकान ल्याउन र मधुमेहको रक्तमा चिनी कम हुने लक्षण लुकाउन सक्छ। डायबेटिक अटोनोमिक न्यूरोप्याथी भएका बिरामीमा यसले लड्ने र बेहोस हुने जोखिम बढाउँछ र अर्थोस्टाटिक हाइपोटेन्सनको उपचार होइन।"
+  },
+  "clinicalPearl": "Orthostatic hypotension is a sustained fall in systolic BP ≥20 mmHg or diastolic BP ≥10 mmHg within 3 minutes of standing. Neurogenic causes (diabetes, Parkinson's, pure autonomic failure) show a blunted heart-rate rise; non-neurogenic causes include volume depletion, drugs, and deconditioning. Review medications, hydration, salt intake, compression stockings, and slow position changes. Midodrine 2.5–10mg three times daily (last dose ≥4 hours before bed) or fludrocortisone 0.1–0.2mg daily are options, but both can cause supine hypertension; fludrocortisone also causes edema and hypokalemia. Red flags: syncope with injury, chest pain, melena, focal neurological deficit, or supine hypertension—urgent review.",
+  "pearl_ne": "अर्थोस्टाटिक हाइपोटेन्सन भनेको उभिएको ३ मिनेटभित्र सिस्टोलिक रक्तचाप २० mmHg वा डायास्टोलिक १० mmHg वा बढी घट्नु हो। न्यूरोजेनिक कारण (मधुमेह, पार्किन्सन, प्योर अटोनोमिक फेलियर) मा नाडी बढ्ने प्रतिक्रिया कम हुन्छ; न्यूरोजेनिक नभएका कारणमा पानी/नुन कमी, औषधि र शारीरिक क्षय हुन्छन्। औषधि पुनरावलोकन, पानी, नुन, कम्प्रेसन मोजा र बिस्तारै उठबस गर्ने उपाय अपनाउनुहोस्। मिडोड्रिन २.५–१० मिग्रा दिनको तीन पटक (अन्तिम मात्रा सुत्नुभन्दा कम्तीमा ४ घण्टाअघि) वा फ्लुड्रोकोर्टिसोन ०.१–०.२ मिग्रा दैनिक विकल्प हुन्, तर दुवैले सुत्दा उच्च रक्तचाप गर्न सक्छन्; फ्लुड्रोकोर्टिसोनले सुन्निने र पोटासियम कम पनि गर्छ। खतराका लक्षण: चोटसहित बेहोस हुने, छाती दुखाइ, कालो दिसा, स्नायु लक्षण वा सुत्दा उच्च रक्तचाप—तुरुन्त पुनरावलोकन।"
+}

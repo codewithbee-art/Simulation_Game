@@ -1,0 +1,61 @@
+{
+  "id": "gp_056",
+  "specialty": "General Practice",
+  "phase": 2,
+  "conditionSlug": "uncomplicated-hemorrhoids-medical-management",
+  "difficulty": "Easy",
+  "patient": {
+    "name": "Suman Tamang",
+    "age": 35,
+    "sex": "Male",
+    "voicePitch": 0.96,
+    "voiceRate": 1.0,
+    "avatarSeed": "adult_male_51"
+  },
+  "vitals": {
+    "temp": "36.7°C",
+    "bp": "120/78 mmHg",
+    "hr": "76 bpm",
+    "allergies": ["None"],
+    "history": [
+      "3 days of bright red blood streaking the toilet paper and a soft anal cushion prolapsing during defecation but reducing spontaneously; painless",
+      "Constipation with hard stools every 2–3 days, low-fiber diet, and long sitting on the toilet; no fever, perianal swelling, purulent discharge, or fecal incontinence",
+      "Grade II internal hemorrhoids on examination; no fissure, fistula, or abscess; abdomen soft; no anemia or weight loss",
+      "Hb 14.2 g/dL and platelets normal; no prior anorectal surgery; no NSAID use; no known drug allergy"
+    ]
+  },
+  "dialogue": "Doctor, for three days I have seen bright red blood on the toilet paper, and a soft lump comes out during stool but goes back by itself. It does not hurt much. I also have hard stools and strain a lot. Please give me medicine.",
+  "dialogue_ne": "डाक्टर साब, तीन दिनदेखि दिसा गरेपछि टोइलेट पेपरमा रातो रगत देखिन्छ र दिसा गर्दा नरम मासुको गिर्खा बाहिर आएर आफै भित्र जान्छ। त्यति दुख्दैन। दिसा कडा हुने र जोर्नु पर्ने समस्या पनि छ। औषधि दिनुहोस्।",
+  "options": {
+    "medications": [
+      {"id": "med_a", "label": "Psyllium husk 5g", "tier": "optimal"},
+      {"id": "med_b", "label": "Lactulose 15mL", "tier": "acceptable"},
+      {"id": "med_c", "label": "Loperamide 2mg", "tier": "wrong"},
+      {"id": "med_d", "label": "Metronidazole 400mg", "tier": "wrong"},
+      {"id": "med_e", "label": "Diclofenac 50mg", "tier": "dangerous"}
+    ],
+    "correctFrequency": "Twice daily",
+    "correctMealTiming": "Regardless of meals",
+    "correctDuration": "14 days",
+    "requiredWarnings": [
+      "Increase fluid intake",
+      "Avoid NSAIDs/Aspirin",
+      "Complete full course even if feeling better",
+      "Seek emergency care if symptoms worsen"
+    ]
+  },
+  "outcomes": {
+    "optimal": "Psyllium husk 5g twice daily with plenty of water softens stool and reduces straining, helping grade II internal hemorrhoids settle. Add high-fiber foods, 1.5–2 litres of fluid daily, short toilet visits without straining, and warm sitz baths; persistent or recurrent bleeding may need rubber band ligation.",
+    "interactionWarning": "If he keeps straining, takes psyllium with too little water, or stops treatment early, bleeding and prolapse can persist. Worsening pain, a firm painful lump, fever, pus, or heavy bleeding suggests thrombosis or another anorectal problem needing urgent review.",
+    "wrong": "Loperamide slows the bowel and worsens constipation, increasing straining and hemorrhoidal bleeding. Metronidazole is an antibiotic and is not indicated for uncomplicated painless bleeding hemorrhoids without infection.",
+    "dangerous": "Diclofenac is an NSAID that increases bleeding risk and can cause gastrointestinal ulceration, kidney injury, and cardiovascular events; it is unnecessary for painless internal hemorrhoids and may worsen rectal bleeding."
+  },
+  "outcomes_ne": {
+    "optimal": "प्सिलियम बोक्रा ५ ग्राम दिनको दुई पटक प्रशस्त पानीसँग लिँदा दिसा नरम हुन्छ र जोर्ने बानी घट्छ, जसले ग्रेड २ भित्री हेमोरोइडलाई सुधार्न मद्दत गर्छ। रेसादार खाना, दैनिक १.५–२ लिटर पानी, धेरै बेर नबसी छिटो दिसा गर्ने र तातो पानीले बसेर सिकाइ गर्ने उपाय अपनाउनुहोस्; रगत आइरहने वा दोहोरिने भए रबर ब्यान्ड लिगेसन आवश्यक पर्न सक्छ।",
+    "interactionWarning": "यदि उनले जोरिरहे, प्सिलियम थोरै पानीसँग लिए वा औषधि चाँडै बन्द गरे रगत आउने र गिर्खा बाहिर निस्कने समस्या रहिरहन सक्छ। दुखाइ बढे, कडा दुख्ने गिर्खा आए, ज्वरो वा पीप देखिए वा धेरै रगत बगे थ्रोम्बोसिस वा अन्य गुदा रोगका लागि तुरुन्त जाँच गराउनुपर्छ।",
+    "wrong": "लोपेरामाइडले आन्द्राको चाल घटाएर कब्जियत बढाउँछ, जसले जोर्ने र हेमोरोइडबाट रगत आउने समस्या बिगार्छ। मेट्रोनिडाजोल एन्टिबायोटिक हो र संक्रमण नभएको दुखाइरहित रगत आउने हेमोरोइडमा यो आवश्यक हुँदैन।",
+    "dangerous": "डाइक्लोफेनाक NSAID हो, जसले रगत बग्ने जोखिम बढाउँछ र पेटमा अल्सर, मिर्गौला क्षति तथा हृदय-नाडी घटना गराउन सक्छ; दुखाइ नभएको भित्री हेमोरोइडमा यो अनावश्यक छ र गुदाबाट रगत बग्ने समस्या बिगार्न सक्छ।"
+  },
+  "clinicalPearl": "Symptomatic internal hemorrhoids typically cause painless bright red bleeding and prolapse; grade I–II disease responds to fiber (psyllium), adequate fluids, avoiding straining and prolonged toilet sitting, and sitz baths. Topical analgesics or short-course low-potency steroids may help symptoms but do not cure; rubber band ligation is effective for persistent grade II–III bleeding. Do not use NSAIDs or opioids for painless bleeding. Red flags: profuse bleeding, anemia, weight loss, change in bowel habit, age over 50 with new rectal bleeding, or a painful irreducible lump (thrombosed external hemorrhoid/strangulation), fever, or perianal abscess—urgent surgical referral.",
+  "pearl_ne": "लक्षण भएको भित्री हेमोरोइडमा प्रायः दुखाइरहित रातो रगत आउने र गिर्खा बाहिर निस्कने हुन्छ; ग्रेड १–२ मा रेसादार खाना (प्सिलियम), पर्याप्त पानी, जोर्ने र धेरै बेर शौचालयमा बस्ने बानी छोड्ने तथा तातो पानीले सिकाइ गर्ने उपायले सुधार हुन्छ। टपिकल दुखाइ कम गर्ने वा छोटो अवधिको कम शक्तिको स्टेरोइडले लक्षणमा मद्दत गर्न सक्छ तर रोग निको पार्दैन; दोहोरिने ग्रेड २–३ रगत आउने समस्यामा रबर ब्यान्ड लिगेसन प्रभावकारी हुन्छ। दुखाइरहित रगत आउने अवस्थामा NSAID वा अफियोइड प्रयोग नगर्नुहोस्। खतराका लक्षण: धेरै रगत बग्ने, रक्तअल्पता, तौल घट्ने, दिसाको बानी बदलिने, ५० वर्षपछि नयाँ गुदाबाट रगत आउने वा दुख्ने फर्कन नसक्ने गिर्खा (थ्रोम्बोज्ड एक्सटर्नल हेमोरोइड/स्ट्र्याङ्गुलेसन), ज्वरो वा पेरियानल एब्सेस—तुरुन्त सर्जिकल रेफरल।"
+}

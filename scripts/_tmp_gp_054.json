@@ -1,0 +1,61 @@
+{
+  "id": "gp_054",
+  "specialty": "General Practice",
+  "phase": 2,
+  "conditionSlug": "alcohol-withdrawal-outpatient-prophylaxis",
+  "difficulty": "Hard",
+  "patient": {
+    "name": "Raju Mahato",
+    "age": 42,
+    "sex": "Male",
+    "voicePitch": 0.92,
+    "voiceRate": 0.98,
+    "avatarSeed": "adult_male_50"
+  },
+  "vitals": {
+    "temp": "37.4°C",
+    "bp": "142/90 mmHg",
+    "hr": "98 bpm",
+    "allergies": ["None"],
+    "history": [
+      "Drinks 10–12 standard drinks daily for 5 years; last drink 12 hours ago; mild hand tremor, anxiety, sweating, and insomnia; CIWA-Ar score 8",
+      "No previous withdrawal seizures, delirium tremens, or hallucinations; no jaundice, ascites, hematemesis, or melena; eating poorly for 2 days",
+      "Alert and oriented; no fever source, chest pain, or focal neurological deficit; able to take oral fluids; lives with his wife who can supervise him",
+      "Potassium 3.6 mmol/L, sodium 136 mmol/L, glucose 96 mg/dL, ALT 58, AST 72, bilirubin normal; no known drug allergy; not on benzodiazepines or opioids"
+    ]
+  },
+  "dialogue": "Doctor, I have been drinking heavily every day for five years, about ten to twelve drinks. I stopped twelve hours ago and now my hands are shaking, I am sweating, and I feel anxious. I have no vomiting of blood or confusion. Please give me medicine to get through this safely at home.",
+  "dialogue_ne": "डाक्टर साब, पाँच वर्षदेखि म दिनहुँ धेरै मदिरा पिउँछु, दिनमा करिब दस-बाह्र पेग। बाह्र घण्टाअघि पिउन छोडेँ र अहिले हात काम्छ, पसिना आउँछ र मन बेचैन छ। रगत बान्ता वा भ्रम भएको छैन। घरमै सुरक्षित रूपमा निको हुन औषधि दिनुहोस्।",
+  "options": {
+    "medications": [
+      {"id": "med_a", "label": "Chlordiazepoxide 25mg", "tier": "optimal"},
+      {"id": "med_b", "label": "Diazepam 10mg", "tier": "acceptable"},
+      {"id": "med_c", "label": "Clonidine 0.1mg", "tier": "wrong"},
+      {"id": "med_d", "label": "Haloperidol 5mg", "tier": "wrong"},
+      {"id": "med_e", "label": "Disulfiram 250mg", "tier": "dangerous"}
+    ],
+    "correctFrequency": "Every 6 hours as needed",
+    "correctMealTiming": "Regardless of meals",
+    "correctDuration": "5 days",
+    "requiredWarnings": [
+      "Strictly avoid alcohol",
+      "Avoid driving/operating machinery",
+      "Complete full course even if feeling better",
+      "Seek emergency care if symptoms worsen"
+    ]
+  },
+  "outcomes": {
+    "optimal": "Chlordiazepoxide 25mg every 6 hours as needed, guided by CIWA-Ar severity and tapered over 5 days, prevents withdrawal seizures and delirium tremens. Give thiamine 100mg daily before glucose-containing fluids, folate, and encourage oral hydration; his wife should supervise doses and he must not drink or drive.",
+    "interactionWarning": "Mixing benzodiazepines with alcohol causes excessive sedation and respiratory depression. Stopping the taper early when tremor settles can precipitate seizures or delirium tremens; worsening confusion, hallucinations, fever, chest pain, or seizure needs emergency care.",
+    "wrong": "Clonidine reduces sweating, tremor, and tachycardia but does not prevent seizures or delirium tremens and can cause hypotension and sedation. Haloperidol controls agitation or hallucinations but is not sole therapy because it lowers the seizure threshold and causes extrapyramidal effects.",
+    "dangerous": "Disulfiram started while he is still drinking or in acute withdrawal can trigger a severe disulfiram–alcohol reaction with flushing, vomiting, hypotension, arrhythmia, and death. It is only considered after 12–24 hours of abstinence and full informed consent, never as withdrawal prophylaxis."
+  },
+  "outcomes_ne": {
+    "optimal": "क्लोरडायजेपोक्साइड २५ मिग्रा हरेक ६ घण्टामा आवश्यक परेसम्म, CIWA-Ar स्कोरअनुसार ५ दिनमा बिस्तारै घटाउँदै दिँदा मदिरा त्यागका खुम्ची र डेलिरियम ट्रेमेन्स रोकिन्छ। ग्लुकोज भएको झोलभन्दा अघि थायामिन १०० मिग्रा दैनिक, फोलेट र मुखबाट पानी/झोल दिनुहोस्; श्रीमतीले औषधिको निगरानी गर्नुपर्छ र उनले मदिरा पिउनु वा गाडी चलाउनु हुँदैन।",
+    "interactionWarning": "बेन्जोडायजेपिनसँग मदिरा मिसाउँदा धेरै निद्रा लाग्ने र सास रोकिने जोखिम हुन्छ। कम्पन कम हुनासाथ घटाउने औषधि बन्द गरे खुम्ची वा डेलिरियम ट्रेमेन्स आउन सक्छ; भ्रम बढ्ने, मतिभ्रम, ज्वरो, छाती दुखाइ वा खुम्ची आए तुरुन्त उपचार लिनुपर्छ।",
+    "wrong": "क्लोनिडिनले पसिना, कम्पन र धड्कन कम गर्छ तर खुम्ची वा डेलिरियम ट्रेमेन्स रोक्दैन र रक्तचाप घट्ने तथा निद्रा लाग्ने समस्या गर्न सक्छ। ह्यालोपेरिडोलले बेचैनी वा मतिभ्रम नियन्त्रण गर्छ तर खुम्चीको सीमा घटाउने र पार्किन्सनजस्ता लक्षण गर्ने भएकाले एक्लै मुख्य उपचार होइन।",
+    "dangerous": "उनी अझै मदिरा पिइरहेको वा तीव्र त्याग अवस्थामा डाइसल्फिराम सुरु गर्दा रातोपन, बान्ता, रक्तचाप घट्ने, अनियमित धड्कन र मृत्युसम्म हुने गम्भीर डाइसल्फिराम-मदिरा प्रतिक्रिया हुन सक्छ। यो १२–२४ घण्टा मदिरा नपिएपछि र पूरा जानकारी दिएर सहमति लिएपछि मात्र विचार गरिन्छ, त्याग रोक्न कहिल्यै होइन।"
+  },
+  "clinicalPearl": "Alcohol withdrawal typically begins 6–24 hours after the last drink and peaks at 24–72 hours. Outpatient management with a long-acting benzodiazepine such as chlordiazepoxide or diazepam is suitable for mild–moderate withdrawal (CIWA-Ar <10–12) in a motivated patient with supervision, no prior seizures/delirium tremens, and no major medical illness. Give thiamine before glucose, plus folate and hydration; taper benzodiazepines over 3–7 days. Clonidine and antipsychotics are adjuncts only and do not prevent seizures or delirium tremens. Disulfiram is for motivated abstinence after full detoxification; naltrexone/acamprosate help relapse prevention. Red flags: confusion, hallucinations, fever, severe tremor, seizure, chest pain, or aspiration—emergency admission.",
+  "pearl_ne": "मदिरा त्यागका लक्षण अन्तिम पटक पिएको ६–२४ घण्टामा सुरु भई २४–७२ घण्टामा चरममा पुग्छन्। हल्का-मध्यम त्याग (CIWA-Ar <१०–१२) मा क्लोरडायजेपोक्साइड वा डायजेपामजस्ता लामो समय काम गर्ने बेन्जोडायजेपिन घरमा निगरानी हुने, पहिले खुम्ची/डेलिरियम ट्रेमेन्स नभएको र गम्भीर रोग नभएको बिरामीमा उपयुक्त हुन्छ। ग्लुकोजअघि थायामिन, साथै फोलेट र पानी/झोल दिनुहोस्; बेन्जोडायजेपिन ३–७ दिनमा बिस्तारै घटाउनुहोस्। क्लोनिडिन र एन्टिसाइकोटिक सहायक मात्र हुन् र खुम्ची/डेलिरियम ट्रेमेन्स रोक्दैनन्। डाइसल्फिराम पूर्ण डिटक्सपछि प्रेरित रहन चाहने बिरामीका लागि हो; नाल्ट्रेक्सोन/एकामप्रोसेट पुनः मदिरा सेवन रोक्न मद्दत गर्छ। खतराका लक्षण: भ्रम, मतिभ्रम, ज्वरो, कडा कम्पन, खुम्ची, छाती दुखाइ वा श्वासमा खाना पस्ने—तुरुन्त अस्पताल भर्ना।"
+}

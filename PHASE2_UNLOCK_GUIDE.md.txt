@@ -1,0 +1,18 @@
+python -c "import pathlib; guide = '''# How to Unlock Phase 2 Cases & Generate Phase 2 Neural MP3s (900 Total Cases)
+
+Currently, all **900 cases** (`450 Phase 1` + `450 Phase 2`) are saved and validated in `data/specialties/*.json`.
+`scripts/sync_cases.py` is currently set to compile `phase <= 1` (`450` active cases, `900` MP3s).
+
+## Option A: Run Directly Yourself (2 Minutes)
+1. Open `scripts/sync_cases.py` and find the line filtering by phase (e.g., `phase <= 1` or `MAX_PHASE = 1`), and change it to `phase <= 2` (or `MAX_PHASE = 2`).
+2. Run the sync script with an active internet connection (needed for Edge-TTS neural voice generation):
+   ```cmd
+   python scripts/sync_cases.py --no-translate
+
+
+
+
+
+2. If any audio file fails due to a temporary network blip, simply re-run:cmd
+
+python scripts/sync_cases.py --no-translate

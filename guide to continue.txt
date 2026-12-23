@@ -1,0 +1,60 @@
+Dataset: 
+
+1. Genuine, Scalable Medical Dataset (cases.json): Rather than hardcoding logic inside the UI, the game engine will read from a modular JSON schema modeled on WHO Essential Medicines and BNF/MedlinePlus clinical guidelines. This means you can start with a verified batch of realistic cases today and easily append hundreds more (or import from open medical datasets like MedQA or OpenFDA) later without touching a single line of game code.
+
+
+install python?
+Run it with:
+
+pip install edge-tts
+python scripts/sync_cases.py
+
+Note: this machine has no working Python interpreter (only the Microsoft Store alias) and edge-tts isn't installed, so I couldn't execute the script here. It's written to run on your environment with python scripts/sync_cases.py.
+
+
+
+continue from last?
+
+1. Install the Voice Library & Generate Your Audio:
+	• Run these two commands one by one:bash
+pip install edge-tts openai
+python scripts/sync_cases.py
+Use code with caution.
+	• (Optional) If you want sync_cases.py to also auto-translate missing English cases into Nepali using DeepSeek, set your API key right before running the script:bash
+set DEEPSEEK_API_KEY=your_api_key_here
+python scripts/sync_cases.py
+Use code with caution.
+Once sync_cases.py finishes generating the .mp3 files into assets/audio/en/ and assets/audio/ne/, refresh your browser and click Speak—both English and Nepali will now play with natural neural voices!
+If you run into any error while installing Python or running sync_cases.py, paste the message here and I'll help you fix it right away.
+
+
+Guide to continue:
+
+Yes, 100%! Because your entire game is built with clean, self-contained HTML, CSS, JavaScript, and JSON files (no registry entries or system-locked dependencies), copying the DOC_TEST folder to your USB drive, Google Drive, or OneDrive lets you pick up right where you left off at home.
+
+Quick Checklist for Moving to Your Home Laptop
+
+1. Copy the Entire DOC_TEST Folder:
+	• Make sure you copy the whole folder (index.html, PLAN.md, css/, js/, assets/, scripts/, and requirements.txt) so all relative file paths stay intact.
+2. At Home — Install Python & Run the Audio Script:
+	• Install Python from python.org/downloads (remember to check "Add python.exe to PATH" during setup).
+	• Open Command Prompt inside your DOC_TEST folder and run:bash
+pip install edge-tts openai
+python scripts/sync_cases.py
+Use code with caution.
+3. One Quick Tip for Testing cases.json & .mp3 Files Locally:
+	• Modern browsers block fetch('js/data/cases.json') if you double-click index.html directly (file:// protocol).
+	• At home, run a tiny local web server inside your DOC_TEST folder using Python:bash
+python -m http.server 8000
+Use code with caution.
+	• Then open http://localhost:8000 in Chrome or Edge—everything (JSON loading, Nepali/English MP3 audio, and SVG animations) will work identically to your live website!
+When you get set up on your home laptop, let me know if you'd like help:
+Running sync_cases.py with your DeepSeek API key so all 18 cases translate and generate MP3 audio automaticallyDeploying the finished folder to Dr. Bishnu Acharya's website
+
+
+2. Website Link Snippet (Opens Game in a Clean New Window)
+
+Once you upload your finished game folder (e.g., to https://yourwebsite.com), paste this snippet anywhere on your doctor website's HTML to launch the game in a dedicated, distraction-free popup window:
+html
+
+<a href="/clinic-game/index.html" target="_blank" rel="noopener noreferrer" onclick="window.open(this.href, 'DrBishnuClinicGame', 'width=1280,height=820,menubar=no,toolbar=no,location=no,status=no,resizable=yes,scrollbars=yes'); return false;" style="display:inline-block;padding:12px 24px;background:#0f766e;color:#ffffff;font-family:sans-serif;font-weight:600;text-decoration:none;border-radius:8px;">🩺 Play Clinic Consultation Simulator</a>

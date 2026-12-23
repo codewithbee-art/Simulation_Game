@@ -1,0 +1,60 @@
+{
+  "id": "gp_062",
+  "specialty": "General Practice",
+  "phase": 2,
+  "conditionSlug": "benign-essential-tremor-primary-care",
+  "difficulty": "Medium",
+  "patient": {
+    "name": "Hari Prasad Sharma",
+    "age": 65,
+    "sex": "Male",
+    "voicePitch": 0.88,
+    "voiceRate": 0.92,
+    "avatarSeed": "senior_male_8"
+  },
+  "vitals": {
+    "temp": "36.6°C",
+    "bp": "132/80 mmHg",
+    "hr": "72 bpm",
+    "allergies": ["None"],
+    "history": [
+      "5 years of bilateral hand tremor present when holding a cup, writing, or eating; worse with anxiety and caffeine, briefly better after a small drink of alcohol",
+      "No tremor at rest, slowness, stiffness, shuffling gait, falls, or voice change; father had similar hand shaking",
+      "Symmetric postural and action tremor of both hands, mild head titubation; normal tone, no bradykinesia, normal gait and eye movements",
+      "TSH normal, liver and renal function normal; not taking lithium, valproate, antipsychotics, or stimulants; no head injury; ECG normal sinus rhythm; no asthma or heart block"
+    ]
+  },
+  "dialogue": "Doctor, for five years my hands have shaken when I hold a cup, write, or eat. It is worse when I am tense or drink tea, and a little alcohol seems to calm it. My father also had shaky hands. I do not feel stiff or slow, and I walk normally. Please give me medicine for this tremor.",
+  "dialogue_ne": "डाक्टर साब, पाँच वर्षदेखि कप समात्दा, लेख्दा वा खाँदा मेरा हात काम्छन्। तनाव हुँदा वा चिया पिउँदा बढ्छ र अलिअलि मदिरा पिएपछि कम हुन्छ। बुबाको हात पनि यसै गरी काम्थ्यो। मलाई कडा भएको वा ढिलो चलेको महसुस हुँदैन र म सामान्य हिँड्छु। यो कम्पनका लागि औषधि दिनुहोस्।",
+  "options": {
+    "medications": [
+      {"id": "med_a", "label": "Propranolol 40mg", "tier": "optimal"},
+      {"id": "med_b", "label": "Primidone 50mg", "tier": "acceptable"},
+      {"id": "med_c", "label": "Levodopa/Carbidopa 100/25mg", "tier": "wrong"},
+      {"id": "med_d", "label": "Carbamazepine 200mg", "tier": "wrong"},
+      {"id": "med_e", "label": "Haloperidol 5mg", "tier": "dangerous"}
+    ],
+    "correctFrequency": "Twice daily",
+    "correctMealTiming": "With or after food",
+    "correctDuration": "Ongoing / Refer to ER",
+    "requiredWarnings": [
+      "Avoid driving/operating machinery",
+      "Do not stop therapy without medical advice",
+      "Seek emergency care if symptoms worsen"
+    ]
+  },
+  "outcomes": {
+    "optimal": "Propranolol 40mg twice daily reduces essential tremor; start at 20–40mg twice daily and titrate according to response and heart rate/blood pressure. Take with food, avoid sudden cessation, and monitor for bradycardia, fatigue, and bronchospasm; alcohol is not a treatment.",
+    "interactionWarning": "If he stops propranolol suddenly, takes it despite a low heart rate or asthma, or self-medicates with alcohol or sedatives for tremor, rebound tremor, bradycardia, hypoglycemia unawareness, or falls can occur. Chest pain, fainting, or severe breathlessness needs urgent care.",
+    "wrong": "Levodopa/carbidopa is for Parkinson's disease and does not improve essential tremor; it can cause nausea, hypotension, and dyskinesia. Carbamazepine is not first-line for essential tremor and can cause dizziness, hyponatremia, rash, and serious drug interactions.",
+    "dangerous": "Haloperidol is an antipsychotic that can cause parkinsonism, worsen tremor, prolong the QT interval, and cause sedation and falls, especially in an older adult. It must not be used for essential tremor."
+  },
+  "outcomes_ne": {
+    "optimal": "प्रोप्रानोलोल ४० मिग्रा दिनको दुई पटकले एसेन्सियल ट्रेमर कम गर्छ; २०–४० मिग्रा दिनको दुई पटकबाट सुरु गरी प्रतिक्रिया, नाडी र रक्तचापअनुसार मात्रा मिलाउनुहोस्। खानासँग लिनुहोस्, अचानक बन्द नगर्नुहोस् र नाडी ढिलो हुने, थकान तथा श्वासनली संकुचनको निगरानी गर्नुहोस्; मदिरा उपचार होइन।",
+    "interactionWarning": "यदि उनले प्रोप्रानोलोल अचानक बन्द गरे, नाडी ढिलो वा दम भए पनि लिए वा कम्पनका लागि आफै मदिरा वा निद्रा ल्याउने औषधि लिए कम्पन फेरि बझिने, नाडी ढिलो हुने, रक्तमा चिनी कम हुँदा पत्ता नलाग्ने वा लड्ने जोखिम हुन्छ। छाती दुखाइ, बेहोस हुने वा गम्भीर सास फेर्न गाह्रो हुने भए तुरुन्त उपचार लिनुपर्छ।",
+    "wrong": "लेभोडोपा/कार्बिडोपा पार्किन्सन रोगका लागि हो र एसेन्सियल ट्रेमर सुधार्दैन; यसले वाकवाकी, रक्तचाप घट्ने र शरीर अनियन्त्रित चल्ने समस्या गर्न सक्छ। कार्बामाजेपिन एसेन्सियल ट्रेमरमा पहिलो रोजाइ होइन र रिंगटा, रक्तमा सोडियम कम हुने, दाना तथा गम्भीर औषधि अन्तरक्रिया गर्न सक्छ।",
+    "dangerous": "ह्यालोपेरिडोल एन्टिसाइकोटिक हो, जसले पार्किन्सनजस्ता लक्षण र कम्पन बिगार्न, QT लम्ब्याउन तथा निद्रा र लड्ने जोखिम बढाउन सक्छ, विशेषगरी वृद्धवयस्कमा। यो एसेन्सियल ट्रेमरका लागि प्रयोग गर्नु हुँदैन।"
+  },
+  "clinicalPearl": "Essential tremor is a bilateral action and postural tremor, often familial, affecting the hands, head, or voice, without bradykinesia, rigidity, or resting tremor. Propranolol is first-line (avoid in asthma/COPD, bradycardia, heart block; caution in diabetes) and primidone is an alternative started low at night because of sedation and nausea. Topiramate or gabapentin may help selected patients; refractory disability may be referred for neurosurgical evaluation. Levodopa is ineffective. Red flags for parkinsonism or secondary causes: unilateral resting tremor, slowness, rigidity, gait change, sudden onset, young age with other neurological signs, or tremor with thyrotoxicosis, alcohol withdrawal, or drug exposure.",
+  "pearl_ne": "एसेन्सियल ट्रेमर दुवै हात, टाउको वा आवाजमा हुने क्रियात्मक र स्थितिगत कम्पन हो, प्रायः पारिवारिक; यसमा ढिलो चाल, कडापन वा आराममा कम्पन हुँदैन। प्रोप्रानोलोल पहिलो रोजाइ हो (दम/COPD, नाडी ढिलो र हृदय ब्लकमा नचलाउने; मधुमेहमा सावधानी) र प्रिमिडोन निद्रा/वाकवाकीका कारण राति कम मात्राबाट सुरु गर्ने विकल्प हो। टोपिरामेट वा ग्याबापेन्टिन केही बिरामीलाई मद्दत गर्न सक्छ; असक्षम बनाउने कम्पनमा शल्यचिकित्सकीय मूल्याङ्कनका लागि रेफर गर्न सकिन्छ। लेभोडोपा प्रभावकारी हुँदैन। पार्किन्सनिज्म वा अन्य कारणका खतराका लक्षण: एकतर्फी आरामको कम्पन, ढिलो चाल, कडापन, हिँडाइ बदलिने, अचानक सुरु, सानै उमेरमा अन्य स्नायु लक्षण वा थाइरोटक्सिकोसिस, मदिरा त्याग वा औषधिका कारण कम्पन।"
+}

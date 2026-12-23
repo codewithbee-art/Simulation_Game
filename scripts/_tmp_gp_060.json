@@ -1,0 +1,60 @@
+{
+  "id": "gp_060",
+  "specialty": "General Practice",
+  "phase": 2,
+  "conditionSlug": "rotator-cuff-tendinopathy-primary-care",
+  "difficulty": "Medium",
+  "patient": {
+    "name": "Laxmi Joshi",
+    "age": 52,
+    "sex": "Female",
+    "voicePitch": 1.08,
+    "voiceRate": 0.98,
+    "avatarSeed": "adult_female_40"
+  },
+  "vitals": {
+    "temp": "36.6°C",
+    "bp": "128/80 mmHg",
+    "hr": "76 bpm",
+    "allergies": ["None"],
+    "history": [
+      "2 months of right shoulder pain when lifting the arm overhead, reaching behind the back, and lying on the right side at night; no trauma or dislocation",
+      "Painful arc between 60° and 120° of abduction; mild weakness on empty-can testing; normal passive range of motion; no neck pain or arm numbness",
+      "No fever, weight loss, night sweats, history of cancer, or acute traumatic weakness; X-ray shows no fracture or calcific deposit; shoulder not swollen or red",
+      "No diabetes or thyroid disease; not on anticoagulants; no peptic ulcer, CKD, or NSAID allergy; no prior shoulder surgery or steroid injection"
+    ]
+  },
+  "dialogue": "Doctor, for two months my right shoulder has hurt when I raise my arm overhead or lie on that side at night. It is hard to comb my hair or reach the top shelf. I have no fever, injury, or numbness in my arm. Please give me medicine for this shoulder pain.",
+  "dialogue_ne": "डाक्टर साब, दुई महिनादेखि दाहिने काँध हात माथि उचाल्दा र त्यही भागमा पल्टिँदा दुख्छ। कपाल कोर्न वा माथिल्लो ताकामा पुग्न गाह्रो हुन्छ। ज्वरो, चोट वा हात सुन्निने छैन। यो काँध दुखाइका लागि औषधि दिनुहोस्।",
+  "options": {
+    "medications": [
+      {"id": "med_a", "label": "Ibuprofen 400mg", "tier": "optimal"},
+      {"id": "med_b", "label": "Diclofenac 1% topical gel", "tier": "acceptable"},
+      {"id": "med_c", "label": "Colchicine 0.5mg", "tier": "wrong"},
+      {"id": "med_d", "label": "Amoxicillin-Clavulanate 625mg", "tier": "wrong"},
+      {"id": "med_e", "label": "Diclofenac 75mg intramuscular injection", "tier": "dangerous"}
+    ],
+    "correctFrequency": "Three times daily",
+    "correctMealTiming": "With or after food",
+    "correctDuration": "14 days",
+    "requiredWarnings": [
+      "Avoid strenuous activity until reviewed",
+      "Complete full course even if feeling better",
+      "Seek emergency care if symptoms worsen"
+    ]
+  },
+  "outcomes": {
+    "optimal": "Ibuprofen 400mg three times daily with food for up to 14 days reduces pain and allows participation in physiotherapy. A graded rotator cuff and scapular strengthening programme is the main treatment; avoid overhead aggravating activities temporarily and review after 2–4 weeks.",
+    "interactionWarning": "If she takes ibuprofen for longer than advised, has untreated GI or kidney disease, or avoids physiotherapy and keeps using the arm overhead, pain may become chronic and shoulder stiffness can develop. Severe pain, fever, redness, or sudden weakness needs urgent review.",
+    "wrong": "Colchicine is for gout and has no role in rotator cuff tendinopathy; it can cause diarrhea and bone-marrow suppression. Amoxicillin-clavulanate is an antibiotic and is not indicated without infection.",
+    "dangerous": "Intramuscular diclofenac is unnecessary for chronic shoulder pain and carries risks of GI bleeding, acute kidney injury, cardiovascular events, and injection-site necrosis; repeated NSAID injections should be avoided, especially in older adults. Oral or topical therapy with physiotherapy is safer."
+  },
+  "outcomes_ne": {
+    "optimal": "आइबुप्रोफेन ४०० मिग्रा दिनको तीन पटक खानासँग १४ दिनसम्म लिँदा दुखाइ कम भई फिजियोथेरापी गर्न सजिलो हुन्छ। क्रमशः रोटेटर कफ र स्क्यापुलर मांसपेशी बलियो बनाउने व्यायाम मुख्य उपचार हो; हात माथि उचाल्ने काम केही समय घटाउनुहोस् र २–४ हप्तामा पुनरावलोकन गर्नुहोस्।",
+    "interactionWarning": "यदि उनले सल्लाहभन्दा लामो समय आइबुप्रोफेन लिइन्, पेट वा मिर्गौलाको रोग उपचार नगरे वा फिजियोथेरापी नगरी हात माथि उचालिरहिन् भने दुखाइ दीर्घकालीन हुन र काँध अड्किन सक्छ। कडा दुखाइ, ज्वरो, रातोपन वा अचानक कमजोरी भए तुरुन्त जाँच गराउनुपर्छ।",
+    "wrong": "कोल्चिसिन गाउटका लागि हो र रोटेटर कफ टेन्डिनोप्याथीमा यसको कुनै भूमिका छैन; यसले पखाला र अस्थिमज्जा दबाउन सक्छ। एमोक्सिसिलिन-क्लाभुलानेट एन्टिबायोटिक हो र संक्रमण नभएको अवस्थामा आवश्यक हुँदैन।",
+    "dangerous": "मांसपेशीमा दिइने डाइक्लोफेनाक दीर्घकालीन काँध दुखाइमा अनावश्यक छ र यसले पेटमा रगत बग्ने, मिर्गौलामा तीव्र क्षति, हृदय-नाडी घटना तथा सुई लगाएको ठाउँमा मासु मर्ने जोखिम बढाउँछ; विशेषगरी वृद्धवयस्कमा बारम्बार NSAID इन्जेक्सनबाट बच्नुपर्छ। मुखबाट वा टपिकल औषधि र फिजियोथेरापी सुरक्षित छन्।"
+  },
+  "clinicalPearl": "Rotator cuff tendinopathy presents with lateral shoulder pain, a painful arc on abduction, and pain with overhead activity or lying on the affected side; passive range of motion is usually preserved unless frozen shoulder or arthritis coexist. Physiotherapy with rotator cuff and scapular strengthening is the cornerstone; a short NSAID course or topical NSAID helps pain. Imaging is not routine unless there is trauma, severe weakness, locking, or red flags. Red flags: acute traumatic tear with pseudoparalysis, fever/red swollen joint (septic arthritis), night pain with weight loss or cancer history, or neurological deficit. Avoid repeated IM NSAIDs or opioids; subacromial corticosteroid injection is reserved for refractory cases under specialist guidance.",
+  "pearl_ne": "रोटेटर कफ टेन्डिनोप्याथीमा काँधको बाहिरपट्टि दुखाइ, हात उचाल्दा पीडादायी आर्क र माथि काम गर्दा वा दुख्ने भागमा पल्टिँदा दुखाइ हुन्छ; फ्रोजन शोल्डर वा गठियाबाहेक सक्रिय र निष्क्रिय गति प्रायः सुरक्षित रहन्छ। रोटेटर कफ र स्क्यापुलर मांसपेशी बलियो बनाउने फिजियोथेरापी मुख्य उपचार हो; छोटो अवधिको NSAID वा टपिकल NSAID ले दुखाइमा मद्दत गर्छ। चोट, गम्भीर कमजोरी, काँध अड्किने वा खतराका लक्षण नभए इमेजिङ नियमित आवश्यक हुँदैन। खतराका लक्षण: अचानक चोटसँग हात नउचालिने, ज्वरो/रातो सुन्निएको जोर्नी (सेप्टिक आर्थ्राइटिस), तौल घट्नेसहित राति दुखाइ वा क्यान्सर इतिहास, वा स्नायु लक्षण। बारम्बार IM NSAID वा अफियोइडबाट बच्नुहोस्; नमान्ने अवस्थामा सबाक्रोमियल स्टेरोइड इन्जेक्सन विशेषज्ञको सल्लाहमा मात्र।"
+}

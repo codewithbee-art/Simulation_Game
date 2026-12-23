@@ -1,0 +1,60 @@
+{
+  "id": "gp_053",
+  "specialty": "General Practice",
+  "phase": 2,
+  "conditionSlug": "smoking-cessation-pharmacotherapy-primary-care",
+  "difficulty": "Medium",
+  "patient": {
+    "name": "Santosh Bhandari",
+    "age": 38,
+    "sex": "Male",
+    "voicePitch": 0.96,
+    "voiceRate": 1.0,
+    "avatarSeed": "adult_male_49"
+  },
+  "vitals": {
+    "temp": "36.7°C",
+    "bp": "124/78 mmHg",
+    "hr": "80 bpm",
+    "allergies": ["None"],
+    "history": [
+      "Smokes 15 cigarettes daily for 15 years; first cigarette within 30 minutes of waking; previous cold-turkey quit lasted 3 days; motivated to stop",
+      "No cough, hemoptysis, weight loss, or chest pain; chest clear, SpO2 98%; ECG normal; no known COPD or asthma",
+      "No history of seizure, eating disorder, depression, or bipolar disorder; not taking MAO inhibitors; no cardiovascular disease; drinks alcohol socially",
+      "Exhaled carbon monoxide 18 ppm; willing to set a quit date within 2 weeks; no known drug allergy; not using other tobacco or nicotine products"
+    ]
+  },
+  "dialogue": "Doctor, I smoke about 15 cigarettes a day and have smoked for 15 years. I tried stopping suddenly but started again after three days. I really want to quit and need medicine to help with the cravings. I have no chest pain or other illness.",
+  "dialogue_ne": "डाक्टर साब, म दिनमा करिब १५ चुरोट पिउँछु र १५ वर्षदेखि धूम्रपान गर्दै आएको छु। एक पटक अचानक छोड्न खोजेँ तर तीन दिनपछि फेरि सुरु गरेँ। म साँच्चै छोड्न चाहन्छु र चुरोटको लत कम गर्न औषधि चाहिन्छ। छाती दुखाइ वा अन्य रोग छैन।",
+  "options": {
+    "medications": [
+      {"id": "med_a", "label": "Varenicline 1mg", "tier": "optimal"},
+      {"id": "med_b", "label": "Bupropion SR 150mg", "tier": "acceptable"},
+      {"id": "med_c", "label": "Disulfiram 250mg", "tier": "wrong"},
+      {"id": "med_d", "label": "Clonidine 0.1mg", "tier": "wrong"},
+      {"id": "med_e", "label": "Bupropion SR 300mg", "tier": "dangerous"}
+    ],
+    "correctFrequency": "Twice daily",
+    "correctMealTiming": "With or after food",
+    "correctDuration": "14 days",
+    "requiredWarnings": [
+      "Complete full course even if feeling better",
+      "Do not stop therapy without medical advice",
+      "Seek emergency care if symptoms worsen"
+    ]
+  },
+  "outcomes": {
+    "optimal": "Varenicline is the most effective single agent for smoking cessation. Start 0.5mg once daily for 3 days, then 0.5mg twice daily for 4 days, then 1mg twice daily from day 8, with a quit date in the first 1–2 weeks; take with food and a full glass of water to reduce nausea. Continue for 12 weeks, with behavioural support and relapse-prevention advice.",
+    "interactionWarning": "If he continues smoking heavily while taking varenicline, stops early when cravings ease, or ignores mood changes, sleeplessness, agitation, or suicidal thoughts, relapse or neuropsychiatric symptoms may occur. Nausea is common but usually settles; severe vomiting or rash needs review.",
+    "wrong": "Disulfiram blocks alcohol metabolism and has no role in smoking cessation; taking it with alcohol can cause a severe flushing, vomiting, and hypotension reaction. Clonidine can reduce some withdrawal symptoms but is not first-line because of sedation, hypotension, and dry mouth, and it does not improve quit rates as reliably.",
+    "dangerous": "Bupropion SR 300mg taken twice daily gives 600mg/day, double the maximum recommended dose, and can cause seizures, agitation, hypertension, and cardiac arrhythmias. Bupropion must never exceed 300mg/day and is contraindicated in seizure disorders, eating disorders, and during abrupt alcohol or benzodiazepine withdrawal."
+  },
+  "outcomes_ne": {
+    "optimal": "भ्यारेनिक्लिन धूम्रपान छोड्न एक्लै प्रयोग गरिने सबैभन्दा प्रभावकारी औषधि हो। पहिलो ३ दिन ०.५ मिग्रा दैनिक एक पटक, त्यसपछि ४ दिन ०.५ मिग्रा दिनको दुई पटक र आठौँ दिनदेखि १ मिग्रा दिनको दुई पटक सुरु गर्नुहोस्; चुरोट छोड्ने दिन पहिलो १–२ हप्ताभित्र तय गर्नुहोस्। वाकवाकी कम गर्न खानासँग र पूरा गिलास पानीसँग लिनुहोस्। १२ हप्तासम्म जारी राख्नुहोस् र व्यवहार परिवर्तनको सहयोग पनि लिनुहोस्।",
+    "interactionWarning": "यदि उनले भ्यारेनिक्लिन लिँदै धेरै धूम्रपान गरिरहे, लालसा कम हुनासाथ औषधि बन्द गरे वा मनको अवस्था, निद्रा, बेचैनी वा आत्मघाती विचारको बेवास्ता गरे फेरि धूम्रपान सुरु हुन वा मानसिक लक्षण देखिन सक्छ। वाकवाकी सामान्य हो र प्रायः बिस्तारै कम हुन्छ; कडा बान्ता वा दाना आए जाँच गराउनुपर्छ।",
+    "wrong": "डाइसल्फिरामले मदिराको चयापचय रोक्छ र धूम्रपान छोड्न यसको कुनै भूमिका छैन; मदिरासँग लिँदा गम्भीर रातोपन, बान्ता र रक्तचाप घट्ने प्रतिक्रिया हुन सक्छ। क्लोनिडिनले केही त्याग लक्षण कम गर्न सक्छ तर निद्रा, रक्तचाप घट्ने र मुख सुक्ने समस्याका कारण पहिलो रोजाइ होइन र धूम्रपान छोड्ने दरलाई भरपर्दो रूपमा बढाउँदैन।",
+    "dangerous": "बुप्रोपियोन SR ३०० मिग्रा दिनको दुई पटक लिँदा दैनिक ६०० मिग्रा हुन्छ, जो अधिकतम सिफारिस मात्राको दोब्बर हो र यसले खुम्ची, बेचैनी, उच्च रक्तचाप तथा हृदयको अनियमित धड्कन निम्त्याउन सक्छ। बुप्रोपियोन दैनिक ३०० मिग्राभन्दा बढी कहिल्यै खानु हुँदैन र खुम्ची रोग, खानपान विकार तथा मदिरा/बेन्जोडायजेपिन अचानक बन्द गर्दा निषेधित छ।"
+  },
+  "clinicalPearl": "Effective smoking cessation combines behavioural support with pharmacotherapy. Varenicline (0.5mg once daily for 3 days, 0.5mg twice daily for 4 days, then 1mg twice daily for 12 weeks) is the most effective monotherapy; take with food and water, warn about nausea and monitor mood. Nicotine replacement therapy—patch plus short-acting gum/lozenge—is a safe alternative, including in stable cardiovascular disease. Bupropion SR is an alternative but is contraindicated with seizures, eating disorders, and MAO inhibitors and must not exceed 300mg/day. Advise a firm quit date, identify triggers, offer follow-up, and use NRT/behavioural support in pregnancy. Red flags: suicidal thoughts, severe mood change, seizure, or severe allergic reaction.",
+  "pearl_ne": "प्रभावकारी धूम्रपान छोड्ने उपचारमा व्यवहार परिवर्तनको सहयोग र औषधि दुवै आवश्यक हुन्छ। भ्यारेनिक्लिन (पहिलो ३ दिन ०.५ मिग्रा दैनिक एक पटक, ४ दिन ०.५ मिग्रा दिनको दुई पटक, त्यसपछि १२ हप्तासम्म १ मिग्रा दिनको दुई पटक) एक्लै प्रयोग गरिने सबैभन्दा प्रभावकारी औषधि हो; खानासँग र पानीसँग लिनुहोस्, वाकवाकीबारे बुझाउनुहोस् र मनको अवस्था निगरानी गर्नुहोस्। निकोटिन रिप्लेसमेन्ट थेरापी—प्याचसँगै गम वा लोजेन्ज—स्थिर हृदय रोगमा पनि सुरक्षित विकल्प हो। बुप्रोपियोन SR विकल्प हो तर खुम्ची रोग, खानपान विकार र MAO इनहिबिटरसँग निषेधित छ र दैनिक ३०० मिग्राभन्दा बढी दिनु हुँदैन। चुरोट छोड्ने निश्चित दिन तय गर्नुहोस्, ट्रिगर चिन्नुहोस्, पुनरावलोकन गर्नुहोस् र गर्भावस्थामा NRT/व्यवहार सहयोग प्रयोग गर्नुहोस्। खतराका लक्षण: आत्मघाती विचार, गम्भीर मनस्थिति परिवर्तन, खुम्ची वा गम्भीर एलर्जी।"
+}

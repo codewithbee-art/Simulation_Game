@@ -1,0 +1,59 @@
+{
+  "id": "gp_052",
+  "specialty": "General Practice",
+  "phase": 2,
+  "conditionSlug": "hyperlipidemia-statin-initiation-primary-care",
+  "difficulty": "Medium",
+  "patient": {
+    "name": "Dinesh Karki",
+    "age": 52,
+    "sex": "Male",
+    "voicePitch": 0.94,
+    "voiceRate": 0.98,
+    "avatarSeed": "adult_male_48"
+  },
+  "vitals": {
+    "temp": "36.6°C",
+    "bp": "132/82 mmHg",
+    "hr": "78 bpm",
+    "allergies": ["None"],
+    "history": [
+      "Health check 2 weeks ago: total cholesterol 268 mg/dL, LDL-C 190 mg/dL, HDL 38 mg/dL, triglycerides 210 mg/dL; no chest pain, breathlessness, or exertional angina",
+      "Smokes 10 cigarettes daily for 25 years; father had myocardial infarction at 60; BMI 26; sedentary and high-fat diet; no diabetes",
+      "ALT 28, creatinine 0.9 mg/dL, eGFR >90, TSH normal, CK normal; no muscle pain or weakness; ECG normal sinus rhythm",
+      "Not taking statins, fibrates, steroids, or strong CYP3A4 inhibitors; no prior statin intolerance or drug allergy; willing to quit smoking"
+    ]
+  },
+  "dialogue": "Doctor, my health check showed total cholesterol 270 and LDL 190. I do not have chest pain or diabetes, but I smoke and my father had a heart attack at 60. Diet alone has not helped. Please give me a medicine to lower my cholesterol.",
+  "dialogue_ne": "डाक्टर साब, स्वास्थ्य जाँचमा कुल कोलेस्ट्रोल २७० र LDL १९० देखियो। मलाई छाती दुखाइ वा मधुमेह छैन, तर म धूम्रपान गर्छु र बुबालाई ६० वर्षमा हृदयाघात भएको थियो। खानपान मात्र परिवर्तन गर्दा कोलेस्ट्रोल घटेन। कोलेस्ट्रोल घटाउने औषधि दिनुहोस्।",
+  "options": {
+    "medications": [
+      {"id": "med_a", "label": "Atorvastatin 20mg", "tier": "optimal"},
+      {"id": "med_b", "label": "Rosuvastatin 10mg", "tier": "acceptable"},
+      {"id": "med_c", "label": "Fenofibrate 200mg", "tier": "wrong"},
+      {"id": "med_d", "label": "Omega-3 fatty acid 1g", "tier": "wrong"},
+      {"id": "med_e", "label": "Simvastatin 80mg", "tier": "dangerous"}
+    ],
+    "correctFrequency": "Once daily",
+    "correctMealTiming": "Regardless of meals",
+    "correctDuration": "Ongoing / Refer to ER",
+    "requiredWarnings": [
+      "Do not stop therapy without medical advice",
+      "Seek emergency care if symptoms worsen"
+    ]
+  },
+  "outcomes": {
+    "optimal": "Atorvastatin 20mg once daily is moderate-intensity statin therapy that lowers LDL-C by about 30–50% and reduces cardiovascular events. Combine it with smoking cessation, a heart-healthy diet, and exercise; recheck lipids and ALT in 4–12 weeks and aim for an LDL-C target based on his overall cardiovascular risk.",
+    "interactionWarning": "If he stops the statin because he feels well, continues smoking, or takes strong CYP3A4 inhibitors or gemfibrozil without advice, cardiovascular risk remains high or myopathy risk increases. Muscle pain, weakness, dark urine, or jaundice needs urgent review.",
+    "wrong": "Fenofibrate mainly lowers triglycerides and is not first-line for LDL-C reduction; combining a fibrate with a statin also increases myopathy risk. Omega-3 fatty acids modestly reduce triglycerides but do not reliably lower LDL-C or cardiovascular events as statin therapy does.",
+    "dangerous": "Simvastatin 80mg carries a high risk of myopathy and rhabdomyolysis and is not recommended; the maximum generally used is 40mg, with lower doses when interacting drugs are taken. High-dose simvastatin should never be started routinely in primary care."
+  },
+  "outcomes_ne": {
+    "optimal": "एटोरभास्टाटिन २० मिग्रा दैनिक एक पटक मध्यम शक्तिको स्टाटिन हो, जसले LDL-C करिब ३०–५०% घटाउँछ र हृदय-नाडी घटनाको जोखिम कम गर्छ। धूम्रपान छोड्ने, स्वस्थ आहार र व्यायामसँगै प्रयोग गर्नुहोस्; ४–१२ हप्तामा लिपिड र ALT पुनः जाँचेर समग्र जोखिमअनुसार LDL-C लक्ष्य निर्धारण गर्नुहोस्।",
+    "interactionWarning": "यदि उनले सामान्य महसुस भएकाले स्टाटिन बन्द गरे, धूम्रपान जारी राखे वा सल्लाहबिना बलियो CYP3A4 इनहिबिटर वा जेमफिब्रोजिल लिए हृदय-नाडी जोखिम उच्च रहन्छ वा मायोप्याथीको जोखिम बढ्छ। मांसपेशी दुख्ने, कमजोर हुने, पिसाब कालो हुने वा आँखा पहेँलो हुने भए तुरुन्त जाँच गराउनुपर्छ।",
+    "wrong": "फेनोफिब्रेट मुख्यतः ट्राइग्लिसराइड घटाउँछ र LDL-C घटाउन पहिलो रोजाइ होइन; स्टाटिनसँग मिलाउँदा मायोप्याथीको जोखिम पनि बढ्छ। ओमेगा-३ फ्याटी एसिडले ट्राइग्लिसराइड थोरै घटाउँछ तर स्टाटिनजस्तरी LDL-C वा हृदय-नाडी घटनालाई भरपर्दो रूपमा घटाउँदैन।",
+    "dangerous": "सिम्भास्टाटिन ८० मिग्रामा मायोप्याथी र र्याब्डोमायोलाइसिसको उच्च जोखिम हुन्छ र यो सिफारिस गरिँदैन; सामान्यतः अधिकतम ४० मिग्रा प्रयोग गरिन्छ र अन्तरक्रिया गर्ने औषधि भए अझ कम मात्रा। उच्च मात्राको सिम्भास्टाटिन सामान्य उपचारका रूपमा कहिल्यै सुरु गर्नु हुँदैन।"
+  },
+  "clinicalPearl": "Statin therapy is guided by absolute cardiovascular risk, not cholesterol alone. Atorvastatin 20mg or rosuvastatin 10mg provide moderate-intensity LDL-C lowering; high-intensity therapy (atorvastatin 40–80mg, rosuvastatin 20–40mg) is for established ASCVD or very high risk. Check baseline ALT and lipid profile, recheck lipids in 4–12 weeks, and target ≥50% LDL-C reduction in high-risk patients. Counsel about muscle symptoms and avoid strong CYP3A4 inhibitors, gemfibrozil, and pregnancy. Fibrates are for severe hypertriglyceridemia, not first-line LDL-C therapy; simvastatin 80mg is avoided because of myopathy risk.",
+  "pearl_ne": "स्टाटिन उपचार कोलेस्ट्रोल मात्र होइन, समग्र हृदय-नाडी जोखिमअनुसार निर्धारण गरिन्छ। एटोरभास्टाटिन २० मिग्रा वा रोजुभास्टाटिन १० मिग्रा मध्यम शक्तिले LDL-C घटाउँछन्; स्थापित ASCVD वा धेरै उच्च जोखिममा उच्च शक्तिको उपचार (एटोरभास्टाटिन ४०–८० मिग्रा, रोजुभास्टाटिन २०–४० मिग्रा) दिइन्छ। सुरुमा ALT र लिपिड प्रोफाइल जाँच्नुहोस्, ४–१२ हप्तामा लिपिड पुनः जाँच्नुहोस् र उच्च जोखिममा LDL-C कम्तीमा ५०% घटाउने लक्ष्य राख्नुहोस्। मांसपेशी लक्षणबारे बुझाउनुहोस् र बलियो CYP3A4 इनहिबिटर, जेमफिब्रोजिल तथा गर्भावस्थाबाट बच्नुहोस्। फाइब्रेट गम्भीर हाइपरट्राइग्लिसराइडेमियाका लागि हुन्, LDL-C का लागि पहिलो रोजाइ होइनन्; सिम्भास्टाटिन ८० मिग्रा मायोप्याथी जोखिमका कारण बच्नुपर्छ।"
+}

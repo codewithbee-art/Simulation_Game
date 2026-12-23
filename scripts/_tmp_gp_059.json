@@ -1,0 +1,60 @@
+{
+  "id": "gp_059",
+  "specialty": "General Practice",
+  "phase": 2,
+  "conditionSlug": "lateral-epicondylitis-primary-care",
+  "difficulty": "Medium",
+  "patient": {
+    "name": "Nabin Shrestha",
+    "age": 45,
+    "sex": "Male",
+    "voicePitch": 0.94,
+    "voiceRate": 0.98,
+    "avatarSeed": "adult_male_52"
+  },
+  "vitals": {
+    "temp": "36.5°C",
+    "bp": "126/80 mmHg",
+    "hr": "76 bpm",
+    "allergies": ["None"],
+    "history": [
+      "2 months of pain over the outer side of the right elbow after repetitive lifting at work and prolonged mouse use; worse with gripping, carrying a bucket, and twisting the wrist",
+      "No trauma, elbow locking, fever, or night pain; no neck pain or hand numbness; right wrist and finger extension mildly painful against resistance",
+      "Tenderness just distal to the lateral epicondyle; positive Cozen test; full elbow range of motion, no swelling, normal sensation and pulses",
+      "Works as a plumber; not taking anticoagulants; no peptic ulcer, CKD, or NSAID allergy; no prior steroid injection or physiotherapy"
+    ]
+  },
+  "dialogue": "Doctor, for two months I have had pain on the outer side of my right elbow. It hurts when I grip tools, lift a bucket, or use the computer mouse for a long time. There is no swelling or numbness in my hand. Please give me a gel or medicine for this elbow pain.",
+  "dialogue_ne": "डाक्टर साब, दुई महिनादेखि दाहिने कुहिनाको बाहिरपट्टि दुख्छ। औजार समात्दा, बाल्टिन उचाल्दा वा लामो समय माउस चलाउँदा दुख्छ। सुन्निने वा हात सुन्निने छैन। यो कुहिना दुखाइका लागि मलम वा औषधि दिनुहोस्।",
+  "options": {
+    "medications": [
+      {"id": "med_a", "label": "Diclofenac 1% topical gel", "tier": "optimal"},
+      {"id": "med_b", "label": "Ibuprofen 400mg", "tier": "acceptable"},
+      {"id": "med_c", "label": "Amoxicillin-Clavulanate 625mg", "tier": "wrong"},
+      {"id": "med_d", "label": "Allopurinol 100mg", "tier": "wrong"},
+      {"id": "med_e", "label": "Ciprofloxacin 500mg", "tier": "dangerous"}
+    ],
+    "correctFrequency": "Three times daily",
+    "correctMealTiming": "Regardless of meals",
+    "correctDuration": "14 days",
+    "requiredWarnings": [
+      "Avoid strenuous activity until reviewed",
+      "Complete full course even if feeling better",
+      "Seek emergency care if symptoms worsen"
+    ]
+  },
+  "outcomes": {
+    "optimal": "Diclofenac 1% topical gel applied to the tender lateral epicondyle three times daily provides local analgesia with less systemic exposure than oral NSAIDs. Combine it with relative rest from repetitive gripping, ergonomic tool and mouse use, and a graded forearm extensor strengthening programme; review at 2–4 weeks.",
+    "interactionWarning": "If he continues heavy repetitive gripping, applies the gel to broken skin, or uses it alongside oral NSAIDs without advice, pain may persist and GI, renal, or skin adverse effects increase. Increasing swelling, fever, or loss of elbow movement needs review.",
+    "wrong": "Amoxicillin-clavulanate is an antibiotic and is not indicated for lateral epicondylitis, which is a degenerative tendinopathy without infection. Allopurinol lowers urate for gout and has no role in tendon pain.",
+    "dangerous": "Ciprofloxacin is a fluoroquinolone that can cause tendinopathy and tendon rupture, including around the elbow and Achilles, and is not an analgesic. It should be avoided in patients with tendon disorders."
+  },
+  "outcomes_ne": {
+    "optimal": "डाइक्लोफेनाक १% टपिकल जेल दुख्ने बाहिरी कुहिनामा दिनको तीन पटक लगाउँदा मुखबाट NSAID लिनुभन्दा कम शरीरव्यापी जोखिमसहित स्थानीय दुखाइ कम हुन्छ। बारम्बार समात्ने कामबाट सापेक्ष आराम, औजार र माउसको एर्गोनोमिक प्रयोग र क्रमशः कलाई/औंला विस्तार गर्ने मांसपेशी बलियो बनाउने व्यायामसँगै अपनाउनुहोस्; २–४ हप्तामा पुनरावलोकन गर्नुहोस्।",
+    "interactionWarning": "यदि उनले भारी समात्ने काम जारी राखे, घाउ भएको छालामा जेल लगाए वा सल्लाहबिना मुखबाट NSAID पनि खाए दुखाइ रहिरहन सक्छ र पेट, मिर्गौला वा छालामा प्रतिकूल प्रभाव बढ्छ। सुन्निने, ज्वरो वा कुहिना चलाउन नसक्ने अवस्था भए जाँच गराउनुपर्छ।",
+    "wrong": "एमोक्सिसिलिन-क्लाभुलानेट एन्टिबायोटिक हो र संक्रमण नभएको ल्याटरल एपिकन्डाइलाइटिसमा यो प्रयोग गरिँदैन। एलोप्युरिनोल गाउटमा युरिक एसिड घटाउन प्रयोग गरिन्छ र टेन्डन दुखाइमा यसको कुनै भूमिका छैन।",
+    "dangerous": "सिप्रोफ्लोक्सासिन फ्लोरोक्विनोलोन हो, जसले कुहिना र एडी वरपरका टेन्डनमा टेन्डिनोप्याथी वा टेन्डन च्यातिने जोखिम बढाउँछ र यो दुखाइ कम गर्ने औषधि होइन। टेन्डन समस्या भएका बिरामीमा यसबाट बच्नुपर्छ।"
+  },
+  "clinicalPearl": "Lateral epicondylitis (tennis elbow) is an overuse tendinopathy of the extensor carpi radialis brevis presenting with lateral elbow pain aggravated by gripping and wrist extension, tenderness at the lateral epicondyle, and positive Cozen test. Topical NSAID gel or a short oral NSAID course plus activity modification and eccentric/graded strengthening physiotherapy are first-line. Avoid repeated corticosteroid injections because of recurrence and tendon atrophy/rupture risk; refractory cases can be referred for physiotherapy, shockwave, or surgery. Red flags: acute trauma, fever, swelling, locking, neurological symptoms, or bilateral/multifocal tendinopathy—reassess. Avoid fluoroquinolones.",
+  "pearl_ne": "ल्याटरल एपिकन्डाइलाइटिस (टेनिस एल्बो) एक्स्टेन्सर कार्पी रेडियालिस ब्रेभिस टेन्डनको अत्यधिक प्रयोगले हुने टेन्डिनोप्याथी हो, जसमा समात्दा र कलाई माथि उचाल्दा बढ्ने बाहिरी कुहिना दुखाइ, ल्याटरल एपिकन्डाइलमा दुखाइ र Cozen टेस्ट पोजिटिभ हुन्छ। टपिकल NSAID जेल वा छोटो अवधिको मुखबाट NSAID, गतिविधि परिवर्तन र क्रमशः बलियो बनाउने फिजियोथेरापी पहिलो उपचार हो। दोहोरिने र टेन्डन पातलो/च्यातिने जोखिमका कारण बारम्बार स्टेरोइड इन्जेक्सनबाट बच्नुहोस्; नमान्ने अवस्थामा फिजियोथेरापी, सक वेभ वा शल्यक्रियाका लागि रेफर गर्नुहोस्। खतराका लक्षण: अचानक चोट, ज्वरो, सुन्निने, कुहिना अड्किने, स्नायु लक्षण वा दुवै कुहिना/धेरै ठाउँमा टेन्डन समस्या—पुनरावलोकन गर्नुहोस्। फ्लोरोक्विनोलोनबाट बच्नुहोस्।"
+}

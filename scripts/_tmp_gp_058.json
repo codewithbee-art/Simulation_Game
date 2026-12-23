@@ -1,0 +1,60 @@
+{
+  "id": "gp_058",
+  "specialty": "General Practice",
+  "phase": 2,
+  "conditionSlug": "plantar-fasciitis-primary-care",
+  "difficulty": "Medium",
+  "patient": {
+    "name": "Sabina Malla",
+    "age": 40,
+    "sex": "Female",
+    "voicePitch": 1.08,
+    "voiceRate": 1.0,
+    "avatarSeed": "adult_female_39"
+  },
+  "vitals": {
+    "temp": "36.7°C",
+    "bp": "118/76 mmHg",
+    "hr": "78 bpm",
+    "allergies": ["None"],
+    "history": [
+      "3 months of stabbing pain at the inner heel, worst with the first steps in the morning and after prolonged standing; improves with walking then worsens later in the day",
+      "Works as a shop assistant standing 8 hours daily; BMI 28; recently increased walking; no trauma, numbness, night pain, or back pain",
+      "Tenderness over the medial calcaneal tuberosity; negative Tinel sign, normal ankle and foot range of motion, intact pulses and sensation; no swelling or redness",
+      "No diabetes, inflammatory arthritis, or steroid injection; X-ray shows no fracture; not pregnant; no known drug allergy or peptic ulcer/CKD"
+    ]
+  },
+  "dialogue": "Doctor, for three months I have had severe pain at the inner side of my heel, worst when I take my first steps in the morning. It gets better after walking a little but hurts again after standing all day at work. I have no numbness or injury. Please give me medicine for this heel pain.",
+  "dialogue_ne": "डाक्टर साब, तीन महिनादेखि गोडाको भित्री भागमा निकै दुख्छ, विशेषगरी बिहान उठेर पहिलो पाइला चाल्दा। अलिअलि हिँडेपछि कम हुन्छ तर दिनभर उभिएपछि फेरि दुख्छ। सुन्निने वा चोट छैन। यो एडी दुखाइका लागि औषधि दिनुहोस्।",
+  "options": {
+    "medications": [
+      {"id": "med_a", "label": "Ibuprofen 400mg", "tier": "optimal"},
+      {"id": "med_b", "label": "Diclofenac 1% topical gel", "tier": "acceptable"},
+      {"id": "med_c", "label": "Amoxicillin 500mg", "tier": "wrong"},
+      {"id": "med_d", "label": "Colchicine 0.5mg", "tier": "wrong"},
+      {"id": "med_e", "label": "Ciprofloxacin 500mg", "tier": "dangerous"}
+    ],
+    "correctFrequency": "Three times daily",
+    "correctMealTiming": "With or after food",
+    "correctDuration": "14 days",
+    "requiredWarnings": [
+      "Avoid strenuous activity until reviewed",
+      "Complete full course even if feeling better",
+      "Seek emergency care if symptoms worsen"
+    ]
+  },
+  "outcomes": {
+    "optimal": "Ibuprofen 400mg three times daily with food for up to 14 days reduces pain and inflammation in plantar fasciitis. Pair it with calf and plantar fascia stretching, a heel cup or supportive shoes, avoiding barefoot walking on hard floors, and weight reduction; symptoms usually improve over 6–12 weeks.",
+    "interactionWarning": "If she takes ibuprofen on an empty stomach, uses it for longer than reviewed, or continues prolonged standing and unsupportive footwear, pain persists and GI bleeding or kidney injury can occur. Sudden severe pain, swelling, or inability to bear weight needs review.",
+    "wrong": "Amoxicillin is an antibiotic and does not treat plantar fasciitis, which is a degenerative overuse condition. Colchicine is for gout and has no role in plantar fasciitis; it can cause diarrhea and myelosuppression.",
+    "dangerous": "Ciprofloxacin is a fluoroquinolone that increases the risk of Achilles and plantar tendonitis or rupture, especially in middle-aged adults and with corticosteroids. It is not a painkiller and must be avoided in tendinopathy."
+  },
+  "outcomes_ne": {
+    "optimal": "आइबुप्रोफेन ४०० मिग्रा दिनको तीन पटक खानासँग १४ दिनसम्म लिँदा प्लान्टार फासाइटिसको दुखाइ र सुन्निने कम हुन्छ। बाछिटा र पैतालाको फासिया तान्ने व्यायाम, हिल कप वा आरामदायी जुत्ता, कडा भुइँमा नंगे पैताला नहिँड्ने र तौल घटाउने उपायसँगै अपनाउनुहोस्; सामान्यतः ६–१२ हप्तामा सुधार हुन्छ।",
+    "interactionWarning": "यदि उनले आइबुप्रोफेन खाली पेटमा लिइन्, सल्लाहभन्दा लामो समय प्रयोग गरिन् वा लामो समय उभिने र नराम्रो जुत्ता लगाइरहिन् भने दुखाइ रहिरहन्छ र पेटमा रगत बग्ने वा मिर्गौला क्षति हुन सक्छ। अचानक कडा दुखाइ, सुन्निने वा तौल नबोक्ने अवस्था भए जाँच गराउनुपर्छ।",
+    "wrong": "एमोक्सिसिलिन एन्टिबायोटिक हो र अत्यधिक प्रयोगले हुने प्लान्टार फासाइटिसमा यसको कुनै भूमिका छैन। कोल्चिसिन गाउटका लागि हो र प्लान्टार फासाइटिसमा यो प्रभावकारी हुँदैन; यसले पखाला र अस्थिमज्जा दबाउने समस्या गर्न सक्छ।",
+    "dangerous": "सिप्रोफ्लोक्सासिन फ्लोरोक्विनोलोन हो, जसले विशेषगरी मध्यम उमेरका वयस्क र स्टेरोइड लिइरहेकामा एडीको टेन्डन सुन्निने वा च्यातिने जोखिम बढाउँछ। यो दुखाइ कम गर्ने औषधि होइन र टेन्डिनोप्याथीमा प्रयोग गर्नु हुँदैन।"
+  },
+  "clinicalPearl": "Plantar fasciitis is a clinical diagnosis: medial heel pain worst with first morning steps, tenderness at the medial calcaneal tuberosity, and limited ankle dorsiflexion. First-line treatment is stretching of the plantar fascia and calf, supportive footwear/heel cups, weight reduction, and a short course of NSAIDs. Night splints, physiotherapy, and brief corticosteroid injection may help refractory cases, but repeated injections risk fat-pad atrophy and fascia rupture. Red flags: bilateral symptoms, night pain, numbness, systemic features, or no improvement—consider calcaneal stress fracture, tarsal tunnel syndrome, or spondyloarthropathy. Avoid fluoroquinolones because of tendon rupture risk.",
+  "pearl_ne": "प्लान्टार फासाइटिस क्लिनिकल निदान हो: गोडाको भित्री भागमा बिहान पहिलो पाइलामा बढ्ने दुखाइ, मेडियल क्याल्केनियल ट्युबरोसिटीमा दुखाइ र घुँडा माथि पैताला तान्न कम हुने। पहिलो उपचार प्लान्टार फासिया र बाछिटा तान्ने व्यायाम, आरामदायी जुत्ता/हिल कप, तौल घटाउने र छोटो अवधिको NSAID हो। रातको स्प्लिन्ट, फिजियोथेरापी र छोटो अवधिको स्टेरोइड इन्जेक्सन नमान्ने अवस्थामा मद्दत गर्न सक्छ, तर बारम्बार इन्जेक्सनले फ्याट प्याड क्षति र फासिया च्यातिने जोखिम बढाउँछ। खतराका लक्षण: दुवै खुट्टामा लक्षण, राति दुखाइ, सुन्निने, शरीरभरि लक्षण वा सुधार नभएको अवस्था—क्याल्केनियल स्ट्रेस फ्र्याक्चर, टार्सल टनेल सिन्ड्रोम वा स्पन्डिलोआर्थ्रोप्याथीको मूल्याङ्कन गर्नुहोस्। टेन्डन च्यातिने जोखिमका कारण फ्लोरोक्विनोलोनबाट बच्नुहोस्।"
+}
