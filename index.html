@@ -3,10 +3,137 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Dr. Bishnu's Clinic — an educational 2D clinical consultation simulator. Educational simulation only, not a substitute for professional medical advice." />
-  <title>Dr. Bishnu's Clinic — Clinical Consultation Simulator</title>
+
+  <!-- Primary SEO -->
+  <title>Dr. Bishnu's Clinic — Interactive Clinical Consultation Simulator (English &amp; नेपाली)</title>
+  <meta name="description" content="Practice real-world clinical consultation, history taking, vitals interpretation, and safe prescribing across 450+ bilingual patient cases in English and Nepali." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Dr. Bishnu Acharya" />
+  <link rel="canonical" href="https://clinic.drbishnuacharya.com" />
+
+  <!-- Bilingual alternates (single-page app serves both languages at the same URL) -->
+  <link rel="alternate" hreflang="en" href="https://clinic.drbishnuacharya.com" />
+  <link rel="alternate" hreflang="ne" href="https://clinic.drbishnuacharya.com" />
+  <link rel="alternate" hreflang="x-default" href="https://clinic.drbishnuacharya.com" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Dr. Bishnu's Clinic — Interactive Clinical Consultation Simulator (English &amp; नेपाली)" />
+  <meta property="og:description" content="Practice real-world clinical consultation, history taking, vitals interpretation, and safe prescribing across 450+ bilingual patient cases in English and Nepali." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://clinic.drbishnuacharya.com" />
+  <meta property="og:site_name" content="Dr. Bishnu's Clinic" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ne_NP" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Dr. Bishnu's Clinic — Interactive Clinical Consultation Simulator (English &amp; नेपाली)" />
+  <meta name="twitter:description" content="Practice real-world clinical consultation, history taking, vitals interpretation, and safe prescribing across 450+ bilingual patient cases in English and Nepali." />
+
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f766e'/%3E%3Cpath d='M26 14h12v12h12v12H38v12H26V38H14V26h12z' fill='%23fff'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Structured data: WebApplication + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://clinic.drbishnuacharya.com/#webapp",
+        "name": "Dr. Bishnu's Clinic — Interactive Clinical Consultation Simulator",
+        "alternateName": [
+          "Dr. Bishnu's Clinic",
+          "Clinical Consultation Simulator (English & नेपाली)"
+        ],
+        "url": "https://clinic.drbishnuacharya.com",
+        "description": "Practice real-world clinical consultation, history taking, vitals interpretation, and safe prescribing across 450+ bilingual patient cases in English and Nepali.",
+        "applicationCategory": "EducationalApplication",
+        "applicationSubCategory": "Medical clinical simulation",
+        "genre": [
+          "Medical education",
+          "Clinical simulation"
+        ],
+        "operatingSystem": "Any modern web browser",
+        "browserRequirements": "Requires JavaScript and a modern web browser",
+        "isAccessibleForFree": true,
+        "inLanguage": [
+          "en",
+          "ne"
+        ],
+        "educationalUse": "Clinical education, history-taking practice and safe prescribing training",
+        "learningResourceType": [
+          "Interactive simulation",
+          "Patient case scenarios"
+        ],
+        "audience": {
+          "@type": "EducationalAudience",
+          "educationalRole": "Medical students, junior doctors, nurses and healthcare trainees"
+        },
+        "featureList": [
+          "450+ realistic patient cases across 9 clinical specialties",
+          "Bilingual English and Nepali interface with voice audio and subtitles",
+          "History taking, patient chart and vitals interpretation",
+          "Digital prescription pad with medication, dosing, duration and safety-warning selection",
+          "Day-by-day patient outcome tracker and clinical pearls",
+          "Free to play in the browser with no download or account"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Dr. Bishnu Acharya"
+        },
+        "publisher": {
+          "@type": "Person",
+          "name": "Dr. Bishnu Acharya"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://clinic.drbishnuacharya.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What specialties are included in Dr. Bishnu's Clinic?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The simulator includes 450+ patient cases across nine clinical specialties: General Practice, Cardiology, Endocrinology, ENT / Primary Care, Gastroenterology, Infectious Disease, Pediatrics, Ayurveda, and Hematology. Cases span chronic disease review, preventive care, acute presentations, musculoskeletal and sports injuries, minor procedures and post-operative primary care."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the simulator support both English and Nepali with voice audio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every consultation is available in English and Nepali (नेपाली). Patients speak their history aloud with voice audio and matching subtitles in both languages, and the prescription pad, outcomes, warnings and clinical pearls are fully bilingual."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Dr. Bishnu's Clinic free to use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Dr. Bishnu's Clinic is a free browser-based clinical consultation simulator. There is no download, subscription or account required — open the site, choose a doctor and specialty, and start a clinic shift."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Dr. Bishnu's Clinic an educational tool or a substitute for medical advice?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dr. Bishnu's Clinic is an educational simulation only, designed to help medical students, junior doctors and healthcare trainees practise history taking, vitals interpretation and safe prescribing. It is not a substitute for professional medical advice, diagnosis or treatment. Always consult a qualified healthcare professional for real patient care."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <div id="app">
@@ -308,7 +435,46 @@
   </div>
 
   <noscript>
-    <div style="padding:2rem;font-family:sans-serif;text-align:center">Dr. Bishnu's Clinic needs JavaScript enabled to run.</div>
+    <div style="max-width:56rem;margin:0 auto;padding:2rem 1.25rem;font-family:'Segoe UI',Arial,sans-serif;line-height:1.6;color:#0f2e33;background:#f7f4ed;">
+      <header>
+        <h1>Dr. Bishnu's Clinic — Interactive Clinical Consultation Simulator (English &amp; नेपाली)</h1>
+        <p>Dr. Bishnu's Clinic is a free, browser-based educational clinical consultation simulator created by <strong>Dr. Bishnu Acharya</strong>. Practice real-world clinical consultation, history taking, vitals interpretation, and safe prescribing across <strong>450+ bilingual patient cases</strong> in English and Nepali (नेपाली).</p>
+        <p><strong>JavaScript is required to play.</strong> Please enable JavaScript in your browser to start a clinic shift. Below is an overview of what the simulator covers.</p>
+      </header>
+
+      <main>
+        <section aria-labelledby="noscript-specialties">
+          <h2 id="noscript-specialties">Clinical specialties included</h2>
+          <p>Dr. Bishnu's Clinic includes 450+ realistic patient cases across nine clinical specialties:</p>
+          <ul>
+            <li><strong>General Practice</strong> — acute primary-care presentations, chronic disease review, preventive care, musculoskeletal and sports injuries, minor procedures and post-operative care.</li>
+            <li><strong>Cardiology</strong> — hypertension, acute coronary syndromes, heart failure, arrhythmias and cardiovascular risk review.</li>
+            <li><strong>Endocrinology</strong> — diabetes, thyroid disorders, obesity, metabolic syndrome and hormonal conditions.</li>
+            <li><strong>ENT / Primary Care</strong> — ear, nose and throat infections, hearing and balance problems, allergic rhinitis, sinusitis and voice disorders.</li>
+            <li><strong>Gastroenterology</strong> — acid peptic disorders, liver disease, diarrhoea, constipation, irritable bowel syndrome and malabsorption.</li>
+            <li><strong>Infectious Disease</strong> — common bacterial, viral, parasitic and fungal infections, including fever, respiratory, gastrointestinal and skin infections.</li>
+            <li><strong>Pediatrics</strong> — childhood infections, malnutrition, growth and development concerns, and common paediatric emergencies.</li>
+            <li><strong>Ayurveda</strong> — integrative and traditional Ayurvedic approaches to common clinical conditions, with bilingual explanations.</li>
+            <li><strong>Hematology</strong> — anaemias, nutritional deficiencies, bleeding and clotting disorders and related haematological problems.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="noscript-features">
+          <h2 id="noscript-features">How the simulator works</h2>
+          <ul>
+            <li>Choose from a roster of doctors and nine clinical specialties.</li>
+            <li>Take a patient history, inspect the chart and vitals, and listen to the patient's story in English or Nepali voice audio with subtitles.</li>
+            <li>Build a prescription on the digital prescription pad: medication, dosing frequency, meal timing, duration and essential safety warnings.</li>
+            <li>Follow discharged patients day by day in the outcome tracker and review a clinical pearl for every case — including what happened and why.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="noscript-purpose">
+          <h2 id="noscript-purpose">Educational purpose</h2>
+          <p>Dr. Bishnu's Clinic is an educational simulation only, built for medical students, junior doctors, nurses and healthcare trainees to practise safe prescribing in a risk-free environment. It is <strong>not</strong> a substitute for professional medical advice, diagnosis or treatment. Always consult a qualified healthcare professional for real patient care.</p>
+        </section>
+      </main>
+    </div>
   </noscript>
 
   <script type="module" src="js/app.js"></script>

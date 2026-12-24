@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://clinic.drbishnuacharya.com/sitemap.xml
