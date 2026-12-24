@@ -1981,6 +1981,19 @@ body.feedback-open { overflow: hidden; }
 }
 .feedback-error strong { display: block; }
 .feedback-error span { display: block; margin-top: 2px; font-weight: 600; }
+.feedback-error .feedback-error-detail {
+  margin-top: 7px;
+  padding: 6px 9px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.6);
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: 0.71rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #7f1d1d;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
 .feedback-actions {
   display: flex;
   flex-wrap: wrap;

@@ -8,10 +8,10 @@
  *
  * Provider 1 (recommended, free tier 3,000 emails/month):
  *   RESEND_API_KEY        required to enable Resend
- *   FEEDBACK_FROM         optional, e.g. "Dr. Bishnu Clinic <feedback@yourdomain.com>"
- *                         default: "Dr. Bishnu Clinic Feedback <onboarding@resend.dev>"
- *                         (onboarding@resend.dev can only deliver to the Resend
- *                         account owner's address, which is FEEDBACK_TO by default)
+ *   Sender (fixed):       "Clinic Simulator <feedback@mail.drbishnuacharya.com>"
+ *                         → the mail.drbishnuacharya.com domain must be verified in
+ *                           Resend (Domains → Add Domain → add the DNS records).
+ *   FEEDBACK_TO           optional recipient override; defaults to DEFAULT_TO.
  *
  * Provider 2 (optional fallback / alternative, free with any Gmail account):
  *   GMAIL_USER            full Gmail address
@@ -19,16 +19,27 @@
  *                         (uses Nodemailer from package.json)
  *
  * Shared:
- *   FEEDBACK_TO           optional recipient override (default: dr.bishnuacharya.np@gmail.com)
  *   FEEDBACK_ALLOWED_ORIGIN  optional CORS origin (default: "*")
  *
  * Request JSON:
  *   { category, message, context: { caseId, specialty, language, phase, pageUrl, ... },
  *     screenshot: "data:image/jpeg;base64,..." | null }
+ *
+ * Responses:
+ *   Success: { ok: true, provider, id }
+ *   Failure: { ok: false, code, error, detail?, providerErrors? } — `error` contains
+ *            the provider's own rejection message so the widget can show it.
  */
 
-const DEFAULT_TO = 'dr.bishnuacharya.np@gmail.com';
-const DEFAULT_RESEND_FROM = 'Dr. Bishnu Clinic Feedback <onboarding@resend.dev>';
+// All bug reports and translation feedback go to the developer inbox (not the doctor).
+// NOTE: "YOUR_EMAIL@gmail.com" in the task brief was a placeholder; the repo owner's
+// Gmail (from git config) is used below. Change this constant or set FEEDBACK_TO
+// in the hosting environment to route reports to a different inbox.
+const DEFAULT_TO = 'bishwashacharya.uk@gmail.com';
+// Fixed Resend sender. Requires feedback@mail.drbishnuacharya.com (domain mail.drbishnuacharya.com)
+// to be verified in the Resend dashboard.
+const RESEND_FROM = 'Clinic Simulator <feedback@mail.drbishnuacharya.com>';
+const RESEND_ENDPOINT = 'https://api.resend.com/emails';
 const CATEGORY_LABELS = {
   'Medical/Translation Typo': 'Medical / Translation typo',
   'Audio Issue': 'Audio issue',
@@ -112,6 +123,32 @@ function fileStamp() {
   return new Date().toISOString().replace(/[:.]/g, '-');
 }
 
+/**
+ * Validate the widget's `data:image/jpeg;base64,...` screenshot and convert it into
+ * the plain base64 string that Resend expects in `attachments[].content`.
+ */
+function parseScreenshot(value) {
+  const match = /^data:image\/jpeg;base64,([A-Za-z0-9+/=\s]+)$/.exec(String(value));
+  if (!match) {
+    return { error: 'Screenshot must be a base64 JPEG data URL (data:image/jpeg;base64,...).' };
+  }
+  const base64 = match[1].replace(/\s+/g, '');
+  if (!base64 || base64.length % 4 !== 0 || !/^[A-Za-z0-9+/]+={0,2}$/.test(base64)) {
+    return { error: 'Screenshot base64 data is malformed.' };
+  }
+  const buffer = Buffer.from(base64, 'base64');
+  if (buffer.length < 3 || buffer[0] !== 0xFF || buffer[1] !== 0xD8 || buffer[2] !== 0xFF) {
+    return { error: 'Screenshot data is not a valid JPEG image.' };
+  }
+  if (buffer.length > MAX_SHOT_BYTES) {
+    return {
+      tooLarge: true,
+      error: `Screenshot is too large (${Math.round(buffer.length / 1024)} KB; limit ${Math.round(MAX_SHOT_BYTES / 1024)} KB).`
+    };
+  }
+  return { base64, bytes: buffer.length };
+}
+
 function buildEmail({ message, category, ctx }) {
   const rows = [
     ['Category', category],
@@ -177,19 +214,55 @@ function buildEmail({ message, category, ctx }) {
 /*  Email providers                                                    */
 /* ------------------------------------------------------------------ */
 
+function resendError(message, { status = null, name = null } = {}) {
+  const err = new Error(message);
+  err.provider = 'resend';
+  err.providerStatus = status;
+  err.providerName = name;
+  return err;
+}
+
+function readResendError(data, rawText, status) {
+  // Resend REST errors look like { statusCode, message, name } (or { error: {...} }).
+  const errObj = data && typeof data === 'object'
+    ? (data.error && typeof data.error === 'object' ? data.error : data)
+    : {};
+  const nested = errObj.error && typeof errObj.error === 'object' ? errObj.error : null;
+  let message = errObj.message
+    || (typeof errObj.error === 'string' ? errObj.error : '')
+    || (nested && (nested.message || (typeof nested.error === 'string' ? nested.error : '')))
+    || '';
+  if (!message && rawText) message = rawText.replace(/\s+/g, ' ').trim().slice(0, 300);
+  if (!message) message = `Request failed with HTTP ${status}`;
+  return { message: String(message), name: errObj.name ? String(errObj.name) : (nested && nested.name ? String(nested.name) : null) };
+}
+
 async function sendViaResend({ to, subject, text, html, attachment }) {
-  const apiKey = process.env.RESEND_API_KEY;
-  const from = (process.env.FEEDBACK_FROM || DEFAULT_RESEND_FROM).trim();
-  const payload = { from, to: [to], subject, text, html };
+  const apiKey = (process.env.RESEND_API_KEY || '').trim();
+  if (!apiKey) throw resendError('RESEND_API_KEY is not set on the server.');
+
+  // Resend REST payload: `from` is the fixed verified sender, `to` is a string array,
+  // and attachments carry base64 content (data-URL prefix already stripped).
+  const payload = {
+    from: RESEND_FROM,
+    to: [to],
+    subject,
+    text,
+    html
+  };
   if (attachment) {
-    payload.attachments = [{ filename: attachment.filename, content: attachment.base64 }];
+    payload.attachments = [{
+      filename: attachment.filename,
+      content: attachment.base64,
+      content_type: 'image/jpeg'
+    }];
   }
 
   const options = {
     method: 'POST',
     headers: {
       Authorization: `Bearer ${apiKey}`,
-      'Content-Type': 'application/json'
+      'Content-Type': 'application/json; charset=utf-8'
     },
     body: JSON.stringify(payload)
   };
@@ -197,12 +270,25 @@ async function sendViaResend({ to, subject, text, html, attachment }) {
     options.signal = AbortSignal.timeout(20000);
   }
 
-  const response = await fetch('https://api.resend.com/emails', options);
-  const data = await response.json().catch(() => ({}));
-  if (!response.ok) {
-    throw new Error(data.message || data.error || `Resend HTTP ${response.status}`);
+  let response;
+  try {
+    response = await fetch(RESEND_ENDPOINT, options);
+  } catch (err) {
+    const timedOut = err && (err.name === 'TimeoutError' || err.name === 'AbortError');
+    throw resendError(
+      timedOut ? 'Request to Resend timed out after 20 seconds.' : `Could not reach Resend: ${(err && err.message) || err}`
+    );
   }
-  return data.id || null;
+
+  const rawText = await response.text().catch(() => '');
+  let data = null;
+  try { data = rawText ? JSON.parse(rawText) : null; } catch { data = null; }
+
+  if (!response.ok) {
+    const info = readResendError(data, rawText, response.status);
+    throw resendError(info.message, { status: response.status, name: info.name });
+  }
+  return (data && (data.id || data.data?.id)) || null;
 }
 
 async function sendViaGmail({ to, subject, text, html, attachment }) {
@@ -215,7 +301,8 @@ async function sendViaGmail({ to, subject, text, html, attachment }) {
   }
 
   const user = process.env.GMAIL_USER;
-  const from = (process.env.FEEDBACK_FROM || `Dr. Bishnu Clinic Feedback <${user}>`).trim();
+  // Gmail only lets the authenticated account (or a verified alias) be the sender.
+  const from = `Clinic Simulator <${user}>`;
   const transporter = nodemailer.createTransport({
     service: 'gmail',
     auth: { user, pass: process.env.GMAIL_APP_PASSWORD }
@@ -269,25 +356,25 @@ module.exports = async function handler(req, res) {
     }
   } catch (err) {
     if (err && err.statusCode === 413) {
-      sendJson(res, 413, { ok: false, error: 'Payload too large.' });
+      sendJson(res, 413, { ok: false, code: 'PAYLOAD_TOO_LARGE', error: 'Payload too large.' });
       return;
     }
-    sendJson(res, 400, { ok: false, error: 'Invalid JSON body.' });
+    sendJson(res, 400, { ok: false, code: 'BAD_REQUEST', error: 'Invalid JSON body.' });
     return;
   }
   if (!body || typeof body !== 'object' || Array.isArray(body)) {
-    sendJson(res, 400, { ok: false, error: 'Invalid request body.' });
+    sendJson(res, 400, { ok: false, code: 'BAD_REQUEST', error: 'Invalid request body.' });
     return;
   }
 
   /* ---- Validate ---- */
   const message = typeof body.message === 'string' ? body.message.trim() : '';
   if (message.length < 2) {
-    sendJson(res, 400, { ok: false, error: 'Message is required.' });
+    sendJson(res, 400, { ok: false, code: 'BAD_REQUEST', error: 'Message is required.' });
     return;
   }
   if (message.length > MAX_MESSAGE_CHARS) {
-    sendJson(res, 400, { ok: false, error: `Message must be ${MAX_MESSAGE_CHARS} characters or fewer.` });
+    sendJson(res, 400, { ok: false, code: 'BAD_REQUEST', error: `Message must be ${MAX_MESSAGE_CHARS} characters or fewer.` });
     return;
   }
 
@@ -296,18 +383,16 @@ module.exports = async function handler(req, res) {
 
   let screenshotBase64 = null;
   if (body.screenshot !== null && body.screenshot !== undefined && body.screenshot !== '') {
-    const match = /^data:image\/jpeg;base64,([A-Za-z0-9+/=\s]+)$/.exec(String(body.screenshot));
-    if (!match) {
-      sendJson(res, 400, { ok: false, error: 'Screenshot must be a JPEG data URL.' });
+    const parsed = parseScreenshot(body.screenshot);
+    if (parsed.error) {
+      sendJson(res, parsed.tooLarge ? 413 : 400, {
+        ok: false,
+        code: parsed.tooLarge ? 'PAYLOAD_TOO_LARGE' : 'BAD_SCREENSHOT',
+        error: parsed.error
+      });
       return;
     }
-    screenshotBase64 = match[1].replace(/\s+/g, '');
-    const padding = screenshotBase64.endsWith('==') ? 2 : (screenshotBase64.endsWith('=') ? 1 : 0);
-    const bytes = Math.floor((screenshotBase64.length * 3) / 4) - padding;
-    if (bytes > MAX_SHOT_BYTES) {
-      sendJson(res, 413, { ok: false, error: 'Screenshot is too large.' });
-      return;
-    }
+    screenshotBase64 = parsed.base64;
   }
 
   const ctx = sanitizeContext(body.context);
@@ -321,8 +406,9 @@ module.exports = async function handler(req, res) {
     : null;
 
   /* ---- Provider configuration ---- */
+  // Recipient: FEEDBACK_TO override, otherwise the developer inbox (DEFAULT_TO).
   const to = (process.env.FEEDBACK_TO || DEFAULT_TO).trim();
-  const hasResend = Boolean(process.env.RESEND_API_KEY);
+  const hasResend = Boolean((process.env.RESEND_API_KEY || '').trim());
   const hasGmail = Boolean(process.env.GMAIL_USER && process.env.GMAIL_APP_PASSWORD);
 
   if (!hasResend && !hasGmail) {
@@ -330,7 +416,8 @@ module.exports = async function handler(req, res) {
     sendJson(res, 503, {
       ok: false,
       code: 'NOT_CONFIGURED',
-      error: 'Feedback service is not configured.'
+      error: 'Feedback service is not configured: RESEND_API_KEY is missing on the server.',
+      detail: 'Add RESEND_API_KEY to the hosting environment variables and redeploy.'
     });
     return;
   }
@@ -348,13 +435,25 @@ module.exports = async function handler(req, res) {
     }
   }
   if (now - (recentByIp.get(ip) || 0) < RATE_WINDOW_MS) {
-    sendJson(res, 429, { ok: false, error: 'Please wait a few seconds before sending another report.' });
+    sendJson(res, 429, {
+      ok: false,
+      code: 'RATE_LIMITED',
+      error: 'Please wait a few seconds before sending another report.'
+    });
     return;
   }
   recentByIp.set(ip, now);
 
   /* ---- Send (Resend first, optional Gmail SMTP fallback) ---- */
   const failures = [];
+  const addFailure = (provider, err) => {
+    failures.push({
+      provider,
+      status: err && err.providerStatus !== undefined ? err.providerStatus : null,
+      name: err && err.providerName ? err.providerName : null,
+      message: (err && err.message) || String(err)
+    });
+  };
 
   if (hasResend) {
     try {
@@ -362,7 +461,7 @@ module.exports = async function handler(req, res) {
       sendJson(res, 200, { ok: true, provider: 'resend', id });
       return;
     } catch (err) {
-      failures.push(`resend: ${err.message}`);
+      addFailure('resend', err);
       console.error('[feedback] Resend failed:', err.message);
     }
   }
@@ -373,14 +472,31 @@ module.exports = async function handler(req, res) {
       sendJson(res, 200, { ok: true, provider: 'gmail', id });
       return;
     } catch (err) {
-      failures.push(`gmail: ${err.message}`);
+      addFailure('gmail', err);
       console.error('[feedback] Gmail SMTP failed:', err.message);
     }
   }
 
+  const resendFailure = failures.find((f) => f.provider === 'resend');
+  const firstFailure = failures[0];
+  let code = 'SEND_FAILED';
+  let error = 'Could not deliver the report.';
+  if (resendFailure && !hasGmail) {
+    code = 'RESEND_REJECTED';
+    const statusPart = resendFailure.status ? ` (HTTP ${resendFailure.status})` : '';
+    error = `Resend rejected the email${statusPart}: ${resendFailure.message}`;
+  } else if (resendFailure) {
+    code = 'RESEND_REJECTED';
+    const statusPart = resendFailure.status ? ` (HTTP ${resendFailure.status})` : '';
+    error = `All email providers failed. Resend${statusPart}: ${resendFailure.message}`;
+  } else if (firstFailure) {
+    error = `Email delivery failed: ${firstFailure.message}`;
+  }
+
   sendJson(res, 502, {
     ok: false,
-    code: 'SEND_FAILED',
-    error: failures.length ? `Could not deliver the report (${failures.length} provider attempt(s) failed).` : 'Could not deliver the report.'
+    code,
+    error,
+    providerErrors: failures
   });
 };

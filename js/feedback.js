@@ -17,7 +17,9 @@
   'use strict';
 
   const ENDPOINT = (typeof window !== 'undefined' && window.CLINIC_FEEDBACK_ENDPOINT) || 'api/feedback';
-  const MAIL_TO = 'dr.bishnuacharya.np@gmail.com';
+  // Fallback mailto: recipient — must match DEFAULT_TO in api/feedback.js
+  // (developer inbox; "YOUR_EMAIL@gmail.com" in the brief was a placeholder).
+  const MAIL_TO = 'bishwashacharya.uk@gmail.com';
   const MAX_SHOT_WIDTH = 1280;
   const MAX_SHOT_HEIGHT = 1800;
   const MAX_PAYLOAD_BYTES = 3_000_000; // comfortably below Vercel's 4.5 MB request cap
@@ -80,6 +82,7 @@
       errorTitle: 'Could not send your report',
       errorBody: 'The feedback service did not respond. Please check your connection and try again — or send the details by email instead.',
       notConfigured: 'The feedback service has not been configured yet. Please use the email option instead.',
+      endpointMissing: 'The feedback API route was not found on this server (HTTP 404). Make sure the /api/feedback function is deployed with the simulator.',
       tooBig: 'The screenshot is too large to send. Please retake it.',
       mailto: 'Open email draft instead',
       tipAttach: '(Email drafts cannot include the screenshot — please attach the image manually if helpful.)'
@@ -126,6 +129,7 @@
       errorTitle: 'रिपोर्ट पठाउन सकिएन',
       errorBody: 'प्रतिक्रिया सेवाले जवाफ दिएन। कृपया इन्टरनेट जाँचेर फेरि प्रयास गर्नुहोस् — वा विवरण इमेलमार्फत पठाउनुहोस्।',
       notConfigured: 'प्रतिक्रिया सेवा अझै सेटअप भएको छैन। कृपया इमेल विकल्प प्रयोग गर्नुहोस्।',
+      endpointMissing: 'यो सर्भरमा प्रतिक्रिया एपीआई मार्ग (api/feedback) भेटिएन (HTTP 404)। सिमुलेटरसँगै /api/feedback फङ्सन डिप्लोय भएको निश्चित गर्नुहोस्।',
       tooBig: 'स्क्रिनसट पठाउनका लागि धेरै ठूलो भयो। कृपया पुनः खिच्नुहोस्।',
       mailto: 'इमेल मस्यौदा खोल्नुहोस्',
       tipAttach: '(इमेल मस्यौदामा स्क्रिनसट संलग्न हुँदैन — आवश्यक भएमा तस्बिर स्वयं संलग्न गर्नुहोस्।)'
@@ -350,6 +354,7 @@
           <div class="feedback-error" id="feedbackError" role="alert" hidden>
             <strong id="feedbackErrorTitle"></strong>
             <span id="feedbackErrorBody"></span>
+            <span class="feedback-error-detail" id="feedbackErrorDetail" hidden></span>
           </div>
           <div class="feedback-actions">
             <a class="btn btn-soft" id="feedbackMailto" href="#" hidden></a>
@@ -392,6 +397,7 @@
     el.error = $('feedbackError');
     el.errorTitle = $('feedbackErrorTitle');
     el.errorBody = $('feedbackErrorBody');
+    el.errorDetail = $('feedbackErrorDetail');
     el.mailto = $('feedbackMailto');
     el.submit = $('feedbackSubmit');
     el.success = $('feedbackSuccess');
@@ -556,15 +562,30 @@
 
   function clearError() {
     el.error.hidden = true;
+    el.errorDetail.hidden = true;
+    el.errorDetail.textContent = '';
     el.mailto.hidden = true;
     el.message.removeAttribute('aria-invalid');
   }
 
-  function showError(title, body, { showMailto = false } = {}) {
-    const s = t();
+  // Technical detail shown under the friendly error (HTTP status, code and the
+  // server/provider message, e.g. Resend's "domain is not verified").
+  function formatServerDetail(status, data) {
+    const bits = [];
+    if (status) bits.push(`HTTP ${status}`);
+    if (data && data.code) bits.push(data.code);
+    const head = bits.join(' ');
+    const message = data && (data.error || data.message);
+    if (message) return `${head ? `${head} — ` : ''}${message}`;
+    return head;
+  }
+
+  function showError(title, body, { showMailto = false, detail = '' } = {}) {
     el.errorTitle.textContent = title;
     el.errorBody.textContent = body || '';
     el.errorBody.hidden = !body;
+    el.errorDetail.textContent = detail || '';
+    el.errorDetail.hidden = !detail;
     if (showMailto) {
       el.mailto.href = buildMailto(capturedContext || readContext(), el.category.value, el.message.value.trim());
       el.mailto.hidden = false;
@@ -693,15 +714,21 @@
         onSuccess();
         return;
       }
+      const detail = formatServerDetail(response.status, data);
       if (data && data.code === 'NOT_CONFIGURED') {
-        showError(t().errorTitle, t().notConfigured, { showMailto: true });
+        showError(t().errorTitle, t().notConfigured, { showMailto: true, detail });
+      } else if (response.status === 404 || response.status === 405) {
+        showError(t().errorTitle, t().endpointMissing, { showMailto: true, detail });
       } else {
-        showError(t().errorTitle, t().errorBody, { showMailto: true });
+        showError(t().errorTitle, t().errorBody, { showMailto: true, detail });
       }
-      if (data && data.error) console.warn('[feedback] server said:', data.error);
+      if (data) console.warn('[feedback] server said:', data.code || '', data.error || '', data.providerErrors || '');
     } catch (err) {
       console.warn('[feedback] send failed:', err);
-      showError(t().errorTitle, t().errorBody, { showMailto: true });
+      const detail = err && err.name === 'AbortError'
+        ? `Request timed out after ${Math.round(REQUEST_TIMEOUT_MS / 1000)} seconds.`
+        : ((err && err.message) || String(err));
+      showError(t().errorTitle, t().errorBody, { showMailto: true, detail });
     } finally {
       if (timer) window.clearTimeout(timer);
       setSendingState(false);

@@ -4,8 +4,9 @@ The simulator now has a floating **Report Issue** button in the bottom-right cor
 Clicking it captures a compressed JPEG of the current screen (in the browser), opens a
 small modal (screenshot preview, optional category, message box), silently attaches the
 active case context (`caseId`, `specialty`, `language`, `phase`, screen, page URL) and
-POSTs everything to the free serverless endpoint in `api/feedback.js`, which emails it to
-**dr.bishnuacharya.np@gmail.com**.
+POSTs everything to the free serverless endpoint in `api/feedback.js`, which emails it from
+**Clinic Simulator <feedback@mail.drbishnuacharya.com>** (via Resend) to the developer inbox
+**bishwashacharya.uk@gmail.com** (override with `FEEDBACK_TO` — see below).
 
 ## Files added / changed
 
@@ -13,8 +14,9 @@ POSTs everything to the free serverless endpoint in `api/feedback.js`, which ema
 | --- | --- |
 | `js/feedback.js` | Self-contained widget (UI, bilingual EN/NE, html2canvas capture, JPEG compression, submit + mailto fallback). |
 | `js/vendor/html2canvas.min.js` | Vendored html2canvas 1.4.1 (loaded on first click; jsDelivr/cdnjs remain as fallbacks). |
-| `api/feedback.js` | Free serverless endpoint (Vercel Node function, zero dependencies on the Resend path). |
-| `package.json` | Declares `nodemailer` for the optional Gmail SMTP path (the frontend needs no build). |
+| `api/feedback.js` | Free serverless endpoint (Vercel Node function, zero dependencies on the Resend path; returns provider rejection details). |
+| `package.json` | Declares `nodemailer` for the optional Gmail SMTP path and the `build` verification script (the frontend needs no bundler). |
+| `scripts/verify_build.mjs` | `npm run build`: syntax-checks all scripts, validates JSON/SEO assets and smoke-tests the feedback handler. |
 | `js/app.js` | Adds a read-only `window.__clinicState()` snapshot (active case, language, phase, screen). |
 | `css/styles.css` | Widget styles (`.feedback-*`). |
 | `index.html` | Loads `js/feedback.js`. |
@@ -36,20 +38,22 @@ serverless host. **Vercel Hobby** is the simplest ($0, no credit card, 100 GB ba
 
 Free tier: **3,000 emails/month, 100/day**.
 
-1. Create a free account at <https://resend.com> using **dr.bishnuacharya.np@gmail.com**
-   (important: with the default sender `onboarding@resend.dev`, Resend only delivers to the
-   Resend account owner's address — which is the default recipient here).
-2. **API Keys → Create API Key** and copy it.
-3. Add to Vercel:
+1. Create a free account at <https://resend.com> using the inbox that should receive reports
+   (default `bishwashacharya.uk@gmail.com`; change `DEFAULT_TO` in `api/feedback.js` and
+   `MAIL_TO` in `js/feedback.js`, or just set `FEEDBACK_TO`, to use another address).
+2. **Domains → Add Domain** → add `mail.drbishnuacharya.com` (the sending subdomain) and
+   create the DNS records Resend shows (SPF/DKIM; DMARC recommended). Wait for the domain
+   status to become **Verified**.
+   The sender is fixed to `Clinic Simulator <feedback@mail.drbishnuacharya.com>`, so Resend
+   will reject sends with HTTP 403/422 ("domain is not verified") until this step is done.
+   The widget now displays that exact rejection message in the error box.
+3. **API Keys → Create API Key** and copy it.
+4. Add to Vercel:
 
    | Variable | Value |
    | --- | --- |
    | `RESEND_API_KEY` | `re_xxxxxxxx...` |
-   | `FEEDBACK_FROM` *(optional)* | e.g. `Dr. Bishnu Clinic <feedback@your-verified-domain.com>` |
-   | `FEEDBACK_TO` *(optional)* | defaults to `dr.bishnuacharya.np@gmail.com` |
-
-4. Optional: verify a domain in Resend (Domains → Add Domain) if you want to send from your
-   own address instead of `onboarding@resend.dev`.
+   | `FEEDBACK_TO` *(optional)* | defaults to `bishwashacharya.uk@gmail.com` |
 
 ### Option B: Gmail SMTP via Nodemailer
 
@@ -57,9 +61,8 @@ Free with any Gmail account (roughly 500 recipients/day).
 
 | Variable | Value |
 | --- | --- |
-| `GMAIL_USER` | `dr.bishnuacharya.np@gmail.com` |
+| `GMAIL_USER` | Gmail account that sends the mail (sender becomes `Clinic Simulator <GMAIL_USER>`) |
 | `GMAIL_APP_PASSWORD` | 16-character Google **App Password** (Google Account → Security → 2-Step Verification → App passwords). Not the normal password. |
-| `FEEDBACK_FROM` *(optional)* | defaults to `Dr. Bishnu Clinic Feedback <GMAIL_USER>` |
 
 `package.json` already lists `nodemailer`; Vercel runs `npm install` automatically. If both
 providers are configured, Resend is tried first and Gmail SMTP is the automatic fallback.
@@ -83,6 +86,7 @@ to restrict it.
 ## Local testing
 
 ```bash
+npm run build        # syntax-check JS, validate JSON/SEO assets, smoke-test the API handler
 npm install          # only needed for the Gmail SMTP fallback
 vercel dev           # serves index.html + /api/feedback locally ($0)
 # or
@@ -115,6 +119,13 @@ opens, captures the screenshot and previews it, and on send shows an error with 
 | --- | --- | --- |
 | `RESEND_API_KEY` | Option A | Enables Resend |
 | `GMAIL_USER` + `GMAIL_APP_PASSWORD` | Option B | Enables Gmail SMTP via Nodemailer |
-| `FEEDBACK_TO` | No | Default `dr.bishnuacharya.np@gmail.com` |
-| `FEEDBACK_FROM` | No | Verified sender once a domain is verified in Resend |
+| `FEEDBACK_TO` | No | Default `bishwashacharya.uk@gmail.com` |
 | `FEEDBACK_ALLOWED_ORIGIN` | No | CORS origin, default `*` |
+
+Resend sender is fixed to `Clinic Simulator <feedback@mail.drbishnuacharya.com>` (requires
+`mail.drbishnuacharya.com` to be verified in Resend). Gmail SMTP sender is
+`Clinic Simulator <GMAIL_USER>`.
+
+When sending fails, the widget shows a short technical detail line under the friendly error
+(HTTP status, error code and the provider's message, e.g. Resend's "domain is not verified"
+or "API key is invalid"), alongside the `mailto:` fallback link.
