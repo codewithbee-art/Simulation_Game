@@ -28,9 +28,12 @@ No case data, scoring, audio logic or Phase gating was modified.
 The static site is unchanged — upload/commit it as usual. The endpoint only needs a Node
 serverless host. **Vercel Hobby** is the simplest ($0, no credit card, 100 GB bandwidth):
 
-1. Push/import this folder into Vercel (Framework preset: **Other**, no build command, output = root).
-   Static files (`index.html`, `js/`, `css/`, `assets/`, `data/`) are served as-is and
-   `api/feedback.js` becomes `POST /api/feedback` automatically.
+1. Push/import this folder into Vercel (Framework preset: **Other**). The root `vercel.json`
+   sets `"outputDirectory": "."` so the static files (`index.html`, `js/`, `css/`, `assets/`,
+   `data/`) in the project root are served as-is (without it Vercel fails with
+   `STATIC_BUILD_NO_OUT_DIR` looking for `public/`), and `api/feedback.js` becomes
+   `POST /api/feedback` automatically as a Serverless Function. `npm run build` runs the
+   local verification script.
 2. Choose an email provider below and add the environment variables in
    **Vercel → Project → Settings → Environment Variables**, then redeploy.
 

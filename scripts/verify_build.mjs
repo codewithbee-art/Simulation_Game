@@ -49,7 +49,8 @@ const REQUIRED_FILES = [
   'js/data/cases.json',
   'js/data/i18n.js',
   'js/data/doctors.js',
-  'api/feedback.js'
+  'api/feedback.js',
+  'vercel.json'
 ];
 
 const missingFiles = REQUIRED_FILES.filter((file) => !existsSync(join(ROOT, file)));
@@ -123,6 +124,18 @@ try {
   check(Boolean(pkg && typeof pkg === 'object' && pkg.name), 'package.json is valid JSON');
 } catch (err) {
   fail(`package.json is not valid JSON: ${err.message}`);
+}
+
+try {
+  // Static site lives in the project root; Vercel needs an explicit output
+  // directory or it fails with STATIC_BUILD_NO_OUT_DIR looking for public/.
+  const vercel = readJson(join(ROOT, 'vercel.json'));
+  check(
+    Boolean(vercel && vercel.outputDirectory === '.'),
+    'vercel.json serves the project root (outputDirectory ".")'
+  );
+} catch (err) {
+  fail(`vercel.json is missing or invalid JSON: ${err.message}`);
 }
 
 try {
