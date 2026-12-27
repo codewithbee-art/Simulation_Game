@@ -301,12 +301,16 @@
               </div>
             </div>
 
-            <aside class="chart-drawer" id="chartDrawer" hidden aria-label="Patient chart and vitals" data-i18n-aria-label="clinic.chartAria">
+            <div id="chartBackdrop" class="chart-backdrop" hidden></div>
+            <aside class="chart-drawer" id="chartDrawer" hidden role="dialog" aria-modal="true" aria-label="Patient chart and vitals" data-i18n-aria-label="clinic.chartAria">
               <div class="chart-head">
                 <h3 data-i18n="clinic.chartVitals">Chart &amp; Vitals</h3>
                 <button id="chartCloseBtn" class="icon-btn icon-btn-sm" type="button" aria-label="Close chart" data-i18n-aria-label="clinic.closeChart">×</button>
               </div>
               <div id="chartBody" class="chart-body"></div>
+              <div class="chart-foot">
+                <button id="chartCloseBottomBtn" class="btn btn-primary chart-close-bottom" type="button" data-i18n="clinic.closeChartFull">Close Chart &amp; Vitals</button>
+              </div>
             </aside>
           </div>
 

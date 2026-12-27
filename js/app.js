@@ -169,6 +169,8 @@ const state = {
   reviewTimeout: null,
   toastTimeout: null,
   chartCloseTimer: null,
+  chartOpen: false,
+  chartHistoryPushed: false,
   patientLayer: null,
   audio: null,
   pauseKind: 'next',
@@ -203,7 +205,7 @@ const ELEMENT_IDS = [
   'hudAvatar', 'hudDocName', 'hudRank', 'repValue', 'repBar', 'repFill', 'fundsValue', 'curedValue', 'compValue', 'fatValue', 'muteBtn', 'quitBtn',
   'clinicStage', 'sceneContainer', 'caseChip', 'caseSpecialty', 'caseDifficulty', 'pauseBanner', 'pauseText',
   'speechArea', 'speechBubble', 'speechPatientName', 'speakingIndicator', 'dialogueText', 'replayBtn', 'chartToggleBtn',
-  'chartDrawer', 'chartCloseBtn', 'chartBody',
+  'chartDrawer', 'chartBackdrop', 'chartCloseBtn', 'chartCloseBottomBtn', 'chartBody',
   'rxPanel', 'rxLocked', 'rxForm', 'rxPatientChip', 'medOptions', 'freqSelect', 'mealSelect', 'durSelect', 'warningOptions', 'rxError', 'prescribeBtn', 'rxResult',
   'trackerList', 'trackerEmpty', 'trackerCount',
   'pearlModal', 'pearlCloseBtn', 'pearlContent',
@@ -314,6 +316,9 @@ function applyLanguage(lang, { announce = false } = {}) {
 
 async function init() {
   cacheEls();
+  if (history.state && history.state.modal === 'vitals') {
+    try { history.replaceState(null, ''); } catch { /* ignore */ }
+  }
   state.audio = new ClinicAudio();
   applyStaticLanguage();
   bindStartEvents();
@@ -863,8 +868,19 @@ function renderChart(caseData) {
 
 function openChart() {
   if (!state.current) return;
+  const alreadyOpen = state.chartOpen && !els.chartDrawer.hidden;
   if (state.chartCloseTimer) { clearTimeout(state.chartCloseTimer); state.chartCloseTimer = null; }
   els.chartDrawer.hidden = false;
+  if (els.chartBackdrop) els.chartBackdrop.hidden = false;
+  document.body.classList.add('chart-open');
+  state.chartOpen = true;
+  // Browser Back closes the vitals sheet instead of leaving the active consultation.
+  if (!alreadyOpen && !state.chartHistoryPushed) {
+    try {
+      history.pushState({ modal: 'vitals' }, '');
+      state.chartHistoryPushed = true;
+    } catch { /* history API unavailable (e.g. some file:// contexts) */ }
+  }
   // Force a reflow so the closed transform is painted before the open class animates in.
   void els.chartDrawer.offsetWidth;
   els.chartDrawer.classList.add('is-open');
@@ -872,12 +888,24 @@ function openChart() {
   state.audio.chime('click');
 }
 
-function closeChart({ immediate = false } = {}) {
+function closeChart({ immediate = false, fromPop = false } = {}) {
   els.chartToggleBtn.setAttribute('aria-expanded', 'false');
   if (state.chartCloseTimer) { clearTimeout(state.chartCloseTimer); state.chartCloseTimer = null; }
+  const wasOpen = state.chartOpen || !els.chartDrawer.hidden || els.chartDrawer.classList.contains('is-open');
+  state.chartOpen = false;
+  document.body.classList.remove('chart-open');
+  if (els.chartBackdrop) els.chartBackdrop.hidden = true;
+  if (state.chartHistoryPushed) {
+    state.chartHistoryPushed = false;
+    if (!fromPop) {
+      // Remove the modal history entry so a later Back press behaves normally.
+      try { history.back(); } catch { /* ignore */ }
+    }
+  }
   if (els.chartDrawer.hidden) { els.chartDrawer.classList.remove('is-open'); return; }
   els.chartDrawer.classList.remove('is-open');
   if (immediate) { els.chartDrawer.hidden = true; return; }
+  if (!wasOpen) { els.chartDrawer.hidden = true; return; }
   state.chartCloseTimer = setTimeout(() => {
     if (!els.chartDrawer.classList.contains('is-open')) els.chartDrawer.hidden = true;
     state.chartCloseTimer = null;
@@ -987,6 +1015,16 @@ function focusField(field) {
   else if (field === 'warn') els.warningOptions.querySelector('input')?.focus();
 }
 
+const BENIGN_FULL_COURSE_WARNING = 'Complete full course even if feeling better';
+const BENIGN_ALCOHOL_WARNINGS = new Set(['Strictly avoid alcohol', 'Avoid excessive alcohol']);
+
+/** General good advice that should never cost reputation (completing a 5+ day course, avoiding alcohol). */
+function isBenignCounselling(warning, selection) {
+  const w = String(warning || '').trim();
+  if (w === BENIGN_FULL_COURSE_WARNING) return durationToDays(selection && selection.dur) >= 5;
+  return BENIGN_ALCOHOL_WARNINGS.has(w);
+}
+
 function evaluatePrescription(caseData, med, sel) {
   const o = caseData.options;
   const outcomes = caseData.outcomes;
@@ -996,8 +1034,16 @@ function evaluatePrescription(caseData, med, sel) {
   const missingWarnings = o.requiredWarnings.filter((w) => !sel.warnings.includes(w));
   const extraWarnings = sel.warnings.filter((w) => !o.requiredWarnings.includes(w));
   const warningsOK = missingWarnings.length === 0;
-  // Plan Section 6: a complete care plan = all required warnings + correct meal timing + correct duration.
-  const carePlanOK = warningsOK && mealOK && durOK;
+
+  // The four core pillars are medication, frequency, meal timing and duration.
+  const medOK = med.tier === 'optimal' || med.tier === 'acceptable';
+  const scheduleErrors = (freqOK ? 0 : 1) + (mealOK ? 0 : 1) + (durOK ? 0 : 1);
+
+  // Missing required warnings / extra non-required warnings are coaching tips only:
+  // -2% reputation per missed warning, -1% per extra warning, 0 for benign advice.
+  const penalizedMissing = missingWarnings.filter((w) => !isBenignCounselling(w, sel));
+  const penalizedExtra = extraWarnings.filter((w) => !isBenignCounselling(w, sel));
+  const warningRepPenalty = penalizedMissing.length * 2 + penalizedExtra.length;
 
   let status;
   let outcomeKey;
@@ -1008,29 +1054,26 @@ function evaluatePrescription(caseData, med, sel) {
     status = 'critical';
     outcomeKey = 'dangerous';
     outcomeText = outcomes.dangerous;
-  } else if (med.tier === 'wrong') {
-    // 2. Wrong treatment / deterioration
+  } else if (med.tier === 'wrong' || scheduleErrors > 0) {
+    // 2. Wrong treatment or ANY wrong dosing pillar (frequency, meal timing or duration):
+    //    the outcome is always Adverse Reaction / Worsening (outcomes.wrong).
     status = 'worsening';
     outcomeKey = 'wrong';
     outcomeText = outcomes.wrong;
-  } else if (carePlanOK) {
-    // 4 / 5. Acceptable or optimal cure
+  } else {
+    // Core cure: ALL 4 pillars must match exactly (medication + frequency + meal timing + duration).
+    // Counselling differences in Step 5 never block recovery.
     status = 'improving';
     outcomeKey = 'optimal';
     outcomeText = med.tier === 'optimal'
       ? outcomes.optimal
       : `The patient improves on ${med.label}. This is a clinically acceptable alternative to first-line therapy for this presentation.`;
-  } else {
-    // 3. Adverse reaction / partial recovery (right drug, missed care plan)
-    status = 'worsening';
-    outcomeKey = 'interactionWarning';
-    outcomeText = outcomes.interactionWarning;
   }
 
   return {
     status, outcomeKey, outcomeText, tier: med.tier,
-    freqOK, mealOK, durOK, warningsOK, carePlanOK,
-    missingWarnings, extraWarnings
+    freqOK, mealOK, durOK, warningsOK, medOK, scheduleErrors,
+    missingWarnings, extraWarnings, warningRepPenalty
   };
 }
 
@@ -1051,25 +1094,13 @@ function joinWithConjunction(parts) {
   return state.lang === 'ne' ? `${head} र ${last}` : `${head} and ${last}`;
 }
 
-/** Describes exactly what was wrong with a right-drug / incomplete care plan. */
-function outcomeIssues(entry) {
+/** Describes the actual dosing-pillar mismatches (frequency, meal timing, duration). */
+function scheduleIssues(entry) {
   const o = entry.caseData.options;
   const sel = entry.selection;
   const ne = state.lang === 'ne';
   const issues = [];
 
-  if (!entry.warningsOK) {
-    const missing = (entry.missingWarnings || []).map((w) => L.warn(w));
-    if (missing.length === 1) {
-      issues.push(ne
-        ? `आवश्यक सावधानी “${missing[0]}” दिइएन`
-        : `the essential warning “${missing[0]}” was not given`);
-    } else if (missing.length > 1) {
-      issues.push(ne
-        ? `आवश्यक सावधानीहरू (${missing.join('; ')}) दिइएनन्`
-        : `essential warnings were missing (${missing.join('; ')})`);
-    }
-  }
   if (!entry.freqOK) {
     issues.push(ne
       ? `औषधि सेवन आवृत्ति ${L.freq(sel.freq)} राखियो, तर सिफारिस ${L.freq(o.correctFrequency)} थियो`
@@ -1088,14 +1119,15 @@ function outcomeIssues(entry) {
   return issues;
 }
 
-/** Notes a dosing-frequency mismatch even when the overall care plan still succeeds. */
-function frequencyNote(entry) {
-  if (entry.freqOK) return '';
-  const o = entry.caseData.options;
-  const sel = entry.selection;
-  return state.lang === 'ne'
-    ? ` ध्यान दिनुहोस्: औषधि सेवन आवृत्ति ${L.freq(sel.freq)} राखियो, तर सिफारिस ${L.freq(o.correctFrequency)} थियो।`
-    : ` Note: the dosing frequency recorded was ${L.freq(sel.freq)} instead of the recommended ${L.freq(o.correctFrequency)}.`;
+/** Names the counselling gaps as coaching tips without implying they blocked the cure. */
+function warningCoachingNote(entry) {
+  const missed = (entry.missingWarnings || []).map((w) => L.warn(w));
+  const extra = (entry.extraWarnings || []).map((w) => L.warn(w));
+  const parts = [];
+  if (missed.length) parts.push(t('result.note.missed', { list: missed.join('; ') }));
+  if (extra.length) parts.push(t('result.note.extra', { list: extra.join('; ') }));
+  if (!parts.length) return '';
+  return ` ${t('result.note.warning', { detail: joinWithConjunction(parts) })}`;
 }
 
 /** Builds the "What happened" narrative in the active language from the actual choices. */
@@ -1103,46 +1135,56 @@ function buildOutcomeNarrative(entry) {
   const caseData = entry.caseData;
   const med = entry.med;
   const ne = state.lang === 'ne';
-  const localized = localizedCaseOutcome(caseData, entry.outcomeKey);
-  if (localized) return localized + frequencyNote(entry);
+
+  if (entry.status === 'improving') {
+    // All 4 core pillars matched: describe recovery. Counselling differences in Step 5
+    // are coaching tips only and never change the cure narrative.
+    let base;
+    if (entry.med.tier === 'acceptable') {
+      base = t('result.acceptableOutcome', { med: med.label });
+    } else {
+      base = localizedCaseOutcome(caseData, 'optimal')
+        || (ne ? t('result.optimalOutcome', { med: med.label }) : caseData.outcomes.optimal);
+    }
+    return base + warningCoachingNote(entry);
+  }
 
   if (entry.outcomeKey === 'dangerous') {
-    return ne
-      ? `${med.label} यो बिरामीका लागि खतरनाक वा निषेधित औषधि थियो। अवस्था छिट्टै बिग्रियो र बिरामीको मृत्यु भयो।`
-      : caseData.outcomes.dangerous;
-  }
-  if (entry.outcomeKey === 'wrong') {
-    return ne
-      ? `${med.label} यो अवस्थाका लागि प्रभावकारी उपचार थिएन। लक्षण बिग्रिए र जटिलता देखा पर्‍यो।`
-      : caseData.outcomes.wrong;
-  }
-  if (entry.outcomeKey === 'optimal') {
-    const base = entry.med.tier === 'acceptable'
-      ? t('result.acceptableOutcome', { med: med.label })
-      : (ne
-        ? `${med.label} ले राम्रो प्रतिक्रिया दियो: लक्षणहरू कम भए र पछिको जाँचले सुधार पुष्टि गर्‍यो।`
-        : caseData.outcomes.optimal);
-    return base + frequencyNote(entry);
+    return localizedCaseOutcome(caseData, 'dangerous')
+      || (ne ? t('result.dangerousOutcome') : caseData.outcomes.dangerous);
   }
 
-  // Right drug, incomplete care plan: name the real discrepancy instead of blaming warnings.
-  const detail = joinWithConjunction(outcomeIssues(entry));
+  const wrongOutcome = localizedCaseOutcome(caseData, 'wrong')
+    || (ne ? t('result.wrongOutcome') : caseData.outcomes.wrong);
+
+  // Wrong medication: use the case's outcomes.wrong narrative as-is.
+  if (entry.med.tier === 'wrong') return wrongOutcome;
+
+  // Correct drug but a wrong dosing pillar: use outcomes.wrong and name the exact
+  // schedule field(s) that were wrong (frequency, meal timing, duration).
+  const detail = joinWithConjunction(scheduleIssues(entry));
+  if (!detail) return wrongOutcome;
   return ne
-    ? `सही औषधि छानिए पनि उपचार योजना अपूर्ण रह्यो: ${detail}। बिरामी आंशिक रूपमा मात्र सुधार भए र जटिलता देखा पर्‍यो।`
-    : `The correct medication was chosen, but the care plan was incomplete: ${detail}. The patient improved only partially and returned with a complication.`;
+    ? `${wrongOutcome} औषधि समयतालिका त्रुटि: ${detail}।`
+    : `${wrongOutcome} Dosing schedule error: ${detail}.`;
 }
 
 function scoreFor(ev) {
-  // Plan Section 6 scoring matrix.
-  if (ev.status === 'critical') return { rep: -25, funds: -300 };       // dangerous drug
-  if (ev.status === 'worsening') {
-    return ev.tier === 'wrong'
-      ? { rep: -12, funds: -100 }                                        // wrong treatment
-      : { rep: -5, funds: 40 };                                          // right drug, missed care plan
+  // Core-pillar scoring matrix + small coaching penalty for counselling gaps.
+  let rep;
+  let funds;
+  if (ev.status === 'critical') {
+    rep = -25; funds = -300;                                             // dangerous drug
+  } else if (ev.status === 'worsening') {
+    if (ev.tier === 'wrong') { rep = -12; funds = -100; }                // wrong medication
+    else { rep = -5; funds = 40; }                                      // right drug, any wrong schedule pillar
+  } else if (ev.tier === 'optimal') {
+    rep = 10; funds = 200;                                              // optimal cure
+  } else {
+    rep = 6; funds = 120;                                               // acceptable cure
   }
-  return ev.tier === 'optimal'
-    ? { rep: 10, funds: 200 }                                            // optimal cure
-    : { rep: 6, funds: 120 };                                            // acceptable cure
+  rep -= (ev.warningRepPenalty || 0);
+  return { rep, funds };
 }
 
 function checkGameOver() {
@@ -1231,6 +1273,9 @@ function applyOutcome(caseData, med, sel, ev) {
     mealOK: ev.mealOK,
     durOK: ev.durOK,
     warningsOK: ev.warningsOK,
+    medOK: ev.medOK,
+    scheduleErrors: ev.scheduleErrors,
+    warningRepPenalty: ev.warningRepPenalty || 0,
     missingWarnings: ev.missingWarnings,
     extraWarnings: ev.extraWarnings,
     repDelta: actualRep,
@@ -1294,19 +1339,37 @@ function renderResult(entry, overReason) {
     title = t(entry.med.tier === 'optimal' ? 'result.title.optimal' : 'result.title.acceptable');
   }
 
+  const o = entry.caseData.options;
   const items = [];
+  const scheduleItem = (ok, labelKey, chosenText, correctText) => {
+    // Every dosing pillar (frequency, meal timing, duration) must match exactly.
+    const cls = ok ? 'ok' : 'bad';
+    const icon = ok ? '✓' : '✕';
+    return `<div class="breakdown-item ${cls}"><span class="bd-icon" aria-hidden="true">${icon}</span><span><strong>${escapeHTML(t(labelKey))}:</strong> ${escapeHTML(chosenText)}${ok ? '' : ` — ${escapeHTML(t('result.correct'))} ${escapeHTML(correctText)}`}</span></div>`;
+  };
   items.push(`<div class="breakdown-item ${medOK ? 'ok' : 'bad'}"><span class="bd-icon" aria-hidden="true">${medOK ? '✓' : '✕'}</span><span><strong>${escapeHTML(t('result.medication'))}:</strong> ${escapeHTML(entry.med.label)} — ${escapeHTML(tierText)}</span></div>`);
-  items.push(`<div class="breakdown-item ${entry.freqOK ? 'ok' : 'bad'}"><span class="bd-icon" aria-hidden="true">${entry.freqOK ? '✓' : '✕'}</span><span><strong>${escapeHTML(t('result.frequency'))}:</strong> ${escapeHTML(L.freq(entry.selection.freq))}${entry.freqOK ? '' : ` — ${escapeHTML(t('result.correct'))} ${escapeHTML(L.freq(entry.caseData.options.correctFrequency))}`}</span></div>`);
-  items.push(`<div class="breakdown-item ${entry.mealOK ? 'ok' : 'bad'}"><span class="bd-icon" aria-hidden="true">${entry.mealOK ? '✓' : '✕'}</span><span><strong>${escapeHTML(t('result.meal'))}:</strong> ${escapeHTML(L.meal(entry.selection.meal))}${entry.mealOK ? '' : ` — ${escapeHTML(t('result.correct'))} ${escapeHTML(L.meal(entry.caseData.options.correctMealTiming))}`}</span></div>`);
-  items.push(`<div class="breakdown-item ${entry.durOK ? 'ok' : 'bad'}"><span class="bd-icon" aria-hidden="true">${entry.durOK ? '✓' : '✕'}</span><span><strong>${escapeHTML(t('result.duration'))}:</strong> ${escapeHTML(L.dur(entry.selection.dur))}${entry.durOK ? '' : ` — ${escapeHTML(t('result.correct'))} ${escapeHTML(L.dur(entry.caseData.options.correctDuration))}`}</span></div>`);
+  items.push(scheduleItem(entry.freqOK, 'result.frequency', L.freq(entry.selection.freq), L.freq(o.correctFrequency)));
+  items.push(scheduleItem(entry.mealOK, 'result.meal', L.meal(entry.selection.meal), L.meal(o.correctMealTiming)));
+  items.push(scheduleItem(entry.durOK, 'result.duration', L.dur(entry.selection.dur), L.dur(o.correctDuration)));
+
+  const missingWarnings = entry.missingWarnings || [];
+  const extraWarnings = entry.extraWarnings || [];
+  const warningPenalty = entry.warningRepPenalty || 0;
+  const missingPenalized = missingWarnings.filter((w) => !isBenignCounselling(w, entry.selection)).length;
+  const extraPenalized = extraWarnings.filter((w) => !isBenignCounselling(w, entry.selection)).length;
   if (entry.warningsOK) {
     items.push(`<div class="breakdown-item ok"><span class="bd-icon" aria-hidden="true">✓</span><span><strong>${escapeHTML(t('result.warnings'))}</strong> ${escapeHTML(t('result.warningsAll'))}</span></div>`);
   } else {
-    const missedKey = entry.missingWarnings.length > 1 ? 'result.missedWarnings' : 'result.missedWarning';
-    items.push(`<div class="breakdown-item bad"><span class="bd-icon" aria-hidden="true">✕</span><span><strong>${escapeHTML(t(missedKey))}</strong> ${escapeHTML(entry.missingWarnings.map(L.warn).join('; '))}</span></div>`);
+    const missedKey = missingWarnings.length > 1 ? 'result.missedWarnings' : 'result.missedWarning';
+    const noPenalty = missingPenalized === 0 ? ` (${t('result.noRepPenalty')})` : '';
+    items.push(`<div class="breakdown-item tip"><span class="bd-icon" aria-hidden="true">⚠</span><span><strong>${escapeHTML(t(missedKey))}</strong> ${escapeHTML(missingWarnings.map(L.warn).join('; '))}${escapeHTML(noPenalty)}</span></div>`);
   }
-  if (entry.extraWarnings.length) {
-    items.push(`<div class="breakdown-item info"><span class="bd-icon" aria-hidden="true">i</span><span><strong>${escapeHTML(t('result.extraWarnings'))}</strong> ${escapeHTML(entry.extraWarnings.map(L.warn).join('; '))}</span></div>`);
+  if (extraWarnings.length) {
+    const noPenalty = extraPenalized === 0 ? ` (${t('result.noRepPenalty')})` : '';
+    items.push(`<div class="breakdown-item tip"><span class="bd-icon" aria-hidden="true">ℹ</span><span><strong>${escapeHTML(t('result.extraWarnings'))}</strong> ${escapeHTML(extraWarnings.map(L.warn).join('; '))}${escapeHTML(noPenalty)}</span></div>`);
+  }
+  if (warningPenalty > 0) {
+    items.push(`<div class="breakdown-item tip"><span class="bd-icon" aria-hidden="true">⚠</span><span>${escapeHTML(t('result.coachingPenalty', { n: warningPenalty }))}</span></div>`);
   }
 
   const repClass = entry.repDelta > 0 ? 'plus' : entry.repDelta < 0 ? 'minus' : 'neutral';
@@ -1522,6 +1585,26 @@ function renderPearlContent(entryId) {
   const correctWarnings = c.options.requiredWarnings.map(L.warn).join('; ');
   const happenedTone = entry.status === 'improving' ? 'good' : entry.status === 'critical' ? 'bad' : 'warn';
 
+  // Color-code each expanded-detail box: green = correct core choice/exact match,
+  // red = wrong/dangerous medication or wrong schedule pillar, amber = missed counselling.
+  const medOK = entry.med.tier === 'optimal' || entry.med.tier === 'acceptable';
+  const freqOK = entry.selection.freq === c.options.correctFrequency;
+  const mealOK = entry.selection.meal === c.options.correctMealTiming;
+  const durOK = entry.selection.dur === c.options.correctDuration;
+  const missingRequired = c.options.requiredWarnings.filter((w) => !entry.selection.warnings.includes(w));
+  const counsellingOK = missingRequired.length === 0;
+  const rxBox = (labelKey, value, tone, badge, badgeTitle) => `<div class="pearl-rx-item is-${tone}">
+      <span class="pearl-rx-label">${escapeHTML(t(labelKey))}<em class="pearl-rx-badge" title="${escapeHTML(badgeTitle)}">${badge}</em></span>
+      <strong>${escapeHTML(value)}</strong>
+    </div>`;
+  const rxBoxes = [
+    rxBox('pearl.yourMed', entry.med.label, medOK ? 'good' : 'bad', medOK ? '✓' : '✗', t(medOK ? 'review.correct' : 'review.incorrect')),
+    rxBox('pearl.freq', L.freq(entry.selection.freq), freqOK ? 'good' : 'bad', freqOK ? '✓' : '✗', t(freqOK ? 'review.correct' : 'review.incorrect')),
+    rxBox('pearl.meal', L.meal(entry.selection.meal), mealOK ? 'good' : 'bad', mealOK ? '✓' : '✗', t(mealOK ? 'review.correct' : 'review.incorrect')),
+    rxBox('pearl.duration', L.dur(entry.selection.dur), durOK ? 'good' : 'bad', durOK ? '✓' : '✗', t(durOK ? 'review.correct' : 'review.incorrect')),
+    rxBox('pearl.counselling', selectedWarnings, counsellingOK ? 'good' : 'warn', counsellingOK ? '✓' : '⚠️', t(counsellingOK ? 'review.correct' : 'review.chip.missed'))
+  ].join('');
+
   els.pearlContent.innerHTML = `
     <div class="pearl-top">
       <div class="pearl-avatar">${Renderer.renderPatientAvatarSVG(c, { size: 62 })}</div>
@@ -1541,12 +1624,8 @@ function renderPearlContent(entryId) {
       <p>${escapeHTML(buildOutcomeNarrative(entry))}</p>
     </div>
     <div class="pearl-rx">
-      <div><span>${escapeHTML(t('pearl.yourMed'))}</span><strong>${escapeHTML(entry.med.label)}</strong></div>
-      <div><span>${escapeHTML(t('pearl.freq'))}</span><strong>${escapeHTML(L.freq(entry.selection.freq))}</strong></div>
-      <div><span>${escapeHTML(t('pearl.meal'))}</span><strong>${escapeHTML(L.meal(entry.selection.meal))}</strong></div>
-      <div><span>${escapeHTML(t('pearl.duration'))}</span><strong>${escapeHTML(L.dur(entry.selection.dur))}</strong></div>
-      <div><span>${escapeHTML(t('pearl.counselling'))}</span><strong>${escapeHTML(selectedWarnings)}</strong></div>
-      <div><span>${escapeHTML(t('pearl.repChange'))}</span><strong>${entry.repDelta > 0 ? '+' : ''}${entry.repDelta}% · ${escapeHTML(t('result.funds'))} ${entry.fundsDelta >= 0 ? '+' : '-'}${formatMoney(Math.abs(entry.fundsDelta))}</strong></div>
+      ${rxBoxes}
+      <div class="pearl-rx-item"><span class="pearl-rx-label">${escapeHTML(t('pearl.repChange'))}</span><strong>${entry.repDelta > 0 ? '+' : ''}${entry.repDelta}% · ${escapeHTML(t('result.funds'))} ${entry.fundsDelta >= 0 ? '+' : '-'}${formatMoney(Math.abs(entry.fundsDelta))}</strong></div>
     </div>
     <div class="pearl-section pearl-callout pearl-callout--approach">
       <h4>${escapeHTML(t('pearl.firstLine'))}</h4>
@@ -1583,10 +1662,13 @@ function closePearl() {
 /*  Review screen (Screen C)                                           */
 /* ------------------------------------------------------------------ */
 
-function reviewComponent({ label, value, ok, note = '' }) {
-  const markTitle = t(ok ? 'review.correct' : 'review.incorrect');
-  return `<li class="plan-component ${ok ? 'is-ok' : 'is-bad'}">
-    <span class="pc-mark ${ok ? 'ok' : 'bad'}" title="${escapeHTML(markTitle)}" aria-hidden="true">${ok ? '✓' : '✗'}</span>
+function reviewComponent({ label, value, ok, note = '', tip = false }) {
+  const markTitle = t(ok ? 'review.correct' : tip ? 'review.minorMismatch' : 'review.incorrect');
+  const itemClass = ok ? 'is-ok' : tip ? 'is-warn' : 'is-bad';
+  const markClass = ok ? 'ok' : tip ? 'warn' : 'bad';
+  const mark = ok ? '✓' : tip ? '⚠' : '✗';
+  return `<li class="plan-component ${itemClass}">
+    <span class="pc-mark ${markClass}" title="${escapeHTML(markTitle)}" aria-hidden="true">${mark}</span>
     <span class="pc-text">
       <span class="sr-only">${escapeHTML(markTitle)} — </span>
       <span class="pc-label">${escapeHTML(label)}</span>
@@ -1642,7 +1724,7 @@ function renderReviewCard(entry) {
         ? t('review.medNote.wrong', { med: firstLine.label })
         : t('review.medNote.dangerous', { med: firstLine.label });
 
-  // Your prescription — per-component ✓ / ✗ breakdown (the 4 structured choices).
+  // Your prescription — per-component breakdown (the 4 structured core pillars).
   const rxComponents = [
     reviewComponent({ label: t('result.medication'), value: entry.med.label, ok: medOK, note: medNote }),
     reviewComponent({ label: t('result.frequency'), value: L.freq(entry.selection.freq), ok: entry.freqOK, note: entry.freqOK ? '' : t('review.guideline', { value: L.freq(o.correctFrequency) }) }),
@@ -1658,22 +1740,35 @@ function renderReviewCard(entry) {
     reviewComponent({ label: t('result.duration'), value: L.dur(o.correctDuration), ok: true })
   ].join('');
 
-  // Warnings the player selected: ✓ if required for this case, ✗ if not required; missing essentials are shown as ✗ missed.
+  // Warnings are coaching tips: ✓ required, ℹ extra, ⚠ missed — never red errors that imply treatment failure.
   const selectedWarnings = entry.selection.warnings || [];
   const warningChips = [];
   for (const w of selectedWarnings) {
     const required = o.requiredWarnings.includes(w);
-    warningChips.push(`<span class="plan-chip ${required ? 'ok' : 'bad'}" title="${escapeHTML(t(required ? 'review.chip.coveredTitle' : 'review.chip.notRequiredTitle'))}">
-        <span class="chip-mark" aria-hidden="true">${required ? '✓' : '✗'}</span>${escapeHTML(L.warn(w))}${required ? '' : `<em>${escapeHTML(t('review.chip.notRequired'))}</em>`}
-      </span>`);
+    if (required) {
+      warningChips.push(`<span class="plan-chip ok" title="${escapeHTML(t('review.chip.coveredTitle'))}">
+          <span class="chip-mark" aria-hidden="true">✓</span>${escapeHTML(L.warn(w))}
+        </span>`);
+    } else {
+      warningChips.push(`<span class="plan-chip tip" title="${escapeHTML(t('review.chip.extraTitle'))}">
+          <span class="chip-mark" aria-hidden="true">ℹ</span>${escapeHTML(L.warn(w))}<em>${escapeHTML(t('review.chip.extra'))}</em>
+        </span>`);
+    }
   }
   if (!selectedWarnings.length) {
-    warningChips.push(`<span class="plan-chip bad" title="${escapeHTML(t('review.chip.missedTitle'))}"><span class="chip-mark" aria-hidden="true">✗</span>${escapeHTML(t('review.noWarningsSelected'))}<em>${escapeHTML(t('review.chip.missed'))}</em></span>`);
+    warningChips.push(`<span class="plan-chip tip" title="${escapeHTML(t('review.chip.missedTitle'))}"><span class="chip-mark" aria-hidden="true">⚠</span>${escapeHTML(t('review.noWarningsSelected'))}<em>${escapeHTML(t('review.chip.missed'))}</em></span>`);
   }
   const missingWarnings = entry.missingWarnings || [];
   for (const w of missingWarnings) {
-    warningChips.push(`<span class="plan-chip bad" title="${escapeHTML(t('review.chip.missedTitle'))}"><span class="chip-mark" aria-hidden="true">✗</span>${escapeHTML(L.warn(w))}<em>${escapeHTML(t('review.chip.missed'))}</em></span>`);
+    warningChips.push(`<span class="plan-chip tip" title="${escapeHTML(t('review.chip.missedTitle'))}"><span class="chip-mark" aria-hidden="true">⚠</span>${escapeHTML(L.warn(w))}<em>${escapeHTML(t('review.chip.missed'))}</em></span>`);
   }
+  const extraWarnings = entry.extraWarnings || [];
+  const hasCoachingGap = !entry.warningsOK || extraWarnings.length > 0;
+  const coachingNote = hasCoachingGap
+    ? `<div class="plan-coaching-note">${escapeHTML((entry.warningRepPenalty || 0) > 0
+        ? t('review.coachingPenalty', { n: entry.warningRepPenalty })
+        : t('review.coachingNoPenalty'))}</div>`
+    : '';
   const coveredCount = o.requiredWarnings.length - missingWarnings.length;
   const essentialChips = o.requiredWarnings
     .map((w) => `<span class="plan-chip ok"><span class="chip-mark" aria-hidden="true">✓</span>${escapeHTML(L.warn(w))}</span>`)
@@ -1704,9 +1799,10 @@ function renderReviewCard(entry) {
           <div class="plan-warnings">
             <div class="plan-warnings-head">
               <span class="pc-label">${escapeHTML(t('review.warningsSelected'))}</span>
-              <span class="plan-warn-count ${entry.warningsOK ? 'ok' : 'bad'}">${escapeHTML(t('review.essentialCovered', { covered: coveredCount, total: o.requiredWarnings.length }))}</span>
+              <span class="plan-warn-count ${entry.warningsOK ? 'ok' : 'warn'}">${escapeHTML(t('review.essentialCovered', { covered: coveredCount, total: o.requiredWarnings.length }))}</span>
             </div>
             <div class="plan-warning-list">${warningChips.join('')}</div>
+            ${coachingNote}
           </div>
         </section>
 
@@ -1866,6 +1962,13 @@ function bindClinicEvents() {
   els.replayBtn.addEventListener('click', replayDialogue);
   els.chartToggleBtn.addEventListener('click', toggleChart);
   els.chartCloseBtn.addEventListener('click', () => { state.audio.chime('click'); closeChart(); });
+  els.chartCloseBottomBtn.addEventListener('click', () => { state.audio.chime('click'); closeChart(); });
+  els.chartBackdrop.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (els.chartDrawer.hidden) return;
+    state.audio.chime('click');
+    closeChart();
+  });
 
   // Any interaction with the prescription pad dismisses the chart drawer.
   ['pointerdown', 'focusin'].forEach((type) => {
@@ -1923,8 +2026,24 @@ function bindGlobalEvents() {
     if (!els.pearlModal.hidden) closePearl();
     else if (!els.chartDrawer.hidden) closeChart();
   });
-  window.addEventListener('beforeunload', () => {
+
+  // Browser Back closes the vitals modal instead of navigating away from the game.
+  window.addEventListener('popstate', () => {
+    if (!state.chartOpen) return;
+    if (history.state && history.state.modal === 'vitals') return;
+    state.chartHistoryPushed = false;
+    closeChart({ fromPop: true });
+  });
+
+  window.addEventListener('beforeunload', (e) => {
     try { state.audio?.cancelSpeech(); } catch { /* ignore */ }
+    const activeShift = document.body.dataset.screen === 'clinic' && !state.over;
+    if (activeShift) {
+      const message = t('clinic.leaveWarning');
+      e.preventDefault();
+      e.returnValue = message;
+      return message;
+    }
   });
 }
 
