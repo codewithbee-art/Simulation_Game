@@ -1,10 +1,16 @@
+Run this python code in cmd,
+Save a Permanent Phase 2 Unlock Guide (PHASE2_UNLOCK_GUIDE.md)
+
+Run this command to save a self-contained guide right in your project folder (C:\Users\Ace\Documents\DOC_TEST\PHASE2_UNLOCK_GUIDE.md), including both the exact commands and a copy-paste AI prompt for 3–6 months from now:
+
+
 python -c "import pathlib; guide = '''# How to Unlock Phase 2 Cases & Generate Phase 2 Neural MP3s (900 Total Cases)
 
-Currently, all **900 cases** (`450 Phase 1` + `450 Phase 2`) are saved and validated in `data/specialties/*.json`.
-`scripts/sync_cases.py` is currently set to compile `phase <= 1` (`450` active cases, `900` MP3s).
+Currently, all **900 cases** (`450 Phase 1` + `450 Phase 2`) are saved and validated in `data/specialties/\*.json`.
+`scripts/sync\_cases.py` is currently set to compile `phase <= 1` (`450` active cases, `900` MP3s).
 
 ## Option A: Run Directly Yourself (2 Minutes)
-1. Open `scripts/sync_cases.py` and find the line filtering by phase (e.g., `phase <= 1` or `MAX_PHASE = 1`), and change it to `phase <= 2` (or `MAX_PHASE = 2`).
+1. Open `scripts/sync\_cases.py` and find the line filtering by phase (e.g., `phase <= 1` or `MAX\_PHASE = 1`), and change it to `phase <= 2` (or `MAX\_PHASE = 2`).
 2. Run the sync script with an active internet connection (needed for Edge-TTS neural voice generation):
    ```cmd
    python scripts/sync_cases.py --no-translate
@@ -16,3 +22,13 @@ Currently, all **900 cases** (`450 Phase 1` + `450 Phase 2`) are saved and valid
 2. If any audio file fails due to a temporary network blip, simply re-run:cmd
 
 python scripts/sync_cases.py --no-translate
+
+
+
+Option B: Copy-Paste Prompt for Any AI Assistant
+
+Paste this exact prompt into an AI chat when you are ready to unlock Phase 2:
+
+
+I have a clinical simulator project in C:\\Users\\Ace\\Documents\\DOC_TEST with 900 validated cases (450 Phase 1 + 450 Phase 2) across 9 JSON files in data/specialties/*.json. All 450 Phase 1 cases already have their 900 MP3s generated. Please inspect scripts/sync_cases.py (and any frontend/build config that filters phase <= 1), show me the exact 1-line command to enable phase <= 2 so all 900 cases are compiled into the active dataset, and then run python scripts/sync_cases.py --no-translate to generate the remaining 900 Phase 2 MP3s.
+'''; pathlib.Path('PHASE2_UNLOCK_GUIDE.md').write_text(guide.strip() + '\n', encoding='utf-8'); print('Saved PHASE2_UNLOCK_GUIDE.md successfully!')"

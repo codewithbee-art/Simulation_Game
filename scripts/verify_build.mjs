@@ -42,6 +42,7 @@ const REQUIRED_FILES = [
   'robots.txt',
   'sitemap.xml',
   'js/app.js',
+  'js/diagnosis.js',
   'js/renderer.js',
   'js/audio.js',
   'js/feedback.js',
@@ -66,6 +67,7 @@ check(
 
 const ESM_FILES = [
   'js/app.js',
+  'js/diagnosis.js',
   'js/renderer.js',
   'js/audio.js',
   'js/feedback.js',

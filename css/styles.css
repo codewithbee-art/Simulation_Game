@@ -1060,6 +1060,31 @@ body.chart-open { overflow: hidden; overscroll-behavior: contain; }
   width: 20px; height: 20px; border-radius: 50%; flex: none;
   background: var(--teal-700); color: #fff; font-size: 0.66rem; font-weight: 800;
 }
+.step-num--dx { width: auto; padding: 0 6px; border-radius: 999px; background: #0f766e; }
+
+.diagnosis-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: 8px; }
+.diagnosis-option {
+  position: relative;
+  display: flex; align-items: center; gap: 9px;
+  padding: 11px 12px;
+  border-radius: 13px;
+  border: 1.5px solid var(--line);
+  background: #fbfdfd;
+  cursor: pointer;
+  font-size: 0.86rem; font-weight: 700; color: var(--ink-soft); line-height: 1.35;
+  transition: border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  user-select: none;
+}
+.diagnosis-option:hover { border-color: #8fd3ca; background: #f3fbfa; transform: translateY(-1px); }
+.diagnosis-option input { position: absolute; opacity: 0; pointer-events: none; }
+.diagnosis-option.selected {
+  border-color: var(--teal-600); background: #effbf9; color: var(--teal-950);
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.11);
+}
+.diagnosis-option.selected .med-radio { background: var(--teal-600); border-color: var(--teal-600); }
+.diagnosis-option.selected .med-radio::after { transform: scale(1); }
+.diagnosis-option input:focus-visible + .med-radio { outline: 3px solid var(--teal-500); outline-offset: 2px; }
+.rx-fieldset--diagnosis legend { color: #0f766e; }
 
 .med-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(198px, 1fr)); gap: 8px; }
 .med-option {
@@ -1176,6 +1201,14 @@ body.chart-open { overflow: hidden; overscroll-behavior: contain; }
 .breakdown-item.warn { background: #fffbeb; border-color: #fde68a; color: #92400e; }
 .breakdown-item.tip .bd-icon,
 .breakdown-item.warn .bd-icon { background: #d97706; }
+.breakdown-item.warning-feedback,
+.breakdown-item.coaching-summary { grid-column: 1 / -1; width: 100%; }
+.breakdown-item .warning-reason {
+  display: block; margin-top: 3px;
+  font-size: 0.72rem; font-weight: 600; line-height: 1.45; opacity: 0.92;
+}
+.warning-penalty-note { font-weight: 700; opacity: 0.85; white-space: nowrap; }
+.dx-rep-note { font-weight: 800; white-space: nowrap; opacity: 0.85; }
 
 .result-pearl {
   padding: 12px 14px; border-radius: 13px;
@@ -1308,6 +1341,11 @@ body.chart-open { overflow: hidden; overscroll-behavior: contain; }
 .pearl-status { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 6px; }
 .pearl-rx { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
 .pearl-rx > div { padding: 8px 10px; border-radius: 11px; background: #f6fbfa; border: 1px solid #e1efec; }
+.pearl-rx > .pearl-rx-item--wide { grid-column: 1 / -1; }
+.pearl-dx-title { display: flex; align-items: center; gap: 6px; font-size: 0.72rem; font-weight: 900; letter-spacing: 0.02em; color: #166534; }
+.pearl-dx-mark { display: inline-grid; place-items: center; width: 19px; height: 19px; border-radius: 50%; background: #16a34a; color: #fff; font-size: 0.72rem; flex: none; }
+.pearl-dx-card strong { display: block; font-size: 0.88rem; margin-top: 2px; }
+.pearl-dx-card.is-warn strong { color: #92400e; font-size: 0.86rem; line-height: 1.45; }
 .pearl-rx .pearl-rx-label { display: flex; align-items: center; justify-content: space-between; gap: 6px; font-size: 0.62rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); margin-bottom: 3px; }
 .pearl-rx strong { font-size: 0.82rem; color: var(--teal-950); line-height: 1.35; overflow-wrap: anywhere; }
 .pearl-rx-item.is-good { background: #f0fdf4; border-color: #22c55e; }
@@ -1319,6 +1357,14 @@ body.chart-open { overflow: hidden; overscroll-behavior: contain; }
 .pearl-rx-item.is-warn { background: #fffbeb; border-color: #f59e0b; }
 .pearl-rx-item.is-warn .pearl-rx-label { color: #92400e; }
 .pearl-rx-item.is-warn .pearl-rx-badge { color: #b45309; border-color: #f59e0b; }
+.pearl-rx-item.is-note { background: #fffbeb; border-color: #fcd34d; border-style: dashed; }
+.pearl-rx-item.is-note .pearl-rx-label { color: #92400e; }
+.pearl-rx-item.is-note .pearl-rx-badge { color: #b45309; border-color: #fcd34d; }
+.pearl-rx-item .warning-reason {
+  margin-top: 4px; font-size: 0.76rem; font-weight: 600; line-height: 1.45;
+  color: #78350f; overflow-wrap: anywhere;
+}
+.pearl-rx-item.is-good .warning-reason { color: #166534; opacity: 0.85; }
 .pearl-rx-badge {
   flex: none; display: inline-grid; place-items: center;
   width: 21px; height: 21px; border-radius: 50%;
@@ -1458,6 +1504,13 @@ body.chart-open { overflow: hidden; overscroll-behavior: contain; }
 .review-card-name { font-size: 0.96rem; font-weight: 800; color: var(--teal-950); line-height: 1.25; }
 .review-card-name small { font-size: 0.76rem; font-weight: 600; color: var(--muted); }
 .review-card-meta { font-size: 0.76rem; color: var(--muted); line-height: 1.4; }
+.review-diagnosis {
+  display: flex; align-items: flex-start; gap: 8px;
+  margin-top: 10px; padding: 10px 12px; border-radius: 12px;
+  font-size: 0.84rem; font-weight: 800; line-height: 1.45;
+}
+.review-diagnosis.is-good { background: #f0fdf4; border: 1px solid #22c55e; color: #166534; }
+.review-diagnosis.is-warn { background: #fffbeb; border: 1px solid #f59e0b; color: #92400e; }
 .review-card-outcome { font-size: 0.88rem; line-height: 1.55; color: var(--ink-soft); }
 /* Post-mortem comparison boxes: Your prescription vs First-line plan */
 .review-boxes {
@@ -1601,8 +1654,11 @@ body.chart-open { overflow: hidden; overscroll-behavior: contain; }
   font-size: 0.7rem; font-weight: 700; line-height: 1.35;
 }
 .plan-chip.ok { background: #dcfce7; color: #166534; border-color: #86efac; }
+.plan-chip.supportive { background: #ecfdf5; color: #166534; border-color: #6ee7b7; }
 .plan-chip.bad { background: #fee2e2; color: #991b1b; border-color: #fca5a5; }
 .plan-chip.tip { background: #fffbeb; color: #92400e; border-color: #fde68a; }
+.plan-chip.contradictory { background: #fef3c7; color: #92400e; border-color: #f59e0b; }
+.plan-chip.off-target { background: #fffbeb; color: #92400e; border-color: #fde68a; border-style: dashed; }
 .plan-chip .chip-mark { font-size: 0.72rem; font-weight: 900; line-height: 1; flex: none; }
 .plan-chip em {
   font-style: normal; font-size: 0.56rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em;
@@ -1613,6 +1669,9 @@ body.chart-open { overflow: hidden; overscroll-behavior: contain; }
   background: #fffbeb; border: 1px solid #fde68a;
   color: #92400e; font-size: 0.68rem; font-weight: 700; line-height: 1.45;
 }
+.plan-coaching-details { display: flex; flex-direction: column; gap: 4px; margin-top: 5px; }
+.plan-coaching-detail { display: block; font-weight: 600; }
+.plan-coaching-detail strong { font-weight: 800; }
 
 @media (max-width: 980px) {
   .review-boxes { grid-template-columns: 1fr; }

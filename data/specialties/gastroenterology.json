@@ -436,7 +436,7 @@
       "correctMealTiming": "With or after food",
       "correctDuration": "7 days",
       "requiredWarnings": [
-        "Avoid cold/fried foods (Pathya)",
+        "Avoid cold/fried foods (Apathya)",
         "Seek emergency care if symptoms worsen",
         "Do not stop therapy without medical advice"
       ]
@@ -589,7 +589,7 @@
       "correctDuration": "14 days",
       "requiredWarnings": [
         "Avoid known triggers (stress, poor sleep, skipped meals)",
-        "Avoid spicy/sour/fried foods (Pathya)",
+        "Avoid spicy/sour/fried foods (Apathya)",
         "Seek emergency care if symptoms worsen"
       ]
     },
@@ -1643,7 +1643,7 @@
       "requiredWarnings": [
         "Increase fluid intake",
         "Seek emergency care if symptoms worsen",
-        "Avoid spicy/sour/fried foods (Pathya)"
+        "Avoid spicy/sour/fried foods (Apathya)"
       ]
     },
     "outcomes": {
@@ -1716,7 +1716,7 @@
       "correctMealTiming": "With or after food",
       "correctDuration": "14 days",
       "requiredWarnings": [
-        "Avoid cold/fried foods (Pathya)",
+        "Avoid cold/fried foods (Apathya)",
         "Do not stop therapy without medical advice",
         "Seek emergency care if symptoms worsen"
       ]
@@ -1792,7 +1792,7 @@
       "correctDuration": "14 days",
       "requiredWarnings": [
         "Strictly avoid alcohol",
-        "Avoid cold/fried foods (Pathya)",
+        "Avoid cold/fried foods (Apathya)",
         "Do not stop therapy without medical advice"
       ]
     },
@@ -3745,7 +3745,7 @@
       "requiredWarnings": [
         "Increase fluid intake",
         "Seek emergency care if symptoms worsen",
-        "Avoid spicy/sour/fried foods (Pathya)"
+        "Avoid spicy/sour/fried foods (Apathya)"
       ]
     },
     "outcomes": {

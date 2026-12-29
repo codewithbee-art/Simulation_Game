@@ -4,6 +4,7 @@
 import { DOCTORS } from './data/doctors.js';
 import * as Renderer from './renderer.js';
 import { ClinicAudio } from './audio.js';
+import { extractDiagnosisLabel } from './diagnosis.js';
 import {
   translate,
   normalizeLanguage,
@@ -30,37 +31,109 @@ const DURATIONS = ['Single dose', '3 days', '5 days', '7 days', '14 days', 'Ongo
 
 const WARNING_LIBRARY = [
   'Strictly avoid alcohol',
+  'Avoid excessive alcohol',
   'Avoid NSAIDs/Aspirin',
   'Complete full course even if feeling better',
   'Avoid driving/operating machinery',
+  'Do not drive or operate machinery if drowsy',
   'Increase fluid intake',
+  'Increase fluid and dietary fiber intake',
   'Avoid dairy/antacids within 2 hours',
+  'Take with food to protect your stomach',
   'Avoid known triggers (smoke, dust, cold air)',
   'Avoid known triggers (stress, poor sleep, skipped meals)',
   'Rinse mouth after inhaler',
+  'Avoid smoking while using nicotine replacement',
   'Seek emergency care if symptoms worsen',
   'Monitor blood sugar closely',
   'Avoid lying down within 3 hours of eating',
   'Do not wear contact lenses until cleared',
+  'Avoid contact with eyes',
   'Avoid strenuous activity until reviewed',
+  'Rest the affected area and avoid heavy strain',
   'Do not stop therapy without medical advice',
-  'Avoid spicy/sour/fried foods (Pathya)',
-  'Avoid cold/fried foods (Pathya)',
+  'Report unexplained muscle pain or weakness',
+  'Avoid spicy/sour/fried foods (Apathya)',
+  'Avoid cold/fried foods (Apathya)',
+  'Avoid spicy, acidic, or very hot foods',
+  'Avoid straining during bowel movements',
+  'Avoid excessive sun exposure and wear sunscreen',
+  'Apply thinly to affected areas only',
+  'Wash hands before and after applying',
   'Take on an empty stomach with warm water',
   'Avoid day-time sleeping and suppression of natural urges'
 ];
 
 const WARNING_DISTRACTORS = {
-  'Infectious Disease': ['Strictly avoid alcohol', 'Avoid NSAIDs/Aspirin', 'Avoid dairy/antacids within 2 hours', 'Complete full course even if feeling better', 'Avoid driving/operating machinery'],
-  'ENT / Primary Care': ['Avoid dairy/antacids within 2 hours', 'Avoid driving/operating machinery', 'Strictly avoid alcohol', 'Seek emergency care if symptoms worsen', 'Monitor blood sugar closely'],
-  'Gastroenterology': ['Avoid driving/operating machinery', 'Complete full course even if feeling better', 'Avoid dairy/antacids within 2 hours', 'Increase fluid intake', 'Avoid strenuous activity until reviewed'],
-  'General Practice': ['Avoid dairy/antacids within 2 hours', 'Avoid strenuous activity until reviewed', 'Complete full course even if feeling better', 'Monitor blood sugar closely', 'Rinse mouth after inhaler'],
-  'Hematology': ['Strictly avoid alcohol', 'Avoid driving/operating machinery', 'Avoid NSAIDs/Aspirin', 'Seek emergency care if symptoms worsen', 'Avoid dairy/antacids within 2 hours'],
-  'Pediatrics': ['Strictly avoid alcohol', 'Avoid driving/operating machinery', 'Avoid dairy/antacids within 2 hours', 'Complete full course even if feeling better', 'Avoid lying down within 3 hours of eating'],
-  'Cardiology': ['Strictly avoid alcohol', 'Avoid dairy/antacids within 2 hours', 'Complete full course even if feeling better', 'Avoid known triggers (smoke, dust, cold air)', 'Avoid driving/operating machinery'],
-  'Endocrinology': ['Strictly avoid alcohol', 'Avoid NSAIDs/Aspirin', 'Complete full course even if feeling better', 'Increase fluid intake', 'Avoid driving/operating machinery'],
-  'Ayurveda': ['Take on an empty stomach with warm water', 'Avoid day-time sleeping and suppression of natural urges', 'Strictly avoid alcohol', 'Avoid dairy/antacids within 2 hours', 'Complete full course even if feeling better'],
-  default: ['Strictly avoid alcohol', 'Avoid NSAIDs/Aspirin', 'Avoid driving/operating machinery', 'Avoid dairy/antacids within 2 hours', 'Complete full course even if feeling better']
+  'Infectious Disease': [
+    'Strictly avoid alcohol', 'Avoid NSAIDs/Aspirin', 'Avoid dairy/antacids within 2 hours',
+    'Complete full course even if feeling better', 'Avoid driving/operating machinery',
+    'Rinse mouth after inhaler', 'Wash hands before and after applying', 'Avoid contact with eyes',
+    'Take with food to protect your stomach', 'Avoid excessive sun exposure and wear sunscreen'
+  ],
+  'ENT / Primary Care': [
+    'Avoid dairy/antacids within 2 hours', 'Avoid driving/operating machinery', 'Strictly avoid alcohol',
+    'Seek emergency care if symptoms worsen', 'Monitor blood sugar closely',
+    'Avoid contact with eyes', 'Apply thinly to affected areas only', 'Wash hands before and after applying',
+    'Avoid excessive sun exposure and wear sunscreen', 'Avoid smoking while using nicotine replacement',
+    'Rinse mouth after inhaler', 'Rest the affected area and avoid heavy strain',
+    'Do not drive or operate machinery if drowsy', 'Avoid spicy, acidic, or very hot foods',
+    'Take with food to protect your stomach', 'Avoid excessive alcohol'
+  ],
+  'Gastroenterology': [
+    'Avoid driving/operating machinery', 'Complete full course even if feeling better', 'Avoid dairy/antacids within 2 hours',
+    'Increase fluid intake', 'Avoid strenuous activity until reviewed',
+    'Increase fluid and dietary fiber intake', 'Avoid spicy, acidic, or very hot foods',
+    'Avoid straining during bowel movements', 'Take with food to protect your stomach', 'Avoid excessive alcohol'
+  ],
+  'General Practice': [
+    'Avoid dairy/antacids within 2 hours', 'Avoid strenuous activity until reviewed', 'Complete full course even if feeling better',
+    'Monitor blood sugar closely', 'Rinse mouth after inhaler',
+    'Do not wear contact lenses until cleared', 'Avoid contact with eyes', 'Apply thinly to affected areas only',
+    'Wash hands before and after applying', 'Avoid smoking while using nicotine replacement',
+    'Avoid excessive sun exposure and wear sunscreen', 'Avoid spicy, acidic, or very hot foods',
+    'Avoid straining during bowel movements', 'Do not drive or operate machinery if drowsy',
+    'Report unexplained muscle pain or weakness', 'Rest the affected area and avoid heavy strain',
+    'Take with food to protect your stomach', 'Avoid excessive alcohol', 'Increase fluid and dietary fiber intake'
+  ],
+  'Hematology': [
+    'Strictly avoid alcohol', 'Avoid driving/operating machinery', 'Avoid NSAIDs/Aspirin',
+    'Seek emergency care if symptoms worsen', 'Avoid dairy/antacids within 2 hours',
+    'Avoid straining during bowel movements', 'Report unexplained muscle pain or weakness',
+    'Do not drive or operate machinery if drowsy', 'Take with food to protect your stomach'
+  ],
+  'Pediatrics': [
+    'Strictly avoid alcohol', 'Avoid driving/operating machinery', 'Avoid dairy/antacids within 2 hours',
+    'Complete full course even if feeling better', 'Avoid lying down within 3 hours of eating',
+    'Wash hands before and after applying', 'Avoid excessive sun exposure and wear sunscreen',
+    'Rest the affected area and avoid heavy strain', 'Increase fluid and dietary fiber intake',
+    'Take with food to protect your stomach', 'Rinse mouth after inhaler'
+  ],
+  'Cardiology': [
+    'Strictly avoid alcohol', 'Avoid dairy/antacids within 2 hours', 'Complete full course even if feeling better',
+    'Avoid known triggers (smoke, dust, cold air)', 'Avoid driving/operating machinery',
+    'Avoid excessive alcohol', 'Avoid straining during bowel movements', 'Take with food to protect your stomach',
+    'Report unexplained muscle pain or weakness', 'Avoid smoking while using nicotine replacement',
+    'Do not drive or operate machinery if drowsy', 'Rinse mouth after inhaler'
+  ],
+  'Endocrinology': [
+    'Strictly avoid alcohol', 'Avoid NSAIDs/Aspirin', 'Complete full course even if feeling better',
+    'Increase fluid intake', 'Avoid driving/operating machinery',
+    'Do not drive or operate machinery if drowsy', 'Report unexplained muscle pain or weakness',
+    'Avoid excessive alcohol', 'Increase fluid and dietary fiber intake'
+  ],
+  'Ayurveda': [
+    'Take on an empty stomach with warm water', 'Avoid day-time sleeping and suppression of natural urges',
+    'Strictly avoid alcohol', 'Avoid dairy/antacids within 2 hours', 'Complete full course even if feeling better',
+    'Avoid excessive alcohol', 'Avoid contact with eyes', 'Apply thinly to affected areas only',
+    'Avoid excessive sun exposure and wear sunscreen', 'Avoid spicy, acidic, or very hot foods',
+    'Rest the affected area and avoid heavy strain', 'Take with food to protect your stomach'
+  ],
+  default: [
+    'Strictly avoid alcohol', 'Avoid NSAIDs/Aspirin', 'Avoid driving/operating machinery',
+    'Avoid dairy/antacids within 2 hours', 'Complete full course even if feeling better',
+    'Rinse mouth after inhaler', 'Avoid contact with eyes', 'Take with food to protect your stomach'
+  ]
 };
 
 const TICK_MS = 4000; // Plan Section 6: one treatment day = 4 s of real time
@@ -135,6 +208,11 @@ function t(key, vars) {
   return translate(state.lang, key, vars);
 }
 
+/** Clean bilingual working-diagnosis label for a case (see js/diagnosis.js). */
+function getDiagnosisLabel(caseData, lang = state.lang) {
+  return extractDiagnosisLabel(caseData, normalizeLanguage(lang));
+}
+
 /* ------------------------------------------------------------------ */
 /*  State                                                              */
 /* ------------------------------------------------------------------ */
@@ -206,7 +284,7 @@ const ELEMENT_IDS = [
   'clinicStage', 'sceneContainer', 'caseChip', 'caseSpecialty', 'caseDifficulty', 'pauseBanner', 'pauseText',
   'speechArea', 'speechBubble', 'speechPatientName', 'speakingIndicator', 'dialogueText', 'replayBtn', 'chartToggleBtn',
   'chartDrawer', 'chartBackdrop', 'chartCloseBtn', 'chartCloseBottomBtn', 'chartBody',
-  'rxPanel', 'rxLocked', 'rxForm', 'rxPatientChip', 'medOptions', 'freqSelect', 'mealSelect', 'durSelect', 'warningOptions', 'rxError', 'prescribeBtn', 'rxResult',
+  'rxPanel', 'rxLocked', 'rxForm', 'rxPatientChip', 'diagnosisOptions', 'medOptions', 'freqSelect', 'mealSelect', 'durSelect', 'warningOptions', 'rxError', 'prescribeBtn', 'rxResult',
   'trackerList', 'trackerEmpty', 'trackerCount',
   'pearlModal', 'pearlCloseBtn', 'pearlContent',
   'toast',
@@ -242,6 +320,11 @@ function relocalizePad(caseData) {
   // Update visible labels in place so option order, distractors and the current selection are preserved.
   if (!els.medOptions.querySelector('input[name="medication"]')) return;
   els.rxPatientChip.textContent = `${caseData.patient.name} · ${t('chart.ageValue', { age: caseData.patient.age })} · ${L.specialty(caseData.specialty)}`;
+  els.diagnosisOptions.querySelectorAll('input[name="diagnosis"]').forEach((input) => {
+    const optionCase = state.cases.find((c) => c.id === input.value);
+    const label = input.closest('.diagnosis-option')?.querySelector('.diagnosis-label');
+    if (optionCase && label) label.textContent = getDiagnosisLabel(optionCase, state.lang);
+  });
   [[els.freqSelect, L.freq], [els.mealSelect, L.meal], [els.durSelect, L.dur]].forEach(([select, labelFor]) => {
     select.querySelectorAll('option').forEach((opt) => {
       opt.textContent = opt.value ? labelFor(opt.value) : t('rx.select');
@@ -931,9 +1014,341 @@ function fillSelect(select, options, labelFor = (value) => value) {
   select.value = '';
 }
 
+/* ------------------------------------------------------------------ */
+/*  Context-aware extra-warning classification                         */
+/* ------------------------------------------------------------------ */
+
+const WARNING_EMPTY_STOMACH = 'Take on an empty stomach with warm water';
+const WARNING_FULL_COURSE = 'Complete full course even if feeling better';
+const WARNING_STOP_THERAPY = 'Do not stop therapy without medical advice';
+const WARNING_SEEK_EMERGENCY = 'Seek emergency care if symptoms worsen';
+const WARNING_INCREASE_FLUID = 'Increase fluid intake';
+const WARNING_INCREASE_FLUID_FIBER = 'Increase fluid and dietary fiber intake';
+const WARNING_AVOID_ALCOHOL = new Set(['Strictly avoid alcohol', 'Avoid excessive alcohol']);
+const WARNING_FLUID_SET = new Set([WARNING_INCREASE_FLUID, WARNING_INCREASE_FLUID_FIBER]);
+const WARNING_CONSISTENT_FULL_COURSE_DURATIONS = new Set(['3 days', '5 days', '7 days', '14 days']);
+const WARNING_CONSISTENT_STOP_THERAPY_DURATIONS = new Set(['Ongoing / Refer to ER', '14 days']);
+const WARNING_EYE_ROUTE_WARNINGS = new Set(['Do not wear contact lenses until cleared', 'Avoid contact with eyes']);
+const WARNING_TOPICAL_ROUTE_WARNINGS = new Set(['Apply thinly to affected areas only', 'Wash hands before and after applying']);
+
+/** Returns true when a clinical term appears affirmatively (not preceded by no/without/rules out). */
+function hasAffirmativeTerm(text, regex) {
+  const clauses = String(text || '').split(/[;\n]|(?<=\.)\s+/);
+  const testFlags = regex.flags.replace(/g/g, '');
+  const scanFlags = `${testFlags}g`;
+  const negationRe = /\b(?:no|not|without|denies|denied|negative\s+for|rules?\s+out|ruled\s+out|absent|free\s+of|never\s+had|no\s+history\s+of|no\s+evidence\s+of)\b/gi;
+  for (const rawClause of clauses) {
+    const clause = rawClause.toLowerCase();
+    if (!new RegExp(regex.source, testFlags).test(clause)) continue;
+    const re = new RegExp(regex.source, scanFlags);
+    let match;
+    while ((match = re.exec(clause))) {
+      const before = clause.slice(0, match.index);
+      // Use the closest negation before the term ("non-cardiogenic pulmonary edema" is still edema).
+      let lastNeg = null;
+      let neg;
+      negationRe.lastIndex = 0;
+      while ((neg = negationRe.exec(before))) lastNeg = neg;
+      if (lastNeg) {
+        const tail = before.slice(lastNeg.index);
+        if (!/\b(?:but|however|yet|although|though|except)\b/i.test(tail)) continue;
+      }
+      const after = clause.slice(match.index + match[0].length, match.index + match[0].length + 32);
+      if (/^\s*(?:is|are|was|were)?\s*(?:absent|ruled\s+out|negative|not\s+present|denied)\b/i.test(after)) continue;
+      return true;
+    }
+  }
+  return false;
+}
+
+/** Diagnosis label + cleaned condition slug (never raw spurious Infectious Disease prefix). */
+function caseDiagnosisText(caseData) {
+  const label = extractDiagnosisLabel(caseData, 'en');
+  let slug = String((caseData && caseData.conditionSlug) || '').replace(/-/g, ' ');
+  if (caseData && caseData.specialty === 'Infectious Disease') {
+    slug = slug.replace(/^acute pulmonary edema\s+/i, '');
+  }
+  return `${label} ${slug}`.toLowerCase();
+}
+
+/**
+ * Identifies conditions where routine "increase fluids" counselling is unsafe.
+ * Uses diagnosis label/slug plus affirmative history mentions (ignoring negated histories).
+ */
+function fluidRiskContexts(caseData) {
+  if (!caseData) return { contradictory: [], cirrhosisAscites: false };
+  const dxText = caseDiagnosisText(caseData);
+  const historyText = ((caseData.vitals && caseData.vitals.history) || []).join(' ; ');
+  const contexts = [];
+
+  const hfRe = /\b(?:heart failure|hfref|hfpef|reduced ejection fraction|preserved ejection fraction|volume overload|decompensated heart failure|cor pulmonale|right heart failure)\b/i;
+  if (hfRe.test(dxText) || hasAffirmativeTerm(historyText, hfRe)) contexts.push('warning.context.heartFailure');
+
+  const peRe = /\b(?:pulmonary (?:o)?edema|flash edema|pulmonary congestion)\b/i;
+  if (peRe.test(dxText) || hasAffirmativeTerm(historyText, peRe)) contexts.push('warning.context.pulmonaryEdema');
+
+  const tacoRe = /\b(?:taco|transfusion[- ]associated circulatory overload|circulatory overload|transfusion overload)\b/i;
+  if (tacoRe.test(dxText) || hasAffirmativeTerm(historyText, tacoRe)) contexts.push('warning.context.taco');
+
+  const hypoRe = /\b(?:hyponatr\w*|siadh|syndrome of inappropriate antidiuretic hormone|water intoxication)\b/i;
+  if (hypoRe.test(dxText) || hasAffirmativeTerm(historyText, hypoRe)) contexts.push('warning.context.hyponatremia');
+
+  const cirrRe = /\b(?:cirrhosis|cirrhotic|portal hypertension)\b/i;
+  const ascRe = /\b(?:ascites|ascitic)\b/i;
+  const cirrhosis = cirrRe.test(dxText) || hasAffirmativeTerm(historyText, cirrRe);
+  const ascites = ascRe.test(dxText) || hasAffirmativeTerm(historyText, ascRe);
+
+  return { contradictory: [...new Set(contexts)], cirrhosisAscites: cirrhosis && ascites };
+}
+
+/** Infers medication route/class from its free-text label. */
+function medRoute(medOrLabel) {
+  const raw = typeof medOrLabel === 'string' ? medOrLabel : (medOrLabel && (medOrLabel.label || medOrLabel.name)) || '';
+  const rawLower = String(raw).toLowerCase();
+  // Drop negated / rationale clauses so "without topical eye drops" or
+  // "because topical eye drops fail" never masquerade as the chosen route.
+  const label = rawLower
+    .replace(/\b(?:because|since|due\s+to)\b[^+;&]*/gi, ' ')
+    .replace(/\b(?:without|no|not)\b[^,;+&()]*/gi, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  const route = { oral: false, inhaled: false, ophthalmic: false, topical: false, parenteral: false, nicotine: false };
+  if (!label) return route;
+
+  const ophthalmicWord = /\b(?:eye\s*(?:drops?|ointments?|gels?|lubricants?)|ophthalmic|ocular\s+(?:drops?|ointments?|lubricants?|lubrication)|artificial\s+tears?|lubricating\s+eye|tear\s+substitutes?|intravitreal|intraocular)\b/i.test(label);
+  const ocularDrug = /\b(?:naphazoline|tetrahydrozoline|tetracaine|proparacaine|tropicamide|cyclopentolate|homatropine|pilocarpine|timolol|brimonidine|latanoprost|dorzolamide|olopatadine|ketotifen|azelastine|ganciclovir|trifluridine|moxifloxacin|ofloxacin|tobramycin|gentamicin|chloramphenicol|fusidic|erythromycin|dexamethasone|prednisolone)\b/i.test(label);
+  const ocularForm = /\b(?:drops?|ointments?|gel|ophthalmolog\w*|slit[- ]lamp|corneal|conjunctiv\w*|cycloplegic|miotic)\b/i.test(label);
+  const nonOcularContext = /\b(?:ear|otic|nasal|ent|tympan\w*|otoscop\w*|audiogram|temporal\s+bone)\b/i.test(label);
+  route.ophthalmic = ophthalmicWord
+    || (ocularDrug && ocularForm && !nonOcularContext)
+    || (/\b(?:ophthalmolog\w*|ocular)\b/i.test(label) && /\b(?:drops?|ointments?|gel|cycloplegic|miotic)\b/i.test(label));
+
+  route.inhaled = (
+    /\b(?:salbutamol|albuterol|budesonide|beclometasone|beclomethasone|fluticasone|formoterol|salmeterol|tiotropium|ipratropium|mometasone)\b[^+;]*\binhaler\b/i.test(label)
+    || /\binhaler\b[^+;]*\b(?:with\s+spacer|monotherapy|puffs?)\b/i.test(label)
+    || /\b(?:metered[- ]dose\s+inhaler|\bmdi\b|nebuliz\w*|nebulis\w*|nebulizer|nebuliser|nebulae?)\b/i.test(label)
+  );
+  if (/voice rest|steam\/humidified air inhalation|swallowed\s+(?:topical\s+)?corticosteroid|puffed\s*&\s*swallowed/.test(rawLower)) {
+    route.inhaled = false;
+  }
+
+  const dermalForm = /\b(?:cream|ointments?|lotion|shampoo|emollient|sunscreen|gel|paste)\b/i.test(label)
+    || /\b(?:topical|dermal|cutaneous)\b[^+;]*\b(?:cream|ointment|lotion|shampoo|gel|paste)\b/i.test(label);
+  const nonDermalContext = /\b(?:oral\s+(?:paste|gel|suspension|solution)|buccal\s+gel|dental\s+paste|otic\b|ear\s+drops?|cerumen|rectal\b|suppositor(?:y|ies)|pessar(?:y|ies)|enema|swallowed\s+topical|topical\s+swallowed|esophageal|intranasal|nasal\s+(?:spray|drops?|petroleum)|vaginal\b|eye\s*(?:drops?|ointments?|gels?)|mouthwash|inside\s+the\s+mouth|oral\s+mucosa|buccal)\b/i.test(label);
+  route.topical = dermalForm && !nonDermalContext && !route.ophthalmic;
+
+  route.parenteral = /\b(?:iv|i\.v\.|intravenous|im|i\.m\.|intramuscular|subcutaneous|subcut|infusion|injections?|injectable|parenteral|ivig|intrathecal|transfusion|transfusions|hemodialysis|bolus)\b/i.test(label);
+
+  route.nicotine = /\b(?:nicotine\s+(?:replacement|patch|gum|lozenge|inhaler|spray)|nicotine\s+replacement\s+therapy|\bnrt\b)\b/i.test(label);
+
+  const oralWordRe = /\b(?:oral|orally|per\s+os|sublingual|tablets?|capsules?|pills?|syrup|suspension|elixir|sachet|powder|chewable|lozenge|troche|churna|vati|kashay\w*|kwath\w*|ras|guggulu|satva|lehyam|arishta|asava|bhasma|ghrita|taila)\b/i;
+  const oralDrugRe = /\b(?:antacids?|antibiotics?|antiviral|antifungal|antiepileptic|proton\s+pump|ppis?|levothyroxine|liothyronine|desiccated\s+thyroid|thyroid\s+hormone|cabergoline|bromocriptine|metoclopramide|risperidone|ibuprofen|aspirin|nsaids?|warfarin|hydrochlorothiazide|spironolactone|furosemide|trientine|penicillamine|levetiracetam|valproic\s+acid|alendronate|calcium\s+carbonate|tranexamic\s+acid|iron\s+(?:replacement|therapy|supplements?|drops?)|ferrous|budesonide|hrze|rifampicin|isoniazid|pyrazinamide|ethambutol|radioactive\s+iodine|i-131|methimazole|propylthiouracil|propranolol|omeprazole|lansoprazole|esomeprazole|pantoprazole|rabeprazole)\b/i;
+  const ayurDrops = /\bdrops?\b[^+;]*\b(?:with|in)\s+(?:warm|lukewarm|cold)?\s*water\b/i.test(label);
+  const nonOralMarker = /\b(?:nasal|intranasal|otic|ear\s+drops?|vaginal|pessar(?:y|ies)|rectal|suppositor(?:y|ies)|enema|transdermal|spray|inhalation|swallowed)\b/i;
+  const strongNonOral = route.inhaled || route.ophthalmic || route.topical || route.parenteral || route.nicotine || nonOralMarker.test(label);
+  const nonOralIntervention = /\b(?:procedure|surgery|referral|endoscopy|biopsy|transfusion|resuscitation|oxygen|ventilation|physiotherapy|reassurance|observation|counseling|counselling|screening|imaging|scan|ecg|echocardiogram)\b/i.test(label);
+
+  if (oralWordRe.test(label) || ayurDrops) {
+    route.oral = true;
+  } else if (!strongNonOral) {
+    const hasDoseUnit = /\b\d+(?:\.\d+)?\s*(?:mg|mcg|µg|micrograms?|g|grams?|ml|units?|iu)\b/i.test(label);
+    if (oralDrugRe.test(label)
+      || (hasDoseUnit && !nonOralIntervention)
+      || /\b(?:rehydration\s+salts?|ors)\b/i.test(label)) {
+      route.oral = true;
+    }
+  }
+
+  return route;
+}
+
+function resolveSelectedMed(caseData, selectedMed = null) {
+  const meds = (caseData && caseData.options && caseData.options.medications) || [];
+  if (selectedMed && typeof selectedMed === 'object') {
+    if (selectedMed.label) return selectedMed;
+    const medId = selectedMed.medId || selectedMed.medicationId || selectedMed.id;
+    if (medId) {
+      const found = meds.find((m) => m.id === medId);
+      if (found) return found;
+    }
+  }
+  if (typeof selectedMed === 'string') {
+    const found = meds.find((m) => m.id === selectedMed || m.label === selectedMed);
+    if (found) return found;
+  }
+  return meds.find((m) => m.tier === 'optimal') || meds.find((m) => m.tier === 'acceptable') || null;
+}
+
+function classifyExtraWarning(warning, caseData, selectedMed = null) {
+  const w = String(warning || '').trim();
+  const options = (caseData && caseData.options) || {};
+  const meal = options.correctMealTiming || '';
+  const duration = options.correctDuration || '';
+  const med = resolveSelectedMed(caseData, selectedMed);
+  const route = medRoute(med);
+
+  const detail = (category, penalty, reasonKey, extra = {}) => ({
+    warning: w, category, penalty, reasonKey, ...extra
+  });
+
+  // Contradictory counselling: conflicts with the dosing plan, route or clinical context.
+  if (w === WARNING_EMPTY_STOMACH && meal === 'With or after food') {
+    return detail('contradictory', 2, 'warning.reason.emptyStomachAfterFood');
+  }
+  if (w === 'Rinse mouth after inhaler' && !route.inhaled) {
+    return detail('contradictory', 2, 'warning.reason.inhalerRouteMismatch');
+  }
+  if (WARNING_EYE_ROUTE_WARNINGS.has(w) && !route.ophthalmic && !route.topical) {
+    return detail('contradictory', 2, 'warning.reason.eyeRouteMismatch');
+  }
+  if (WARNING_TOPICAL_ROUTE_WARNINGS.has(w) && !route.topical) {
+    return detail('contradictory', 2, 'warning.reason.topicalRouteMismatch');
+  }
+  if (w === 'Avoid smoking while using nicotine replacement' && !route.nicotine) {
+    return detail('contradictory', 2, 'warning.reason.nicotineReplacementMismatch');
+  }
+  if (WARNING_FLUID_SET.has(w)) {
+    const fluid = fluidRiskContexts(caseData);
+    if (fluid.contradictory.length) {
+      return detail('contradictory', 2, 'warning.reason.fluidRestriction', { contextKeys: fluid.contradictory });
+    }
+    if (fluid.cirrhosisAscites) {
+      return detail('off_target', 1, 'warning.reason.fluidCirrhosisAscites');
+    }
+    return detail('consistent', 0, null);
+  }
+
+  // Consistent / supportive counselling: safe, clinically aligned with the case.
+  if (w === WARNING_EMPTY_STOMACH) {
+    if (meal === 'Before food / Empty stomach' && route.oral) {
+      return detail('consistent', 0, null);
+    }
+  } else if (w === WARNING_FULL_COURSE) {
+    if (WARNING_CONSISTENT_FULL_COURSE_DURATIONS.has(duration)) {
+      return detail('consistent', 0, null);
+    }
+  } else if (w === WARNING_SEEK_EMERGENCY) {
+    return detail('consistent', 0, null);
+  } else if (WARNING_AVOID_ALCOHOL.has(w)) {
+    return detail('consistent', 0, null);
+  } else if (w === WARNING_STOP_THERAPY) {
+    if (WARNING_CONSISTENT_STOP_THERAPY_DURATIONS.has(duration)) {
+      return detail('consistent', 0, null);
+    }
+  }
+
+  // Everything else is harmless but not essential: gentle coaching note only.
+  return detail('off_target', 1, 'warning.reason.offTarget');
+}
+
+function warningReasonText(detail) {
+  if (!detail || !detail.reasonKey) return '';
+  const vars = {};
+  if (Array.isArray(detail.contextKeys) && detail.contextKeys.length) {
+    vars.context = detail.contextKeys.map((key) => t(key)).join(', ');
+  }
+  if (detail.reasonVars) Object.assign(vars, detail.reasonVars);
+  return t(detail.reasonKey, vars);
+}
+
+/** Small deterministic hash for rotating contextual distractor choices per case. */
+function stableHashCode(text) {
+  let hash = 2166136261;
+  const str = String(text || '');
+  for (let i = 0; i < str.length; i++) {
+    hash ^= str.charCodeAt(i);
+    hash = Math.imul(hash, 16777619);
+  }
+  return hash >>> 0;
+}
+
+function contextualWarningChoices(caseData) {
+  const o = caseData && caseData.options;
+  if (!o) return [];
+  const required = new Set(o.requiredWarnings || []);
+  const choices = [];
+  const add = (w) => {
+    if (w && !required.has(w) && WARNING_LIBRARY.includes(w) && !choices.includes(w)) choices.push(w);
+  };
+  const hash = stableHashCode(caseData.id || '');
+
+  if (o.correctMealTiming === 'Before food / Empty stomach' || o.correctMealTiming === 'With or after food') {
+    add(WARNING_EMPTY_STOMACH);
+  }
+
+  const fluid = fluidRiskContexts(caseData);
+  if (fluid.contradictory.length || fluid.cirrhosisAscites) {
+    add(WARNING_INCREASE_FLUID);
+    add(WARNING_INCREASE_FLUID_FIBER);
+  } else {
+    // Low-risk case: one of the fluid/fibre counselling lines is supportive (0% penalty).
+    add((hash & 1) ? WARNING_INCREASE_FLUID_FIBER : WARNING_INCREASE_FLUID);
+  }
+
+  const route = medRoute(firstLineMed(caseData));
+  const matchingRoutePool = [];
+  if (route.ophthalmic) {
+    matchingRoutePool.push('Do not wear contact lenses until cleared', 'Avoid contact with eyes');
+  } else if (route.topical) {
+    matchingRoutePool.push('Apply thinly to affected areas only', 'Wash hands before and after applying', 'Avoid contact with eyes');
+  } else if (route.inhaled) {
+    matchingRoutePool.push('Rinse mouth after inhaler');
+  }
+  if (matchingRoutePool.length) {
+    add(matchingRoutePool[hash % matchingRoutePool.length]);
+  }
+
+  // Route-mismatch distractors: every non-inhaled plan offers the inhaler-rinse
+  // warning, plus one deterministic warning from another incompatible route group.
+  const mismatchGroups = [
+    ['Do not wear contact lenses until cleared', 'Avoid contact with eyes'],
+    ['Apply thinly to affected areas only', 'Wash hands before and after applying'],
+    ['Avoid smoking while using nicotine replacement']
+  ];
+  for (let offset = 0; offset < mismatchGroups.length; offset++) {
+    const group = mismatchGroups[(hash + offset) % mismatchGroups.length];
+    const first = group[0];
+    if (first === 'Do not wear contact lenses until cleared' && (route.ophthalmic || route.topical)) continue;
+    if (first === 'Apply thinly to affected areas only' && route.topical) continue;
+    if (first === 'Avoid smoking while using nicotine replacement' && route.nicotine) continue;
+    add(group[(hash >>> 8) % group.length]);
+    break;
+  }
+  if (!route.inhaled) add('Rinse mouth after inhaler');
+
+  if (WARNING_CONSISTENT_STOP_THERAPY_DURATIONS.has(o.correctDuration)) {
+    add(WARNING_STOP_THERAPY);
+  }
+  if (WARNING_CONSISTENT_FULL_COURSE_DURATIONS.has(o.correctDuration)) {
+    add(WARNING_FULL_COURSE);
+  }
+  return choices.slice(0, 7);
+}
+
 function buildPrescriptionPad(caseData) {
   const o = caseData.options;
   els.rxPatientChip.textContent = `${caseData.patient.name} · ${t('chart.ageValue', { age: caseData.patient.age })} · ${L.specialty(caseData.specialty)}`;
+
+  // Step 0: one correct working diagnosis + three distinct same-specialty distractors, shuffled once per case.
+  const correctLabel = getDiagnosisLabel(caseData, state.lang);
+  const seenDiagnoses = new Set([correctLabel.toLowerCase()]);
+  const dxDistractors = [];
+  const dxPool = shuffle(state.cases.filter((c) => c.id !== caseData.id && c.specialty === caseData.specialty));
+  for (const candidate of dxPool) {
+    const label = getDiagnosisLabel(candidate, state.lang);
+    const key = label.toLowerCase();
+    if (!label || seenDiagnoses.has(key)) continue;
+    seenDiagnoses.add(key);
+    dxDistractors.push(candidate);
+    if (dxDistractors.length === 3) break;
+  }
+  const dxCases = shuffle([caseData, ...dxDistractors]);
+  els.diagnosisOptions.innerHTML = dxCases.map((c) => `
+    <label class="diagnosis-option">
+      <input type="radio" name="diagnosis" value="${escapeHTML(c.id)}" />
+      <span class="med-radio" aria-hidden="true"></span>
+      <span class="diagnosis-label">${escapeHTML(getDiagnosisLabel(c, state.lang))}</span>
+    </label>`).join('');
 
   const meds = shuffle(o.medications);
   els.medOptions.innerHTML = meds.map((m) => `
@@ -948,11 +1363,20 @@ function buildPrescriptionPad(caseData) {
   fillSelect(els.durSelect, DURATIONS, L.dur);
 
   const required = [...o.requiredWarnings];
-  const available = (WARNING_DISTRACTORS[caseData.specialty] || WARNING_DISTRACTORS.default)
-    .filter((w) => WARNING_LIBRARY.includes(w) && !required.includes(w));
-  const distractors = shuffle(available).slice(0, 4);
+  const contextual = contextualWarningChoices(caseData).filter((w) => !required.includes(w));
+  const targetCount = Math.max(4, Math.min(7, contextual.length + 2));
+  const distractors = [...contextual];
+  const available = shuffle((WARNING_DISTRACTORS[caseData.specialty] || WARNING_DISTRACTORS.default)
+    .filter((w) => WARNING_LIBRARY.includes(w) && !required.includes(w) && !distractors.includes(w)));
+  for (const w of available) {
+    if (distractors.length >= targetCount) break;
+    distractors.push(w);
+  }
   const filler = shuffle(WARNING_LIBRARY.filter((w) => !required.includes(w) && !distractors.includes(w)));
-  while (distractors.length < 4 && filler.length) distractors.push(filler.pop());
+  for (const w of filler) {
+    if (distractors.length >= targetCount) break;
+    distractors.push(w);
+  }
   const warningList = shuffle([...new Set([...required, ...distractors])]);
 
   els.warningOptions.innerHTML = warningList.map((w) => `
@@ -967,7 +1391,7 @@ function buildPrescriptionPad(caseData) {
 
 function syncOptionStyles(container) {
   container.querySelectorAll('input').forEach((input) => {
-    input.closest('.med-option, .warning-option')?.classList.toggle('selected', input.checked);
+    input.closest('.diagnosis-option, .med-option, .warning-option')?.classList.toggle('selected', input.checked);
   });
 }
 
@@ -988,8 +1412,10 @@ function handleOptionChange(e) {
 }
 
 function readSelection() {
+  const diagnosisInput = els.rxForm.querySelector('input[name="diagnosis"]:checked');
   const medInput = els.rxForm.querySelector('input[name="medication"]:checked');
   return {
+    diagnosisId: diagnosisInput ? diagnosisInput.value : null,
     medId: medInput ? medInput.value : null,
     freq: els.freqSelect.value,
     meal: els.mealSelect.value,
@@ -999,6 +1425,7 @@ function readSelection() {
 }
 
 function validateSelection(sel) {
+  if (!sel.diagnosisId) return { field: 'diagnosis', message: t('rx.error.diagnosis') };
   if (!sel.medId) return { field: 'med', message: t('rx.error.med') };
   if (!sel.freq) return { field: 'freq', message: t('rx.error.freq') };
   if (!sel.meal) return { field: 'meal', message: t('rx.error.meal') };
@@ -1008,7 +1435,8 @@ function validateSelection(sel) {
 }
 
 function focusField(field) {
-  if (field === 'med') els.medOptions.querySelector('input')?.focus();
+  if (field === 'diagnosis') els.diagnosisOptions.querySelector('input')?.focus();
+  else if (field === 'med') els.medOptions.querySelector('input')?.focus();
   else if (field === 'freq') els.freqSelect.focus();
   else if (field === 'meal') els.mealSelect.focus();
   else if (field === 'dur') els.durSelect.focus();
@@ -1028,6 +1456,7 @@ function isBenignCounselling(warning, selection) {
 function evaluatePrescription(caseData, med, sel) {
   const o = caseData.options;
   const outcomes = caseData.outcomes;
+  const diagnosisOK = sel.diagnosisId === caseData.id;
   const freqOK = sel.freq === o.correctFrequency;
   const mealOK = sel.meal === o.correctMealTiming;
   const durOK = sel.dur === o.correctDuration;
@@ -1040,10 +1469,16 @@ function evaluatePrescription(caseData, med, sel) {
   const scheduleErrors = (freqOK ? 0 : 1) + (mealOK ? 0 : 1) + (durOK ? 0 : 1);
 
   // Missing required warnings / extra non-required warnings are coaching tips only:
-  // -2% reputation per missed warning, -1% per extra warning, 0 for benign advice.
+  // -2% per missed required warning, -2% per contradictory extra warning,
+  // -1% per off-target extra warning, 0 for supportive/consistent advice.
+  const warningFeedback = extraWarnings.map((w) => classifyExtraWarning(w, caseData, med));
+  const supportiveWarnings = warningFeedback.filter((d) => d.category === 'consistent');
+  const contradictoryWarnings = warningFeedback.filter((d) => d.category === 'contradictory');
+  const offTargetWarnings = warningFeedback.filter((d) => d.category === 'off_target');
   const penalizedMissing = missingWarnings.filter((w) => !isBenignCounselling(w, sel));
-  const penalizedExtra = extraWarnings.filter((w) => !isBenignCounselling(w, sel));
-  const warningRepPenalty = penalizedMissing.length * 2 + penalizedExtra.length;
+  const warningRepPenalty = penalizedMissing.length * 2
+    + contradictoryWarnings.reduce((sum, d) => sum + d.penalty, 0)
+    + offTargetWarnings.reduce((sum, d) => sum + d.penalty, 0);
 
   let status;
   let outcomeKey;
@@ -1072,8 +1507,41 @@ function evaluatePrescription(caseData, med, sel) {
 
   return {
     status, outcomeKey, outcomeText, tier: med.tier,
+    diagnosisOK,
     freqOK, mealOK, durOK, warningsOK, medOK, scheduleErrors,
-    missingWarnings, extraWarnings, warningRepPenalty
+    missingWarnings, extraWarnings, warningFeedback,
+    supportiveWarnings, contradictoryWarnings, offTargetWarnings,
+    warningRepPenalty
+  };
+}
+
+/** Groups the extra-warning classifications for an entry (recomputing for legacy entries). */
+function warningFeedbackGroups(entry) {
+  let list = entry && entry.warningFeedback;
+  if (!Array.isArray(list)) {
+    const required = new Set((entry.caseData.options && entry.caseData.options.requiredWarnings) || []);
+    const extras = ((entry.selection && entry.selection.warnings) || []).filter((w) => !required.has(w));
+    list = extras.map((w) => classifyExtraWarning(w, entry.caseData, entry.med));
+  }
+  return {
+    all: list,
+    consistent: list.filter((d) => d.category === 'consistent'),
+    contradictory: list.filter((d) => d.category === 'contradictory'),
+    off_target: list.filter((d) => d.category === 'off_target')
+  };
+}
+
+/** Resolves the selected and correct diagnosis labels in the active language for an entry. */
+function diagnosisLabels(entry) {
+  const correctCase = entry.caseData;
+  const selectedCase = entry.diagnosisSelected
+    || state.cases.find((c) => c.id === (entry.selection && entry.selection.diagnosisId))
+    || null;
+  return {
+    selected: selectedCase ? getDiagnosisLabel(selectedCase, state.lang) : '',
+    correct: getDiagnosisLabel(correctCase, state.lang),
+    correctCase,
+    selectedCase
   };
 }
 
@@ -1122,10 +1590,13 @@ function scheduleIssues(entry) {
 /** Names the counselling gaps as coaching tips without implying they blocked the cure. */
 function warningCoachingNote(entry) {
   const missed = (entry.missingWarnings || []).map((w) => L.warn(w));
-  const extra = (entry.extraWarnings || []).map((w) => L.warn(w));
+  const feedback = warningFeedbackGroups(entry);
+  const contradictory = feedback.contradictory.map((d) => L.warn(d.warning));
+  const offTarget = feedback.off_target.map((d) => L.warn(d.warning));
   const parts = [];
   if (missed.length) parts.push(t('result.note.missed', { list: missed.join('; ') }));
-  if (extra.length) parts.push(t('result.note.extra', { list: extra.join('; ') }));
+  if (contradictory.length) parts.push(t('result.note.contradictory', { list: contradictory.join('; ') }));
+  if (offTarget.length) parts.push(t('result.note.offTarget', { list: offTarget.join('; ') }));
   if (!parts.length) return '';
   return ` ${t('result.note.warning', { detail: joinWithConjunction(parts) })}`;
 }
@@ -1158,15 +1629,15 @@ function buildOutcomeNarrative(entry) {
     || (ne ? t('result.wrongOutcome') : caseData.outcomes.wrong);
 
   // Wrong medication: use the case's outcomes.wrong narrative as-is.
-  if (entry.med.tier === 'wrong') return wrongOutcome;
+  if (entry.med.tier === 'wrong' || entry.med.tier === 'dangerous') return wrongOutcome;
 
-  // Correct drug but a wrong dosing pillar: use outcomes.wrong and name the exact
-  // schedule field(s) that were wrong (frequency, meal timing, duration).
+  // Appropriate medication (optimal/acceptable) with a wrong dosing pillar:
+  // confirm the drug choice was right, then name only the exact schedule
+  // field(s) that were wrong (frequency, meal timing, duration).
   const detail = joinWithConjunction(scheduleIssues(entry));
   if (!detail) return wrongOutcome;
-  return ne
-    ? `${wrongOutcome} औषधि समयतालिका त्रुटि: ${detail}।`
-    : `${wrongOutcome} Dosing schedule error: ${detail}.`;
+  const intro = t('result.scheduleErrorIntro');
+  return ne ? `${intro} ${detail}।` : `${intro} ${detail}.`;
 }
 
 function scoreFor(ev) {
@@ -1184,6 +1655,10 @@ function scoreFor(ev) {
     rep = 6; funds = 120;                                               // acceptable cure
   }
   rep -= (ev.warningRepPenalty || 0);
+  // Working diagnosis: +2% for the correct diagnosis, -2% for a wrong diagnosis.
+  // A wrong diagnosis is coaching feedback only and never changes the treatment status.
+  if (ev.diagnosisOK === true) rep += 2;
+  else if (ev.diagnosisOK === false) rep -= 2;
   return { rep, funds };
 }
 
@@ -1261,6 +1736,8 @@ function applyOutcome(caseData, med, sel, ev) {
     patient: caseData.patient,
     med,
     selection: { ...sel, warnings: [...sel.warnings] },
+    diagnosisOK: ev.diagnosisOK === true,
+    diagnosisSelected: state.cases.find((c) => c.id === sel.diagnosisId) || null,
     status: ev.status,
     outcomeKey: ev.outcomeKey,
     outcomeText: ev.outcomeText,
@@ -1278,6 +1755,10 @@ function applyOutcome(caseData, med, sel, ev) {
     warningRepPenalty: ev.warningRepPenalty || 0,
     missingWarnings: ev.missingWarnings,
     extraWarnings: ev.extraWarnings,
+    warningFeedback: ev.warningFeedback || [],
+    supportiveWarnings: ev.supportiveWarnings || [],
+    contradictoryWarnings: ev.contradictoryWarnings || [],
+    offTargetWarnings: ev.offTargetWarnings || [],
     repDelta: actualRep,
     fundsDelta: actualFunds,
     createdAt: Date.now()
@@ -1340,7 +1821,14 @@ function renderResult(entry, overReason) {
   }
 
   const o = entry.caseData.options;
+  const dx = diagnosisLabels(entry);
   const items = [];
+  if (entry.diagnosisOK) {
+    items.push(`<div class="breakdown-item ok" data-diagnosis="correct"><span class="bd-icon" aria-hidden="true">✓</span><span><strong>${escapeHTML(t('diagnosis.working'))}:</strong> ${escapeHTML(dx.correct)} <span class="dx-rep-note">(+2%)</span></span></div>`);
+  } else {
+    const dxWrongText = t('diagnosis.wrongCard', { selected: dx.selected || t('pearl.noneSelected'), correct: dx.correct }).replace(/^⚠️\s*/, '');
+    items.push(`<div class="breakdown-item tip" data-diagnosis="wrong"><span class="bd-icon" aria-hidden="true">⚠</span><span>${escapeHTML(dxWrongText)} <span class="dx-rep-note">(−2%)</span></span></div>`);
+  }
   const scheduleItem = (ok, labelKey, chosenText, correctText) => {
     // Every dosing pillar (frequency, meal timing, duration) must match exactly.
     const cls = ok ? 'ok' : 'bad';
@@ -1353,10 +1841,9 @@ function renderResult(entry, overReason) {
   items.push(scheduleItem(entry.durOK, 'result.duration', L.dur(entry.selection.dur), L.dur(o.correctDuration)));
 
   const missingWarnings = entry.missingWarnings || [];
-  const extraWarnings = entry.extraWarnings || [];
   const warningPenalty = entry.warningRepPenalty || 0;
   const missingPenalized = missingWarnings.filter((w) => !isBenignCounselling(w, entry.selection)).length;
-  const extraPenalized = extraWarnings.filter((w) => !isBenignCounselling(w, entry.selection)).length;
+  const feedback = warningFeedbackGroups(entry);
   if (entry.warningsOK) {
     items.push(`<div class="breakdown-item ok"><span class="bd-icon" aria-hidden="true">✓</span><span><strong>${escapeHTML(t('result.warnings'))}</strong> ${escapeHTML(t('result.warningsAll'))}</span></div>`);
   } else {
@@ -1364,12 +1851,17 @@ function renderResult(entry, overReason) {
     const noPenalty = missingPenalized === 0 ? ` (${t('result.noRepPenalty')})` : '';
     items.push(`<div class="breakdown-item tip"><span class="bd-icon" aria-hidden="true">⚠</span><span><strong>${escapeHTML(t(missedKey))}</strong> ${escapeHTML(missingWarnings.map(L.warn).join('; '))}${escapeHTML(noPenalty)}</span></div>`);
   }
-  if (extraWarnings.length) {
-    const noPenalty = extraPenalized === 0 ? ` (${t('result.noRepPenalty')})` : '';
-    items.push(`<div class="breakdown-item tip"><span class="bd-icon" aria-hidden="true">ℹ</span><span><strong>${escapeHTML(t('result.extraWarnings'))}</strong> ${escapeHTML(extraWarnings.map(L.warn).join('; '))}${escapeHTML(noPenalty)}</span></div>`);
+  if (feedback.consistent.length) {
+    items.push(`<div class="breakdown-item ok warning-feedback" data-warning-category="consistent"><span class="bd-icon" aria-hidden="true">✓</span><span><strong>${escapeHTML(t('result.supportiveCounselling'))}</strong> ${escapeHTML(feedback.consistent.map((d) => L.warn(d.warning)).join('; '))} <span class="warning-penalty-note">(${escapeHTML(t('result.noRepPenalty'))})</span></span></div>`);
+  }
+  for (const d of feedback.contradictory) {
+    items.push(`<div class="breakdown-item warn warning-feedback" data-warning-category="contradictory"><span class="bd-icon" aria-hidden="true">⚠</span><span><strong>${escapeHTML(t('result.contradictoryWarning'))}</strong> ${escapeHTML(L.warn(d.warning))}<span class="warning-reason">${escapeHTML(warningReasonText(d))}</span></span></div>`);
+  }
+  for (const d of feedback.off_target) {
+    items.push(`<div class="breakdown-item tip warning-feedback" data-warning-category="off_target"><span class="bd-icon" aria-hidden="true">ℹ</span><span><strong>${escapeHTML(t('result.offTargetWarning'))}</strong> ${escapeHTML(L.warn(d.warning))}<span class="warning-reason">${escapeHTML(warningReasonText(d))}</span></span></div>`);
   }
   if (warningPenalty > 0) {
-    items.push(`<div class="breakdown-item tip"><span class="bd-icon" aria-hidden="true">⚠</span><span>${escapeHTML(t('result.coachingPenalty', { n: warningPenalty }))}</span></div>`);
+    items.push(`<div class="breakdown-item tip warning-feedback coaching-summary"><span class="bd-icon" aria-hidden="true">⚠</span><span>${escapeHTML(t('result.coachingPenalty', { n: warningPenalty }))}</span></div>`);
   }
 
   const repClass = entry.repDelta > 0 ? 'plus' : entry.repDelta < 0 ? 'minus' : 'neutral';
@@ -1592,17 +2084,54 @@ function renderPearlContent(entryId) {
   const mealOK = entry.selection.meal === c.options.correctMealTiming;
   const durOK = entry.selection.dur === c.options.correctDuration;
   const missingRequired = c.options.requiredWarnings.filter((w) => !entry.selection.warnings.includes(w));
-  const counsellingOK = missingRequired.length === 0;
+  const feedback = warningFeedbackGroups(entry);
+  const hasCounsellingGap = missingRequired.length > 0 || feedback.contradictory.length > 0 || feedback.off_target.length > 0;
+  const counsellingTone = hasCounsellingGap ? 'warn' : 'good';
+  const counsellingBadge = hasCounsellingGap ? '⚠️' : '✓';
+  const counsellingBadgeTitle = missingRequired.length
+    ? t('review.chip.missedTitle')
+    : feedback.contradictory.length
+      ? t('review.chip.contradictoryTitle')
+      : feedback.off_target.length
+        ? t('review.chip.offTargetTitle')
+        : t('review.correct');
   const rxBox = (labelKey, value, tone, badge, badgeTitle) => `<div class="pearl-rx-item is-${tone}">
       <span class="pearl-rx-label">${escapeHTML(t(labelKey))}<em class="pearl-rx-badge" title="${escapeHTML(badgeTitle)}">${badge}</em></span>
       <strong>${escapeHTML(value)}</strong>
     </div>`;
+  const dx = diagnosisLabels(entry);
+  const dxCard = entry.diagnosisOK
+    ? `<div class="pearl-rx-item pearl-rx-item--wide pearl-dx-card is-good" data-diagnosis="correct">
+        <span class="pearl-dx-title"><span class="pearl-dx-mark" aria-hidden="true">✓</span> ${escapeHTML(t('diagnosis.working'))}</span>
+        <strong>${escapeHTML(dx.correct)}</strong>
+      </div>`
+    : `<div class="pearl-rx-item pearl-rx-item--wide pearl-dx-card is-warn" data-diagnosis="wrong">
+        <strong>${escapeHTML(t('diagnosis.wrongCard', { selected: dx.selected || t('pearl.noneSelected'), correct: dx.correct }))}</strong>
+      </div>`;
   const rxBoxes = [
+    dxCard,
     rxBox('pearl.yourMed', entry.med.label, medOK ? 'good' : 'bad', medOK ? '✓' : '✗', t(medOK ? 'review.correct' : 'review.incorrect')),
     rxBox('pearl.freq', L.freq(entry.selection.freq), freqOK ? 'good' : 'bad', freqOK ? '✓' : '✗', t(freqOK ? 'review.correct' : 'review.incorrect')),
     rxBox('pearl.meal', L.meal(entry.selection.meal), mealOK ? 'good' : 'bad', mealOK ? '✓' : '✗', t(mealOK ? 'review.correct' : 'review.incorrect')),
     rxBox('pearl.duration', L.dur(entry.selection.dur), durOK ? 'good' : 'bad', durOK ? '✓' : '✗', t(durOK ? 'review.correct' : 'review.incorrect')),
-    rxBox('pearl.counselling', selectedWarnings, counsellingOK ? 'good' : 'warn', counsellingOK ? '✓' : '⚠️', t(counsellingOK ? 'review.correct' : 'review.chip.missed'))
+    rxBox('pearl.counselling', selectedWarnings, counsellingTone, counsellingBadge, counsellingBadgeTitle)
+  ].join('');
+  const warningFeedbackCards = [
+    ...feedback.consistent.map((d) => `<div class="pearl-rx-item pearl-rx-item--wide is-good warning-feedback" data-warning-category="consistent">
+        <span class="pearl-rx-label">${escapeHTML(t('result.supportiveCounselling'))}<em class="pearl-rx-badge" title="${escapeHTML(t('review.chip.supportiveTitle'))}">✓</em></span>
+        <strong>${escapeHTML(L.warn(d.warning))}</strong>
+        <p class="warning-reason">${escapeHTML(t('result.noRepPenalty'))}</p>
+      </div>`),
+    ...feedback.contradictory.map((d) => `<div class="pearl-rx-item pearl-rx-item--wide is-warn warning-feedback" data-warning-category="contradictory">
+        <span class="pearl-rx-label">${escapeHTML(t('result.contradictoryWarning'))}<em class="pearl-rx-badge" title="${escapeHTML(t('review.chip.contradictoryTitle'))}">⚠</em></span>
+        <strong>${escapeHTML(L.warn(d.warning))}</strong>
+        <p class="warning-reason">${escapeHTML(warningReasonText(d))}</p>
+      </div>`),
+    ...feedback.off_target.map((d) => `<div class="pearl-rx-item pearl-rx-item--wide is-note warning-feedback" data-warning-category="off_target">
+        <span class="pearl-rx-label">${escapeHTML(t('result.offTargetWarning'))}<em class="pearl-rx-badge" title="${escapeHTML(t('review.chip.offTargetTitle'))}">ℹ</em></span>
+        <strong>${escapeHTML(L.warn(d.warning))}</strong>
+        <p class="warning-reason">${escapeHTML(warningReasonText(d))}</p>
+      </div>`)
   ].join('');
 
   els.pearlContent.innerHTML = `
@@ -1625,6 +2154,7 @@ function renderPearlContent(entryId) {
     </div>
     <div class="pearl-rx">
       ${rxBoxes}
+      ${warningFeedbackCards}
       <div class="pearl-rx-item"><span class="pearl-rx-label">${escapeHTML(t('pearl.repChange'))}</span><strong>${entry.repDelta > 0 ? '+' : ''}${entry.repDelta}% · ${escapeHTML(t('result.funds'))} ${entry.fundsDelta >= 0 ? '+' : '-'}${formatMoney(Math.abs(entry.fundsDelta))}</strong></div>
     </div>
     <div class="pearl-section pearl-callout pearl-callout--approach">
@@ -1740,8 +2270,11 @@ function renderReviewCard(entry) {
     reviewComponent({ label: t('result.duration'), value: L.dur(o.correctDuration), ok: true })
   ].join('');
 
-  // Warnings are coaching tips: ✓ required, ℹ extra, ⚠ missed — never red errors that imply treatment failure.
+  // Warnings are coaching tips: ✓ required/supportive, ⚠ contradictory, ℹ off-target, ⚠ missed —
+  // never red errors that imply treatment failure.
   const selectedWarnings = entry.selection.warnings || [];
+  const feedback = warningFeedbackGroups(entry);
+  const feedbackByWarning = new Map(feedback.all.map((d) => [d.warning, d]));
   const warningChips = [];
   for (const w of selectedWarnings) {
     const required = o.requiredWarnings.includes(w);
@@ -1750,9 +2283,20 @@ function renderReviewCard(entry) {
           <span class="chip-mark" aria-hidden="true">✓</span>${escapeHTML(L.warn(w))}
         </span>`);
     } else {
-      warningChips.push(`<span class="plan-chip tip" title="${escapeHTML(t('review.chip.extraTitle'))}">
-          <span class="chip-mark" aria-hidden="true">ℹ</span>${escapeHTML(L.warn(w))}<em>${escapeHTML(t('review.chip.extra'))}</em>
-        </span>`);
+      const d = feedbackByWarning.get(w) || classifyExtraWarning(w, c, entry.med);
+      if (d.category === 'consistent') {
+        warningChips.push(`<span class="plan-chip ok supportive" data-warning-category="consistent" title="${escapeHTML(t('review.chip.supportiveTitle'))}">
+            <span class="chip-mark" aria-hidden="true">✓</span>${escapeHTML(L.warn(w))}<em>${escapeHTML(t('review.chip.supportive'))}</em>
+          </span>`);
+      } else if (d.category === 'contradictory') {
+        warningChips.push(`<span class="plan-chip tip contradictory" data-warning-category="contradictory" title="${escapeHTML(t('review.chip.contradictoryTitle'))}">
+            <span class="chip-mark" aria-hidden="true">⚠</span>${escapeHTML(L.warn(w))}<em>${escapeHTML(t('review.chip.contradictory'))}</em>
+          </span>`);
+      } else {
+        warningChips.push(`<span class="plan-chip tip off-target" data-warning-category="off_target" title="${escapeHTML(t('review.chip.offTargetTitle'))}">
+            <span class="chip-mark" aria-hidden="true">ℹ</span>${escapeHTML(L.warn(w))}<em>${escapeHTML(t('review.chip.offTarget'))}</em>
+          </span>`);
+      }
     }
   }
   if (!selectedWarnings.length) {
@@ -1762,17 +2306,24 @@ function renderReviewCard(entry) {
   for (const w of missingWarnings) {
     warningChips.push(`<span class="plan-chip tip" title="${escapeHTML(t('review.chip.missedTitle'))}"><span class="chip-mark" aria-hidden="true">⚠</span>${escapeHTML(L.warn(w))}<em>${escapeHTML(t('review.chip.missed'))}</em></span>`);
   }
-  const extraWarnings = entry.extraWarnings || [];
-  const hasCoachingGap = !entry.warningsOK || extraWarnings.length > 0;
+  const hasCoachingGap = !entry.warningsOK || feedback.contradictory.length > 0 || feedback.off_target.length > 0;
+  const coachingDetails = [...feedback.contradictory, ...feedback.off_target]
+    .map((d) => `<span class="plan-coaching-detail" data-warning-category="${d.category}"><strong>${escapeHTML(L.warn(d.warning))}:</strong> ${escapeHTML(warningReasonText(d))}</span>`)
+    .join('');
   const coachingNote = hasCoachingGap
     ? `<div class="plan-coaching-note">${escapeHTML((entry.warningRepPenalty || 0) > 0
         ? t('review.coachingPenalty', { n: entry.warningRepPenalty })
-        : t('review.coachingNoPenalty'))}</div>`
+        : t('review.coachingNoPenalty'))}${coachingDetails ? `<span class="plan-coaching-details">${coachingDetails}</span>` : ''}</div>`
     : '';
   const coveredCount = o.requiredWarnings.length - missingWarnings.length;
   const essentialChips = o.requiredWarnings
     .map((w) => `<span class="plan-chip ok"><span class="chip-mark" aria-hidden="true">✓</span>${escapeHTML(L.warn(w))}</span>`)
     .join('');
+
+  const dx = diagnosisLabels(entry);
+  const dxReview = entry.diagnosisOK
+    ? `<div class="review-diagnosis is-good" data-diagnosis="correct"><span aria-hidden="true">✓</span><span>${escapeHTML(t('diagnosis.working'))}: <strong>${escapeHTML(dx.correct)}</strong></span></div>`
+    : `<div class="review-diagnosis is-warn" data-diagnosis="wrong"><span>${escapeHTML(t('diagnosis.wrongCard', { selected: dx.selected || t('pearl.noneSelected'), correct: dx.correct }))}</span></div>`;
 
   return `
     <article class="review-card" data-status="${entry.status}">
@@ -1785,6 +2336,7 @@ function renderReviewCard(entry) {
         <span class="status-badge">${escapeHTML(statusText(entry.status, 'full'))}</span>
       </div>
       <p class="review-card-outcome">${escapeHTML(buildOutcomeNarrative(entry))}</p>
+      ${dxReview}
       <div class="review-boxes${isValidAlternative ? ' review-boxes--stacked' : ''}">
         <section class="review-plan-box plan-box--rx${isValidAlternative ? ' plan-box--valid-alt' : ''}" data-tone="${tone}" aria-label="${escapeHTML(`${t('review.rx.kicker')}: ${rxHeadline}`)}">
           <header class="plan-box-head">
@@ -1977,6 +2529,7 @@ function bindClinicEvents() {
     }, true);
   });
 
+  els.diagnosisOptions.addEventListener('change', handleOptionChange);
   els.medOptions.addEventListener('change', handleOptionChange);
   els.warningOptions.addEventListener('change', handleOptionChange);
   [els.freqSelect, els.mealSelect, els.durSelect].forEach((select) => {
