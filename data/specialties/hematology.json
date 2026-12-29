@@ -24,6 +24,14 @@
         "Heavy menstrual bleeding",
         "Hemoglobin 9.2 g/dL, ferritin low (microcytic anemia)",
         "Drinks milk and tea with every meal"
+      ],
+      "history_ne": [
+        "धेरै महिनावारी रक्तस्राव",
+        "हिमोग्लोबिन 9.2 g/dL, फेरिटिन कम (माइक्रोसाइटिक रक्तअल्पता)",
+        "हरेक खानासँग दूध र चिया पिउने"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "I feel exhausted all the time and get winded just walking up stairs. My blood tests from last week showed low iron and low hemoglobin.",
@@ -98,6 +106,14 @@
         "66-year-old man presenting with 2 months of progressive fatigue, pallor, exertional dyspnea, and a newly diagnosed microcytic hypochromic anemia (Hemoglobin 8.8 g/dL, MCV 68 fL, elevated RDW 18.5%, serum ferritin 9 ng/mL, low serum iron, elevated TIBC, transferrin saturation 5%)",
         "No overt hematemesis or melena, positive fecal occult blood test (FOBT), and no prior colonoscopy or upper endoscopy (Iron Deficiency Anemia in an Older Man / Postmenopausal Woman — Occult GI Malignancy Until Proven Otherwise)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "६६ वर्षीय पुरुष, २ महिनादेखि बढ्दै गएको थकान, शरीर फिक्का देखिने, परिश्रममा सास फेर्न गाह्रो हुने र नयाँ पहिचान भएको माइक्रोसाइटिक हाइपोक्रोमिक रक्तअल्पता (हिमोग्लोबिन 8.8 g/dL, MCV 68 fL, RDW 18.5% बढेको, सीरम फेरिटिन 9 ng/mL, सीरम फलाम कम, TIBC बढेको, ट्रान्सफेरिन संतृप्ति 5%)",
+        "स्पष्ट रगत बान्ता वा कालो दिसा छैन, दिसामा लुकेको रगत परीक्षण (FOBT) सकारात्मक, र पहिले कोलोनोस्कोपी वा माथिल्लो ग्यास्ट्रोइन्टेस्टाइनल इन्डोस्कोपी गरेको छैन (वृद्ध पुरुष/रजोनिवृत्तिपछिका महिलामा फलामको कमीबाट हुने रक्तअल्पता — अन्यथा प्रमाणित नभएसम्म लुकेको ग्यास्ट्रोइन्टेस्टाइनल क्यान्सर मान्नुपर्ने)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am sixty-six and feel tired and short of breath walking uphill, and my blood tests show microcytic anemia with hemoglobin of 8.8, MCV of 68, low ferritin of 9 ng/mL, and a positive stool occult blood test.",
@@ -173,6 +189,14 @@
         "61-year-old woman (with history of Hashimoto's thyroiditis) presenting with 4 months of fatigue, sore beefy red tongue (atrophic glossitis), symmetric numbness/tingling in both feet, loss of vibration and proprioception in the toes, positive Romberg sign, and brisk patellar reflexes with absent ankle jerks (subacute combined degeneration of dorsal columns & corticospinal tracts)",
         "Labs confirm Megaloblastic Anemia from Vitamin B12 Deficiency: Hemoglobin 8.4 g/dL, MCV 118 fL (>100 fL), peripheral blood smear showing macro-ovalocytes and hypersegmented neutrophils (>=6 nuclear lobes), low serum Vitamin B12 (110 pg/mL), elevated methylmalonic acid (MMA) and homocysteine, and positive Anti-Intrinsic Factor antibodies (Pernicious Anemia)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "६१ वर्षीया महिला (हासिमोटो थाइरोइडाइटिसको इतिहाससहित), ४ महिनादेखि थकान, दुख्ने रातो मासुजस्तो जिब्रो (एट्रोफिक ग्लोसाइटिस), दुवै खुट्टामा समान रूपमा सुन्निने/झमझमाउने, औंलामा कम्पन र शरीरको स्थिति बोध घटेको, रोमबर्ग परीक्षण सकारात्मक, र घुँडाको पटेला रिफ्लेक्स बढेको तर एन्कल जर्क अभाव (पछाडिको स्तम्भ र कर्टिकोस्पाइनल ट्र्याक्टको सबएक्युट कम्बाइन्ड डिजेनेरेसन)",
+        "प्रयोगशाला जाँचले भिटामिन B12 कमीबाट भएको मेगालोब्लास्टिक रक्तअल्पता पुष्टि गर्छ: हिमोग्लोबिन 8.4 g/dL, MCV 118 fL (>100 fL), परिधीय रक्त स्मियरमा ठूला अण्डाकार कोष र धेरै खण्ड भएका न्युट्रोफिल (>=6 केन्द्रक खण्ड), सीरम भिटामिन B12 कम (110 pg/mL), मेथिलमालोनिक एसिड (MMA) र होमोसिस्टिन बढेको, र एन्टी-इन्ट्रिन्सिक फ्याक्टर एन्टिबडी सकारात्मक (पर्निसियस एनिमिया)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have fatigue, a sore smooth red tongue, numbness and poor balance in my feet, macrocytic anemia with MCV of 118, hypersegmented neutrophils on blood smear, low Vitamin B12 of 110, high methylmalonic acid, and positive intrinsic factor antibodies.",
@@ -248,6 +272,14 @@
         "49-year-old man with chronic alcohol use disorder and a poor diet lacking fresh green leafy vegetables ('tea-and-toast' / alcohol diet) presenting with fatigue, pallor, and glossitis, with NO peripheral neuropathy, intact vibration/proprioception, and normal gait",
         "Labs show megaloblastic macrocytic anemia (Hemoglobin 8.9 g/dL, MCV 114 fL, hypersegmented neutrophils on peripheral smear), low serum Folate (1.8 ng/mL), NORMAL serum Vitamin B12 (480 pg/mL), NORMAL Methylmalonic Acid (MMA), and elevated Homocysteine (Folate Deficiency Anemia)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "४९ वर्षीय पुरुष, दीर्घकालीन मद्यपान विकार र ताजा हरियो पातदार तरकारी नभएको कमी आहार ('चिया र टोस्ट'/मद्यपान प्रधान आहार) सहित, थकान, शरीर फिक्का देखिने र जिब्रो सुजिएको (ग्लोसाइटिस) लक्षणका साथ आएको; परिधीय न्युरोप्याथी छैन, कम्पन/शरीर स्थिति बोध अक्षत, र हिँडाइ सामान्य",
+        "जाँचमा मेगालोब्लास्टिक म्याक्रोसाइटिक रक्तअल्पता (हिमोग्लोबिन 8.9 g/dL, MCV 114 fL, परिधीय स्मियरमा धेरै खण्ड भएका न्युट्रोफिल), सीरम फोलेट कम (1.8 ng/mL), सीरम भिटामिन B12 सामान्य (480 pg/mL), मेथिलमालोनिक एसिड (MMA) सामान्य, र होमोसिस्टिन बढेको (फोलेट कमीबाट हुने रक्तअल्पता)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I drink alcohol regularly and rarely eat vegetables, and my blood tests show macrocytic anemia with MCV of 114, hypersegmented neutrophils, low folate of 1.8, normal Vitamin B12, normal methylmalonic acid, and no numbness or balance trouble.",
@@ -323,6 +355,14 @@
         "57-year-old woman with active seropositive Rheumatoid Arthritis and elevated inflammatory markers (ESR 68 mm/hr, CRP 4.6 mg/dL) presenting with mild-to-moderate fatigue",
         "Labs confirm Anemia of Chronic Disease (Anemia of Inflammation): normocytic normochromic anemia (Hemoglobin 9.8 g/dL, MCV 84 fL), low serum Iron (34 mcg/dL), LOW Total Iron-Binding Capacity (TIBC 195 mcg/dL), normal-to-low transferrin saturation (17%), and ELEVATED serum Ferritin (340 ng/mL — IL-6-induced hepatic Hepcidin locks iron inside macrophages!) with normal B12/folate/renal function",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "५७ वर्षीया महिला, सक्रिय सिरोसकारात्मक रुमेटोइड आर्थ्राइटिस र सुजन मार्कर बढेको (ESR 68 mm/hr, CRP 4.6 mg/dL) सहित, हल्कादेखि मध्यम थकान लिएर आएकी",
+        "जाँचले दीर्घकालीन रोगको रक्तअल्पता (सुजनजन्य रक्तअल्पता) पुष्टि गर्छ: नर्मोसाइटिक नर्मोक्रोमिक रक्तअल्पता (हिमोग्लोबिन 9.8 g/dL, MCV 84 fL), सीरम फलाम कम (34 mcg/dL), कुल फलाम बाँध्ने क्षमता (TIBC 195 mcg/dL) कम, ट्रान्सफेरिन संतृप्ति सामान्यदेखि कम (17%), र सीरम फेरिटिन बढेको (340 ng/mL — IL-6 ले उत्तेजित कलेजोको हेप्सिडिनले फलामलाई म्याक्रोफेजभित्र बन्द गर्छ!) साथै B12/फोलेट/मिर्गौला कार्य सामान्य",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have active rheumatoid arthritis with high ESR and CRP, and my blood test shows hemoglobin of 9.8, MCV of 84, low serum iron, low TIBC, and high ferritin of 340 ng/mL.",
@@ -398,6 +438,14 @@
         "28-year-old asymptomatic Mediterranean/South Asian man referred after a routine CBC showed marked microcytosis (MCV 62 fL) with only minimal anemia (Hemoglobin 11.8 g/dL) and a paradoxically ELEVATED Red Blood Cell count (RBC 6.2 million/uL; Mentzer Index MCV/RBC = 62 / 6.2 = 10.0 <13!)",
         "Peripheral blood smear shows microcytes and target cells, serum ferritin (145 ng/mL) and serum iron/TIBC are completely NORMAL, and Hemoglobin Electrophoresis reveals elevated Hemoglobin A2 (5.4%; normal <3.5%) and mildly elevated HbF (Beta-Thalassemia Minor / Trait)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "२८ वर्षीय लक्षणरहित भूमध्यसागरीय/दक्षिण एसियाली पुरुष, नियमित CBC मा उल्लेखनीय माइक्रोसाइटोसिस (MCV 62 fL) तर न्यूनतम मात्र रक्तअल्पता (हिमोग्लोबिन 11.8 g/dL) र विरोधाभासी रूपमा RBC संख्या बढेको (RBC 6.2 मिलियन/uL; मेंट्जर इन्डेक्स MCV/RBC = 62 / 6.2 = 10.0 <13!) देखिएपछि रेफर गरिएको",
+        "परिधीय रक्त स्मियरमा माइक्रोसाइट र टार्गेट कोष, सीरम फेरिटिन (145 ng/mL) र सीरम फलाम/TIBC पूर्ण रूपमा सामान्य, र हिमोग्लोबिन इलेक्ट्रोफोरेसिसमा हिमोग्लोबिन A2 बढेको (5.4%; सामान्य <3.5%) र HbF थोरै बढेको (बिटा-थालेसिमिया माइनर/ट्रेट)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I feel completely healthy, and my routine blood test showed small red blood cells with MCV of 62, mild hemoglobin of 11.8, high red blood cell count of 6.2 million, normal ferritin, and elevated Hemoglobin A2 of 5.4% on electrophoresis.",
@@ -473,6 +521,14 @@
         "26-year-old man who started Primaquine (or Dapsone / Trimethoprim-Sulfamethoxazole / ate fava beans) 3 days ago and now presents with acute jaundice, dark tea-colored urine (hemoglobinuria), back pain, and fatigue",
         "Labs show acute intravascular and extravascular hemolytic anemia: Hemoglobin dropped from 14.5 to 8.6 g/dL, elevated reticulocyte count (7.8%), elevated LDH (890 U/L), elevated indirect bilirubin (4.2 mg/dL), undetectable haptoglobin (<10 mg/dL), negative Direct Coombs test, and peripheral blood smear showing 'bite cells' (degmacytes) and supravital stain 'Heinz bodies' (X-linked Glucose-6-Phosphate Dehydrogenase [G6PD] Deficiency)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "२६ वर्षीय पुरुष, ३ दिनअघि प्राइमाक्विन (वा ड्याप्सोन/ट्राइमेथोप्रिम-सल्फामेथोक्साजोल सुरु गरेको वा फाभा बीन खाएको) सुरु गरेपछि अचानक कमला, चिया रङको गाढा पिसाब (हिमोग्लोबिनुरिया), कम्मर दुख्ने र थकान लिएर आएको",
+        "जाँचमा अचानक भित्र र बाहिर दुवैतर्फ रक्तनष्ट हुने हेमोलिटिक रक्तअल्पता: हिमोग्लोबिन 14.5 बाट 8.6 g/dL मा घटेको, रेटिकुलोसाइट संख्या बढेको (7.8%), LDH बढेको (890 U/L), इन्डाइरेक्ट बिलिरुबिन बढेको (4.2 mg/dL), ह्याप्टोग्लोबिन पत्ता नलाग्ने (<10 mg/dL), डाइरेक्ट कुम्ब्स परीक्षण नकारात्मक, र परिधीय रक्त स्मियरमा 'बाइट सेल' र सुप्राभाइटल स्टेनमा 'हेइन्ज बडी' (X-लिंक्ड ग्लुकोज-6-फस्फेट डिहाइड्रोजिनेज [G6PD] कमी)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, three days after starting Primaquine medication, I turned jaundiced with dark cola-colored urine and fatigue, and my labs show acute hemolytic anemia with high LDH, high indirect bilirubin, low haptoglobin, and bite cells with Heinz bodies on blood smear.",
@@ -548,6 +604,14 @@
         "16-year-old boy with autosomal dominant family history of jaundice and early pigmented gallstones presenting with chronic fatigue, mild scleral icterus, and palpable splenomegaly (4 cm below left costal margin)",
         "Labs show chronic extravascular hemolytic anemia: Hemoglobin 9.4 g/dL, elevated reticulocyte count (9.2%), ELEVATED Mean Corpuscular Hemoglobin Concentration (MCHC 36.8 g/dL >36 g/dL), negative Direct Coombs test, peripheral smear packed with small dark round spherocytes lacking central pallor, and positive Osmotic Fragility / EMA-binding flow cytometry test (Hereditary Spherocytosis — Ankyrin / Spectrin / Band 3 Defect)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "१६ वर्षीय किशोर, कमला र कम उमेरमै रङ्गीन पित्तथैलीको ढुङ्गाको अटोसोमल डोमिनेन्ट पारिवारिक इतिहाससहित, दीर्घकालीन थकान, हल्का आँखाको सेतो भाग पहेँलो हुने, र छामेर देखिने प्लिहा बढेको (बायाँ पसलाको तल्लो किनाराभन्दा ४ सेमी तल) लिएर आएको",
+        "जाँचमा दीर्घकालीन बाहिरी हेमोलिटिक रक्तअल्पता: हिमोग्लोबिन 9.4 g/dL, रेटिकुलोसाइट संख्या बढेको (9.2%), औसत कोषीय हिमोग्लोबिन सान्द्रता (MCHC 36.8 g/dL >36 g/dL) बढेको, डाइरेक्ट कुम्ब्स परीक्षण नकारात्मक, परिधीय स्मियरमा केन्द्रीय फिक्कापन नभएका साना गाढा गोलाकार स्फेरोसाइट धेरै, र अस्मोटिक फ्रेजिलिटी/EMA-बाइन्डिङ फ्लो साइटोमेट्री परीक्षण सकारात्मक (वंशानुगत स्फेरोसाइटोसिस — एन्काइरिन/स्पेक्ट्रिन/ब्यान्ड 3 दोष)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have lifelong mild jaundice, an enlarged spleen, pigmented gallstones, high reticulocytes, elevated MCHC of 36.8 g/dL, negative Coombs test, round spherocytes without central pallor on blood smear, and positive osmotic fragility.",
@@ -623,6 +687,14 @@
         "44-year-old woman with systemic lupus erythematosus (SLE) presenting with 1 week of progressive fatigue, dyspnea, scleral icterus, and palpable splenomegaly",
         "Labs show acute extravascular hemolytic anemia: Hemoglobin 7.8 g/dL, elevated reticulocyte count (11.4%), elevated indirect bilirubin (3.8 mg/dL), elevated LDH (680 U/L), low haptoglobin, spherocytes on peripheral smear, and a strongly POSITIVE Direct Antiglobulin (Direct Coombs) Test for IgG warm autoantibodies (Warm Autoimmune Hemolytic Anemia — wAIHA)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "४४ वर्षीया महिला, प्रणालीगत ल्युपस एरिथेमाटोसस (SLE) सहित, १ हप्तादेखि बढ्दै गएको थकान, सास फेर्न गाह्रो हुने, आँखाको सेतो भाग पहेँलो हुने र छामेर देखिने प्लिहा बढेको लिएर आएकी",
+        "जाँचमा अचानक बाहिरी हेमोलिटिक रक्तअल्पता: हिमोग्लोबिन 7.8 g/dL, रेटिकुलोसाइट संख्या बढेको (11.4%), इन्डाइरेक्ट बिलिरुबिन बढेको (3.8 mg/dL), LDH बढेको (680 U/L), ह्याप्टोग्लोबिन कम, परिधीय स्मियरमा स्फेरोसाइट, र IgG वार्म अटोएन्टिबडीका लागि डाइरेक्ट एन्टिग्लोबुलिन (डाइरेक्ट कुम्ब्स) परीक्षण बलियो रूपमा सकारात्मक (वार्म अटोइम्युन हेमोलिटिक एनिमिया — wAIHA)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have lupus and developed sudden fatigue and yellow eyes over one week, and my blood tests show hemoglobin of 7.8, high reticulocytes, spherocytes on blood smear, and a strongly positive Direct Coombs test for IgG.",
@@ -698,6 +770,14 @@
         "63-year-old man (recovering from atypical Mycoplasma pneumoniae pneumonia) presenting with painful dusky purple-blue discoloration of his fingertips, toes, earlobes, and nose tip (acrocyanosis / livedo reticularis) whenever exposed to cold winter air, accompanied by dark urine and fatigue",
         "Labs show hemolytic anemia (Hemoglobin 8.7 g/dL, elevated LDH, indirect bilirubin, low haptoglobin), peripheral smear showing dramatic RBC clumping/agglutination that resolves when warmed to 37°C, elevated cold agglutinin titer, and Direct Coombs test positive for Complement C3d ONLY (negative for IgG) (Cold Agglutinin Disease — IgM Cold AIHA)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "६३ वर्षीय पुरुष (एटिपिकल माइकोप्लाज्मा न्युमोनिया निमोनियाबाट सुधार हुँदै गरेको), जाडोको चिसो हावामा पर्दा औंलाको टुप्पो, खुट्टाका औंला, कानको लोती र नाकको टुप्पोमा दुख्ने गाढा नीलो-बैजनी रङ परिवर्तन (एक्रोसायनोसिस/लिभिडो रेटिकुलारिस) हुने, गाढा पिसाब र थकानसहित आएको",
+        "जाँचमा हेमोलिटिक रक्तअल्पता (हिमोग्लोबिन 8.7 g/dL, LDH र इन्डाइरेक्ट बिलिरुबिन बढेको, ह्याप्टोग्लोबिन कम), परिधीय स्मियरमा ३७°C मा तताउँदा हराउने उल्लेखनीय RBC जमघट/एग्लुटिनेसन, कोल्ड एग्लुटिनिन टाइटर बढेको, र डाइरेक्ट कुम्ब्स परीक्षण कम्प्लिमेन्ट C3d का लागि मात्र सकारात्मक (IgG नकारात्मक) (कोल्ड एग्लुटिनिन रोग — IgM कोल्ड AIHA)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, whenever I step into cold air after a recent lung infection, my fingers, toes, ears, and nose turn painful purple-blue with dark urine, and my blood smear shows red blood cells clumping together with a positive Coombs test for C3d complement only.",
@@ -773,6 +853,14 @@
         "22-year-old man with known Homozygous Sickle Cell Disease (HbSS — glutamic acid to valine substitution at position 6 of beta-globin) presenting to the ER with 6 hours of severe, throbbing pain in his lower back, ribs, and bilateral thighs triggered by dehydration and cold weather",
         "Clear lungs on exam and chest X-ray (excluding Acute Chest Syndrome), oxygen saturation 98% on room air, afebrile, Hemoglobin 8.2 g/dL (at his steady-state baseline), elevated reticulocytes (12%), and peripheral blood smear showing crescentic sickled erythrocytes and Howell-Jolly bodies (functional asplenia) (Uncomplicated Acute Vaso-Occlusive Pain Crisis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "२२ वर्षीय पुरुष, ज्ञात होमोजाइगस सिकल सेल रोग (HbSS — बिटा-ग्लोबिनको ६ औं स्थानमा ग्लुटामिक एसिडको ठाउँमा भ्यालिन प्रतिस्थापन) सहित, पानी कमी र चिसो मौसमले उत्तेजित भई तल्लो कम्मर, पसला र दुवै तिघ्रामा ६ घण्टादेखि तीव्र, धड्किने दुखाइ लिएर आपतकालीन कक्षमा आएको",
+        "जाँच र छातीको एक्स-रेमा फोक्सो सफा (एक्युट चेस्ट सिन्ड्रोम नकारेर), कोठाको हावामा अक्सिजन संतृप्ति 98%, ज्वरो नभएको, हिमोग्लोबिन 8.2 g/dL (उनको स्थिर अवस्थाको आधारभूत स्तर), रेटिकुलोसाइट बढेको (12%), र परिधीय रक्त स्मियरमा हँसियाजस्तो सिकल कोष र होवेल-जोली बडी (कार्यात्मक रूपमा प्लिहा निष्क्रिय) (जटिलता नभएको एक्युट भासो-ओक्लुसिभ दुखाइ संकट)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have sickle cell disease and came to the emergency room with severe agonizing pain in my lower back and both thighs after getting dehydrated, with clear lungs, 98% oxygen saturation, and hemoglobin at my usual baseline of 8.2.",
@@ -848,6 +936,14 @@
         "19-year-old man with Homozygous Sickle Cell Disease (HbSS) admitted 2 days ago for a vaso-occlusive pain crisis who now develops acute pleuritic chest pain, fever (38.6°C), cough, tachypnea (RR 28/min), hypoxemia (SpO2 87% on room air), and a NEW pulmonary infiltrate on chest X-ray",
         "Hemoglobin dropped from 8.4 to 6.6 g/dL with multilobar infiltrate progressing on chest imaging (Acute Chest Syndrome — #1 cause of death in Sickle Cell Disease)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "१९ वर्षीय पुरुष, होमोजाइगस सिकल सेल रोग (HbSS) भएको, भासो-ओक्लुसिभ दुखाइ संकटका लागि २ दिनअघि भर्ना भएको, हाल अचानक सास फेर्दा छाती दुख्ने, ज्वरो (38.6°C), खोकी, छिटो सास फेर्ने (श्वास दर 28/min), रक्तमा अक्सिजन कमी (कोठाको हावामा SpO2 87%), र छातीको एक्स-रेमा नयाँ फोक्सोभित्रको छाया देखिएको",
+        "हिमोग्लोबिन 8.4 बाट 6.6 g/dL मा घटेको, छातीको इमेजिङमा बहु-खण्डीय इन्फिल्ट्रेट बढ्दै गएको (एक्युट चेस्ट सिन्ड्रोम — सिकल सेल रोगमा मृत्युको पहिलो कारण)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, two days into my hospital stay for sickle cell pain, I developed fever of 38.6, sharp chest pain, shortness of breath with oxygen saturation dropping to 87%, falling hemoglobin to 6.6, and a new lung infiltrate on chest X-ray.",
@@ -923,6 +1019,14 @@
         "12-year-old girl with known Sickle Cell Disease (steady-state baseline Hemoglobin 8.5 g/dL, baseline reticulocyte count 10%) who had a mild viral illness 1 week ago (younger brother had 'slapped cheek' erythema infectiosum rash) and now presents with severe pallor, extreme fatigue, tachycardia (HR 126 bpm), and NO splenomegaly",
         "Labs show precipitous drop in Hemoglobin to 4.4 g/dL with a profoundly SUPPRESSED/ABSENT reticulocyte count (0.1% — severe reticulocytopenia!) and positive Parvovirus B19 IgM / PCR (Transient Aplastic Crisis — Parvovirus B19 Erythroid Progenitor Arrest)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "१२ वर्षीया बालिका, ज्ञात सिकल सेल रोग (स्थिर अवस्थाको आधारभूत हिमोग्लोबिन 8.5 g/dL, आधारभूत रेटिकुलोसाइट संख्या 10%) सहित, १ हप्ताअघि हल्का भाइरल रोग भएको (कान्छा भाइलाई 'गालामा हातले चटक दिएजस्तो' इरिथेमा इन्फेक्टियोसम दाग भएको) र हाल गम्भीर रूपमा शरीर फिक्का देखिने, अत्यन्त थकान, छिटो मुटुको धड्कन (HR 126 bpm), र प्लिहा बढेको छैन",
+        "जाँचमा हिमोग्लोबिन अचानक घटेर 4.4 g/dL मा पुगेको, रेटिकुलोसाइट संख्या गम्भीर रूपमा दमित/लगभग शून्य (0.1% — गम्भीर रेटिकुलोसाइटोपेनिया!) र पार्भोभाइरस B19 IgM/PCR सकारात्मक (क्षणिक एप्लास्टिक संकट — पार्भोभाइरस B19 ले इरिथ्रोइड पूर्वज कोषहरू रोक्ने)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my twelve-year-old daughter with sickle cell disease became extremely pale and weak with a fast heart rate of 126 after her brother had a 'slapped cheek' rash, and her hemoglobin plunged from 8.5 to 4.4 with almost zero reticulocytes (0.1%).",
@@ -998,6 +1102,14 @@
         "29-year-old woman (2 weeks after a mild viral upper respiratory infection) presenting with sudden pinpoint red non-blanching petechiae on her lower legs, easy bruising, wet oral mucosal blood blisters, and epistaxis, with NO hepatosplenomegaly or lymphadenopathy",
         "Labs confirm isolated severe thrombocytopenia: Platelet count 11,000/uL (<30,000/uL with mucosal bleeding), completely NORMAL Hemoglobin (13.4 g/dL), normal WBC (7,200/uL), normal PT/INR and aPTT, negative HIV/HCV/H. pylori, and peripheral smear showing large 'giant' platelets with NO schistocytes or blasts (Primary Immune Thrombocytopenia — ITP)",
         "No intracranial hemorrhage; no drug allergies"
+      ],
+      "history_ne": [
+        "२९ वर्षीया महिला (हल्का भाइरल माथिल्लो श्वासनली संक्रमणको २ हप्तापछि), तल्लो खुट्टामा अचानक सुईको टुप्पोजस्ता राता, थिच्दा नमेटिने पेटेकिया, सजिलै घाउ/नीलडाम हुने, मुखको ओसिलो श्लेष्मामा रगतका फोका र नाकबाट रगत बग्ने लक्षणसहित आएकी; कलेजो र प्लिहा बढेको वा लिम्फ नोड बढेको छैन",
+        "जाँचले एक्लै गम्भीर थ्रोम्बोसाइटोपेनिया पुष्टि गर्छ: प्लेटलेट 11,000/uL (<30,000/uL, श्लेष्माबाट रगत बग्नेसहित), हिमोग्लोबिन पूर्ण रूपमा सामान्य (13.4 g/dL), WBC सामान्य (7,200/uL), PT/INR र aPTT सामान्य, HIV/HCV/एच. पाइलोरी नकारात्मक, र परिधीय स्मियरमा ठूला 'दैत्याकार' प्लेटलेट, स्किस्टोसाइट वा ब्लास्ट छैनन् (प्राइमरी इम्युन थ्रोम्बोसाइटोपेनिया — ITP)",
+        "मस्तिष्कभित्र रक्तस्राव छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, two weeks after a mild cold, I developed pinpoint red spots on my legs, nosebleeds, and mouth blood blisters, with a very low platelet count of 11,000, normal hemoglobin and white cells, normal clotting times, and giant platelets on blood smear.",
@@ -1073,6 +1185,14 @@
         "36-year-old previously healthy woman presenting to the ER with acute fluctuating confusion/lethargy, fever (38.2°C), petechiae, and jaundice",
         "Labs confirm classic Thrombotic Thrombocytopenic Purpura (TTP) pentad: (1) Microangiopathic Hemolytic Anemia (Hemoglobin 7.4 g/dL, elevated LDH 1,640 U/L, elevated indirect bilirubin, undetectable haptoglobin, negative Direct Coombs, abundant SCHISTOCYTES / helmet cells on peripheral smear), (2) Severe Thrombocytopenia (platelets 14,000/uL), (3) Neurologic confusion, (4) Fever, and (5) Mild acute kidney injury (creatinine 1.7 mg/dL), with COMPLETELY NORMAL PT/INR, aPTT, and Fibrinogen (excluding DIC!) and severely deficient ADAMTS13 activity (<10%)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "३६ वर्षीया पहिले स्वस्थ महिला, अचानक उतारचढाव हुने भ्रम/सुस्ती, ज्वरो (38.2°C), पेटेकिया र कमला लिएर आपतकालीन कक्षमा आएकी",
+        "जाँचले उत्कृष्ट थ्रोम्बोटिक थ्रोम्बोसाइटोपेनिक पुरपुरा (TTP) को पञ्चलक्षण पुष्टि गर्छ: (१) माइक्रोएन्जियोप्याथिक हेमोलिटिक एनिमिया (हिमोग्लोबिन 7.4 g/dL, LDH 1,640 U/L बढेको, इन्डाइरेक्ट बिलिरुबिन बढेको, ह्याप्टोग्लोबिन पत्ता नलाग्ने, डाइरेक्ट कुम्ब्स नकारात्मक, परिधीय स्मियरमा प्रशस्त स्किस्टोसाइट/हेल्मेट कोष), (२) गम्भीर थ्रोम्बोसाइटोपेनिया (प्लेटलेट 14,000/uL), (३) स्नायविक भ्रम, (४) ज्वरो, र (५) हल्का एक्युट मिर्गौला क्षति (क्रिएटिनिन 1.7 mg/dL), साथै PT/INR, aPTT र फाइब्रिनोजन पूर्ण रूपमा सामान्य (DIC नकारेर!) र ADAMTS13 सक्रियता गम्भीर रूपमा कम (<10%)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I suddenly developed fever, confusion, skin bruising, and yellow eyes, and my labs show hemoglobin of 7.4 with schistocytes on blood smear, platelets of 14,000, very high LDH, creatinine of 1.7, and completely normal PT, aPTT, and fibrinogen.",
@@ -1148,6 +1268,14 @@
         "62-year-old man admitted to the ICU with Gram-negative urosepsis who now develops diffuse oozing from every IV catheter site, venipuncture sites, and gums alongside acrocyanosis of his toes",
         "Labs confirm Acute Disseminated Intravascular Coagulation (DIC): low Hemoglobin (8.1 g/dL) with schistocytes on blood smear, severe thrombocytopenia (platelets 28,000/uL), PROLONGED PT/INR (24 sec / INR 2.3), PROLONGED aPTT (64 sec), markedly LOW Fibrinogen (85 mg/dL; normal 200–400 mg/dL), and markedly ELEVATED D-dimer (>8,000 ng/mL)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "६२ वर्षीय पुरुष, ग्राम-नकारात्मक मूत्रमार्ग सेप्सिसका साथ ICU मा भर्ना भएको, हाल हरेक IV क्याथेटर र नसा झिकेको ठाउँ तथा गिँडाबाट फैलिएको रगत चुहिने, साथै खुट्टाका औंलामा नीलो रङ (एक्रोसायनोसिस) देखिएको",
+        "जाँचले एक्युट डिसेमिनेटेड इन्ट्राभास्कुलर कोआग्युलेसन (DIC) पुष्टि गर्छ: हिमोग्लोबिन कम (8.1 g/dL), रक्त स्मियरमा स्किस्टोसाइट, गम्भीर थ्रोम्बोसाइटोपेनिया (प्लेटलेट 28,000/uL), PT/INR लामो (24 sec / INR 2.3), aPTT लामो (64 sec), फाइब्रिनोजन उल्लेखनीय रूपमा कम (85 mg/dL; सामान्य 200–400 mg/dL), र D-डाइमर उल्लेखनीय रूपमा बढेको (>8,000 ng/mL)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, while being treated in the ICU for severe urosepsis, I started bleeding from every IV line and my gums, and my labs show platelets of 28,000, schistocytes on blood smear, prolonged PT and aPTT, very low fibrinogen of 85 mg/dL, and sky-high D-dimer.",
@@ -1223,6 +1351,14 @@
         "64-year-old man who started Unfractionated Heparin infusion 7 days ago after orthopedic surgery and now develops an abrupt >50% drop in platelet count (from 260,000/uL down to 68,000/uL) accompanied by a NEW painful swollen left leg Deep Vein Thrombosis (DVT) while still on Heparin",
         "Normal PT/aPTT/fibrinogen, no schistocytes, high 4Ts clinical probability score (7/8), and positive anti-Platelet Factor 4 (PF4)/Heparin IgG ELISA antibody test (Heparin-Induced Thrombocytopenia Type II — HIT)",
         "Normal liver and renal function; no drug allergies"
+      ],
+      "history_ne": [
+        "६४ वर्षीय पुरुष, हड्डीको शल्यक्रियापछि ७ दिनअघि अनफ्र्याक्सननेटेड हेपारिन इन्फ्युजन सुरु गरेको, हेपारिन लिँदै गर्दा अचानक प्लेटलेट संख्या ५०% भन्दा बढी घटेको (260,000/uL बाट 68,000/uL मा), साथै बायाँ खुट्टामा नयाँ दुख्ने, सुन्निएको डीप भेन थ्रोम्बोसिस (DVT) देखिएको",
+        "PT/aPTT/फाइब्रिनोजन सामान्य, स्किस्टोसाइट छैन, ४-टी नैदानिक सम्भावना स्कोर उच्च (7/8), र एन्टी-प्लेटलेट फ्याक्टर 4 (PF4)/हेपारिन IgG ELISA एन्टिबडी परीक्षण सकारात्मक (हेपारिन-प्रेरित थ्रोम्बोसाइटोपेनिया टाइप II — HIT)",
+        "कलेजो र मिर्गौला कार्य सामान्य; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, seven days after starting Heparin after surgery, my platelet count dropped by more than half from 260,000 to 68,000 and I developed a new painful swollen leg blood clot while still on Heparin, with positive anti-PF4 antibodies.",
@@ -1298,6 +1434,14 @@
         "24-year-old woman with autosomal dominant family history of bleeding presenting with lifelong easy bruising, frequent epistaxis, heavy menstrual bleeding (menorrhagia), and prolonged bleeding after wisdom tooth extraction, scheduled for minor dental/sinus surgery",
         "Labs show normal platelet count (245,000/uL), prolonged bleeding time / PFA-100 closure time, mildly prolonged aPTT (44 sec; because vWF stabilizes Factor VIII!), normal PT/INR, low vWF antigen (28%), low vWF Ristocetin Cofactor activity (24%), and low Factor VIII activity (36%) (Type 1 von Willebrand Disease — #1 Inherited Bleeding Disorder)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "२४ वर्षीया महिला, रक्तस्रावको अटोसोमल डोमिनेन्ट पारिवारिक इतिहाससहित, जन्मदेखि नै सजिलै नीलडाम हुने, बारम्बार नाकबाट रगत बग्ने, धेरै महिनावारी रक्तस्राव, र बुद्धिको दाँत झिक्दा लामो समय रगत बगेको, सानो दाँत/साइनस शल्यक्रियाका लागि तय भएकी",
+        "जाँचमा प्लेटलेट संख्या सामान्य (245,000/uL), रक्तस्राव समय/PFA-100 बन्द हुने समय लामो, aPTT थोरै लामो (44 sec; किनकि vWF ले फ्याक्टर VIII लाई स्थिर राख्छ!), PT/INR सामान्य, vWF एन्टिजेन कम (28%), vWF रिस्टोसेटिन कोफ्याक्टर सक्रियता कम (24%), र फ्याक्टर VIII सक्रियता कम (36%) (टाइप 1 भन विलेब्रान्ड रोग — वंशानुगत रक्तस्राव विकारमा पहिलो)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have lifelong nosebleeds, heavy periods, and prolonged bleeding after dental work like my mother, with normal platelet count, mildly prolonged aPTT of 44 seconds, low von Willebrand factor antigen and ristocetin cofactor activity, and low Factor VIII.",
@@ -1373,6 +1517,14 @@
         "14-year-old boy with X-linked recessive family history of bleeding in maternal uncles presenting with acute painful swelling of his right knee joint (hemarthrosis) after minor trauma and deep intramuscular hematoma",
         "Labs show normal platelet count (260,000/uL), normal bleeding time/PFA-100, normal PT/INR (11.5 sec), markedly PROLONGED aPTT (78 sec) that corrects completely on 1:1 mixing study, normal vWF antigen/activity, and severely reduced Factor VIII coagulant activity (<1%) (Severe Hemophilia A)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "१४ वर्षीय किशोर, मातृ-मामाहरूमा रक्तस्रावको X-लिंक्ड रिसेसिभ पारिवारिक इतिहाससहित, सामान्य चोटपछि दाहिने घुँडाको जोर्नीमा अचानक दुख्ने सुन्निने (हेमार्थ्रोसिस) र गहिरो मांसपेशीभित्र रक्तजमाव लिएर आएको",
+        "जाँचमा प्लेटलेट संख्या सामान्य (260,000/uL), रक्तस्राव समय/PFA-100 सामान्य, PT/INR सामान्य (11.5 sec), aPTT उल्लेखनीय रूपमा लामो (78 sec) जुन 1:1 मिक्सिङ अध्ययनमा पूर्ण रूपमा सुधार हुन्छ, vWF एन्टिजेन/सक्रियता सामान्य, र फ्याक्टर VIII कोआग्युलेन्ट सक्रियता गम्भीर रूपमा घटेको (<1%) (गम्भीर हेमोफिलिया A)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after a minor bump on my right knee, my knee swelled up painfully with deep bleeding like my mother's brother had, and my labs show normal platelets, normal PT, markedly prolonged aPTT of 78 seconds, normal von Willebrand factor, and Factor VIII activity below 1%.",
@@ -1448,6 +1600,14 @@
         "32-year-old woman (with history of SLE and 3 consecutive unexplained 1st-trimester miscarriages) presenting with an unprovoked proximal left femoral Deep Vein Thrombosis (DVT) and livedo reticularis on her legs",
         "Crucial laboratory paradox: baseline aPTT is PROLONGED (56 sec) and FAILS to correct on a 1:1 mixing study (confirming a Lupus Anticoagulant inhibitor!), with positive Anticardiolipin IgG and Anti-Beta-2-Glycoprotein I antibodies persisting >=12 weeks apart and a false-positive RPR syphilis test (Antiphospholipid Syndrome — APS)",
         "Not currently pregnant; no drug allergies"
+      ],
+      "history_ne": [
+        "३२ वर्षीया महिला (SLE को इतिहास र लगातार ३ पटक कारण नखुलेको पहिलो त्रैमासिक गर्भपतनसहित), कुनै कारणबिना बायाँ फिमोरल नजिकको डीप भेन थ्रोम्बोसिस (DVT) र खुट्टामा लिभिडो रेटिकुलारिस लिएर आएकी",
+        "महत्त्वपूर्ण प्रयोगशाला विरोधाभास: आधारभूत aPTT लामो (56 sec) र 1:1 मिक्सिङ अध्ययनमा सुधार नहुने (ल्युपस एन्टिकोआगुलेन्ट इनहिबिटर पुष्टि गर्दै!), साथै एन्टिकार्डियोलिपिन IgG र एन्टी-बिटा-२-ग्लाइकोप्रोटिन I एन्टिबडी कम्तीमा १२ हप्ताको अन्तरमा दोहोरिएर सकारात्मक, र RPR सिफिलिस परीक्षण झुटो सकारात्मक (एन्टिफोस्फोलिपिड सिन्ड्रोम — APS)",
+        "हाल गर्भवती छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after three prior miscarriages, I developed an unprovoked leg deep vein thrombosis, and despite having a blood clot, my baseline aPTT is prolonged at 56 seconds and fails to correct on a mixing study, with positive anticardiolipin and beta-2-glycoprotein antibodies.",
@@ -1523,6 +1683,14 @@
         "27-year-old woman who started a combined estrogen-progestin oral contraceptive pill 6 weeks ago and developed an acute painful, swollen left calf/popliteal Deep Vein Thrombosis (DVT) confirmed by compression venous duplex ultrasound, with a family history of DVT in her father and sister",
         "Thrombophilia PCR genetic testing confirms heterozygous Factor V Leiden (Arg506Gln point mutation rendering Factor Va resistant to proteolytic inactivation by Activated Protein C) (#1 Inherited Thrombophilia)",
         "Not pregnant; no drug allergies"
+      ],
+      "history_ne": [
+        "२७ वर्षीया महिला, ६ हप्ताअघि संयुक्त इस्ट्रोजेन-प्रोजेस्टिन मुखबाट खाने गर्भनिरोधक सुरु गरेपछि बायाँ बाटुलो पैताला/पप्लिटियल भागमा अचानक दुख्ने, सुन्निएको डीप भेन थ्रोम्बोसिस (DVT) भएको, कम्प्रेसन भेनस डुप्लेक्स अल्ट्रासाउन्डले पुष्टि गरेको; बुबा र दिदीबहिनीमा DVT को पारिवारिक इतिहास छ",
+        "थ्रोम्बोफिलिया PCR आनुवंशिक परीक्षणले हेटेरोजाइगस फ्याक्टर V लाइडेन पुष्टि गर्छ (Arg506Gln बिन्दु उत्परिवर्तनले फ्याक्टर Va लाई सक्रिय प्रोटिन C द्वारा प्रोटियोलिटिक निष्क्रियताबाट प्रतिरोधी बनाउँछ) (वंशानुगत थ्रोम्बोफिलियामा पहिलो)",
+        "गर्भवती छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, six weeks after starting birth control pills, I developed a painful swollen left leg blood clot confirmed on ultrasound, and genetic testing showed heterozygous Factor V Leiden with activated protein C resistance like my father and sister.",
@@ -1598,6 +1766,14 @@
         "59-year-old man presenting with severe generalized itching immediately after taking a warm shower (aquagenic pruritus), burning redness in his hands and feet (erythromelalgia), facial plethora, headaches, and palpable splenomegaly",
         "Labs show marked erythrocytosis (Hemoglobin 19.6 g/dL, Hematocrit 59%), leukocytosis (WBC 14,800/uL), thrombocytosis (platelets 540,000/uL), normal SpO2 (98% on room air), SUPPRESSED/LOW serum Erythropoietin (EPO 1.8 mIU/mL), and positive JAK2 V617F mutation (Polycythemia Vera)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "५९ वर्षीय पुरुष, तातो पानीले नुहाएलगत्तै सुरु हुने गम्भीर सामान्यीकृत चिलाउने (एक्वाजेनिक प्रुरिटस), हात र खुट्टामा जल्ने रातोपन (एरिथ्रोमेलाल्जिया), अनुहार रातो हुने, टाउको दुख्ने, र छामेर देखिने प्लिहा बढेको लिएर आएको",
+        "जाँचमा उल्लेखनीय इरिथ्रोसाइटोसिस (हिमोग्लोबिन 19.6 g/dL, हिमाटोक्रिट 59%), श्वेतरक्त कोष वृद्धि (WBC 14,800/uL), प्लेटलेट वृद्धि (540,000/uL), SpO2 सामान्य (कोठाको हावामा 98%), सीरम इरिथ्रोपोइटिन दमित/कम (EPO 1.8 mIU/mL), र JAK2 V617F उत्परिवर्तन सकारात्मक (पोलिसाइथेमिया भेरा)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I get intense itching right after warm showers, burning red hands and feet, headaches, an enlarged spleen, hemoglobin of 19.6, hematocrit of 59%, high white cells and platelets, low erythropoietin, and a positive JAK2 V617F mutation.",
@@ -1673,6 +1849,14 @@
         "64-year-old woman presenting with episodic burning throbbing pain and redness in her toes and fingers (erythromelalgia) and transient visual scotomas, with NO iron deficiency (normal ferritin), normal hemoglobin (13.6 g/dL), and normal WBC (8,400/uL)",
         "Labs show persistent marked isolated thrombocytosis (Platelet count 1,180,000/uL), bone marrow biopsy showing large hyperlobulated megakaryocytes without fibrosis, negative BCR-ABL1 (excluding CML), and positive JAK2 V617F (or CALR) driver mutation (High-Risk Essential Thrombocythemia — age >60 & JAK2+)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "६४ वर्षीया महिला, खुट्टा र हातका औंलामा कहिलेकाहीँ जल्ने, धड्किने दुखाइ र रातोपन (एरिथ्रोमेलाल्जिया) र क्षणिक दृष्टि अस्पष्ट/अँध्यारो देखिने, फलामको कमी छैन (फेरिटिन सामान्य), हिमोग्लोबिन सामान्य (13.6 g/dL), र WBC सामान्य (8,400/uL) लिएर आएकी",
+        "जाँचमा लगातार उल्लेखनीय रूपमा एक्लै प्लेटलेट वृद्धि (प्लेटलेट 1,180,000/uL), अस्थिमज्जा बायोप्सीमा फाइब्रोसिस बिना ठूला धेरै पाली भएका मेगाकारियोसाइट, BCR-ABL1 नकारात्मक (CML नकारेर), र JAK2 V617F (वा CALR) ड्राइभर उत्परिवर्तन सकारात्मक (उच्च जोखिमको एसेन्सियल थ्रोम्बोसाइथेमिया — उमेर >60 र JAK2+)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am sixty-four with burning red toes, a very high platelet count of 1.18 million with normal hemoglobin and iron, negative BCR-ABL1, and a positive JAK2 mutation.",
@@ -1748,6 +1932,14 @@
         "67-year-old man presenting with severe fatigue, drenching night sweats, unintentional 9 kg weight loss, and early satiety/left upper quadrant fullness from massive splenomegaly extending into the pelvis (extramedullary hematopoiesis)",
         "Labs show leukoerythroblastic anemia (Hemoglobin 8.2 g/dL), peripheral blood smear packed with classic 'teardrop' erythrocytes (dacrocytes) and nucleated RBCs/immature granulocytes, bone marrow aspirate yielding a 'dry tap' with dense reticulin/collagen marrow fibrosis on trephine biopsy, negative BCR-ABL1, and positive JAK2 V617F mutation (Primary Myelofibrosis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "६७ वर्षीय पुरुष, गम्भीर थकान, लुगा भिज्ने रातको पसिना, अनायास ९ kg तौल घटेको, र श्रोणिभागसम्म फैलिएको विशाल प्लिहा वृद्धिले हुने चाँडै पेट भरिने/बायाँ माथिल्लो पेट भरिएको महसुस (अस्थिमज्जाबाहिर रक्तकोष बन्ने) लिएर आएको",
+        "जाँचमा ल्युकोएरिथ्रोब्लास्टिक रक्तअल्पता (हिमोग्लोबिन 8.2 g/dL), परिधीय रक्त स्मियरमा धेरै 'आँसुजस्ता' लाल रक्तकोष (ड्याक्रोसाइट) र केन्द्रक भएका RBC/अपरिपक्व ग्रानुलोसाइट, अस्थिमज्जा एस्पिरेट 'ड्राइ टाप' आउने र ट्रेफाइन बायोप्सीमा बाक्लो रेटिकुलिन/कोलाजेन फाइब्रोसिस, BCR-ABL1 नकारात्मक, र JAK2 V617F उत्परिवर्तन सकारात्मक (प्राइमरी माइलोफाइब्रोसिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have night sweats, weight loss, a massively enlarged spleen filling the left side of my belly, anemia with teardrop-shaped red blood cells on my smear, a 'dry tap' bone marrow biopsy showing fibrosis, and a JAK2 V617F mutation.",
@@ -1823,6 +2015,14 @@
         "48-year-old man presenting with 2 months of fatigue, night sweats, left upper quadrant abdominal fullness from splenomegaly, and marked leukocytosis (WBC 138,000/uL)",
         "Peripheral blood smear shows mature neutrophils, bands, metamyelocytes, myelocytes, promyelocytes ('myeloid bulge' across all stages of granulocytic maturation), basophilia (6%), eosinophilia, low leukocyte alkaline phosphatase (LAP) score, <2% blasts (Chronic Phase), and FISH/RT-PCR confirming t(9;22)(q34;q11) Philadelphia Chromosome BCR-ABL1 fusion oncogene (Chronic Myeloid Leukemia — CML)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "४८ वर्षीय पुरुष, २ महिनादेखि थकान, रातमा पसिना आउने, प्लिहा बढेको कारण बायाँ माथिल्लो पेट भरिएको र उल्लेखनीय श्वेतरक्त कोष वृद्धि (WBC 138,000/uL) लिएर आएको",
+        "परिधीय रक्त स्मियरमा परिपक्व न्युट्रोफिल, ब्यान्ड, मेटामाइलोसाइट, माइलोसाइट, प्रोमाइलोसाइट (ग्रानुलोसाइट परिपक्वताका सबै चरणमा 'माइलोइड बल्ज'), बेसोफिलिया (6%), इओसिनोफिलिया, ल्युकोसाइट क्षारीय फस्फेटेज (LAP) स्कोर कम, <2% ब्लास्ट (दीर्घकालीन चरण), र FISH/RT-PCR ले t(9;22)(q34;q11) फिलाडेल्फिया क्रोमोजोम BCR-ABL1 फ्युजन ओन्कोजीन पुष्टि गर्छ (दीर्घकालीन माइलोइड ल्युकेमिया — CML)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have fatigue, night sweats, an enlarged spleen, a very high white blood cell count of 138,000 with all stages of myeloid cells and basophils on blood smear, and a positive t(9;22) Philadelphia chromosome BCR-ABL1 test.",
@@ -1898,6 +2098,14 @@
         "34-year-old woman presenting with 1 week of severe fatigue, gum bleeding, extensive ecchymoses, and epistaxis",
         "Labs show pancytopenia with abnormal hypergranular promyelocytes containing multiple bundles of Auer rods ('faggot cells') on peripheral blood smear, active Disseminated Intravascular Coagulation (prolonged PT/aPTT, low fibrinogen 90 mg/dL, elevated D-dimer, platelets 18,000/uL), and t(15;17)(q24;q21) PML-RARA fusion gene (Acute Promyelocytic Leukemia — APL / AML M3)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "३४ वर्षीया महिला, १ हप्तादेखि गम्भीर थकान, गिँडाबाट रगत बग्ने, शरीरमा व्यापक नीलडाम र नाकबाट रगत बग्ने लिएर आएकी",
+        "जाँचमा प्यानसाइटोपेनिया, परिधीय रक्त स्मियरमा औएर डण्डीका धेरै बण्डल भएका असामान्य अति-दानेदार प्रोमाइलोसाइट ('फ्यागट सेल'), सक्रिय डिसेमिनेटेड इन्ट्राभास्कुलर कोआग्युलेसन (PT/aPTT लामो, फाइब्रिनोजन कम 90 mg/dL, D-डाइमर बढेको, प्लेटलेट 18,000/uL), र t(15;17)(q24;q21) PML-RARA फ्युजन जीन (एक्युट प्रोमाइलोसाइटिक ल्युकेमिया — APL/AML M3)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have sudden bruising, nosebleeds, and gum bleeding with abnormal promyelocytes packed with bundles of Auer rods on my blood smear, active DIC with low fibrinogen of 90, and a t(15;17) PML-RARA translocation.",
@@ -1973,6 +2181,14 @@
         "69-year-old man presenting with progressive fatigue, drenching night sweats, unintentional 8 kg weight loss, painless generalized cervical/axillary lymphadenopathy, and palpable splenomegaly",
         "Labs show marked absolute lymphocytosis (WBC 88,000/uL with 86% mature small lymphocytes), progressive anemia (Hemoglobin 9.4 g/dL) and thrombocytopenia (platelets 82,000/uL; Rai Stage III/IV), peripheral smear packed with fragile 'smudge cells' (basket cells), and flow cytometry positive for CD19, CD20, CD5, and CD23 (Chronic Lymphocytic Leukemia — CLL)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "६९ वर्षीय पुरुष, बढ्दै गएको थकान, लुगा भिज्ने रातको पसिना, अनायास ८ kg तौल घटेको, दुखाइ नहुने सामान्यीकृत गर्दन/काखी लिम्फ नोड बढेको, र छामेर देखिने प्लिहा बढेको लिएर आएको",
+        "जाँचमा उल्लेखनीय निरपेक्ष लिम्फोसाइटोसिस (WBC 88,000/uL, 86% परिपक्व साना लिम्फोसाइट), बढ्दै गएको रक्तअल्पता (हिमोग्लोबिन 9.4 g/dL) र थ्रोम्बोसाइटोपेनिया (प्लेटलेट 82,000/uL; राई चरण III/IV), परिधीय स्मियरमा धेरै नाजुक 'स्मज सेल' (बास्केट सेल), र फ्लो साइटोमेट्रीमा CD19, CD20, CD5 र CD23 सकारात्मक (दीर्घकालीन लिम्फोसाइटिक ल्युकेमिया — CLL)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am sixty-nine with night sweats, weight loss, swollen neck and underarm lymph nodes, an enlarged spleen, high white blood cells of 88,000 with mature lymphocytes and smudge cells on blood smear, anemia, low platelets, and CD5/CD20/CD23 positive flow cytometry.",
@@ -2048,6 +2264,14 @@
         "5-year-old boy presenting with 3 weeks of fever, pallor, petechiae/ecchymoses, refusing to walk due to severe deep bone/joint pain (marrow expansion), generalized lymphadenopathy, and hepatosplenomegaly",
         "Labs show pancytopenia with circulating lymphoblasts (Hemoglobin 7.2 g/dL, platelets 22,000/uL, WBC 42,000/uL with 78% lymphoblasts), bone marrow biopsy >20% TdT+ / CD10+ (CALLA) / CD19+ B-lymphoblasts, and normal mediastinum (B-Cell Acute Lymphoblastic Leukemia — B-ALL, #1 Childhood Malignancy)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "५ वर्षीय बालक, ३ हप्तादेखि ज्वरो, शरीर फिक्का देखिने, पेटेकिया/नीलडाम, गम्भीर गहिरो हड्डी/जोर्नी दुखाइका कारण हिँड्न इन्कार गर्ने (अस्थिमज्जा विस्तार), सामान्यीकृत लिम्फ नोड बढेको, र कलेजो/प्लिहा बढेको लिएर आएको",
+        "जाँचमा प्यानसाइटोपेनिया, रक्तमा लिम्फोब्लास्ट (हिमोग्लोबिन 7.2 g/dL, प्लेटलेट 22,000/uL, WBC 42,000/uL, 78% लिम्फोब्लास्ट), अस्थिमज्जा बायोप्सीमा >20% TdT+/CD10+ (CALLA)/CD19+ B-लिम्फोब्लास्ट, र मिडियास्टिनम सामान्य (B-कोष एक्युट लिम्फोब्लास्टिक ल्युकेमिया — B-ALL, बाल्यकालको क्यान्सरमा पहिलो)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our five-year-old son has had fever, pale skin, bruising, bone pain making him refuse to walk, swollen lymph nodes, enlarged liver and spleen, low platelets and red cells, and 78% TdT-positive, CD10-positive lymphoblasts.",
@@ -2123,6 +2347,14 @@
         "68-year-old man presenting with 3 months of severe lower back and rib bone pain, fatigue, recurrent pneumococcal pneumonia, and constipation",
         "Labs fulfill ALL 4 Multiple Myeloma 'CRAB' end-organ criteria: (C) Hypercalcemia (11.8 mg/dL), (R) Renal insufficiency (creatinine 2.3 mg/dL from light-chain cast nephropathy), (A) Normocytic Anemia (Hemoglobin 8.9 g/dL) with 'rouleaux' RBC stacking on peripheral smear, and (B) 'Punched-out' osteolytic skull/vertebral lesions on skeletal survey (normal ALP!), with monoclonal IgG kappa M-spike on SPEP, elevated serum free light chains, urinary Bence-Jones protein, and >30% clonal plasma cells on bone marrow biopsy (Multiple Myeloma)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "६८ वर्षीय पुरुष, ३ महिनादेखि गम्भीर तल्लो कम्मर र पसलाको हड्डी दुख्ने, थकान, दोहोरिने न्युमोकोकल निमोनिया र कब्जियत लिएर आएको",
+        "जाँचले मल्टिपल माइलोमाका सबै ४ 'CRAB' अंग-क्षति मापदण्ड पूरा गर्छ: (C) उच्च क्याल्सियम (11.8 mg/dL), (R) मिर्गौला कार्यक्षमता कमी (लाइट-चेन कास्ट नेफ्रोप्याथीका कारण क्रिएटिनिन 2.3 mg/dL), (A) नर्मोसाइटिक रक्तअल्पता (हिमोग्लोबिन 8.9 g/dL), परिधीय स्मियरमा RBC 'रुलो' जस्तै मालाकार जमघट, र (B) हड्डी सर्वेक्षणमा 'प्वाल परेजस्ता' ओस्टियोलाइटिक खोपडी/मेरुदण्डका घाउ (ALP सामान्य!), साथै SPEP मा मोनोक्लोनल IgG काप्पा M-स्पाइक, सीरम फ्री लाइट चेन बढेको, पिसाबमा बेन्स-जोन्स प्रोटिन, र अस्थिमज्जा बायोप्सीमा >30% क्लोनल प्लाज्मा कोष (मल्टिपल माइलोमा)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am sixty-eight with worsening back and rib pain, fatigue, high calcium of 11.8, kidney creatinine of 2.3, anemia with rouleaux red blood cell stacking, punched-out bone lesions on X-ray, an IgG monoclonal M-spike, and 35% plasma cells in my bone marrow.",
@@ -2198,6 +2430,14 @@
         "71-year-old man presenting with headaches, dizziness, blurred vision, gingival/nasal mucosal oozing, generalized lymphadenopathy, and hepatosplenomegaly, with NO lytic bone lesions and normal serum calcium",
         "Fundoscopic exam reveals dilated, tortuous, segmented retinal veins ('sausage-link' retinal veins) with retinal hemorrhages; labs show normocytic anemia (Hemoglobin 8.6 g/dL) with marked rouleaux formation, huge monoclonal IgM kappa M-spike (5.4 g/dL) on SPEP/immunofixation, markedly elevated serum viscosity (5.8 cP; normal <1.8 cP), and MYD88 L265P-positive lymphoplasmacytic lymphoma in bone marrow (Waldenström Macroglobulinemia with Hyperviscosity Syndrome)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "७१ वर्षीय पुरुष, टाउको दुख्ने, रिंगटा लाग्ने, धमिलो देखिने, गिँडा/नाकको श्लेष्माबाट रगत चुहिने, सामान्यीकृत लिम्फ नोड बढेको, र कलेजो/प्लिहा बढेको लिएर आएको; हड्डीमा लाइटिक घाउ छैन र सीरम क्याल्सियम सामान्य",
+        "फन्डोस्कोपीमा फैलिएका, घुमाउरो, खण्डयुक्त रेटिना शिरा ('ससेज-लिंक' रेटिना शिरा) र रेटिनामा रक्तस्राव देखिएको; जाँचमा नर्मोसाइटिक रक्तअल्पता (हिमोग्लोबिन 8.6 g/dL) र उल्लेखनीय रुलो जमघट, SPEP/इम्युनोफिक्सेसनमा ठूलो मोनोक्लोनल IgM काप्पा M-स्पाइक (5.4 g/dL), सीरम स्निग्धता उल्लेखनीय रूपमा बढेको (5.8 cP; सामान्य <1.8 cP), र अस्थिमज्जामा MYD88 L265P-सकारात्मक लिम्फोप्लाज्मासाइटिक लिम्फोमा (हाइपरभिस्कोसिटी सिन्ड्रोमसहित वाल्डेन्स्ट्रोम म्याक्रोग्लोबुलिनेमिया)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have headaches, dizziness, blurred vision, nosebleeds, enlarged lymph nodes and spleen, sausage-shaped retinal veins on eye exam, no bone lesions, a huge IgM monoclonal protein of 5.4 g/dL, high blood viscosity, and a MYD88 L265P mutation.",
@@ -2273,6 +2513,14 @@
         "24-year-old man presenting with 2 months of painless, rubbery supraclavicular and cervical lymphadenopathy (that transiently aches after drinking alcohol), drenching night sweats, cyclical Pel-Ebstein fevers, and unintentional >10% weight loss ('B symptoms')",
         "Chest CT reveals contiguous anterior mediastinal lymphadenopathy, and excisional lymph node biopsy demonstrates classic binucleated/multilobed 'owl-eye' Reed-Sternberg giant cells positive for CD15 and CD30 (Classical Hodgkin Lymphoma — Nodular Sclerosis Subtype)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "२४ वर्षीय पुरुष, २ महिनादेखि दुखाइ नहुने, रबरजस्तो स्पष्ट गाँठो भएको सुप्राक्लाभिकुलर र गर्दनको लिम्फ नोड बढेको (मद्यपान गरेपछि केहीबेर दुख्ने), लुगा भिज्ने रातको पसिना, चक्रीय पेल-एब्स्टाइन ज्वरो, र अनायास >10% तौल घटेको ('B लक्षण') लिएर आएको",
+        "छातीको CT मा लगातारको पूर्व मिडियास्टिनल लिम्फ नोड बढेको देखिएको, र पूरा लिम्फ नोड निकालेर गरिएको बायोप्सीमा CD15 र CD30 सकारात्मक, दुई केन्द्रक/धेरै पाली भएका 'लाथ्रा आँखाजस्ता' क्लासिक रिड-स्टर्नबर्ग दैत्याकार कोष (क्लासिकल हजकिन लिम्फोमा — नोड्युलर स्क्लेरोसिस उपप्रकार)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am twenty-four with painless rubbery swollen neck lymph nodes that ache when I drink alcohol, drenching night sweats, fevers, weight loss, a mediastinal mass on CT, and CD15-positive, CD30-positive owl-eye Reed-Sternberg cells on lymph node biopsy.",
@@ -2348,6 +2596,14 @@
         "11-year-old boy presenting with a rapidly enlarging jaw/mandibular and ileocecal abdominal mass doubling in size over 10 days (fastest-growing human tumor, Ki-67 ~100%)",
         "Excisional biopsy shows sheets of medium-sized lymphoid cells with basophilic vacuolated cytoplasm interspersed with benign tangible-body macrophages creating a classic 'starry-sky' appearance, positive for CD19/CD20/BCL6, and FISH confirming t(8;14) c-MYC translocation (Burkitt Lymphoma — High Risk for Tumor Lysis Syndrome)",
         "Baseline labs already show elevated LDH (2,400 U/L) and uric acid (9.4 mg/dL); no drug allergies"
+      ],
+      "history_ne": [
+        "११ वर्षीय बालक, छिटो बढ्दै गएको बङ्गारा/म्यान्डिबल र इलियोसिकल पेटको पिण्ड १० दिनमा दोब्बर भएको (मानव शरीरको सबैभन्दा छिटो बढ्ने ट्युमर, Ki-67 ~100%)",
+        "पूरा निकालेर गरिएको बायोप्सीमा बीचबीचमा सौम्य ट्यान्जिबल-बडी म्याक्रोफेजसहितका मध्यम आकारका लिम्फोइड कोषका तह, जसको बेसोफिलिक रिक्तिकायुक्त साइटोप्लाज्मले उत्कृष्ट 'ताराहरूले भरिएको आकाश' जस्तो देखिन्छ, CD19/CD20/BCL6 सकारात्मक, र FISH ले t(8;14) c-MYC ट्रान्सलोकेसन पुष्टि गर्छ (बर्किट लिम्फोमा — ट्युमर लाइसिस सिन्ड्रोमको उच्च जोखिम)",
+        "आधारभूत जाँचमै LDH (2,400 U/L) र युरिक एसिड (9.4 mg/dL) बढेको देखिएको; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our eleven-year-old son has a jaw and belly mass that doubled in ten days, biopsy showing a 'starry-sky' appearance with t(8;14) c-MYC translocation, very high LDH of 2,400, and high uric acid of 9.4 mg/dL.",
@@ -2423,6 +2679,14 @@
         "55-year-old man presenting with fatigue, recurrent infections, left upper quadrant fullness from massive splenomegaly, and NO peripheral lymphadenopathy",
         "Labs show pancytopenia with profound monocytopenia (Hemoglobin 8.6 g/dL, WBC 2,100/uL, platelets 58,000/uL, monocytes 0%), peripheral smear showing mature B-lymphocytes with fine hair-like cytoplasmic projections, bone marrow aspirate yielding a 'dry tap' (marrow reticulin fibrosis), positive Tartrate-Resistant Acid Phosphatase (TRAP) stain, CD11c+/CD25+/CD103+ flow cytometry, and BRAF V600E mutation (Hairy Cell Leukemia)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "५५ वर्षीय पुरुष, थकान, दोहोरिने संक्रमण, विशाल प्लिहा वृद्धिका कारण बायाँ माथिल्लो पेट भरिएको, र परिधीय लिम्फ नोड बढेको छैन",
+        "जाँचमा प्यानसाइटोपेनिया र गम्भीर मोनोसाइटोपेनिया (हिमोग्लोबिन 8.6 g/dL, WBC 2,100/uL, प्लेटलेट 58,000/uL, मोनोसाइट 0%), परिधीय स्मियरमा सूक्ष्म रौंजस्ता साइटोप्लाज्मिक प्रक्षेपणसहित परिपक्व B-लिम्फोसाइट, अस्थिमज्जा एस्पिरेट 'ड्राइ टाप' आउने (अस्थिमज्जा रेटिकुलिन फाइब्रोसिस), टार्टरेट-प्रतिरोधी एसिड फस्फेटेज (TRAP) स्टेन सकारात्मक, CD11c+/CD25+/CD103+ फ्लो साइटोमेट्री, र BRAF V600E उत्परिवर्तन (हेयरी सेल ल्युकेमिया)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have fatigue, an enlarged spleen without swollen lymph nodes, low red cells, white cells, and platelets with zero monocytes, lymphocytes with fine hair-like projections on blood smear, a dry-tap marrow biopsy, positive TRAP stain, and a BRAF V600E mutation.",
@@ -2498,6 +2762,14 @@
         "48-year-old man presenting with fatigue, generalized slate-gray/bronze skin hyperpigmentation, newly diagnosed diabetes mellitus ('bronze diabetes'), elevated liver transaminases with hepatomegaly, erectile dysfunction (hypogonadotropic hypogonadism), and pain/chondrocalcinosis in his 2nd and 3rd metacarpophalangeal (MCP) joints",
         "Labs show markedly elevated serum Iron (245 mcg/dL), low TIBC (210 mcg/dL), markedly elevated Transferrin Saturation (88%; >45% screening threshold), sky-high serum Ferritin (1,680 ng/mL), and homozygous HFE C282Y mutation (Hereditary Hemochromatosis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "४८ वर्षीय पुरुष, थकान, सामान्यीकृत स्लेट-खैरो/काँसाजस्तो छालाको अति रङ्गीनता, नयाँ पहिचान भएको मधुमेह ('काँसाजस्तो मधुमेह'), कलेजो ट्रान्सामिनेज बढेको र कलेजो बढेको, स्तम्भन विकार (हाइपोगोनाडोट्रोपिक हाइपोगोनाडिजम), र दोस्रो र तेस्रो मेटाकार्पोफालेन्जियल (MCP) जोर्नीमा दुखाइ/कन्ड्रोक्याल्सिनोसिस लिएर आएको",
+        "जाँचमा सीरम फलाम उल्लेखनीय रूपमा बढेको (245 mcg/dL), TIBC कम (210 mcg/dL), ट्रान्सफेरिन संतृप्ति उल्लेखनीय रूपमा बढेको (88%; स्क्रिनिङ सीमा >45%), सीरम फेरिटिन अत्यधिक बढेको (1,680 ng/mL), र होमोजाइगस HFE C282Y उत्परिवर्तन (वंशानुगत हेमोक्रोमाटोसिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have bronze-gray skin darkening, new diabetes, enlarged liver with high liver enzymes, low sex drive, pain in my second and third knuckle joints, transferrin saturation of 88%, ferritin of 1,680 ng/mL, and a homozygous HFE C282Y mutation.",
@@ -2573,6 +2845,14 @@
         "46-year-old woman with blood type O-positive who started receiving a unit of packed red blood cells 12 minutes ago after orthopedic surgery and suddenly develops severe anxiety, fever (38.9°C), rigors, bilateral lumbar flank pain, burning pain along the IV infusion vein, hypotension (86/50 mmHg), and dark red urine in her Foley catheter",
         "Clerical recheck reveals she was inadvertently given a unit of Type A-positive blood (ABO clerical error); post-transfusion blood sample shows pink hemolyzed plasma, elevated free hemoglobin, positive Direct Coombs (DAT) test, and early DIC oozing (Acute Hemolytic Transfusion Reaction — Type II IgM Complement-Mediated Intravascular Hemolysis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "४६ वर्षीया महिला, रक्त समूह ओ-सकारात्मक, हड्डीको शल्यक्रियापछि १२ मिनेटअघि प्याक्ड रेड ब्लड सेलको एक युनिट लिन सुरु गरेपछि अचानक तीव्र चिन्ता, ज्वरो (38.9°C), कम्पन, दुवैतर्फ कम्मरको भागमा दुखाइ, IV इन्फ्युजन गरेको नसमा जल्ने दुखाइ, निम्न रक्तचाप (86/50 mmHg), र फोले क्याथेटरमा गाढा रातो पिसाब देखिएको",
+        "कार्यालयीय पुनःजाँचले उनलाई गल्तीले टाइप ए-सकारात्मक रगतको एक युनिट दिइएको (ABO कार्यालयीय त्रुटि) खुलाएको; रक्तदानपछिको नमुनामा गुलाबी हेमोलाइज्ड प्लाज्मा, फ्री हिमोग्लोबिन बढेको, डाइरेक्ट कुम्ब्स (DAT) परीक्षण सकारात्मक, र सुरुवाती DIC रगत चुहिने (एक्युट हेमोलिटिक ट्रान्सफ्युजन प्रतिक्रिया — टाइप II IgM कम्प्लिमेन्ट-मध्यस्थताबाट हुने इन्ट्राभास्कुलर हेमोलिसिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, twelve minutes after starting a blood transfusion, I suddenly developed high fever, shaking chills, severe lower back flank pain, burning pain at my IV site, low blood pressure of 86 over 50, and dark red urine in my catheter bag.",
@@ -2648,6 +2928,14 @@
         "54-year-old man who received 2 units of Fresh Frozen Plasma (FFP) 2 hours ago and suddenly develops severe acute respiratory distress, hypoxemia (SpO2 82% on room air), fever (38.3°C), and hypotension (88/54 mmHg) with diffuse bilateral crackles",
         "Crucial cardiopulmonary differentiator: chest X-ray shows diffuse bilateral alveolar infiltrates ('white-out' non-cardiogenic pulmonary edema), YET jugular venous pressure (JVP) is flat/normal, BNP is normal (85 pg/mL), and Echocardiogram / pulmonary capillary wedge pressure (<18 mmHg) shows normal left ventricular function without volume overload (Transfusion-Related Acute Lung Injury — TRALI)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "५४ वर्षीय पुरुष, २ घण्टाअघि २ युनिट फ्रेस फ्रोजन प्लाज्मा (FFP) लिएपछि अचानक गम्भीर तीव्र श्वास कष्ट, रक्तमा अक्सिजन कमी (कोठाको हावामा SpO2 82%), ज्वरो (38.3°C), र निम्न रक्तचाप (88/54 mmHg) सहित दुवै फोक्सोमा फैलिएको क्र्याकल आवाज",
+        "महत्त्वपूर्ण हृदय-फोक्सो भिन्नता छुट्याउने आधार: छातीको एक्स-रेमा दुवै फोक्सोमा फैलिएका एल्भिओलर इन्फिल्ट्रेट ('सेतो' गैर-हृदयजन्य फोक्सो शोथ), तर घाँटीको शिराको चाप (JVP) सपाट/सामान्य, BNP सामान्य (85 pg/mL), र इकोकार्डियोग्राम/फोक्सो क्यापिलरी वेज प्रेसर (<18 mmHg) ले मात्रा बढेको बिना बायाँ भेन्ट्रिकलको कार्य सामान्य देखाउँछ (ट्रान्सफ्युजन-सम्बन्धी एक्युट फोक्सो चोट — TRALI)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, two hours after receiving fresh frozen plasma, I developed severe shortness of breath with oxygen saturation dropping to 82%, fever, low blood pressure of 88 over 54, bilateral lung infiltrates on chest X-ray, normal BNP, and normal heart ultrasound.",
@@ -2723,6 +3011,14 @@
         "26-year-old woman presenting with 3 weeks of progressive fatigue, pallor, petechiae, gingival bleeding, and low-grade fever, with NO hepatosplenomegaly and NO lymphadenopathy",
         "Labs show severe pancytopenia across all three cell lines: Hemoglobin 6.8 g/dL with low reticulocytes (0.3%), absolute neutrophil count (ANC) 380/uL, and platelets 14,000/uL, with normal B12/folate, no blasts or schistocytes on peripheral smear, and bone marrow trephine biopsy showing profound hypocellularity (<10% cellularity) replaced predominantly by fat cells without fibrosis or malignant infiltration (Severe Idiopathic Aplastic Anemia)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "२६ वर्षीया महिला, ३ हप्तादेखि बढ्दै गएको थकान, शरीर फिक्का देखिने, पेटेकिया, गिँडाबाट रगत बग्ने, र हल्का ज्वरो लिएर आएकी; कलेजो/प्लिहा बढेको छैन र लिम्फ नोड बढेको छैन",
+        "जाँचमा तीनै रक्त कोष श्रेणीमा गम्भीर प्यानसाइटोपेनिया: हिमोग्लोबिन 6.8 g/dL, रेटिकुलोसाइट कम (0.3%), निरपेक्ष न्युट्रोफिल संख्या (ANC) 380/uL, र प्लेटलेट 14,000/uL, B12/फोलेट सामान्य, परिधीय स्मियरमा ब्लास्ट वा स्किस्टोसाइट छैन, र अस्थिमज्जा ट्रेफाइन बायोप्सीमा गम्भीर हाइपोसेलुलारिटी (<10% कोषीयता), फाइब्रोसिस वा घातक घुसपैठ बिना प्रायः बोसो कोषले प्रतिस्थापित (गम्भीर इडियोप्याथिक एप्लास्टिक एनिमिया)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have fatigue, bleeding gums, tiny red spots on my skin, and fever without an enlarged spleen or lymph nodes, and my labs show severe drops in red cells, white cells, and platelets with a bone marrow biopsy showing <10% cells replaced by fat.",
@@ -2798,6 +3094,14 @@
         "34-year-old man presenting with fatigue, abdominal pain, episodic dark red-brown morning urine (nocturnal hemoglobinuria), and a newly diagnosed Budd-Chiari hepatic vein thrombosis on abdominal Doppler ultrasound",
         "Labs show Coombs-negative intravascular hemolytic anemia (Hemoglobin 8.1 g/dL, elevated LDH 1,420 U/L, undetectable haptoglobin, elevated reticulocytes, urine hemosiderin), pancytopenia (WBC 3,100/uL, platelets 68,000/uL), and peripheral blood flow cytometry confirming absence of GPI-anchored complement regulatory proteins CD55 (DAF) and CD59 (MIRL) (Paroxysmal Nocturnal Hemoglobinuria — Acquired PIGA Mutation)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "३४ वर्षीय पुरुष, थकान, पेट दुख्ने, बिहान कहिलेकाहीँ गाढा रातो-खैरो पिसाब (रातको हिमोग्लोबिनुरिया), र पेटको डप्लर अल्ट्रासाउन्डमा नयाँ पहिचान भएको बड-कियारी कलेजो शिरा थ्रोम्बोसिस लिएर आएको",
+        "जाँचमा कुम्ब्स-नकारात्मक इन्ट्राभास्कुलर हेमोलिटिक रक्तअल्पता (हिमोग्लोबिन 8.1 g/dL, LDH 1,420 U/L बढेको, ह्याप्टोग्लोबिन पत्ता नलाग्ने, रेटिकुलोसाइट बढेको, पिसाबमा हेमोसिडेरिन), प्यानसाइटोपेनिया (WBC 3,100/uL, प्लेटलेट 68,000/uL), र परिधीय रक्त फ्लो साइटोमेट्रीले GPI-एन्कर भएका कम्प्लिमेन्ट नियमन प्रोटिन CD55 (DAF) र CD59 (MIRL) को अभाव पुष्टि गर्छ (पारोक्सिज्मल नक्टर्नल हिमोग्लोबिनुरिया — आर्जित PIGA उत्परिवर्तन)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have fatigue, dark brown morning urine, a hepatic vein blood clot in my liver, low red cells, white cells, and platelets with high LDH and negative Coombs test, and flow cytometry missing CD55 and CD59.",
@@ -2873,6 +3177,14 @@
         "52-year-old man on Isoniazid (INH) therapy for latent tuberculosis (without vitamin B6 supplementation) and moderate alcohol use presenting with fatigue, pallor, and mild peripheral numbness",
         "Labs show microcytic/dimorphic anemia (Hemoglobin 8.8 g/dL, MCV 74 fL, elevated RDW), PARADOXICAL IRON OVERLOAD indices (elevated serum Iron 215 mcg/dL, elevated Ferritin 580 ng/mL, high transferrin saturation 78%), basophilic stippling on peripheral smear, and Prussian blue bone marrow aspirate showing >15% erythroid precursors with perinuclear iron-laden mitochondria ('Ringed Sideroblasts') (Acquired Sideroblastic Anemia — ALA Synthase Pyridoxal Phosphate Cofactor Deficiency)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "५२ वर्षीय पुरुष, लुकेको क्षयरोगको लागि आइसोनियाजिड (INH) उपचारमा (भिटामिन B6 पूरक बिना) र मध्यम मद्यपान गर्ने, थकान, शरीर फिक्का देखिने र हल्का परिधीय सुन्निने लिएर आएको",
+        "जाँचमा माइक्रोसाइटिक/डाइमोर्फिक रक्तअल्पता (हिमोग्लोबिन 8.8 g/dL, MCV 74 fL, RDW बढेको), विरोधाभासी फलाम अधिकताका सूचक (सीरम फलाम 215 mcg/dL बढेको, फेरिटिन 580 ng/mL बढेको, ट्रान्सफेरिन संतृप्ति 78% उच्च), परिधीय स्मियरमा बेसोफिलिक स्टिप्लिङ, र प्रसियन ब्लु अस्थिमज्जा एस्पिरेटमा >15% इरिथ्रोइड पूर्वज कोषहरूमा केन्द्रक वरिपरि फलाम भरिएका माइटोकन्ड्रिया ('रिङ्ड सिडेरोब्लास्ट') (आर्जित सिडेरोब्लास्टिक एनिमिया — ALA सिन्थेज पाइरिडोक्सल फस्फेट कोफ्याक्टर कमी)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, while taking Isoniazid for tuberculosis, I developed fatigue and microcytic anemia with hemoglobin of 8.8, high serum iron of 215, high ferritin of 580, and ringed sideroblasts on bone marrow biopsy.",
@@ -2948,6 +3260,14 @@
         "38-year-old battery-recycling factory / old-paint renovation worker presenting with 6 weeks of colicky diffuse abdominal pain ('lead colic'), severe constipation, fatigue, wrist/foot drop (motor peripheral neuropathy), and bluish-black gingival 'Burton lines'",
         "Labs show microcytic hypochromic anemia (Hemoglobin 8.9 g/dL, MCV 73 fL) with prominent coarse basophilic stippling of red blood cells on peripheral smear (inhibited pyrimidine 5'-nucleotidase), elevated free erythrocyte protoporphyrin / zinc protoporphyrin (inhibited ferrochelatase & ALA dehydratase), and elevated venous Blood Lead Level (68 mcg/dL) (Adult Lead Toxicity / Plumbism)",
         "No encephalopathy; no drug allergies"
+      ],
+      "history_ne": [
+        "३८ वर्षीय पुरुष, ब्याट्री रिसाइक्लिङ कारखाना/पुरानो रङ नवीकरण कार्यकर्ता, ६ हप्तादेखि बाटुलो दुखाइ हुने फैलिएको पेट दुखाइ ('सिसाको कोलिक'), गम्भीर कब्जियत, थकान, नाडी/खुट्टा झर्ने (मोटर परिधीय न्युरोप्याथी), र गिँडामा नीलो-कालो 'बर्टन रेखा' लिएर आएको",
+        "जाँचमा माइक्रोसाइटिक हाइपोक्रोमिक रक्तअल्पता (हिमोग्लोबिन 8.9 g/dL, MCV 73 fL), परिधीय स्मियरमा लाल रक्तकोषमा प्रमुख मोटा बेसोफिलिक स्टिप्लिङ (पाइरिमिडिन 5'-न्युक्लियोटिडेज अवरुद्ध), फ्री इरिथ्रोसाइट प्रोटोपोरफाइरिन/जिंक प्रोटोपोरफाइरिन बढेको (फेरोकेलेटेज र ALA डिहाइड्रेटेज अवरुद्ध), र शिराको रगतमा सिसाको स्तर बढेको (68 mcg/dL) (वयस्कमा सिसाको विषाक्तता/प्लम्बिज्म)",
+        "मस्तिष्क विकार छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I work renovating old painted buildings and developed severe colicky belly pain, constipation, wrist weakness, blue lines on my gums, microcytic anemia with coarse basophilic stippling on my blood smear, and a blood lead level of 68 mcg/dL.",
@@ -3023,6 +3343,14 @@
         "62-year-old woman presenting with 2 weeks of progressive fatigue, pallor, fever (38.5°C), petechiae, epistaxis, and swollen bleeding gums (gingival hyperplasia — monocytic AML M4/M5 feature)",
         "Labs show pancytopenia with circulating blasts (Hemoglobin 7.4 g/dL, platelets 19,000/uL, WBC 54,000/uL with 64% large myeloblasts containing delicate nucleoli and needle-like pink cytoplasmic Auer rods), positive Myeloperoxidase (MPO) stain, CD13+/CD33+/CD34+ flow cytometry, and normal coagulation profile (non-APL Acute Myeloid Leukemia — AML)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "६२ वर्षीया महिला, २ हप्तादेखि बढ्दै गएको थकान, शरीर फिक्का देखिने, ज्वरो (38.5°C), पेटेकिया, नाकबाट रगत बग्ने, र सुन्निएको र रगत बग्ने गिँडा (गिँजिभल हाइपरप्लासिया — मोनोसाइटिक AML M4/M5 को विशेषता) लिएर आएकी",
+        "जाँचमा प्यानसाइटोपेनिया र रक्तमा ब्लास्ट (हिमोग्लोबिन 7.4 g/dL, प्लेटलेट 19,000/uL, WBC 54,000/uL, 64% ठूला माइलोब्लास्टमा नाजुक न्युक्लियोली र सुईजस्ता गुलाबी साइटोप्लाज्मिक औएर डण्डी), माइलोपरोक्सिडेज (MPO) स्टेन सकारात्मक, CD13+/CD33+/CD34+ फ्लो साइटोमेट्री, र रक्त जम्ने प्रक्रिया सामान्य (गैर-APL एक्युट माइलोइड ल्युकेमिया — AML)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have fever, fatigue, swollen bleeding gums, and skin petechiae, and my blood smear shows 64% myeloblasts with needle-like Auer rods, positive myeloperoxidase stain, and CD13/CD33 positivity.",
@@ -3098,6 +3426,14 @@
         "56-year-old woman who received cytotoxic chemotherapy for breast cancer 10 days ago and presents to the ER with a single oral temperature of 38.6°C (>=38.3°C), chills, and tachycardia (HR 116 bpm), with no obvious focal abscess (neutropenic patients lack pus/inflammatory signs!)",
         "Labs show profound neutropenia: total WBC 600/uL with 20% neutrophils (Absolute Neutrophil Count [ANC] = 600 x 0.20 = 120 cells/uL; severe neutropenia <500/uL) (Chemotherapy-Induced Febrile Neutropenia — Oncologic Emergency)",
         "No central line tunnel infection or severe mucositis; no drug allergies"
+      ],
+      "history_ne": [
+        "५६ वर्षीया महिला, स्तन क्यान्सरका लागि १० दिनअघि साइटोटक्सिक केमोथेरापी लिएकी, आपतकालीन कक्षमा एक पटक मुखको तापक्रम 38.6°C (>=38.3°C), कम्पन र छिटो मुटुको धड्कन (HR 116 bpm) लिएर आएकी; स्पष्ट स्थानीय पिलो छैन (न्युट्रोफेनिक बिरामीमा पीप/सुजनका लक्षण हुँदैनन्!)",
+        "जाँचमा गम्भीर न्युट्रोफेनिया: कुल WBC 600/uL, 20% न्युट्रोफिल (निरपेक्ष न्युट्रोफिल संख्या [ANC] = 600 × 0.20 = 120 कोष/uL; गम्भीर न्युट्रोफेनिया <500/uL) (केमोथेरापी-प्रेरित ज्वरोसहितको न्युट्रोफेनिया — क्यान्सर आपतकाल)",
+        "केन्द्रीय लाइन टनेल संक्रमण वा गम्भीर म्युकोसाइटिस छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, ten days after my chemotherapy session, I developed a fever of 38.6°C and chills, and my white blood cell count is 600 with an absolute neutrophil count of 120.",
@@ -3173,6 +3509,14 @@
         "34-year-old man presenting with 2 weeks of progressive facial, periorbital, and neck swelling (worse when bending forward or lying flat), dilated tortuous collateral veins over his upper chest wall, dyspnea, and a positive Pemberton sign (facial plethora and jugular venous distension when raising both arms above his head)",
         "Contrast-enhanced Chest CT demonstrates a large bulky anterior mediastinal mass (suspected primary mediastinal B-cell lymphoma or T-cell lymphoblastic lymphoma) severely compressing the Superior Vena Cava (SVC) without stridor or cerebral edema (Superior Vena Cava Syndrome)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "३४ वर्षीय पुरुष, २ हप्तादेखि बढ्दै गएको अनुहार, आँखा वरिपरि र गर्दन सुन्निने (अगाडि झुक्दा वा सुत्दा बिग्रने), माथिल्लो छातीको भित्तामा फैलिएका घुमाउरो सहयोगी शिरा, सास फेर्न गाह्रो हुने, र पेम्बर्टन लक्षण सकारात्मक (दुवै हात टाउकोभन्दा माथि उठाउँदा अनुहार रातो हुने र घाँटीको शिरा फुल्ने) लिएर आएको",
+        "कन्ट्रास्टसहित छातीको CT मा पूर्व मिडियास्टिनममा ठूलो पिण्ड (प्राइमरी मिडियास्टिनल B-सेल लिम्फोमा वा T-सेल लिम्फोब्लास्टिक लिम्फोमा शङ्का) देखिएको, जसले माथिल्लो भेना काभा (SVC) लाई गम्भीर रूपमा दबाउँछ, स्ट्राइडर वा मस्तिष्क शोथ बिना (माथिल्लो भेना काभा सिन्ड्रोम)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two weeks my face, neck, and arms have become swollen with bulging blue veins on my upper chest that get much worse when I lie down or raise my arms, and a chest CT shows a large anterior mediastinal mass compressing my superior vena cava.",
@@ -3248,6 +3592,14 @@
         "65-year-old man with locally advanced squamous cell lung carcinoma presenting to the ER with 4 days of severe nausea, vomiting, constipation, polyuria, dehydration, and lethargy/confusion",
         "Labs show severe Hypercalcemia (corrected serum calcium 14.6 mg/dL; >14 mg/dL severe crisis), markedly elevated Parathyroid Hormone-Related Peptide (PTHrP 18 pmol/L), SUPPRESSED intact PTH (6 pg/mL), low serum phosphorus (2.3 mg/dL), and normal 1,25-dihydroxyvitamin D (Humoral Hypercalcemia of Malignancy — PTHrP-Mediated)",
         "Normal baseline renal function (eGFR 68 mL/min); no drug allergies"
+      ],
+      "history_ne": [
+        "६५ वर्षीय पुरुष, स्थानीय रूपमा फैलिएको स्क्वामस सेल फोक्सो क्यान्सरसहित, ४ दिनदेखि गम्भीर वाकवाकी, बान्ता, कब्जियत, धेरै पिसाब लाग्ने, पानी कमी र सुस्ती/भ्रम लिएर आपतकालीन कक्षमा आएको",
+        "जाँचमा गम्भीर उच्च क्याल्सियम (सुधारिएको सीरम क्याल्सियम 14.6 mg/dL; >14 mg/dL गम्भीर संकट), प्याराथाइरोइड हार्मोन-सम्बन्धी पेप्टाइड उल्लेखनीय रूपमा बढेको (PTHrP 18 pmol/L), इन्ट्याक्ट PTH दमित (6 pg/mL), सीरम फस्फोरस कम (2.3 mg/dL), र 1,25-डाइहाइड्रोक्सीभिटामिन D सामान्य (क्यान्सरजन्य ह्युमोरल हाइपरक्याल्सेमिया — PTHrP-मध्यस्थ)",
+        "आधारभूत मिर्गौला कार्य सामान्य (eGFR 68 mL/min); औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have squamous cell lung cancer and came to the emergency room dehydrated, constipated, and confused with severely high calcium of 14.6 mg/dL, elevated PTHrP, and suppressed PTH of 6 pg/mL.",
@@ -3323,6 +3675,14 @@
         "61-year-old woman with metastatic breast cancer (also common in prostate, lung cancer, and multiple myeloma) who had 2 weeks of worsening thoracic back pain worse when lying flat and now presents with new bilateral leg weakness (3/5), hyperreflexia, upgoing Babinski signs, a T8 sensory level, and urinary retention",
         "Emergent whole-spine MRI with gadolinium confirms Malignant Epidural Spinal Cord Compression (MESCC) at T8 from vertebral body metastasis",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "६१ वर्षीया महिला, मेटास्टेटिक स्तन क्यान्सरसहित (प्रोस्टेट, फोक्सो क्यान्सर र मल्टिपल माइलोमामा पनि सामान्य), २ हप्तादेखि सुत्दा बिग्रने छातीको पिठ्युँ दुखाइ, र हाल नयाँ दुवै खुट्टाको कमजोरी (3/5), बढेको रिफ्लेक्स, माथितर्फ जाने बाबिन्स्की लक्षण, T8 संवेदना स्तर, र पिसाब रोकिने समस्या लिएर आएकी",
+        "ग्याडोलिनियमसहित आपतकालीन पूरै मेरुदण्डको MRI ले कशेरुका शरीरको मेटास्टेसिसका कारण T8 मा घातक एपिड्युरल मेरुदण्ड दबाब (MESCC) पुष्टि गर्छ",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have breast cancer and after two weeks of worsening mid-back pain worse when lying down, I suddenly developed weakness in both legs, numbness below my chest, and trouble urinating, with T8 spinal cord compression on MRI.",
@@ -3398,6 +3758,14 @@
         "72-year-old man on chronic Warfarin for atrial fibrillation who started Trimethoprim-Sulfamethoxazole (CYP2C9 inhibitor) 5 days ago and now presents to the ER with profuse black melena stools, dizziness, hypotension (94/58 mmHg), and tachycardia (HR 116 bpm)",
         "Labs show Hemoglobin dropped from 13.2 to 7.9 g/dL and a severely supratherapeutic INR of 9.4 (Warfarin-Associated Major Life-Threatening Gastrointestinal Hemorrhage)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "७२ वर्षीय पुरुष, एट्रियल फिब्रिलेसनका लागि दीर्घकालीन वार्फारिन लिँदै, ५ दिनअघि ट्राइमेथोप्रिम-सल्फामेथोक्साजोल (CYP2C9 इनहिबिटर) सुरु गरेको, हाल आपतकालीन कक्षमा प्रशस्त कालो मेलेना दिसा, रिंगटा, निम्न रक्तचाप (94/58 mmHg), र छिटो मुटुको धड्कन (HR 116 bpm) लिएर आएको",
+        "जाँचमा हिमोग्लोबिन 13.2 बाट 7.9 g/dL मा घटेको र INR गम्भीर रूपमा अत्यधिक उच्च 9.4 (वार्फारिन-सम्बन्धी जीवनलाई खतरामा पार्ने प्रमुख ग्यास्ट्रोइन्टेस्टाइनल रक्तस्राव)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I take Warfarin and started Bactrim antibiotic five days ago, and today I am passing large black tarry stools with dizziness, low blood pressure of 94 over 58, hemoglobin dropping to 7.9, and an INR of 9.4.",
@@ -3473,6 +3841,14 @@
         "54-year-old man presenting with 3 days of unilateral painful swelling, warmth, and erythema of his right calf and thigh (calf circumference 4.2 cm larger than the left leg; high Wells DVT score)",
         "Whole-leg compression venous duplex ultrasonography confirms a non-compressible proximal right femoral and popliteal Deep Vein Thrombosis (DVT), with normal oxygen saturation (98%), normal renal function (eGFR 82 mL/min), and no active bleeding (Acute Unprovoked Proximal Deep Vein Thrombosis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "५४ वर्षीय पुरुष, ३ दिनदेखि दाहिने बाटुलो पैताला र तिघ्रामा एकतर्फी दुख्ने सुन्निने, तातोपन र रातोपन (बाटुलो पैतालाको घेरा बायाँ खुट्टाभन्दा 4.2 cm ठूलो; उच्च वेल्स DVT स्कोर)",
+        "पूरै खुट्टाको कम्प्रेसन भेनस डुप्लेक्स अल्ट्रासोनोग्राफीले दाहिने फिमोरल र पप्लिटियल नजिकको थिच्दा नदबिने डीप भेन थ्रोम्बोसिस (DVT) पुष्टि गर्छ; अक्सिजन संतृप्ति सामान्य (98%), मिर्गौला कार्य सामान्य (eGFR 82 mL/min), र सक्रिय रक्तस्राव छैन (एक्युट अनप्रोभोक्ड प्रोक्सिमल डीप भेन थ्रोम्बोसिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my right calf and thigh have been swollen, warm, and painful for three days, and a leg ultrasound confirmed a proximal femoral and popliteal deep vein thrombosis with normal kidney function and oxygen levels.",
@@ -3548,6 +3924,14 @@
         "53-year-old woman with untreated chronic Hepatitis C Virus (HCV) infection presenting with the classic Meltzer triad: palpable purpura on both lower legs, symmetric arthralgias, and severe weakness/peripheral neuropathy, plus new hematuria with red blood cell casts and proteinuria",
         "Labs show positive serum Cryoglobulins (monoclonal IgM rheumatoid factor complexed with polyclonal IgG that precipitate at <37°C and redissolve upon warming), markedly LOW serum Complement C4 (4 mg/dL; normal 15–45 mg/dL), positive Rheumatoid Factor, and detectable HCV RNA (Type II Mixed Cryoglobulinemic Vasculitis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "५३ वर्षीया महिला, उपचार नगरिएको दीर्घकालीन हेपाटाइटिस C भाइरस (HCV) संक्रमणसहित, क्लासिक मेल्ट्जर त्रयी लिएर आएकी: दुवै तल्लो खुट्टामा छामेर देखिने पुरपुरा, समान रूपमा जोर्नी दुख्ने, र गम्भीर कमजोरी/परिधीय न्युरोप्याथी, साथै नयाँ रक्तप्रवाहमा रक्तकोष कास्टसहित हेमाटुरिया र प्रोटिनुरिया",
+        "जाँचमा सीरम क्रायोग्लोबुलिन सकारात्मक (मोनोक्लोनल IgM रुमेटोइड फ्याक्टर पोलिक्लोनल IgG सँग जोडिएको, <37°C मा अवक्षेपित हुने र तताउँदा पुनः घुल्ने), सीरम कम्प्लिमेन्ट C4 उल्लेखनीय रूपमा कम (4 mg/dL; सामान्य 15–45 mg/dL), रुमेटोइड फ्याक्टर सकारात्मक, र HCV RNA पहिचान हुने (टाइप II मिक्स्ड क्रायोग्लोबुलिनेमिक भास्कुलाइटिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have chronic Hepatitis C and developed raised purple spots on my lower legs, joint aches, weakness, blood in my urine with red cell casts, positive serum cryoglobulins, and very low C4 complement.",
@@ -3623,6 +4007,14 @@
         "64-year-old man presenting with nephrotic-range proteinuria (6.8 g/day) and peripheral edema, restrictive cardiomyopathy (heart failure with preserved ejection fraction, concentric ventricular wall thickening on echo with paradoxically LOW-voltage QRS complexes on ECG, and 'sparkling' granular myocardium), hepatomegaly, macroglossia (enlarged scalloped tongue), and periorbital 'raccoon-eye' purpura",
         "Labs show monoclonal lambda serum free light chains, <10% clonal plasma cells in bone marrow (no lytic bone lesions), and abdominal fat-pad biopsy positive for Congo Red staining with apple-green birefringence under polarized light (Primary AL Light-Chain Amyloidosis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "६४ वर्षीय पुरुष, नेफ्रोटिक सीमाको प्रोटिनुरिया (6.8 g/दिन) र परिधीय सुन्निने, रेस्ट्रिक्टिभ कार्डियोमायोप्याथी (इजेक्सन फ्र्याक्सन सुरक्षित मुटु फेल, इकोमा केन्द्रित भेन्ट्रिकल भित्ता बाक्लो तर ECG मा विरोधाभासी रूपमा लो-भोल्टेज QRS कम्प्लेक्स, र 'चम्किलो' दानेदार मायोकार्डियम), कलेजो बढेको, म्याक्रोग्लोसिया (ठूलो र छेउमा खाचा परेको जिब्रो), र आँखा वरिपरि 'र्याकुन आँखा' जस्तो पुरपुरा लिएर आएको",
+        "जाँचमा मोनोक्लोनल ल्याम्ब्डा सीरम फ्री लाइट चेन, अस्थिमज्जामा <10% क्लोनल प्लाज्मा कोष (हड्डीमा लाइटिक घाउ छैन), र पेटको बोसो तन्तु बायोप्सीमा कङ्गो रेड स्टेन सकारात्मक, ध्रुवीकृत प्रकाशमा स्याउजस्तो हरियो बाइरिफ्रिन्जेन्स (प्राइमरी AL लाइट-चेन एमाइलोइडोसिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have nephrotic proteinuria, heart failure with thick heart walls yet low-voltage ECG complexes, an enlarged scalloped tongue, periorbital bruising, monoclonal lambda light chains, and an abdominal fat-pad biopsy showing apple-green birefringence on Congo red stain.",
@@ -3698,6 +4090,14 @@
         "41-year-old woman with autosomal dominant family history of nosebleeds presenting with recurrent spontaneous epistaxis, iron deficiency anemia (Hemoglobin 8.7 g/dL, MCV 71 fL, ferritin 11 ng/mL), and small blanching ruby-red mucocutaneous telangiectasias on her lips, tongue, oral mucosa, and fingertips",
         "Labs show normal platelet count (268,000/uL), normal PT/INR and aPTT, normal vWF/Factor VIII, and contrast transthoracic 'bubble' echocardiogram / chest CT screening ordered to detect asymptomatic pulmonary arteriovenous malformations (AVMs) (Hereditary Hemorrhagic Telangiectasia — Osler-Weber-Rendu Syndrome)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "४१ वर्षीया महिला, नाकबाट रगत बग्नेको अटोसोमल डोमिनेन्ट पारिवारिक इतिहाससहित, दोहोरिने स्वतः नाकबाट रगत बग्ने, फलामको कमीबाट हुने रक्तअल्पता (हिमोग्लोबिन 8.7 g/dL, MCV 71 fL, फेरिटिन 11 ng/mL), र ओठ, जिब्रो, मुखको श्लेष्मा र औंलाको टुप्पोमा साना थिच्दा फिक्का हुने रुबीजस्ता राता म्युकोक्युटेनियस टेल्याङ्गिएक्टेसिया लिएर आएकी",
+        "जाँचमा प्लेटलेट संख्या सामान्य (268,000/uL), PT/INR र aPTT सामान्य, vWF/फ्याक्टर VIII सामान्य, र लक्षण नभएका फोक्सोका धमनी-शिरा विकृतिलाई पत्ता लगाउन कन्ट्रास्ट ट्रान्सथोरासिक 'बबल' इकोकार्डियोग्राम/छातीको CT स्क्रिनिङ गरिएको (वंशानुगत रक्तस्रावी टेल्याङ्गिएक्टेसिया — ओस्लर-वेबर-रेन्डु सिन्ड्रोम)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have recurrent nosebleeds like my father, tiny red telangiectasia spots on my lips, tongue, and fingertips, and iron deficiency anemia with normal platelets and normal clotting tests.",

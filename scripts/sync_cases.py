@@ -11,6 +11,9 @@ What this script does
    ``js/data/cases.json`` so Phase 2 cases stay out of a Phase 1 release.
 4. Fills missing ``dialogue_ne`` / ``pearl_ne`` fields by calling an
    OpenAI-compatible chat-completions endpoint (DeepSeek by default).
+   Nepali vitals arrays (``vitals.history_ne`` / ``vitals.allergies_ne``) are
+   preserved from the specialty modules into ``js/data/cases.json`` when
+   present, including on ``--no-translate`` runs.
 5. Generates patient-voice MP3s for compiled cases only:
    - ``assets/audio/en/{id}.mp3``
    - ``assets/audio/ne/{id}.mp3``
@@ -268,6 +271,18 @@ def case_phase(case: dict):
     return None
 
 
+def compile_case_for_release(case: dict) -> dict:
+    """Return a source case for cases.json, keeping Nepalized vitals arrays."""
+    vitals = case.get("vitals")
+    if isinstance(vitals, dict):
+        # Keep the same case object so live translation updates stay reflected
+        # in the compiled release, while copying the optional Nepali arrays.
+        for ne_key in ("history_ne", "allergies_ne"):
+            if isinstance(vitals.get(ne_key), list):
+                vitals[ne_key] = list(vitals[ne_key])
+    return case
+
+
 def select_compiled_cases(datasets: list, max_phase: int) -> list:
     """Flatten eligible cases in specialty release order."""
     compiled = []
@@ -277,7 +292,7 @@ def select_compiled_cases(datasets: list, max_phase: int) -> list:
                 continue
             phase = case_phase(case)
             if phase is not None and phase <= max_phase:
-                compiled.append(case)
+                compiled.append(compile_case_for_release(case))
     return compiled
 
 
@@ -336,6 +351,7 @@ def validate_cases(cases: list) -> list:
     missing_dialogue = []
     missing_dialogue_ne = []
     missing_pearl_ne = []
+    missing_vitals_ne = []
     missing_slugs = []
     missing_optimal = []
     invalid_phases = []
@@ -380,6 +396,21 @@ def validate_cases(cases: list) -> list:
             missing_dialogue_ne.append(label)
         if not has_text(case.get("pearl_ne")):
             missing_pearl_ne.append(label)
+        if case_phase(case) == 1:
+            vitals = case.get("vitals")
+            if isinstance(vitals, dict):
+                for en_key, ne_key in (("history", "history_ne"), ("allergies", "allergies_ne")):
+                    source_values = vitals.get(en_key)
+                    ne_values = vitals.get(ne_key)
+                    if not isinstance(source_values, list) or not source_values:
+                        continue
+                    if not (
+                        isinstance(ne_values, list)
+                        and len(ne_values) == len(source_values)
+                        and all(has_text(item) for item in ne_values)
+                    ):
+                        missing_vitals_ne.append(f"{label}.{ne_key}")
+                        break
 
         options = case.get("options")
         if not isinstance(options, dict):
@@ -441,6 +472,11 @@ def validate_cases(cases: list) -> list:
         warnings.append(
             f"{len(missing_pearl_ne)} case(s) missing pearl_ne: "
             f"{_sample_ids(missing_pearl_ne)}"
+        )
+    if missing_vitals_ne:
+        warnings.append(
+            f"{len(missing_vitals_ne)} Phase 1 vitals field(s) missing Nepali arrays: "
+            f"{_sample_ids(missing_vitals_ne)}"
         )
     if missing_optimal:
         warnings.append(

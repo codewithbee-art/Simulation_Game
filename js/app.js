@@ -166,6 +166,10 @@ function escapeHTML(value = '') {
   return String(value).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
 }
 
+function escapeRegExp(value = '') {
+  return String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
 function shuffle(array) {
   const a = [...array];
   for (let i = a.length - 1; i > 0; i--) {
@@ -806,7 +810,7 @@ function activateNextPatient() {
   if (state.over) return;
   try { window.scrollTo({ top: 0, behavior: 'auto' }); } catch { window.scrollTo(0, 0); }
   const caseData = drawCase();
-  const cur = { caseData, unlocked: false, token: 0 };
+  const cur = { caseData, unlocked: false, token: 0, clueUnlocked: false, dispensed: false };
   state.current = cur;
   state.lastResult = null;
   state.openPearlId = null;
@@ -903,9 +907,97 @@ function replayDialogue() {
 /*  Chart & vitals drawer                                              */
 /* ------------------------------------------------------------------ */
 
+const CLUE_TERM_STOPWORDS = new Set(`
+  acute chronic subacute primary secondary tertiary care management therapy treatment initiation follow up
+  outpatient inpatient guideline guidelines directed medical prehospital emergency stabilization referral
+  counseling counselling screening prophylaxis prevention selection role workup diagnosis diagnostic monitoring
+  evaluation approach review red flags specialist admin dose dosing drug drugs associated related comorbidity
+  comorbid with without and in of the to for vs versus a an or on at by from risk score criteria stage grade
+  number new old newly first second third type category uncomplicated complicated recurrent persistent
+  symptomatic asymptomatic localized disseminated infestation administered followup referred comparison
+  overview update transfer supportive confirmed suspected prolonged refractory family medication reconciliation
+  high low mild moderate severe stable unstable benign elevated normal abnormal positive negative non bilateral
+  unilateral sudden onset easy resistant controlled uncontrolled essential isolated latent active occult overt
+  induced triggered caused disease diseases syndrome syndromes disorder disorders condition conditions
+  patient patients history presenting complaint complaints symptom symptoms sign signs year years week weeks
+  month months day days left right today yesterday after before during only under over plus recent routine
+  current known unknown good poor fair
+`.split(/\s+/).filter(Boolean));
+
+const CLUE_TERM_STOPWORDS_NE = new Set(['रोग', 'रोगहरू', 'मुख्य', 'प्राथमिक', 'उपचार', 'अवस्था', 'समस्या', 'बिरामी']);
+
+function clueTermTokens(text) {
+  return String(text || '')
+    .toLowerCase()
+    .replace(/[\u2019']s\b/g, '')
+    .split(/[^a-z0-9\u0900-\u097F]+/)
+    .filter(Boolean);
+}
+
+/** Significant diagnosis terms from conditionSlug + bilingual diagnosis labels. */
+function diagnosticClueTerms(caseData) {
+  const terms = new Set();
+  const add = (text) => {
+    for (const token of clueTermTokens(text)) {
+      if (/[\u0900-\u097F]/.test(token)) {
+        if (token.length >= 2 && !CLUE_TERM_STOPWORDS_NE.has(token)) terms.add(token);
+        continue;
+      }
+      if (token.length < 3 || /^[0-9]+$/.test(token)) continue;
+      if (CLUE_TERM_STOPWORDS.has(token)) continue;
+      terms.add(token);
+    }
+  };
+  add(String((caseData && caseData.conditionSlug) || '').replace(/-/g, ' '));
+  add(extractDiagnosisLabel(caseData, 'en'));
+  add(extractDiagnosisLabel(caseData, 'ne'));
+  return [...terms];
+}
+
+function clueTermRegex(term) {
+  const escaped = escapeRegExp(term);
+  if (/[\u0900-\u097F]/.test(term)) return new RegExp(escaped, 'i');
+  if (term.length <= 4) return new RegExp(`\\b${escaped}(?:s|es)?\\b`, 'i');
+  const stem = term.length >= 7 ? term.slice(0, -2) : term;
+  return new RegExp(`\\b${escapeRegExp(stem)}[a-z]*\\b`, 'i');
+}
+
+function clueTextMatches(text, terms) {
+  if (!text || !terms.length) return false;
+  const lower = String(text).toLowerCase();
+  return terms.some((term) => {
+    if (/[\u0900-\u097F]/.test(term)) return lower.includes(term);
+    return hasAffirmativeTerm(text, clueTermRegex(term));
+  });
+}
+
+/**
+ * Indices of history bullets that directly name the diagnosis/roga.
+ * The presenting (first) bullet is also treated as the direct diagnostic clue
+ * unless it is empty/boilerplate, even when the label uses a synonym.
+ */
+function diagnosticClueIndices(caseData, history) {
+  const indices = new Set();
+  const items = Array.isArray(history) ? history : [];
+  if (!items.length) return indices;
+  const terms = diagnosticClueTerms(caseData);
+  const v = (caseData && caseData.vitals) || {};
+  const enHistory = Array.isArray(v.history) ? v.history : [];
+  const neHistory = Array.isArray(v.history_ne) ? v.history_ne : [];
+  items.forEach((displayBullet, index) => {
+    const candidates = [displayBullet, enHistory[index], neHistory[index]]
+      .filter((value) => typeof value === 'string' && value.trim());
+    if (candidates.some((text) => clueTextMatches(text, terms))) indices.add(index);
+  });
+  const first = String(items[0] || '').trim();
+  if (first && !/^(?:no significant|none|nil\b|no history)/i.test(first)) indices.add(0);
+  return indices;
+}
+
 function renderChart(caseData) {
   const p = caseData.patient;
   const v = caseData.vitals;
+  const ne = state.lang === 'ne';
 
   const tempNum = parseFloat(v.temp);
   const hrNum = parseInt(v.hr, 10);
@@ -915,12 +1007,42 @@ function renderChart(caseData) {
   const hrAlert = Number.isFinite(hrNum) && (hrNum > 100 || hrNum < 60);
   const bpAlert = Number.isFinite(systolic) && (systolic >= 140 || (Number.isFinite(diastolic) && diastolic >= 90));
 
-  const allergies = (v.allergies && v.allergies.length ? v.allergies : ['None']);
-  const hasAllergy = allergies.some((a) => a && !/^none$/i.test(String(a).trim()));
-  const history = (v.history && v.history.length ? v.history : [t('chart.noHistory')]);
+  const localizedList = (sourceList, neList) => {
+    if (!Array.isArray(sourceList) || !sourceList.length) return [];
+    if (!ne || !Array.isArray(neList)) return sourceList;
+    return sourceList.map((item, index) => {
+      const translated = neList[index];
+      return typeof translated === 'string' && translated.trim() ? translated : item;
+    });
+  };
+
+  const sourceAllergies = Array.isArray(v.allergies) && v.allergies.length ? v.allergies : ['None'];
+  const allergies = localizedList(sourceAllergies, v.allergies_ne);
+  const displayAllergies = allergies.length ? allergies : ['None'];
+  const hasAllergy = sourceAllergies.some((a) => a && !/^none$/i.test(String(a).trim()));
+  const rawHistory = Array.isArray(v.history) && v.history.length ? v.history : [];
+  const localizedHistory = localizedList(v.history, v.history_ne);
+  const history = localizedHistory.length ? localizedHistory : [t('chart.noHistory')];
   const weightRaw = p.weight || v.weight;
   const weight = weightRaw || t('chart.notRecorded');
   const displayAllergy = (a) => (/^none$/i.test(String(a).trim()) ? t('chart.none') : a);
+
+  const clueIndices = diagnosticClueIndices(caseData, rawHistory);
+  const cur = state.current;
+  const isActiveForCase = Boolean(cur && cur.caseData === caseData && !state.over && !cur.dispensed && !state.lastResult);
+  const showLockedClue = isActiveForCase && clueIndices.size > 0 && !cur.clueUnlocked;
+  const historyItems = history.map((h, index) => {
+    if (clueIndices.has(index) && showLockedClue) {
+      return `<li class="clue-blurred" data-clue-index="${index}" aria-hidden="true">${escapeHTML(h)}</li>`;
+    }
+    return `<li>${escapeHTML(h)}</li>`;
+  }).join('');
+  const clueGate = showLockedClue
+    ? `<div class="clue-gate">
+        <button type="button" class="clue-unlock-btn" data-clue-unlock>${escapeHTML(t('chart.clueUnlock'))}</button>
+        <p class="clue-warning" role="alert" hidden>${escapeHTML(t('chart.clueInsufficient'))}</p>
+      </div>`
+    : '';
 
   els.chartBody.innerHTML = `
     <div class="chart-patient">
@@ -940,13 +1062,35 @@ function renderChart(caseData) {
     </div>
     <div class="chart-block">
       <h4>${escapeHTML(t('chart.allergies'))}</h4>
-      <ul>${allergies.map((a) => `<li class="${hasAllergy ? 'allergy-alert' : 'allergy-none'}">${escapeHTML(displayAllergy(a))}</li>`).join('')}</ul>
+      <ul>${displayAllergies.map((a) => `<li class="${hasAllergy ? 'allergy-alert' : 'allergy-none'}">${escapeHTML(displayAllergy(a))}</li>`).join('')}</ul>
     </div>
-    <div class="chart-block">
+    <div class="chart-block chart-block--history">
       <h4>${escapeHTML(t('chart.pmh'))}</h4>
-      <ul>${history.map((h) => `<li>${escapeHTML(h)}</li>`).join('')}</ul>
+      ${clueGate}
+      <ul>${historyItems}</ul>
     </div>
     <div class="chart-note">${escapeHTML(t('chart.note'))}</div>`;
+}
+
+function handleClueUnlockClick() {
+  const cur = state.current;
+  if (!cur || state.over || cur.dispensed || cur.clueUnlocked) return;
+  if (state.funds < 50) {
+    const warning = els.chartBody.querySelector('.clue-warning');
+    if (warning) {
+      warning.hidden = false;
+      warning.classList.remove('clue-warning--pulse');
+      void warning.offsetWidth;
+      warning.classList.add('clue-warning--pulse');
+    }
+    state.audio.chime('warning');
+    return;
+  }
+  state.funds -= 50;
+  cur.clueUnlocked = true;
+  updateHUD();
+  state.audio.chime('unlock');
+  renderChart(cur.caseData);
 }
 
 function openChart() {
@@ -1698,6 +1842,7 @@ function handlePrescribe() {
 function applyOutcome(caseData, med, sel, ev) {
   const cur = state.current;
   if (!cur || state.over) return;
+  cur.dispensed = true;
 
   // Stop any replay still speaking.
   state.speechToken++;
@@ -2116,6 +2261,7 @@ function renderPearlContent(entryId) {
     rxBox('pearl.duration', L.dur(entry.selection.dur), durOK ? 'good' : 'bad', durOK ? '✓' : '✗', t(durOK ? 'review.correct' : 'review.incorrect')),
     rxBox('pearl.counselling', selectedWarnings, counsellingTone, counsellingBadge, counsellingBadgeTitle)
   ].join('');
+  const warningPenalty = entry.warningRepPenalty || 0;
   const warningFeedbackCards = [
     ...feedback.consistent.map((d) => `<div class="pearl-rx-item pearl-rx-item--wide is-good warning-feedback" data-warning-category="consistent">
         <span class="pearl-rx-label">${escapeHTML(t('result.supportiveCounselling'))}<em class="pearl-rx-badge" title="${escapeHTML(t('review.chip.supportiveTitle'))}">✓</em></span>
@@ -2131,7 +2277,12 @@ function renderPearlContent(entryId) {
         <span class="pearl-rx-label">${escapeHTML(t('result.offTargetWarning'))}<em class="pearl-rx-badge" title="${escapeHTML(t('review.chip.offTargetTitle'))}">ℹ</em></span>
         <strong>${escapeHTML(L.warn(d.warning))}</strong>
         <p class="warning-reason">${escapeHTML(warningReasonText(d))}</p>
-      </div>`)
+      </div>`),
+    warningPenalty > 0
+      ? `<div class="pearl-rx-item pearl-rx-item--wide is-warn warning-feedback coaching-summary" data-warning-category="coaching-summary">
+          <strong>${escapeHTML(t('result.coachingPenalty', { n: warningPenalty }))}</strong>
+        </div>`
+      : ''
   ].join('');
 
   els.pearlContent.innerHTML = `
@@ -2520,6 +2671,13 @@ function bindClinicEvents() {
     if (els.chartDrawer.hidden) return;
     state.audio.chime('click');
     closeChart();
+  });
+  els.chartBody.addEventListener('click', (e) => {
+    const clueBtn = e.target.closest && e.target.closest('[data-clue-unlock]');
+    if (!clueBtn) return;
+    e.preventDefault();
+    e.stopPropagation();
+    handleClueUnlockClick();
   });
 
   // Any interaction with the prescription pad dismisses the chart drawer.

@@ -24,6 +24,14 @@
         "Tonsillar exudates present",
         "Tender anterior cervical lymph nodes",
         "No cough — Centor score 4"
+      ],
+      "history_ne": [
+        "टन्सिलमा पीपजस्तो सेतो-पहेंलो तह (एक्सुडेट) देखिएको",
+        "अगाडिका ग्रीवा लिम्फ नोडहरूमा दुखाइ",
+        "खोकी छैन — सेन्टोर स्कोर ४"
+      ],
+      "allergies_ne": [
+        "पेनिसिलिन एलर्जी (गम्भीर छालामा डाबर आउने र अनुहार सुन्निने)"
       ]
     },
     "dialogue": "My throat feels like I am swallowing glass, I have a high fever, and my neck glands are swollen. I have not been coughing at all.",
@@ -98,6 +106,14 @@
         "Severe throbbing right ear pain (otalgia) and muffled hearing starting 24 hours ago after a 4-day viral upper respiratory infection, with fever 38.5°C",
         "Pneumatic otoscopy reveals a hyperemic, opaque, markedly bulging right tympanic membrane with loss of ossicular landmarks and impaired mobility (no perforation or mastoid tenderness)",
         "No penicillin allergy"
+      ],
+      "history_ne": [
+        "२४ घण्टा अघि सुरु भएको गम्भीर, धड्किने दायाँ कान दुखाइ (ओटाल्जिया) र सुनाइ धमिलो हुने, ४ दिनदेखि भाइरल माथिल्लो श्वासनली संक्रमणपछि, ज्वरो ३८.५°C सहित",
+        "न्युमेटिक ओटोस्कोपीमा दायाँ कानको पर्दा रातो भएको, अपारदर्शी, उल्लेखनीय रूपमा फुलेको/बाहिर निस्केको, मध्यकर्णको हड्डीका चिन्हहरू हराएको र चालकता घटेको देखिन्छ (प्वाल परेको वा मास्टोइडमा दुखाइ छैन)",
+        "पेनिसिलिनको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after four days of a head cold, since yesterday I developed severe throbbing pain in my right ear, muffled hearing, and a fever of 38.5°C. You saw a red, bulging right eardrum.",
@@ -173,6 +189,14 @@
         "Severe right ear canal pain exacerbated sharply by pulling upward on the pinna or pressing the tragus (tragal tenderness) for 2 days after swimming in a pool",
         "Otoscopy shows an erythematous, edematous external auditory canal filled with moist white-yellow debris, with an intact normal tympanic membrane and NO periauricular cellulitis, fever, or diabetes",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "पोखरीमा पौडी खेलेपछि २ दिनदेखि दायाँ कानको नलीमा गम्भीर दुखाइ, कानको बाहिरी भाग (पिना) माथि तान्दा वा ट्र्यागस थिच्दा (ट्र्यागल टेन्डरनेस) अचानक तीव्र रूपमा बढ्ने",
+        "ओटोस्कोपीमा बाह्य श्रवण नली रातो र सुन्निएको, भिजेको सेतो-पहेंलो मैल/कणले भरिएको; कानको पर्दा अक्षत र सामान्य, र कान वरिपरि सेलुलाइटिस, ज्वरो वा मधुमेह छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, two days after swimming, my right ear canal became intensely painful—especially when I pull on my earlobe or press the cartilage in front of my ear. You saw a swollen, red ear canal with an intact eardrum and no fever.",
@@ -249,6 +273,15 @@
         "Zero hearing loss, zero tinnitus, zero ear fullness, and completely normal cranial nerve, cerebellar, and gait exam (no HINTS central signs)",
         "Right Dix-Hallpike positional maneuver reproduces vertigo after a 3-second latency with classic transient torsional upbeating geotropic nystagmus lasting 18 seconds (Posterior Semicircular Canal BPPV)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "४ दिनदेखि ओछ्यानमा पल्टिँदा, सीधा सुत्दा वा माथिल्लो र्याकतिर हेर्दा विशेष रूपमा सुरु हुने, कोठा घुमिरहेको जस्तो तीव्र चक्कर (भर्टिगो) को २० सेकेन्डसम्म रहने छोटा एपिसोडहरू",
+        "श्रवणशक्ति ह्रास शून्य, कानमा आवाज बज्ने (टिनिटस) शून्य, कान भरिएको अनुभूति शून्य, र क्रेनियल नर्भ, सेरेबेलर तथा हिँडाइ परीक्षण पूर्ण रूपमा सामान्य (HINTS मा केन्द्रीय लक्षण छैन)",
+        "दायाँ डिक्स-हल्पाइक पोजिसनल मेनुभरले ३ सेकेन्डको विलम्बपछि चक्कर पुनरुत्पादन गर्छ, क्लासिक क्षणिक टोर्सनल, माथितिर धकेलिने, भू-अभिमुख (जियोट्रोपिक) निस्ट्याग्मस १८ सेकेन्डसम्म रहन्छ (पोस्टेरियर सेमिसर्कुलर क्यानाल BPPV)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for four days whenever I roll over in bed or tilt my head back, the room spins violently for twenty seconds and then stops, with zero hearing loss or ringing. The Dix-Hallpike bed test triggered brief spinning and upward-twisting eye movements.",
@@ -325,6 +358,15 @@
         "Completely NORMAL hearing, zero tinnitus, zero ear fullness (distinguishing vestibular neuritis from labyrinthitis and Ménière's disease)",
         "HINTS bedside exam confirms peripheral etiology: abnormal unilateral corrective catch-up saccade on Head Impulse Test, unidirectional horizontal nystagmus, and absent skew deviation; normal cranial nerves and limb coordination",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "भाइरल माथिल्लो श्वासनली संक्रमणको १ हप्तापछि सुरु भएको, १८ घण्टासम्म लगातार, गम्भीर, स्थिति-निरपेक्ष घुम्ने चक्कर, वाकवाकी र बान्ता",
+        "श्रवणशक्ति पूर्ण रूपमा सामान्य, कान बज्ने शून्य, कान भरिएको अनुभूति शून्य (भेस्टिबुलर न्यूराइटिसलाई ल्याबिरिन्थाइटिस र मेनियर रोगबाट छुट्याउँछ)",
+        "HINTS बेडसाइड परीक्षणले पेरिफेरल कारण पुष्टि गर्छ: हेड इम्पल्स टेस्टमा असामान्य एकतर्फी सुधारात्मक क्याच-अप स्याकेड, एकदिशीय क्षैतिज निस्ट्याग्मस, र स्क्यु डिभिएसन अनुपस्थित; क्रेनियल नर्भ र हात-खुट्टाको समन्वय सामान्य",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, a week after a viral cold, I woke up with continuous severe spinning vertigo and nausea lasting eighteen hours straight, though my hearing is completely normal with no ringing. My HINTS exam showed a corrective catch-up saccade on the head impulse test with unidirectional horizontal nystagmus.",
@@ -400,6 +442,14 @@
         "Recurrent spontaneous 2-to-4-hour episodes of severe spinning vertigo preceded by roaring low-pitched right-sided tinnitus, muffled low-frequency sensorineural hearing loss, and aural fullness over 8 months",
         "Audiogram confirms fluctuating low-frequency right sensorineural hearing loss; brain MRI with internal auditory canal gadolinium normal (vestibular schwannoma excluded)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "८ महिनादेखि बारम्बार आफैँ सुरु हुने, २–४ घण्टासम्म रहने गम्भीर घुम्ने चक्करका एपिसोडहरू; अघि दायाँ कानमा गुन्जिँदो निम्न-स्वरको टिनिटस, कम-फ्रिक्वेन्सी सेन्सरिन्यूरल श्रवणशक्ति ह्रास र कान भरिएको अनुभूति",
+        "अडियोग्रामले उतारचढाव हुने निम्न-फ्रिक्वेन्सी दायाँ सेन्सरिन्यूरल श्रवणशक्ति ह्रास पुष्टि गर्छ; आन्तरिक श्रवण नलीमा ग्याडोलिनियमसहितको मस्तिष्क MRI सामान्य (भेस्टिबुलर श्वानोमा बहिष्कृत)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, over eight months I have had repeated two-to-three-hour attacks of severe spinning vertigo accompanied by a roaring ringing sound, ear fullness, and muffled hearing in my right ear. My audiogram confirmed low-frequency sensorineural hearing loss and my brain MRI ruled out a tumor.",
@@ -475,6 +525,14 @@
         "Woke up 12 hours ago with abrupt, painless profound hearing loss in his left ear (unable to hear phone calls on the left side) with mild roaring tinnitus and no ear pain or discharge",
         "Otoscopy shows a completely clear external ear canal (no cerumen) and normal pearly-gray tympanic membrane; 512-Hz Weber tuning-fork test lateralizes strongly to the RIGHT (unaffected) ear, and Rinne test is positive (AC > BC) bilaterally (confirming left Sensorineural Hearing Loss)",
         "No diabetes or peptic ulcer; no drug allergies"
+      ],
+      "history_ne": [
+        "१२ घण्टा अघि ब्युँझँदा बायाँ कानमा अचानक, दुखाइ नहुने, गम्भीर श्रवणशक्ति ह्रास (बायाँ कानले फोन कल सुन्न नसक्ने) सहित, हल्का गुन्जिँदो टिनिटस; कान दुखाइ वा स्राव छैन",
+        "ओटोस्कोपीमा बाह्य श्रवण नली पूर्ण रूपमा सफा (कानको मैल छैन) र मोती-खैरो कानको पर्दा सामान्य; ५१२-Hz वेबर ट्युनिङ-फोर्क परीक्षण दायाँ (अप्रभावित) कानतिर स्पष्ट रूपमा लेटरलाइज हुन्छ, र रिन्ने परीक्षण दुवैतर्फ सकारात्मक (AC > BC) (बायाँ सेन्सरिन्यूरल श्रवणशक्ति ह्रास पुष्टि गर्दै)",
+        "मधुमेह वा पेप्टिक अल्सर छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I woke up twelve hours ago suddenly deaf in my left ear with mild ringing and zero ear pain. My ear canal and eardrum look normal, and the tuning fork on my forehead sounds much louder in my good right ear.",
@@ -550,6 +608,14 @@
         "Had a mild viral cold that began improving on Day 5, followed on Day 7 by sudden worsening ('double sickening') with fever 38.3°C, purulent green nasal discharge, and severe unilateral right maxillary facial/dental pressure worse when bending forward",
         "Tender right maxillary sinus percussion, purulent middle meatus drainage on anterior rhinoscopy; NO periorbital edema, proptosis, diplopia, or severe frontal headache",
         "No penicillin allergy"
+      ],
+      "history_ne": [
+        "हल्का भाइरल रुघाखोकी ५ औं दिनमा सुधार हुँदै गएको, त्यसपछि ७ औं दिनमा अचानक बिग्रिएर ('डबल सिकनिङ') ज्वरो ३८.३°C, हरियो पीपजस्तो नाकबाट स्राव, र अगाडि झुक्दा बढ्ने दायाँ म्याक्सिलरी अनुहार/दाँतमा गम्भीर एकतर्फी दबाब",
+        "दायाँ म्याक्सिलरी साइनसमा ठोक्दा दुखाइ, अगाडिको राइनोस्कोपीमा मध्य मीटसबाट पीपजस्तो स्राव; आँखा वरिपरि सुन्निने, आँखा बाहिर निस्कने (प्रोप्टोसिस), दोहोरो देखिने (डिप्लोपिया) वा गम्भीर निधार दुखाइ छैन",
+        "पेनिसिलिनको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my mild head cold started getting better after five days, then on day seven suddenly worsened with a fever of 38.3°C, thick purulent nasal discharge, and throbbing pain over my right cheek and upper teeth when bending over.",
@@ -625,6 +691,14 @@
         "Daily paroxysmal sneezing, clear watery rhinorrhea, nasal congestion, itchy watery eyes, and transverse nasal crease ('allergic salute') with dark infraorbital 'allergic shiners' for 6 weeks",
         "Anterior rhinoscopy shows pale, boggy, bluish-gray edematous inferior nasal turbinates with clear mucoid secretions; afebrile, no facial pain or purulence",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "६ हप्तादेखि दैनिक आकस्मिक छिँकहरू, पानीजस्तो स्पष्ट नाकबाट स्राव, नाक बन्द हुने, आँखा चिलाउने र पानी बग्ने, नाकमा तेर्सो चाउरी ('एलर्जिक सल्युट') र आँखामुनि कालो घेरा ('एलर्जिक साइनर्स')",
+        "अगाडिको राइनोस्कोपीमा फिक्का, सुन्निएको, नीलो-खैरो रसिलो तल्लो नाक टर्बिनेटहरू र स्पष्ट स्लेष्मायुक्त स्राव; ज्वरो छैन, अनुहार दुखाइ वा पीप छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "घरको धुलोको कण र घाँसको परागकणमा एलर्जी"
       ]
     },
     "dialogue": "Doctor, for six weeks I have had daily sneezing fits, itchy watery eyes, a runny nose with clear drainage, and constant nasal stuffiness around dust and pollen. You saw pale, boggy swollen nasal turbinates without fever.",
@@ -700,6 +774,14 @@
         "Active bright red bleeding from the left anterior nostril for 15 minutes after digital nose-picking in dry winter air",
         "Alert, sitting upright, hemodynamically stable (BP 126/78 mmHg, HR 84 bpm), no blood dripping down the posterior pharynx on oral exam; anterior rhinoscopy identifies oozing from Little's area / Kiesselbach's plexus on the anterior nasal septum",
         "Not taking anticoagulants or antiplatelets; no drug allergies"
+      ],
+      "history_ne": [
+        "सुख्खा हिउँदको हावामा नाकमा औंला हाल्दा (नाक कोट्ट्याउँदा) बायाँ अगाडिको नाकको प्वालबाट १५ मिनेटदेखि चम्किलो रातो रगत बगिरहेको",
+        "सचेत, सीधा बसेको, हेमोडाइनामिक रूपमा स्थिर (BP १२६/७८ mmHg, HR ८४ bpm); मुख परीक्षणमा पछाडिको ग्रसनीमा रगत चुहिएको छैन; अगाडिको राइनोस्कोपीमा नाकको अगाडिको सेप्टममा लिटल एरिया / किसेलबाख प्लेक्ससबाट रगत चुहिएको देखिन्छ",
+        "रगत पातलो बनाउने (एन्टिकोआगुलेन्ट) वा प्लेटलेट निष्क्रिय गर्ने (एन्टिप्लेटलेट) औषधि सेवन नगरेको; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, fifteen minutes ago my left nostril started bleeding bright red blood after I scratched inside my dry nose. My blood pressure is 126 over 78, nothing is dripping down the back of my throat, and you spotted the ooze on the front of my nasal septum.",
@@ -775,6 +857,14 @@
         "5 days after untreated sore throat; developed severe unilateral right-sided throat pain, high fever (39.1°C), muffled 'hot potato' voice, difficulty opening the jaw (trismus), and drooling",
         "Oropharyngeal exam reveals marked fluctuant right peritonsillar swelling with inferior-medial displacement of the right tonsil and contralateral deviation of the uvula to the LEFT",
         "No penicillin allergy"
+      ],
+      "history_ne": [
+        "उपचार नगरिएको घाँटी दुखाइको ५ दिनपछि; गम्भीर एकतर्फी दायाँ घाँटी दुखाइ, उच्च ज्वरो (३९.१°C), 'तातो आलु मुखमा राखेजस्तो' धमिलो स्वर, मुख खोल्न गाह्रो (ट्रिस्मस), र र्याल बग्ने",
+        "ओरोफेरिन्जियल परीक्षणमा दायाँ टन्सिल वरिपरि (पेरिटन्सिलर) उल्लेखनीय रूपमा तरल भरिएको सुन्निने, दायाँ टन्सिल तल र भित्रतिर सर्किएको र नरम तालुको घाँटी (युभुला) विपरीततर्फ बायाँतिर ढल्केको",
+        "पेनिसिलिनको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, five days after a sore throat, I developed severe right-sided throat pain, high fever of 39.1°C, a muffled 'hot potato' voice, trouble opening my jaw, and drooling, and my uvula is pushed all the way to the left.",
@@ -850,6 +940,14 @@
         "Rapidly progressive severe sore throat, excruciating odynophagia, muffled voice, drooling, and inspiratory stridor over 8 hours in a 43-year-old man sitting upright leaning forward (tripod posture)",
         "Anterior pharynx appears relatively normal on gentle inspection without tongue depressor; lateral neck X-ray/nasopharyngoscopy confirms marked cherry-red epiglottic edema ('thumbprint sign')",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "४३ वर्षीय पुरुष — ८ घण्टामा छिटो बिग्रँदै गएको गम्भीर घाँटी दुखाइ, निल्दा असह्य दुखाइ (ओडिनोफेजिया), धमिलो स्वर, र्याल बग्ने र सास तान्दा सिठीजस्तो आवाज (इन्स्पिरेटरी स्ट्राइडर); सीधा बसेर अगाडि झुकेको (ट्राइपड) अवस्था",
+        "जिब्रो दबाउने यन्त्र नराखी नरमीले हेर्दा अगाडिको ग्रसनी तुलनात्मक रूपमा सामान्य देखिन्छ; घाँटीको लेटरल एक्स-रे/नासोफेरिन्जोस्कोपीले उल्लेखनीय चेरी-रातो एपिग्लोटिस सुन्निएको ('बुढी औंलाको छाप' चिन्ह) पुष्टि गर्छ",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, over eight hours I developed extreme pain swallowing, drooling, a high fever of 39.4°C, and a high-pitched whistling sound breathing in, and I have to sit leaning forward to breathe even though the back of my throat looks normal.",
@@ -925,6 +1023,14 @@
         "10 days of profound fatigue, fever (38.4°C), exudative pharyngitis, and prominent tender POSTERIOR cervical lymphadenopathy plus palpable splenomegaly 2 cm below the left costal margin",
         "Rapid Strep test negative; heterophile antibody (Monospot) positive, CBC shows lymphocytosis with >10% atypical lymphocytes (Downey cells) and mildly elevated ALT (78 U/L)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "१० दिनदेखि गम्भीर थकान, ज्वरो (३८.४°C), पीपयुक्त घाँटीको सुन्निने (इन्फ्लामेसन), र उल्लेखनीय दुखाइ हुने पछाडिका ग्रीवा लिम्फ नोडहरू बढेको, साथै बायाँ कराई (कोस्टल) किनाराभन्दा २ सेमी तलसम्म छाम्न मिल्ने प्लिहा बढेको",
+        "र्यापिड स्ट्रेप परीक्षण नकारात्मक; हेटेरोफिल एन्टिबडी (मोनोस्पट) सकारात्मक, CBC मा >१०% असामान्य (एटिपिकल) लिम्फोसाइट (डाउनी कोष) सहित लिम्फोसाइटोसिस र ALT हल्का बढेको (७८ U/L)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for ten days I have had extreme exhaustion, fever, white patches on my tonsils, swollen glands along the back of my neck, and mild spleen enlargement. My Strep test is negative and my Monospot test is positive with atypical lymphocytes.",
@@ -1000,6 +1106,14 @@
         "Raspy, hoarse voice (dysphonia) for 4 days accompanying mild viral coryza and dry cough in a non-smoking schoolteacher",
         "Completely afebrile, no stridor, no dyspnea, no dysphagia/odynophagia, no neck mass, and duration <2 weeks",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "धुमपान नगर्ने स्कुल शिक्षिका — हल्का भाइरल रुघा र सुख्खा खोकीसँगै ४ दिनदेखि कर्कस, भासिएको स्वर (डिस्फोनिया)",
+        "ज्वरो पूर्ण रूपमा छैन, स्ट्राइडर छैन, सास फेर्न गाह्रो छैन, निल्न गाह्रो/निल्दा दुखाइ छैन, घाँटीमा पिण्ड छैन, र अवधि <२ हप्ता",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am a teacher and for four days my voice has sounded raspy and hoarse alongside a mild head cold, with no fever, breathing trouble, swallowing pain, or smoking history.",
@@ -1075,6 +1189,14 @@
         "Gradual painless muffled hearing and plugged fullness in his left ear after showering yesterday, with no fever, ear discharge, or vertigo",
         "Otoscopy shows complete occlusion of the left external auditory canal by dark brown impacted cerumen; 512-Hz Weber test lateralizes to the LEFT (affected) ear, and Rinne test shows bone conduction > air conduction (BC > AC) on the left (Conductive Hearing Loss)",
         "No history of tympanic membrane perforation, ear tubes, prior ear surgery, or diabetes; no drug allergies"
+      ],
+      "history_ne": [
+        "हिजो स्नान गरेपछि बायाँ कानमा क्रमिक रूपमा दुखाइ नहुने सुनाइ धमिलो हुने र कान भरिएको अनुभूति; ज्वरो, कानबाट स्राव वा चक्कर छैन",
+        "ओटोस्कोपीमा बायाँ बाह्य श्रवण नली गाढा खैरो जमेको कानको मैलले पूर्ण रूपमा बन्द भएको; ५१२-Hz वेबर परीक्षण बायाँ (प्रभावित) कानतिर लेटरलाइज हुन्छ, र रिन्ने परीक्षणमा बायाँतर्फ हड्डीबाट ध्वनि सञ्चार > हावाबाट सञ्चार (BC > AC) (कन्डक्टिभ श्रवणशक्ति ह्रास)",
+        "कानको पर्दामा प्वाल, कानको नली (ट्युब), पहिले कानको शल्यक्रिया वा मधुमेहको इतिहास छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after showering yesterday my left ear suddenly felt plugged and muffled without pain or dizziness. You saw dark earwax completely blocking my left ear canal, and the tuning fork sounded louder in my plugged left ear.",
@@ -1150,6 +1272,14 @@
         "4 days of nasal congestion, clear-to-mildly-cloudy rhinorrhea, sneezing, mild scratchy throat, and low-grade fever (37.4°C) that is already gradually improving",
         "No severe facial pain, no 'double sickening', duration <10 days, clear lungs, no streptococcal pharyngitis findings",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "४ दिनदेखि नाक बन्द हुने, स्पष्टदेखि हल्का धमिलो नाकबाट स्राव, छिँक, हल्का घाँटी खसखस गर्ने र हल्का ज्वरो (३७.४°C), जुन पहिले नै क्रमिक रूपमा सुधार हुँदैछ",
+        "गम्भीर अनुहार दुखाइ छैन, 'डबल सिकनिङ' छैन, अवधि <१० दिन, फोक्सोको सुनाइ स्पष्ट, स्ट्रेप्टोकोकल फेरिन्जाइटिसका लक्षण छैनन्",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for four days I have had a stuffy runny nose, sneezing, and a mild scratchy throat with a temperature of 37.4°C, and it already feels slightly better than two days ago. Do I need antibiotics?",
@@ -1225,6 +1355,14 @@
         "Severe, worsening bilateral nasal obstruction for 6 weeks after using over-the-counter Oxymetazoline (Afrin) nasal spray every 3–4 hours continuously since a viral cold 2 months ago",
         "Completely afebrile, clear watery secretions, no facial pain or purulence; anterior rhinoscopy shows intensely beefy-red, swollen, boggy nasal mucosa",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "२ महिना अघि भाइरल रुघापछि निरन्तर हरेक ३–४ घण्टामा ओभर-द-काउन्टर ओक्सिमेटाजोलिन (एफ्रिन) नाकको स्प्रे प्रयोग गरेकाले ६ हप्तादेखि गम्भीर, बिग्रँदै गएको दुवैतर्फ नाक बन्द हुने",
+        "ज्वरो पूर्ण रूपमा छैन, पानीजस्तो स्पष्ट स्राव, अनुहार दुखाइ वा पीप छैन; अगाडिको राइनोस्कोपीमा गहिरो मासुजस्तो रातो, सुन्निएको, रसिलो नाकको श्लेष्मा",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after a cold two months ago I kept using over-the-counter Oxymetazoline nasal spray every few hours, and now my nose gets completely blocked within two hours whenever the spray wears off, with beefy-red swollen nasal lining.",
@@ -1300,6 +1438,14 @@
         "Acute unilateral right-sided facial droop developing over 24 hours with inability to wrinkle the right forehead, inability to close the right eye completely (Bell's phenomenon), flattened nasolabial fold, drooling, hyperacusis, and decreased taste on the anterior two-thirds of the tongue",
         "Peripheral lower motor neuron CN VII pattern (forehead involved); normal otoscopy (no vesicles in ear canal/concha — Ramsay Hunt excluded), normal limb strength, normal speech/swallowing, no tick bite/erythema migrans",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "२४ घण्टामा विकसित भएको तीव्र एकतर्फी दायाँ अनुहार झुक्ने (फेसियल ड्रप): दायाँ निधारमा चाउरी पार्न नसक्ने, दायाँ आँखा पूरा बन्द गर्न नसक्ने (बेल्स फेनोमेनन), नाक-ओठको खाडल मिल्ने रेखा (नासोल्याबियल फोल्ड) समथर, र्याल बग्ने, आवाज चर्को सुनिने (हाइपराक्युसिस), र जिब्रोको अगाडिको दुई-तिहाइमा स्वाद कम हुने",
+        "पेरिफेरल लोअर मोटर न्यूरोन CN VII ढाँचा (निधार समावेश); ओटोस्कोपी सामान्य (कानको नली/कानको बाहिरी खाल्डोमा फोकाहरू छैनन् — रामसे हन्ट बहिष्कृत), हात-खुट्टाको बल सामान्य, बोली/निल्ने क्रिया सामान्य, किराको टोकाइ/एरिथेमा माइग्रान्स छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, over the past twenty-four hours the entire right side of my face drooped—I cannot raise my right eyebrow, close my right eye, or smile on that side, and food tastes flat, though my arm and leg strength and eardrum are completely normal.",
@@ -1375,6 +1521,14 @@
         "Severe deep burning pain in the left ear for 2 days followed by acute left-sided peripheral facial paralysis (inability to wrinkle left forehead or close left eye), vertigo, and mild left hearing loss",
         "Otoscopy reveals clustered erythematous vesicles on the left conchal bowl and external auditory canal (Ramsay Hunt Syndrome / Herpes Zoster Oticus — VZV reactivation in the geniculate ganglion)",
         "Normal renal function (eGFR 86 mL/min); no drug allergies"
+      ],
+      "history_ne": [
+        "२ दिनदेखि बायाँ कानमा गम्भीर गहिरो जलन/पोल्ने दुखाइ, त्यसपछि तीव्र बायाँ पेरिफेरल फेसियल पक्षाघात (बायाँ निधारमा चाउरी पार्न नसक्ने वा बायाँ आँखा बन्द गर्न नसक्ने), चक्कर, र हल्का बायाँ श्रवणशक्ति ह्रास",
+        "ओटोस्कोपीमा बायाँ कानको कोन्कल बाउल र बाह्य श्रवण नलीमा राता फोकाहरूको समूह देखिन्छ (रामसे हन्ट सिन्ड्रोम / हर्पिस जोस्टर ओटिकस — जेनिकुलेट ग्याङ्ग्लियोनमा VZV पुनःसक्रियता)",
+        "मिर्गौला फङ्सन सामान्य (eGFR ८६ mL/min); औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, two days after severe burning pain deep inside my left ear, the entire left side of my face drooped and I developed dizziness. You found small fluid-filled blisters inside my left outer ear bowl and ear canal.",
@@ -1450,6 +1604,14 @@
         "Untreated acute otitis media 10 days ago; now presenting with high fever (39.2°C), severe throbbing pain behind the right ear, and outward/downward displacement of the right pinna",
         "Exam reveals marked erythema, edema, exquisite tenderness, and fluctuance over the right mastoid bone with obliteration of the postauricular crease and a bulging hyperemic tympanic membrane",
         "WBC 19,600/uL; no drug allergies"
+      ],
+      "history_ne": [
+        "१० दिन अघि उपचार नगरिएको तीव्र मध्यकर्ण शोथ (एक्युट ओटाइटिस मिडिया); अहिले उच्च ज्वरो (३९.२°C), दायाँ कानको पछाडि गम्भीर धड्किने दुखाइ, र दायाँ कानको बाहिरी भाग (पिना) बाहिर/तल सर्किएको",
+        "जाँचमा दायाँ मास्टोइड हड्डीमाथि उल्लेखनीय रातोपन, सुन्निने, अत्यन्त दुखाइ र तरल भरिएको संवेदना, कानपछाडिको चाउरी मेटिएको र कानको पर्दा रातो भई बाहिर फुलेको",
+        "WBC १९,६००/uL; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, ten days after an untreated ear infection, I developed a 39.2°C fever and severe throbbing swelling behind my right ear that is pushing my outer ear forward and downward.",
@@ -1525,6 +1687,14 @@
         "Recurrent painful swelling under the right jawline that flares sharply every time he starts eating or smells sour food and subsides gradually 1–2 hours after meals for 3 weeks",
         "Bimanual floor-of-mouth palpation reveals a firm, mildly tender 4 mm stone in the right submandibular (Wharton's) duct; completely afebrile, no purulent pus expressing from the duct orifice, no floor-of-mouth elevation/cellulitis",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "३ हप्तादेखि दायाँ बङ्गाराको तल दुख्ने सुन्निने, खान सुरु गर्दा वा अमिलो खानेकुराको गन्ध सुँघ्दा हरेक पटक तीव्र रूपमा बढ्ने र खाना खाएको १–२ घण्टापछि बिस्तारै कम हुने",
+        "दुवै हातले मुखको भुइँ (फ्लोर अफ माउथ) छाम्दा दायाँ सबम्यान्डिबुलर (व्हार्टन) नलीमा ४ मिमीको कडा, हल्का दुख्ने ढुङ्गा; ज्वरो पूर्ण रूपमा छैन, नलीको मुखबाट पीप निस्किएको छैन, मुखको भुइँ माथि उठेको/सेलुलाइटिस छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three weeks whenever I start eating, a painful lump swells up right under my right jaw and then slowly goes down an hour after the meal, with no fever or pus. You felt a small hard stone under my tongue in the salivary duct.",
@@ -1600,6 +1770,14 @@
         "Postoperative dehydrated 72-year-old woman presenting with acute painful, warm, erythematous swelling of the right preauricular/angle-of-mandible parotid region, fever (38.7°C), and trismus",
         "Gentle parotid massage expresses thick purulent pus directly from Stensen's duct orifice opposite the upper second molar (Acute Suppurative Bacterial Parotitis — Staphylococcus aureus)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "७२ वर्षीया महिला, शल्यक्रियापछि जलविहीन (डिहाइड्रेटेड); दायाँ कान अगाडि/बङ्गाराको कोणको प्यारोटिड क्षेत्रमा तीव्र दुख्ने, तातो, रातो सुन्निने, ज्वरो (३८.७°C), र मुख खोल्न गाह्रो (ट्रिस्मस) लिएर आएकी",
+        "प्यारोटिड ग्रन्थिलाई हल्का मालिस गर्दा माथिल्लो दोस्रो दाढ़को विपरीत स्टेन्सन नलीको मुखबाट गाढा पीप निस्कन्छ (तीव्र पीपयुक्त ब्याक्टेरियल प्यारोटाइटिस — स्टाफिलोकोकस अरियस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after surgery and dehydration, my seventy-two-year-old mother developed a hot, painful, swollen right cheek/jaw area and a 38.7°C fever, and gentle pressure pushed thick pus out of the salivary duct inside her cheek.",
@@ -1675,6 +1853,14 @@
         "3 days after a lower mandibular molar toothache; developed rapidly spreading bilateral, brawny, woody indurated submandibular swelling, fever (39.1°C), trismus, drooling, and muffled speech",
         "Oral exam reveals an erythematous, tender, elevated floor of the mouth pushing the tongue upward and posteriorly against the palate (Ludwig's Angina)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "तल्लो बङ्गाराको दाढ़ दुखेको ३ दिनपछि; छिटो फैलिँदै गएको दुवैतर्फको कडा, काठजस्तो (वुडी) इन्डुरेसन भएको सबम्यान्डिबुलर सुन्निने, ज्वरो (३९.१°C), मुख खोल्न गाह्रो, र्याल बग्ने र धमिलो बोली",
+        "मुख परीक्षणमा रातो, दुख्ने, माथि उठेको मुखको भुइँ जिब्रोलाई माथि र पछाडितिर तालुसँग टाँसेर धकेलेको (लुडविग एन्जाइना)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, three days after a lower back toothache, I developed a rock-hard, painful swelling under both sides of my jaw, a 39.1°C fever, drooling, and swelling under my tongue that is pushing my tongue up toward the roof of my mouth.",
@@ -1750,6 +1936,14 @@
         "Two painful, shallow, round 4 mm ulcers with well-demarcated erythematous halos and gray-yellow fibrin bases on the non-keratinized inner lower labial and buccal mucosa for 3 days during exam stress",
         "Completely afebrile, no vesicles on keratinized hard palate/attached gingiva (HSV ruled out), no genital ulcers or uveitis (Behçet's excluded), normal CBC/iron/B12/folate, duration <2 weeks",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "परीक्षाको तनावका बेला ३ दिनदेखि तल्लो ओठको भित्री र गालाको नन-केराटिनाइज्ड श्लेष्मामा दुख्ने, सतही, गोलाकार ४ मिमीका दुई अल्सर, राम्रोसँग छुट्टिएको रातो घेरा (हेलो) र खैरो-पहेंलो फाइब्रिन तल्लासहित",
+        "ज्वरो पूर्ण रूपमा छैन, केराटिनाइज्ड कडा तालु/गिजामा फोकाहरू छैनन् (HSV बहिष्कृत), यौनाङ्गमा अल्सर वा आँखाको युभेइटिस छैन (बेहसेट बहिष्कृत), CBC/फलाम/B12/फोलेट सामान्य, अवधि <२ हप्ता",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three days during exam week I have had two painful round mouth sores on the inside of my lower lip and cheek with red rings around them, with no fever or blisters on my gums or outer lips.",
@@ -1825,6 +2019,14 @@
         "Started Fluticasone/Salmeterol dry-powder inhaler 3 weeks ago for asthma without rinsing his mouth afterward; now has painless white cottage-cheese plaques on the tongue and buccal mucosa",
         "Gentle scraping with a tongue depressor easily wipes off the white plaques, revealing an erythematous, mildly bleeding mucosal base (Pseudomembranous Oral Candidiasis / Thrush)",
         "HIV-negative, immunocompetent, no odynophagia or dysphagia (no esophageal involvement); no drug allergies"
+      ],
+      "history_ne": [
+        "दमका लागि ३ हप्ता अघि फ्लुटिकासोन/साल्मेटेरोल सुख्खा पाउडर इनहेलर सुरु गरेका, पछि मुख कुल्ला नगरेका; अहिले जिब्रो र गालाको श्लेष्मामा दुखाइ नहुने दही/छेनेजस्तो सेतो प्लाकहरू",
+        "जिब्रो दबाउने यन्त्रले हल्का रूपमा खरानी पार्दा सेतो प्लाकहरू सजिलै हट्छन् र रातो, हल्का रगत बग्ने श्लेष्मा तल्ला देखिन्छ (स्युडोमेम्ब्रानस ओरल क्यान्डिडियासिस / थ्रस)",
+        "HIV नकारात्मक, रोगप्रतिरोधक क्षमता सामान्य, निल्दा दुखाइ वा निल्न गाह्रो छैन (इसोफेगस समावेश छैन); औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, three weeks after starting a steroid asthma inhaler without rinsing my mouth afterward, I noticed white cottage-cheese patches on my tongue and cheeks that wipe off easily leaving red spots underneath, with no trouble swallowing.",
@@ -1900,6 +2102,14 @@
         "Acute severe sore throat and fever (38.8°C) for 2 days with NO cough, rhinorrhea, or hoarseness",
         "Exam shows tonsillar erythema with white-yellow exudates, palatal petechiae, and tender anterior cervical lymphadenopathy (Centor score 4); rapid antigen detection test (RADT) positive for Group A Streptococcus (Streptococcus pyogenes)",
         "NO drug allergies (penicillin-tolerant)"
+      ],
+      "history_ne": [
+        "२ दिनदेखि तीव्र गम्भीर घाँटी दुखाइ र ज्वरो (३८.८°C), खोकी, नाकबाट स्राव वा स्वर भासिने छैन",
+        "जाँचमा टन्सिल रातो भएको, सेतो-पहेंलो एक्सुडेट, तालुमा पेटेकिया (राता थोप्ला), र दुख्ने अगाडिका ग्रीवा लिम्फ नोडहरू बढेको (सेन्टोर स्कोर ४); र्यापिड एन्टिजेन डिटेक्सन परीक्षण (RADT) ग्रुप A स्ट्रेप्टोकोकस (स्ट्रेप्टोकोकस पायोजिन्स) का लागि सकारात्मक",
+        "औषधिको एलर्जी छैन (पेनिसिलिन सहनशील)"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two days I have had a sudden severe sore throat and fever of 38.8°C with swollen tender front neck glands and zero cough. You saw white pus on my tonsils, and my rapid Strep test came back positive, with no medication allergies.",
@@ -1975,6 +2185,14 @@
         "Painless muffled hearing, popping/crackling sensation, and aural fullness in his right ear for 3 weeks after a resolved cold, completely afebrile with zero ear pain",
         "Pneumatic otoscopy shows a retracted, dull amber-tinted tympanic membrane with visible air-fluid bubbles behind the eardrum and reduced mobility (NO erythema or bulging); Type B flat tympanogram (Otitis Media with Effusion / Serous Otitis Media)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "रुघा निको भएपछि ३ हप्तादेखि दायाँ कानमा दुखाइ नहुने सुनाइ धमिलो हुने, कानभित्र 'पप/क्र्याक' हुने अनुभूति र कान भरिएको; ज्वरो पूर्ण रूपमा छैन, कान दुखाइ शून्य",
+        "न्युमेटिक ओटोस्कोपीमा भित्रतिर तानिएको, मलिन एम्बर रङको कानको पर्दा, पर्दाको पछाडि हावा-तरलका बुलबुलाहरू देखिने र चालकता घटेको (रातोपन वा बाहिर फुलेको छैन); टाइप B समथर टिम्पानोग्राम (ओटाइटिस मिडिया विथ इफ्युजन / सिरस ओटाइटिस मिडिया)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three weeks after a cold I have had painless muffled hearing and popping fullness in my right ear without fever or ear pain. You saw clear amber fluid with tiny air bubbles behind a non-bulging eardrum.",
@@ -2050,6 +2268,14 @@
         "6-month history of painless, persistent, foul-smelling purulent discharge (otorrhea) from his left ear and progressive left conductive hearing loss despite multiple courses of antibiotic ear drops",
         "Otoscopy reveals a deep attic/pars flaccida retraction pocket filled with pearly-white keratin debris and granulation tissue eroding the scutum (Acquired Cholesteatoma)",
         "No facial palsy, vertigo, or fever today; no drug allergies"
+      ],
+      "history_ne": [
+        "६ महिनादेखि बायाँ कानबाट दुखाइ नहुने, लगातार, दुर्गन्धयुक्त पीप स्राव (ओटोरिया) र बायाँ कन्डक्टिभ श्रवणशक्ति ह्रास बढ्दै गएको, एन्टिबायोटिक कानका थोप्लाहरूका धेरै कोर्स लिएर पनि",
+        "ओटोस्कोपीमा गहिरो एटिक/पार्स फ्ल्यासिडा रिट्र्याक्सन पकेटमा मोती-सेतो केराटिन मैल र स्कुटम खिएर बनेको ग्र्यानुलेसन टिस्यु भरिएको (एक्वायर्ड कोलिस्टिएटोमा)",
+        "आज अनुहार पक्षाघात, चक्कर वा ज्वरो छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for six months I have had painless, foul-smelling drainage from my left ear and worsening hearing loss despite several rounds of ear drops. You saw pearly-white keratin debris inside a deep pocket at the top of my eardrum.",
@@ -2125,6 +2351,14 @@
         "Progressive bilateral nasal obstruction, postnasal drip, facial pressure, and loss of sense of smell (anosmia) for 5 months in a woman with adult-onset asthma",
         "Anterior rhinoscopy reveals bilateral, smooth, glistening, pale gray, mobile, insensitive grape-like masses arising from the middle meatus (Bilateral Nasal Polyps / CRSwNP)",
         "No epistaxis, no unilateral mass, no aspirin allergy history documented yet; no drug allergies"
+      ],
+      "history_ne": [
+        "वयस्क अवस्थामा सुरु भएको दम भएकी महिलामा ५ महिनादेखि बढ्दै गएको दुवैतर्फ नाक बन्द हुने, नाकपछाडि तरल बग्ने (पोस्टनासल ड्रिप), अनुहारमा दबाब र गन्ध सुँघ्ने क्षमता गुम्ने (एनोस्मिया)",
+        "अगाडिको राइनोस्कोपीमा मध्य मीटसबाट उत्पन्न हुने दुवैतर्फका समथर, चम्किला, फिक्का खैरो, चल्ने, संवेदनाहीन अङ्गुरजस्ता पिण्डहरू (दुवैतर्फ नाकको पोलिप / CRSwNP)",
+        "नाकबाट रगत बग्ने (एपिस्टाक्सिस) छैन, एकतर्फी पिण्ड छैन, एस्पिरिन एलर्जीको इतिहास अझै लेखिएको छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have adult-onset asthma and for five months have had worsening bilateral nasal blockage, postnasal drip, and complete loss of my sense of smell. You saw smooth, pale gray grape-like growths inside both sides of my nose.",
@@ -2200,6 +2434,14 @@
         "Gritty foreign-body sensation, diffuse conjunctival redness, and profuse WATERY discharge starting in the right eye 2 days ago and spreading to the left eye today alongside mild viral sore throat",
         "Palpable tender right preauricular lymph node; normal visual acuity (20/20), normal pupillary light reflexes, clear cornea with negative fluorescein staining, no ciliary flush or severe eye pain",
         "Does not wear contact lenses; no drug allergies"
+      ],
+      "history_ne": [
+        "बालुवाजस्तो विदेशी वस्तु भएको अनुभूति, आँखाको सेतो भाग (कन्जंक्टिभा) फैलिएर रातो हुने, र प्रशस्त पानीजस्तो स्राव दायाँ आँखामा २ दिन अघि सुरु भई आज बायाँ आँखामा फैलिएको, हल्का भाइरल घाँटी दुखाइसँगै",
+        "छाम्न मिल्ने, दुख्ने दायाँ कान अगाडिको लिम्फ नोड; दृष्टि तीक्ष्णता सामान्य (२०/२०), नानीको प्रकाश-प्रतिक्रिया सामान्य, कर्निया स्पष्ट र फ्लोरेसिन दाग नकारात्मक, सिलियरी फ्लस वा गम्भीर आँखा दुखाइ छैन",
+        "कन्ट्याक्ट लेन्स प्रयोग गर्दिनन्; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, two days ago my right eye became red and watery with a gritty feeling, and today it spread to my left eye along with a mild sore throat and a tender bump in front of my right ear. My vision is completely sharp with no severe eye pain.",
@@ -2275,6 +2517,14 @@
         "2 days of diffuse red right eye with thick yellow-green mucopurulent discharge that mats her eyelashes shut every morning upon waking",
         "Normal visual acuity (20/20), normal reactive pupils, clear cornea with negative fluorescein staining, no severe deep ocular pain or photophobia",
         "Does NOT wear contact lenses (non-contact lens wearer); no drug allergies"
+      ],
+      "history_ne": [
+        "२ दिनदेखि दायाँ आँखा फैलिएर रातो, गाढा पहेंलो-हरियो स्लेष्मा-पीप स्रावले बिहान उठ्दा परेला टाँसेर बन्द हुने",
+        "दृष्टि तीक्ष्णता सामान्य (२०/२०), नानीको प्रकाश-प्रतिक्रिया सामान्य, कर्निया स्पष्ट र फ्लोरेसिन दाग नकारात्मक, गम्भीर गहिरो आँखा दुखाइ वा प्रकाश असहिष्णुता (फोटोफोबिया) छैन",
+        "कन्ट्याक्ट लेन्स प्रयोग गर्दिनन् (कन्ट्याक्ट लेन्स नलगाउने); औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two days my right eye has been red with thick yellow-green pus that glues my eyelids shut every morning when I wake up, though my vision is completely clear and I do not wear contact lenses.",
@@ -2350,6 +2600,14 @@
         "Sleeps overnight in soft contact lenses; presents with acute severe right eye pain, intense photophobia, tearing, blurred vision (20/70), and circumcorneal ciliary flush for 24 hours",
         "Penlight and fluorescein staining reveal a focal white stromal corneal infiltrate/ulcer with overlying epithelial staining defect and small hypopyon (Bacterial Keratitis / Corneal Ulcer — Pseudomonas aeruginosa)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "रातभर नरम कन्ट्याक्ट लेन्स लगाएर सुत्ने; २४ घण्टादेखि तीव्र गम्भीर दायाँ आँखा दुखाइ, तीव्र प्रकाश असहिष्णुता, आँसु बग्ने, धमिलो दृष्टि (२०/७०), र कर्निया वरिपरि सिलियरी फ्लस लिएर आएकी",
+        "पेनलाइट र फ्लोरेसिन दागले कर्नियाको स्ट्रोमामा केन्द्रित सेतो इन्फिल्ट्रेट/अल्सर, माथिको एपिथेलियममा दाग दोष र सानो हाइपोपियोन देखाउँछ (ब्याक्टेरियल केराटाइटिस / कर्नियल अल्सर — स्युडोमोनास एरुजिनोसा)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I slept in my soft contact lenses and woke up with severe pain in my right eye, extreme sensitivity to light, blurry vision, and a white spot on my cornea that lit up bright green with fluorescein dye.",
@@ -2425,6 +2683,14 @@
         "Sudden-onset excruciating unilateral right eye and frontal headache, blurred vision, rainbow-colored halos around lights, nausea, and vomiting starting 2 hours ago while sitting in a dark movie theater",
         "Right eye shows conjunctival/ciliary injection, a hazy 'steamy' edematous cornea, a shallow anterior chamber, a mid-dilated (6 mm) fixed non-reactive pupil, and a rock-hard globe on gentle palpation (intraocular pressure 56 mmHg)",
         "No sulfa allergy, no asthma/bradycardia; no drug allergies"
+      ],
+      "history_ne": [
+        "२ घण्टा अघि अँध्यारो सिनेमा हलमा बसिरहेका बेला अचानक सुरु भएको असह्य एकतर्फी दायाँ आँखा र निधार दुखाइ, धमिलो दृष्टि, बत्ती वरिपरि इन्द्रेणीजस्ता घेराहरू, वाकवाकी र बान्ता",
+        "दायाँ आँखामा कन्जंक्टिभा/सिलियरी इन्जेक्सन, बाफको जस्तो धमिलो सुन्निएको कर्निया, सतही अगाडिको चेम्बर, मध्यम रूपमा फराकिलो (६ मिमी) स्थिर, प्रकाशमा प्रतिक्रिया नगर्ने नानी, र हल्का छाम्दा ढुङ्गाजस्तो कडा आँखाको गोला (आँखाभित्रको दबाब ५६ mmHg)",
+        "सल्फा एलर्जी छैन, दम वा कम मुटुगति (ब्राडिकार्डिया) छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, two hours ago in a dark movie theater I suddenly developed excruciating right eye pain, headache, nausea, blurry vision, and rainbow halos around lights. My right pupil is fixed and mid-dilated, my cornea looks steamy, and my eye pressure is 56 mmHg.",
@@ -2500,6 +2766,14 @@
         "Painful, localized, warm, erythematous tender pustular bump on the margin of her right upper eyelid for 2 days (External Hordeolum / Stye — Staphylococcus aureus folliculitis of Zeis/Moll gland)",
         "Normal visual acuity (20/20), normal extraocular eye movements without pain, NO diffuse periorbital/preseptal eyelid edema, NO proptosis, and completely afebrile",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "२ दिनदेखि दायाँ माथिल्लो परेलाको किनारामा दुख्ने, स्थानीयकृत, तातो, रातो, दुखाइ हुने पीप भरिएको गिर्खा (एक्सटर्नल होर्डियोलम / स्टाई — जाइस/मल ग्रन्थिको स्टाफिलोकोकस अरियस फोलिकुलाइटिस)",
+        "दृष्टि तीक्ष्णता सामान्य (२०/२०), आँखा बाहिरतिर सार्ने चाल सामान्य र दुखाइ नहुने, आँखा वरिपरि/प्रिसेप्टल परेलामा फैलिएको सुन्निने छैन, आँखा बाहिर निस्केको (प्रोप्टोसिस) छैन, र ज्वरो पूर्ण रूपमा छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two days I have had a small painful, red, tender pimple-like bump right on the edge of my upper eyelid, with completely normal vision, normal eye movement, and no fever.",
@@ -2575,6 +2849,14 @@
         "2 days after an insect bite/scratch on the right upper eyelid; presents with diffuse warm, erythematous, tender swelling of the right upper and lower eyelids and low-grade fever (38.1°C)",
         "Crucial orbital exam completely NORMAL: normal visual acuity (20/20), full painless extraocular eye movements in all directions, NO proptosis, NO afferent pupillary defect, and white non-chemotic conjunctiva (Preseptal / Periorbital Cellulitis — infection anterior to the orbital septum)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "दायाँ माथिल्लो परेलामा किराको टोकाइ/चिथोराइ भएको २ दिनपछि; दायाँ माथिल्लो र तल्लो परेलामा फैलिएको तातो, रातो, दुख्ने सुन्निने र हल्का ज्वरो (३८.१°C) लिएर आएकी",
+        "कक्ष (अर्बिटल) परीक्षण निर्णायक रूपमा पूर्ण सामान्य: दृष्टि तीक्ष्णता सामान्य (२०/२०), सबै दिशामा आँखा सार्ने पूर्ण र दुखाइ नहुने चाल, प्रोप्टोसिस छैन, एफरेन्ट प्युपिलरी डिफेक्ट छैन, र कन्जंक्टिभा सेतो र सुन्निएको छैन (प्रिसेप्टल / पेरिओर्बिटल सेलुलाइटिस — अर्बिटल सेप्टमको अगाडिको संक्रमण)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, two days after scratching an insect bite on my upper eyelid, both of my right eyelids became red, warm, and swollen with a fever of 38.1°C, though my vision is 20/20 and moving my eyes in all directions causes zero pain or double vision.",
@@ -2650,6 +2932,14 @@
         "5 days after acute ethmoid sinusitis; presents with high fever (39.3°C), severe right periorbital erythema/edema, forward bulging of the right eyeball (proptosis), restricted painful eye movements (painful ophthalmoplegia), double vision (diplopia), and decreased visual acuity (20/60)",
         "Chemosis (conjunctival edema) present; contrast orbital/sinus CT confirms ethmoid sinusitis with postseptal orbital inflammation and a small medial subperiosteal abscess (Orbital Cellulitis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "तीव्र इथमोइड साइनोसाइटिसको ५ दिनपछि; उच्च ज्वरो (३९.३°C), दायाँ आँखा वरिपरि गम्भीर रातोपन/सुन्निने, दायाँ आँखाको गोला अगाडितिर फुलेको (प्रोप्टोसिस), आँखा सार्न सीमित र दुख्ने (दुखाइ हुने अफ्थाल्मोप्लेजिया), दोहोरो देखिने (डिप्लोपिया), र दृष्टि तीक्ष्णता घटेको (२०/६०) लिएर आएकी",
+        "केमोसिस (कन्जंक्टिभा सुन्निने) देखिएको; कन्ट्रास्टसहितको अर्बिटल/साइनस CT ले इथमोइड साइनोसाइटिस, सेप्टमपछाडिको अर्बिटल इन्फ्लामेसन र सानो मेडियल सबपेरिओस्टियल एब्सेस पुष्टि गर्छ (अर्बिटल सेलुलाइटिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after a sinus infection, I developed a 39.3°C fever, swollen red right eyelids, a bulging right eye, double vision, severe pain whenever I try to move my eye, and blurry vision.",
@@ -2725,6 +3015,14 @@
         "Sudden, completely painless, profound monocular vision loss ('like a curtain/blackout') in his right eye starting 45 minutes ago in a 68-year-old man with carotid atherosclerosis",
         "Right afferent pupillary defect (Marcus Gunn pupil); funduscopy shows diffuse pale ischemic retinal whitening with a prominent 'cherry-red spot' at the fovea and attenuated arterioles with Hollenhorst cholesterol plaques (Central Retinal Artery Occlusion — CRAO)",
         "ESR 14 mm/hr, CRP 3 mg/L, no jaw claudication or temporal headache (giant cell arteritis excluded); no drug allergies"
+      ],
+      "history_ne": [
+        "६८ वर्षीय पुरुष, क्यारोटिड धमनीको एथेरोस्क्लेरोसिस; ४५ मिनेट अघि दायाँ आँखामा अचानक, पूर्ण रूपमा दुखाइ नहुने, गम्भीर एक-आँखाको दृष्टि ह्रास ('पर्दा झरेको/अँध्यारो भएको जस्तो') सुरु भएको",
+        "दायाँ एफरेन्ट प्युपिलरी डिफेक्ट (मार्कस गन नानी); फन्डसकोपीमा फोभियामा स्पष्ट 'चेरी-रातो थोप्ला' सहित फैलिएको फिक्का इस्केमिक रेटिना श्वेतता र साँघुरिएका धमनीहरूमा होलेनहर्स्ट कोलेस्टेरोल प्लाकहरू देखिन्छ (केन्द्रीय रेटिना धमनी अवरोध — CRAO)",
+        "ESR १४ mm/hr, CRP ३ mg/L, बङ्गारामा चपाउँदा दुखाइ (बङ्गाराको जक्लाउडिकेसन) वा कन्पटीमा टाउको दुखाइ छैन (जाइन्ट सेल आर्टराइटिस बहिष्कृत); औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, forty-five minutes ago I suddenly went completely blind in my right eye without any eye pain. My right pupil has an afferent defect, and my retinal exam showed a pale white retina with a cherry-red spot at the macula.",
@@ -2800,6 +3098,14 @@
         "New-onset severe throbbing right temporal headache, scalp tenderness when brushing hair, aching jaw fatigue when chewing meat (jaw claudication), proximal shoulder/hip stiffness (polymyalgia rheumatica), and two brief episodes of transient right-eye vision darkening (amaurosis fugax) in a 72-year-old woman",
         "Thickened, tender, pulseless right superficial temporal artery; ESR markedly elevated at 94 mm/hr, CRP 68 mg/L, normocytic anemia (Hb 10.6 g/dL)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "७२ वर्षीया महिला — नयाँ सुरु भएको गम्भीर धड्किने दायाँ कन्पटीको टाउको दुखाइ, कपाल कोर्दा टाउकोको छाला दुख्ने, मासु चपाउँदा बङ्गारा थकाइ/दुखाइ (बङ्गाराको जक्लाउडिकेसन), काँध/कम्मरको नजिकका जोर्नी कडा हुने (पोलिम्याल्जिया रुमेटिका), र दायाँ आँखाको दृष्टि क्षणिक रूपमा अँध्यारो हुने दुई छोटा एपिसोड (अमाउरोसिस फुग्याक्स)",
+        "दायाँ सुपरफिसियल टेम्पोरल धमनी बाक्लो, दुख्ने र नाडी नछुट्ने; ESR उल्लेखनीय रूपमा बढेको ९४ mm/hr, CRP ६८ mg/L, नर्मोसाइटिक एनिमिया (Hb १०.६ g/dL)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am seventy-two and developed a new right temple headache, tender scalp when brushing my hair, jaw pain when chewing food, shoulder stiffness, and two brief blackouts of vision in my right eye, with an ESR of 94.",
@@ -2875,6 +3181,14 @@
         "2 days of deep aching right eye pain, severe photophobia (even shining light into the left eye causes right eye pain — consensual photophobia), tearing, and mild blurred vision in a 32-year-old man with HLA-B27 ankylosing spondylitis",
         "Right eye shows circumcorneal ciliary flush, a CONSTRICTED (miotic) sluggishly reactive right pupil, negative fluorescein corneal epithelial stain, normal intraocular pressure (14 mmHg), and slit-lamp aqueous 'cells and flare' (Acute Anterior Uveitis / Iridocyclitis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "३२ वर्षीय पुरुष, HLA-B27 एन्काइलोजिङ स्पोन्डिलाइटिस; २ दिनदेखि दायाँ आँखामा गहिरो दुखाइ, तीव्र प्रकाश असहिष्णुता (बायाँ आँखामा प्रकाश छोड्दा पनि दायाँ आँखा दुख्ने — कन्सेन्सुअल फोटोफोबिया), आँसु बग्ने, र हल्का धमिलो दृष्टि",
+        "दायाँ आँखामा कर्निया वरिपरि सिलियरी फ्लस, साँघुरो (मायोटिक) र सुस्त रूपमा प्रतिक्रिया दिने दायाँ नानी, फ्लोरेसिनले कर्नियाको एपिथेलियममा दाग नकारात्मक, आँखाभित्रको दबाब सामान्य (१४ mmHg), र स्लिट-ल्याम्पमा एक्वसको 'सेल्स एन्ड फ्लेयर' (तीव्र अगाडिको युभेइटिस / इरिडोसाइक्लाइटिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have ankylosing spondylitis and for two days have had deep aching right eye pain, severe light sensitivity even when light shines in my good left eye, redness around my iris, and a small constricted right pupil with clear fluorescein stain.",
@@ -2950,6 +3264,14 @@
         "3 days of unilateral left eye pain, photophobia, watery tearing, blurred vision, and decreased corneal sensation after a recent cold sore on her lip",
         "Fluorescein corneal staining under cobalt-blue light reveals a classic branching, linear 'dendritic' ulcer with terminal bulbs on the corneal epithelium (Herpes Simplex Virus [HSV] Epithelial Keratitis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "ओठमा भर्खरै सिसा/फोका (कोल्ड सोर) आएपछि ३ दिनदेखि बायाँ आँखामा एकतर्फी दुखाइ, प्रकाश असहिष्णुता, पानीजस्तो आँसु बग्ने, धमिलो दृष्टि र कर्नियाको संवेदना घटेको",
+        "कोबाल्ट-निलो प्रकाशमा फ्लोरेसिनले कर्नियामा दाग देखाउँदा कर्नियाको एपिथेलियममा टुप्पोमा गोला/बल्ब भएको क्लासिक शाखायुक्त, रेखीय 'डेन्ड्रिटिक' (रुखको हाँगाजस्तो) अल्सर देखिन्छ (हर्पिस सिम्प्लेक्स भाइरस [HSV] एपिथेलियल केराटाइटिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after a cold sore on my lip, my left eye became painful, watery, blurry, and light-sensitive, and fluorescein dye showed a classic branching tree-like dendritic ulcer on my cornea.",
@@ -3025,6 +3347,14 @@
         "Severe nearsightedness (high myopia) and prior cataract surgery; noticed sudden showers of new black 'floaters' and brief peripheral lightning-like flashes (photopsias) in his left eye yesterday, followed today by a dark gray 'curtain' descending across his upper-left peripheral visual field",
         "Central visual acuity still intact (20/25 — 'macula-on'), normal intraocular pressure (14 mmHg), completely painless, non-inflamed white eye; dilated fundoscopy reveals an elevated, corrugated, gray detached peripheral retina with a horseshoe retinal tear",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "गम्भीर नजिकको दृष्टि कमजोरी (हाई मायोपिया) र पहिले मोतियाबिन्दुको शल्यक्रिया; हिजो बायाँ आँखामा अचानक नयाँ काला 'फ्लोटर' (उड्ने थोप्ला) को वर्षा र क्षणिक परिधीय बिजुलीजस्ता चम्काहरू (फोटोप्सिया) देखेका, आज बायाँ आँखाको माथिल्लो परिधीय दृष्टि-क्षेत्रमा गाढा खैरो 'पर्दा' झर्दै गएको",
+        "केन्द्रीय दृष्टि तीक्ष्णता अझै सामान्य (२०/२५ — 'म्याकुला-अन'), आँखाभित्रको दबाब सामान्य (१४ mmHg), पूर्ण रूपमा दुखाइ नहुने, सुन्निएको नभएको सेतो आँखा; फराकिलो गरिएको (डाइलेटेड) फन्डसकोपीमा माथि उठेको, छालाजस्तो (कोरुगेटेड), खैरो परिधीय रेटिना छुट्टिएको र घोडाको नालजस्तो रेटिना च्यातिएको देखिन्छ",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am severely nearsighted and yesterday saw sudden showers of new floaters and lightning flashes in my left eye, followed today by a dark curtain creeping over my side vision, though my central reading vision is still 20/25 without any eye pain.",
@@ -3100,6 +3430,14 @@
         "Woke up this morning with a startling, sharply demarcated, flat bright-red patch on the white sclera of her right eye after a violent coughing fit yesterday",
         "Zero eye pain, zero photophobia, zero discharge, normal visual acuity (20/20), normal reactive pupils, clear cornea with negative fluorescein stain, and normal blood pressure (124/78 mmHg)",
         "Not taking Warfarin/DOACs; no drug allergies"
+      ],
+      "history_ne": [
+        "हिजो जोरले खोकी लागेपछि आज बिहान उठ्दा दायाँ आँखाको सेतो भाग (स्क्लेरा) मा अचानक चम्किलो रातो, स्पष्ट सीमा भएको समथर धब्बा देखिएको",
+        "आँखा दुखाइ शून्य, प्रकाश असहिष्णुता शून्य, स्राव शून्य, दृष्टि तीक्ष्णता सामान्य (२०/२०), नानीको प्रतिक्रिया सामान्य, कर्निया स्पष्ट र फ्लोरेसिन दाग नकारात्मक, र रक्तचाप सामान्य (१२४/७८ mmHg)",
+        "वारफारिन/DOAC सेवन नगरेको; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after a violent coughing fit yesterday, I woke up with a bright red patch on the white of my right eye, though I have zero pain, zero discharge, normal blood pressure of 124 over 78, and completely sharp 20/20 vision.",
@@ -3175,6 +3513,14 @@
         "Intense bilateral eye itching (ocular pruritus), watery/stringy mucoid tearing, mild eyelid puffiness, and diffuse conjunctival injection starting every spring when around pollen and cats",
         "Normal visual acuity (20/20), normal reactive pupils, clear cornea with negative fluorescein stain, no purulent crusting, and no preauricular adenopathy",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "हरेक वसन्त ऋतुमा परागकण र बिरालोको नजिक हुँदा सुरु हुने तीव्र दुवै आँखा चिलाउने (ओकुलर प्रुराइटिस), पानीजस्तो/चिप्लो स्लेष्मायुक्त आँसु बग्ने, हल्का परेला सुन्निने र फैलिएर कन्जंक्टिभा रातो हुने",
+        "दृष्टि तीक्ष्णता सामान्य (२०/२०), नानीको प्रतिक्रिया सामान्य, कर्निया स्पष्ट र फ्लोरेसिन दाग नकारात्मक, पीपयुक्त पपडी छैन, र कान अगाडिको लिम्फ नोड बढेको छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "मौसमी परागकण र घरपालुवा जनावरको रौँमा एलर्जी"
       ]
     },
     "dialogue": "Doctor, every spring around pollen and cats both of my eyes become intensely itchy and watery with mild lid swelling, though my vision is completely sharp and there is no yellow pus.",
@@ -3250,6 +3596,14 @@
         "Firm, completely PAINLESS, non-erythematous, well-circumscribed 5 mm rubbery nodule in the mid-portion of her right upper eyelid (away from the eyelash margin) slowly enlarging over 3 weeks",
         "Normal visual acuity (20/20), normal extraocular movements, no tenderness, no purulent discharge, and completely afebrile (Chalazion — chronic lipogranulomatous Meibomian gland blockage)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "दायाँ माथिल्लो परेलाको बीच भागमा (परेलाको रौंको किनाराबाट पर) ३ हप्तादेखि बिस्तारै बढ्दै गएको कडा, पूर्ण रूपमा दुखाइ नहुने, रातो नभएको, राम्रोसँग सीमित ५ मिमीको रबरजस्तो गिर्खा",
+        "दृष्टि तीक्ष्णता सामान्य (२०/२०), आँखा सार्ने चाल सामान्य, दुखाइ छैन, पीप स्राव छैन, र ज्वरो पूर्ण रूपमा छैन (चालाजियन — मेबोमियन ग्रन्थिको दीर्घकालीन लिपोग्र्यानुलोमेटस अवरोध)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three weeks I have had a firm, completely painless, non-red pea-sized lump in the middle of my upper eyelid away from the lash line, with normal vision.",
@@ -3324,6 +3678,13 @@
       "history": [
         "Confirmed Epstein-Barr virus (EBV) infectious mononucleosis (positive Monospot, atypical lymphocytosis, posterior cervical adenopathy, splenomegaly) now presenting on Day 5 with severe 'kissing' tonsillar hypertrophy nearly meeting in the midline, muffled voice, and mild inspiratory stridor/dyspnea when lying flat (impending upper airway obstruction)",
         "No unilateral peritonsillar abscess fluctuance on exam/ultrasound; no drug allergies"
+      ],
+      "history_ne": [
+        "पुष्टि भएको एप्सटाइन-बार भाइरस (EBV) संक्रामक मोनोन्यूक्लियोसिस (मोनोस्पट सकारात्मक, एटिपिकल लिम्फोसाइटोसिस, पछाडिका ग्रीवा लिम्फ नोड बढेको, प्लिहा बढेको); अहिले ५ औं दिनमा गम्भीर 'चुम्बन गर्ने' (दुवै टन्सिल मिल्न लागेको) टन्सिलर हाइपरट्रोफी, धमिलो स्वर, र सीधा सुत्दा हल्का इन्स्पिरेटरी स्ट्राइडर/सास फेर्न गाह्रो (माथिल्लो श्वासमार्ग अवरोध हुन लागेको)",
+        "परीक्षण/अल्ट्रासाउन्डमा एकतर्फी पेरिटन्सिलर एब्सेसमा तरल/फोहोरा भरिएको संवेदना छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have confirmed EBV infectious mononucleosis, and today my tonsils swelled so massively that they almost touch in the middle, making it hard to swallow saliva and slightly noisy to breathe when lying flat.",
@@ -3399,6 +3760,14 @@
         "Profuse bright red bleeding pouring simultaneously from BOTH nostrils AND dripping briskly down the posterior oropharynx despite 20 minutes of firm anterior nasal compression and topical Oxymetazoline in a 71-year-old hypertensive man",
         "Anterior rhinoscopy shows no visible bleeding point at Kiesselbach's plexus (Posterior Epistaxis — sphenopalatine / Woodruff's plexus branch)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "७१ वर्षीय उच्च रक्तचाप भएका पुरुष — २० मिनेट अगाडिको नाक दृढ रूपमा थिचेर र ओक्सिमेटाजोलिन लगाएर पनि दुवै नाकको प्वालबाट एकसाथ प्रशस्त चम्किलो रातो रगत बगिरहेको र पछाडिको ओरोफेरिन्क्समा तीव्र गतिमा रगत चुहिरहेको",
+        "अगाडिको राइनोस्कोपीमा किसेलबाख प्लेक्ससमा रगत बग्ने बिन्दु देखिँदैन (पोस्टेरियर एपिस्टाक्सिस — स्फेनोप्यालाटाइन / वुडरफ प्लेक्सस शाखा)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, despite pinching my nose for twenty minutes with decongestant spray, bright red blood keeps pouring out of both nostrils and streaming down the back of my throat, and my blood pressure is 176 over 98.",
@@ -3474,6 +3843,14 @@
         "Progressive, persistent raspy hoarseness (dysphonia) lasting 6 weeks (>4 weeks) in a 62-year-old man with a 40-pack-year cigarette smoking history and heavy alcohol use",
         "Referred otalgia (ear pain with normal otoscopy), mild throat discomfort, completely afebrile, no viral URI symptoms",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "६२ वर्षीय पुरुष, ४० प्याक-वर्ष चुरोट सेवन र भारी मद्यपानको इतिहास; ६ हप्ता (>४ हप्ता) लगातार बढ्दै गएको कर्कस, भासिएको स्वर (डिस्फोनिया)",
+        "रिफर्ड ओटाल्जिया (कानको दुखाइ, तर ओटोस्कोपी सामान्य), हल्का घाँटी असहजता, ज्वरो पूर्ण रूपमा छैन, भाइरल माथिल्लो श्वासनली संक्रमणका लक्षण छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am sixty-two and have smoked a pack a day for forty years, and my voice has been steadily getting raspier and hoarser for six weeks straight without a cold, along with mild right earache despite a normal eardrum.",
@@ -3549,6 +3926,14 @@
         "Persistent unilateral left-sided muffled hearing (serous middle-ear effusion) for 8 weeks, blood-tinged nasal discharge/mild unilateral epistaxis, left nasal obstruction, and a firm, painless 2.5 cm left posterior triangle cervical lymph node in a 49-year-old man",
         "Otoscopy shows dull amber fluid behind the left tympanic membrane; no recent upper respiratory infection or allergies",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "४९ वर्षीय पुरुष — ८ हप्तादेखि लगातार बायाँ कानको सुनाइ धमिलो (सिरस मध्यकर्ण इफ्युजन), रगत मिसिएको नाकबाट स्राव/हल्का एकतर्फी नाकबाट रगत बग्ने, बायाँ नाक बन्द हुने, र बायाँ पछाडिको त्रिकोणीय क्षेत्रमा २.५ सेमीको कडा, दुखाइ नहुने ग्रीवा लिम्फ नोड",
+        "ओटोस्कोपीमा बायाँ कानको पर्दा पछाडि मलिन एम्बर तरल देखिन्छ; हालसालै माथिल्लो श्वासनली संक्रमण वा एलर्जी छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two months my left ear has stayed plugged with fluid without a cold, alongside occasional blood-streaked nasal mucus and a firm, painless lump on the left side of my neck.",
@@ -3624,6 +4009,14 @@
         "First-ever episode of painful, swollen, erythematous bleeding gums (gingivitis) accompanied by clustered small vesicles rupturing into shallow punched-out ulcers on the keratinized hard palate, attached gingiva, and vermilion lip border for 36 hours, with fever (38.2°C) and tender submandibular lymphadenopathy",
         "Alert, able to swallow fluids slowly with pain (Primary Herpetic Gingivostomatitis — HSV-1)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "३६ घण्टादेखि पहिलो पटक दुख्ने, सुन्निएको, रातो र रगत बग्ने गिजा (जिन्जिभाइटिस), साथै केराटिनाइज्ड कडा तालु, जिजाभित्र जोडिएको गिजा र ओठको रातो किनारामा साना फोकाहरूको समूह फुटेर बनेको सतही, घाउ (पन्च-आउट अल्सर), ज्वरो (३८.२°C) र दुख्ने सबम्यान्डिबुलर लिम्फ नोड बढेको",
+        "सचेत, तरल पदार्थ दुखाइसँगै बिस्तारै निल्न सक्ने (प्राइमरी हर्पेटिक जिन्जिभोस्टोमाइटिस — HSV-1)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for a day and a half I have had fever of 38.2°C, painful swollen red gums, and clusters of tiny painful blisters and ulcers on my hard palate, gums, and outer lip edge.",
@@ -3699,6 +4092,14 @@
         "Noticed map-like, smooth, erythematous patches of lost filiform papillae surrounded by slightly raised, sinuous white-yellow serpiginous borders on the dorsal and lateral tongue that change shape and location over weeks",
         "Completely painless (only mild transient sensitivity to very spicy/acidic foods), afebrile, no induration, no ulceration, no lymphadenopathy, non-smoker (Benign Migratory Glossitis / Geographic Tongue)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "जिब्रोको माथिल्लो र छेउछाउमा हप्ताहरूमा आकार र स्थान परिवर्तन गर्ने, नक्साजस्ता, समथर, रातो धब्बाहरू (फिलिफर्म प्यापिला हराएका) र तिनीहरू वरिपरि हल्का उठेका, घुमाउरो सेतो-पहेंलो सर्पिल/लहरिया किनाराहरू देखिएको",
+        "पूर्ण रूपमा दुखाइ नहुने (अत्यन्त पिरो/अमिलो खानेकुरामा मात्र हल्का, क्षणिक संवेदनशीलता), ज्वरो छैन, कडा हुने (इन्डुरेसन) छैन, अल्सर छैन, लिम्फ नोड बढेको छैन, धुमपान नगर्ने (बेनाइन माइग्रेटरी ग्लोसाइटिस / जियोग्राफिक जिब्रो)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I noticed map-like smooth red patches with wavy white borders on my tongue that seem to move around and change shape every couple of weeks, with no pain, lumps, or ulcers.",

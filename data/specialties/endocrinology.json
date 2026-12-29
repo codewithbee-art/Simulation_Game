@@ -25,6 +25,15 @@
         "TSH 18 mIU/L (high), free T4 low",
         "Takes calcium carbonate and iron supplements",
         "No known cardiac disease"
+      ],
+      "history_ne": [
+        "थकान, जाडो सहन नसक्ने, तौल बढ्ने, कब्जियत र छाला सुख्खा हुने",
+        "TSH 18 mIU/L (उच्च), फ्रि T4 कम",
+        "क्याल्सियम कार्बोनेट र फलामको सप्लिमेन्ट लिन्छिन्",
+        "हृदय रोगको ज्ञात इतिहास छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "I feel tired all the time, I am always cold, and I have gained weight even though I eat less. My skin is dry and I am constipated. My blood test showed a high TSH.",
@@ -100,6 +109,14 @@
         "32-year-old non-pregnant woman presenting with 3 months of unintentional 7 kg weight loss despite increased appetite, palpitations, heat intolerance, fine hand tremor, and frequent bowel movements",
         "Exam reveals a smooth diffusely enlarged thyroid gland with a bruit, bilateral lid lag and exophthalmos (proptosis), and pretibial myxedema; labs confirm suppressed TSH (<0.01 mIU/L), elevated free T4 (3.8 ng/dL), elevated free T3, and positive TSH Receptor Antibodies (TRAb / TSI) (Graves' Disease)",
         "Not pregnant or breastfeeding; no drug allergies"
+      ],
+      "history_ne": [
+        "32 वर्षीया गर्भवती नभएकी महिला, 3 महिनादेखि भोक बढेको भए पनि अनायासै 7 kg तौल घटेको, मुटु ढुकढुक हुने, गर्मी सहन नसक्ने, हातमा सूक्ष्म कम्पन र पटक-पटक दिसा लाग्ने",
+        "जाँचमा चिल्लो, फैलिएर बढेको थाइरोइड ग्रन्थिमा ब्रुइट, दुवै आँखाको माथिल्लो पलक ढिलो उठ्ने (लिड ल्याग) र आँखा बाहिर निस्किएको (एक्सोफ्थालमोस/प्रोप्टोसिस), र तिघ्राको अगाडि प्रिटिबियल मिक्सेडिमा; परीक्षणमा TSH दबिएको (<0.01 mIU/L), फ्रि T4 बढेको (3.8 ng/dL), फ्रि T3 बढेको, र TSH रिसेप्टर एन्टिबडी (TRAb / TSI) सकारात्मक (ग्रेभ्स रोग)",
+        "गर्भवती वा स्तनपान गराइरहेकी छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three months I have lost seven kilograms despite eating more, with racing heartbeats, sweating, shaky hands, bulging eyes, a smooth enlarged thyroid, suppressed TSH below 0.01, high free T4, and positive TSH receptor antibodies.",
@@ -175,6 +192,14 @@
         "41-year-old man with poorly controlled Graves' disease who stopped his antithyroid medication 2 weeks ago and developed pneumonia 2 days ago, now presenting in acute decompensated thyrotoxicosis with hyperpyrexia (40.2°C), extreme agitation/delirium, profuse diaphoresis, vomiting/diarrhea, and rapid atrial fibrillation (HR 164 bpm)",
         "Burch-Wartofsky Point Scale score 85 (>=45 highly suggestive of Thyroid Storm); suppressed TSH (<0.01 mIU/L) and markedly elevated free T4 (5.6 ng/dL) (Thyroid Storm / Thyrotoxic Crisis)",
         "No asthma/bronchospasm; no drug allergies"
+      ],
+      "history_ne": [
+        "41 वर्षीय पुरुष, राम्ररी नियन्त्रण नभएको ग्रेभ्स रोग भएको, 2 हप्ता अघि एन्टिथाइरोइड औषधि बन्द गरेको र 2 दिन अघि निमोनिया भएको, हाल अति उच्च ज्वरो (40.2°C), अत्यधिक उत्तेजना/भ्रम, धेरै पसिना, बान्ता/पखाला र छिटो एट्रियल फिब्रिलेसन (HR 164 bpm) सहित तीव्र विघटित थाइरोटोक्सिकोसिसमा प्रस्तुत",
+        "बर्च-वार्टोफ्स्की पोइन्ट स्केल स्कोर 85 (>=45 थाइरोइड स्टर्मको लागि अत्यधिक सम्भावना); TSH दबिएको (<0.01 mIU/L) र फ्रि T4 उल्लेखनीय रूपमा बढेको (5.6 ng/dL) (थाइरोइड स्टर्म / थाइरोटोक्सिक क्राइसिस)",
+        "दम/ब्रोन्कोस्पाज्म छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after stopping my Graves' medication and catching pneumonia, I have a 40.2°C fever, severe agitation and confusion, drenching sweats, vomiting, and a racing irregular heart rate of 164 beats per minute.",
@@ -250,6 +275,14 @@
         "72-year-old woman with known primary hypothyroidism who stopped taking Levothyroxine 4 months ago and developed a urinary tract infection, brought to the ER with obtundation/stupor, severe hypothermia (33.8°C), hypotension (82/48 mmHg), sinus bradycardia (HR 42 bpm), hypoventilation (hypercapnia PaCO2 64 mmHg), and non-pitting periorbital/pretibial myxedema",
         "Labs show markedly elevated TSH (112 mIU/L), undetectable free T4 (<0.1 ng/dL), hyponatremia (Na 122 mEq/L), and hypoglycemia (blood glucose 48 mg/dL) (Myxedema Coma)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "72 वर्षीया महिला, प्राइमरी हाइपोथाइरोइडिज्म भएकी, 4 महिना अघि लेभोथाइरोक्सिन बन्द गरेकी र मूत्रमार्ग संक्रमण भएकी, गम्भीर उनींदो/मूर्छा (ओब्टन्डेसन/स्टुपर), गम्भीर न्यून शरीर तापक्रम (33.8°C), निम्न रक्तचाप (82/48 mmHg), साइनस ब्राडिकार्डिया (HR 42 bpm), कम श्वास (हाइपरक्याप्निया PaCO2 64 mmHg), र दबाउँदा खोपिल्टो नपर्ने आँखा वरिपरि/तिघ्राको अगाडि मिक्सेडिमा सहित ER मा ल्याइएकी",
+        "परीक्षणमा TSH उल्लेखनीय रूपमा बढेको (112 mIU/L), फ्रि T4 नपत्ता लाग्ने (<0.1 ng/dL), हाइपोनेट्रेमिया (Na 122 mEq/L), र हाइपोग्लाइसिमिया (रक्तको ग्लुकोज 48 mg/dL) (मिक्सेडिमा कोमा)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my seventy-two-year-old mother stopped her thyroid pills months ago and is now barely responsive with a body temperature of 33.8°C, blood pressure of 82 over 48, heart rate of 42, low sodium of 122, low blood sugar of 48, and TSH of 112.",
@@ -325,6 +358,14 @@
         "38-year-old man presenting 2 weeks after a viral upper respiratory infection with severe anterior neck pain radiating to his jaw and ears, low-grade fever (38.1°C), palpitations, tremor, and an exquisitely TENDER, firm enlarged thyroid gland on palpation",
         "Labs show suppressed TSH (0.04 mIU/L), elevated free T4 (2.6 ng/dL), markedly elevated ESR (76 mm/hr) and CRP (68 mg/L), negative TRAb/TPO antibodies, and a 24-hour Radioactive Iodine Uptake (RAIU) scan showing NEAR-ZERO (<1%) iodine uptake (Subacute Granulomatous / de Quervain Thyroiditis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "38 वर्षीय पुरुष, भाइरल माथिल्लो श्वासनली संक्रमणको 2 हप्तापछि बाँकी र तिघ्रामा फैलिने गम्भीर घाँटीको अगाडि दुखाइ, हल्का ज्वरो (38.1°C), मुटु ढुकढुक हुने, कम्पन, र छुँदा अत्यन्त दुख्ने, कडा भएर बढेको थाइरोइड ग्रन्थि सहित प्रस्तुत",
+        "परीक्षणमा TSH दबिएको (0.04 mIU/L), फ्रि T4 बढेको (2.6 ng/dL), ESR (76 mm/hr) र CRP (68 mg/L) उल्लेखनीय रूपमा बढेको, TRAb/TPO एन्टिबडी नकारात्मक, र 24-घण्टे रेडियोएक्टिभ आयोडिन अपटेक (RAIU) स्क्यानमा आयोडिन अपटेक लगभग शून्य (<1%) (सबएक्युट ग्रानुलोमाटस / डी क्वेर्भेन थाइरोइडिटिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, two weeks after a viral cold, I developed a fever of 38.1°C, palpitations, and severe pain in my front neck radiating to my jaw and ears whenever my thyroid is touched, with suppressed TSH, high free T4, ESR of 76, and near-zero radioactive iodine uptake.",
@@ -400,6 +441,14 @@
         "36-year-old woman presenting with 4 months of progressive fatigue, unintentional 8 kg weight loss, anorexia, nausea, salt craving, dizziness upon standing, and diffuse bronze hyperpigmentation of her palmar creases, buccal mucosa, knuckles, and old scars",
         "Labs show hyponatremia (Na 128 mEq/L), hyperkalemia (K 5.6 mEq/L), low morning serum cortisol (2.4 mcg/dL), markedly elevated plasma ACTH (420 pg/mL), inadequate cortisol response on cosyntropin (ACTH) stimulation test, and positive 21-hydroxylase autoantibodies (Autoimmune Primary Adrenal Insufficiency — Addison's Disease)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "36 वर्षीया महिला, 4 महिनादेखि बढ्दो थकान, अनायासै 8 kg तौल घटेको, भोक नलाग्ने, वाकवाकी, नुन खान मन लाग्ने, उभिँदा रिंगटा लाग्ने, र हत्केलाको चेप, मुखभित्रको श्लेष्मा, औंलाको जोर्नी र पुराना दागमा फैलिएको कालो-खैरो (ब्रोन्ज) रङको छाला गाढा हुने",
+        "परीक्षणमा हाइपोनेट्रेमिया (Na 128 mEq/L), हाइपरकालेमिया (K 5.6 mEq/L), बिहानको रक्त कोर्टिसोल कम (2.4 mcg/dL), प्लाज्मा ACTH उल्लेखनीय रूपमा बढेको (420 pg/mL), कोसिन्ट्रोपिन (ACTH) स्टिमुलेसन परीक्षणमा कोर्टिसोल प्रतिक्रिया अपर्याप्त, र 21-हाइड्रोक्सिलेज अटोएन्टिबडी सकारात्मक (अटोइम्युन प्राइमरी एड्रेनल इन्सफिसियन्सी — एडिसन रोग)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for four months I have lost eight kilograms with severe fatigue, nausea, salt craving, dizzy spells when standing up, darkening of my palm lines and gums, low sodium of 128, high potassium of 5.6, low cortisol, and very high ACTH of 420.",
@@ -475,6 +524,14 @@
         "44-year-old man with known Addison's disease who contracted acute viral gastroenteritis with vomiting, failed to double his Hydrocortisone dose, and presents in refractory distributive/hypovolemic shock (BP 68/40 mmHg unresponsive to initial 1L saline bolus), severe abdominal pain, confusion, and fever (38.7°C)",
         "Labs show hyponatremia (Na 121 mEq/L), hyperkalemia (K 6.4 mEq/L), hypoglycemia (blood glucose 46 mg/dL), and pre-renal azotemia (Acute Adrenal / Addisonian Crisis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "44 वर्षीय पुरुष, एडिसन रोग भएको, बान्ता सहितको तीव्र भाइरल ग्यास्ट्रोएन्टेराइटिस भएको, हाइड्रोकोर्टिसोनको डोज दोब्बर नगरेको, र सुरुमा दिइएको 1 L सलाइन बोलसले पनि नघटेको दुर्दम्य डिस्ट्रिब्युटिभ/हाइपोभोलेमिक शक (BP 68/40 mmHg), गम्भीर पेट दुखाइ, भ्रम र ज्वरो (38.7°C) सहित प्रस्तुत",
+        "परीक्षणमा हाइपोनेट्रेमिया (Na 121 mEq/L), हाइपरकालेमिया (K 6.4 mEq/L), हाइपोग्लाइसिमिया (रक्तको ग्लुकोज 46 mg/dL), र प्रि-रेनल एजोटेमिया (तीव्र एड्रेनल / एडिसन क्राइसिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have Addison's disease and after catching a stomach virus with vomiting without taking extra steroids, my blood pressure crashed to 68 over 40 with severe belly pain, confusion, sodium of 121, potassium of 6.4, and blood sugar of 46.",
@@ -550,6 +607,14 @@
         "39-year-old woman (NO exogenous glucocorticoid or herbal steroid use) presenting with 8 months of central truncal weight gain, rounded plethoric 'moon facies', dorsocervical fat pad ('buffalo hump'), supraclavicular fat pads, wide (>1 cm) violaceous purple abdominal striae, easy bruising, proximal muscle weakness (trouble rising from chairs), hirsutism, and new-onset hypertension and hyperglycemia",
         "Initial screening tests confirm endogenous hypercortisolism: elevated 24-hour urinary free cortisol (3x upper limit of normal), elevated late-night salivary cortisol, and failure to suppress serum cortisol (<1.8 mcg/dL) after a 1 mg overnight Dexamethasone suppression test (Endogenous Cushing's Syndrome — ready for plasma ACTH localization)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "39 वर्षीया महिला (बाहिरी ग्लुकोकोर्टिकोइड वा जडीबुटी स्टेरोइड सेवन गरेकी छैनन्), 8 महिनादेखि शरीरको बीचको भाग (धड) मा तौल बढेको, गोलो र रातो भएको 'चन्द्रमुख' (मुन फेसिस), घाँटीको पछाडि चिल्लो पिण्ड ('भैँसीको कुप्रो'), दुई काँध माथि चिल्लो पिण्ड, पेटमा फराकिलो (>1 cm) बैजनी धर्का, सजिलै नीलो दाग पर्ने, नजिकका मांसपेसी कमजोर (कुर्सीबाट उठ्न गाह्रो), अनावश्यक रौँ बढ्ने (हिर्सुटिज्म), र नयाँ सुरु भएको उच्च रक्तचाप र उच्च रक्तमा ग्लुकोज",
+        "सुरुको स्क्रिनिङ परीक्षणले भित्री कारणले बढेको हाइपरकोर्टिसोलिज्म पुष्टि गर्छ: 24-घण्टे पिसाबमा फ्रि कोर्टिसोल बढेको (सामान्यको माथिल्लो सीमाभन्दा 3 गुणा), राति ढिलो सालिभा कोर्टिसोल बढेको, र 1 mg को रातभरि डेक्सामेथासोन सप्रेसन टेस्टपछि रक्त कोर्टिसोल दब्न नसकेको (<1.8 mcg/dL) (इन्डोजेनस कुसिङ सिन्ड्रोम — प्लाज्मा ACTH स्थानीयकरणका लागि तयार)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, without taking any steroid medicines, over eight months I developed central weight gain, a round red face, a fat pad on my upper back, wide purple stretch marks, easy bruising, weak thigh muscles, high blood pressure of 156 over 96, and elevated 24-hour urine and overnight dexamethasone cortisol.",
@@ -625,6 +690,14 @@
         "45-year-old man with resistant hypertension (166/102 mmHg despite 3 antihypertensives) and muscle weakness/cramps, found to have spontaneous hypokalemia (K 2.9 mEq/L) and mild metabolic alkalosis (HCO3 31 mEq/L) without edema",
         "Hormonal workup confirms Primary Hyperaldosteronism: markedly elevated Plasma Aldosterone Concentration (PAC 34 ng/dL), suppressed Plasma Renin Activity (PRA 0.2 ng/mL/hr), elevated Aldosterone-to-Renin Ratio (ARR 170; >20–30 diagnostic), non-suppressible aldosterone after saline infusion, and a 1.6 cm unilateral left adrenal adenoma on CT confirmed by adrenal vein sampling (Conn's Syndrome)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "45 वर्षीय पुरुष, 3 वटा रक्तचाप घटाउने औषधि लिँदै पनि दुर्दम्य उच्च रक्तचाप (166/102 mmHg) र मांसपेसी कमजोर/बाटुलो दुखाइ भएको, जाँचमा सुन्निने बिना नै स्वतः हाइपोकालेमिया (K 2.9 mEq/L) र हल्का मेटाबोलिक एल्कालोसिस (HCO3 31 mEq/L) भेटिएको",
+        "हार्मोन परीक्षणले प्राइमरी हाइपरअल्डोस्टेरोनिज्म पुष्टि गर्छ: प्लाज्मा अल्डोस्टेरोन स्तर उल्लेखनीय रूपमा बढेको (PAC 34 ng/dL), प्लाज्मा रेनिन एक्टिभिटी दबिएको (PRA 0.2 ng/mL/hr), अल्डोस्टेरोन-टु-रेनिन अनुपात बढेको (ARR 170; >20–30 निदानात्मक), नुनिलो पानी दिएपछि अल्डोस्टेरोन नदबिएको, र CT मा बायाँ एड्रेनलमा 1.6 cm को एकतर्फी एडेनोमा, जसलाई एड्रेनल भेन स्याम्पलिङले पुष्टि गरेको (कन्स सिन्ड्रोम)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my blood pressure stays 166 over 102 on three medications with muscle cramps, low potassium of 2.9, high aldosterone of 34, suppressed renin of 0.2, and a unilateral left adrenal adenoma on CT.",
@@ -700,6 +773,14 @@
         "37-year-old woman presenting with recurrent 20-minute paroxysmal attacks of severe pounding headache, profuse sweating (diaphoresis), racing palpitations, pallor, and tremor ('classic triad: headache, sweating, palpitations') accompanied by severe episodic hypertension (214/126 mmHg)",
         "Biochemical testing confirms markedly elevated 24-hour urinary fractionated metanephrines and plasma free metanephrines (>4x upper limit of normal), and abdominal CT/MRI reveals a 4.2 cm right adrenal medullary mass (Pheochromocytoma)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "37 वर्षीया महिला, 20 मिनेट लम्बिने दोहोरिने आक्रमणका रूपमा गम्भीर जोडसँग टाउको दुख्ने, अत्यधिक पसिना आउने, छिटो मुटु ढुकढुक हुने, शरीर फिक्का देखिने र कम्पन ('क्लासिक ट्रायड: टाउको दुखाइ, पसिना, मुटु ढुकढुक') सहित गम्भीर एपिसोडिक उच्च रक्तचाप (214/126 mmHg)",
+        "बायोकेमिकल परीक्षणले 24-घण्टे पिसाबका फ्र्याक्सनएटेड मेटानेफ्रिन र प्लाज्मा फ्रि मेटानेफ्रिन उल्लेखनीय रूपमा बढेको (सामान्यको माथिल्लो सीमाभन्दा >4 गुणा) पुष्टि गर्छ, र पेटको CT/MRI मा दायाँ एड्रेनल मेडुलामा 4.2 cm को पिण्ड (फियोक्रोमोसाइटोमा)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I get sudden terrifying attacks of severe pounding headaches, drenching sweats, racing palpitations, and blood pressure spiking to 214 over 126, with markedly elevated plasma and urine metanephrines and a 4.2 cm right adrenal tumor.",
@@ -775,6 +856,14 @@
         "56-year-old postmenopausal woman presenting with recurrent calcium oxalate kidney stones, diffuse bone/joint aches, constipation, polyuria, and depressed mood ('bones, stones, abdominal groans, and psychiatric overtones')",
         "Labs confirm Primary Hyperparathyroidism: elevated serum calcium (11.8 mg/dL), low serum phosphorus (2.1 mg/dL), elevated intact Parathyroid Hormone (PTH 148 pg/mL; inappropriately high despite hypercalcemia), elevated 24-hour urinary calcium (340 mg/day; excluding FHH), and osteoporosis on DEXA (T-score -2.8 at distal radius); sestamibi scan localizes a single right inferior parathyroid adenoma",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "56 वर्षीया रजोनिवृत्त महिला, दोहोरिने क्याल्सियम अक्सलेट मृगौला पथरी, हड्डी/जोर्नीभरि दुखाइ, कब्जियत, धेरै पिसाब लाग्ने र मन खिन्न हुने ('हड्डी, पथरी, पेट दुखाइ र मानसिक लक्षण') सहित प्रस्तुत",
+        "परीक्षणले प्राइमरी हाइपरप्याराथाइरोइडिज्म पुष्टि गर्छ: रक्तको क्याल्सियम बढेको (11.8 mg/dL), रक्तको फस्फोरस कम (2.1 mg/dL), इन्ट्याक्ट प्याराथाइरोइड हार्मोन बढेको (PTH 148 pg/mL; हाइपरक्याल्सेमिया हुँदाहुँदै अनुपयुक्त रूपमा उच्च), 24-घण्टे पिसाबको क्याल्सियम बढेको (340 mg/दिन; FHH नकारिएको), र DEXA मा ओस्टियोपोरोसिस (टाढाको रेडियसमा टी-स्कोर -2.8); सेस्टामिबी स्क्यानले दायाँ तल्लो प्याराथाइरोइडमा एउटै एडेनोमा स्थानीयकरण गर्छ",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have had recurrent kidney stones, bone aches, constipation, and low mood, and my blood tests show high calcium of 11.8 mg/dL, low phosphorus of 2.1, high PTH of 148, high urine calcium, osteoporosis, and a single parathyroid adenoma on scan.",
@@ -850,6 +939,14 @@
         "64-year-old man with squamous cell lung cancer (paraneoplastic PTHrP secretion) brought to the ER with severe dehydration, confusion/somnolence, nausea, vomiting, and polyuria",
         "Labs show severe hypercalcemia: corrected serum calcium 15.6 mg/dL (>14 mg/dL crisis), suppressed intact PTH (6 pg/mL), elevated PTH-related peptide (PTHrP), pre-renal acute kidney injury (creatinine 2.1 mg/dL), and shortened QT interval on ECG (Severe Symptomatic Hypercalcemic Crisis)",
         "No heart failure; no drug allergies"
+      ],
+      "history_ne": [
+        "64 वर्षीय पुरुष, स्क्वामस सेल फोक्सो क्यान्सर (प्यारानियोप्लास्टिक PTHrP स्राव) भएको, गम्भीर जलवियोजना, भ्रम/नीन्द्रा लाग्ने, वाकवाकी, बान्ता र धेरै पिसाब लाग्ने सहित ER मा ल्याइएको",
+        "परीक्षणमा गम्भीर हाइपरक्याल्सेमिया: सच्याइएको रक्त क्याल्सियम 15.6 mg/dL (>14 mg/dL क्राइसिस), इन्ट्याक्ट PTH दबिएको (6 pg/mL), PTH-सम्बन्धी पेप्टाइड (PTHrP) बढेको, प्रि-रेनल तीव्र मृगौला क्षति (क्रिएटिनिन 2.1 mg/dL), र ECG मा QT अन्तराल छोटिएको (गम्भीर लक्षणयुक्त हाइपरक्याल्सेमिक क्राइसिस)",
+        "हृदय विफलता छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my sixty-four-year-old father with lung cancer became confused and severely dehydrated with vomiting, excessive urination, a shortened QT interval on ECG, and a dangerously high calcium level of 15.6 mg/dL.",
@@ -925,6 +1022,14 @@
         "42-year-old woman 24 hours after total thyroidectomy for papillary thyroid carcinoma who developed circumoral perioral numbness, tingling in her fingertips and toes, painful carpopedal muscle spasms, and mild inspiratory stridor",
         "Exam reveals facial muscle twitching upon tapping the facial nerve anterior to the ear (positive Chvostek's sign) and carpal spasm upon inflating a blood pressure cuff above systolic pressure for 3 minutes (positive Trousseau's sign); labs show acute severe hypocalcemia (serum calcium 6.8 mg/dL, ionized calcium 0.82 mmol/L), elevated phosphorus (5.6 mg/dL), low intact PTH (5 pg/mL), normal magnesium (2.0 mg/dL), and prolonged QTc interval (510 ms) on ECG (Acute Post-Surgical Hypoparathyroidism)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "42 वर्षीया महिला, प्यापिलरी थाइरोइड कार्सिनोमाका लागि पूर्ण थाइरोइडेक्टोमीको 24 घण्टापछि मुख वरिपरि सुन्निने, औंला र खुट्टाका औंलामा झमझमाउने, दुख्ने हात-खुट्टाको मांसपेसी बाटुलो हुने (कार्पोपेडल स्पाज्म), र हल्का श्वास लिँदा सिठीजस्तो आवाज (इन्स्पिरेटरी स्ट्राइडर) देखिएको",
+        "जाँचमा कानको अगाडि फेसियल नाडीमा हल्का हान्दा अनुहारको मांसपेसी फर्किने (च्भोस्टेक संकेत सकारात्मक) र रक्तचाप नाप्ने पट्टी सिस्टोलिक दबाबभन्दा माथि 3 मिनेट फुलाउँदा हातको मांसपेसी बाटुलो हुने (ट्रुसो संकेत सकारात्मक); परीक्षणमा तीव्र गम्भीर हाइपोक्याल्सेमिया (रक्त क्याल्सियम 6.8 mg/dL, आयनित क्याल्सियम 0.82 mmol/L), फस्फोरस बढेको (5.6 mg/dL), इन्ट्याक्ट PTH कम (5 pg/mL), म्याग्नेसियम सामान्य (2.0 mg/dL), र ECG मा QTc अन्तराल लम्बिएको (510 ms) (तीव्र शल्यक्रियापछिको हाइपोप्याराथाइरोइडिज्म)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, twenty-four hours after my total thyroidectomy surgery, I developed tingling around my mouth and fingers, painful hand cramps, positive Chvostek and Trousseau signs, a prolonged QTc of 510 ms, low calcium of 6.8 mg/dL, high phosphorus of 5.6, and low PTH of 5.",
@@ -1000,6 +1105,14 @@
         "28-year-old non-pregnant woman (negative serum beta-hCG) presenting with 7 months of secondary amenorrhea, milky bilateral nipple discharge (galactorrhea), and infertility, with NO headaches or visual field defects",
         "Taking NO dopamine-blocking antipsychotics/metoclopramide; normal TSH (1.8 mIU/L) and normal kidney/liver function; serum Prolactin is markedly elevated at 165 ng/mL (normal <25 ng/mL) with suppressed LH/FSH, and dedicated Pituitary MRI reveals a 7 mm (<10 mm) intrasellar pituitary microadenoma (Prolactinoma)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "28 वर्षीया गर्भवती नभएकी महिला (सीरम बिटा-hCG नकारात्मक), 7 महिनादेखि दोस्रो पटक रोकिएको महिनावारी (सेकेन्डरी एमेनोरिया), दुवै स्तनबाट दुध जस्तो स्राव (ग्यालाक्टोरिया) र बाँझोपन सहित प्रस्तुत, टाउको दुखाइ वा दृष्टिक्षेत्र दोष छैन",
+        "डोपामिन ब्लक गर्ने कुनै एन्टिसाइकोटिक/मेटोक्लोप्रामाइड लिएकी छैनन्; TSH सामान्य (1.8 mIU/L) र मृगौला/कलेजो कार्य सामान्य; रक्तको प्रोल्याक्टिन उल्लेखनीय रूपमा बढेको 165 ng/mL (सामान्य <25 ng/mL) र LH/FSH दबिएको, र पिट्युटरीको समर्पित MRI मा 7 mm (<10 mm) को इन्ट्रासेलार पिट्युटरी माइक्रोएडेनोमा (प्रोल्याक्टिनोमा)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am not pregnant and take no medications, but for seven months my periods stopped and I have milky breast discharge, with a normal TSH, high prolactin of 165 ng/mL, and a 7 mm pituitary microadenoma on MRI.",
@@ -1075,6 +1188,14 @@
         "46-year-old man presenting with 4 years of progressive enlargement of his hands and feet (requiring larger ring and shoe sizes), coarsening of facial features with prominent supraorbital ridges and jaw prognathism with widened teeth spacing, macroglossia, deep husky voice, excessive sweating, obstructive sleep apnea, and carpal tunnel syndrome",
         "Labs confirm Acromegaly: markedly elevated serum Insulin-like Growth Factor-1 (IGF-1) for age/sex, failure of Growth Hormone to suppress (<1 ng/mL) during a 75 g Oral Glucose Tolerance Test (OGTT), and Pituitary MRI showing a 1.4 cm somatotroph pituitary macroadenoma without optic chiasm compression",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "46 वर्षीय पुरुष, 4 वर्षदेखि हात र खुट्टा क्रमशः ठूलो हुँदै (ठूलो औंठी र जुत्ताको साइज आवश्यक), अनुहारका लक्षण कठोर हुँदै, प्रमुख भ्रुकुटी हड्डी र तल्लो बङ्गारा अगाडि निस्किएको (प्रोग्नाथिज्म) तथा दाँतको बीचको दूरी फराकिलो, जिब्रो ठूलो (म्याक्रोग्लोसिया), गहिरो र कर्कश आवाज, अत्यधिक पसिना, निद्रामा श्वास रोकिने (ओब्स्ट्रक्टिभ स्लिप एप्निया) र कार्पल टनेल सिन्ड्रोम सहित प्रस्तुत",
+        "परीक्षणले एक्रोमेगाली पुष्टि गर्छ: उमेर/लिङ्गअनुसार रक्तको इन्सुलिन-जस्तो ग्रोथ फ्याक्टर-1 (IGF-1) उल्लेखनीय रूपमा बढेको, 75 g मौखिक ग्लुकोज टोलरेन्स टेस्ट (OGTT) मा ग्रोथ हार्मोन नदबिएको (<1 ng/mL), र पिट्युटरी MRI मा 1.4 cm को सोमाटोट्रोफ पिट्युटरी म्याक्रोएडेनोमा, अप्टिक काइएज्ममा कुनै दबाब बिना",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, over four years my ring and shoe sizes increased, my jaw and brow grew more prominent with gaps between my teeth, my voice deepened, and my tests showed high IGF-1, unsuppressed growth hormone on a glucose tolerance test, and a 1.4 cm pituitary adenoma.",
@@ -1150,6 +1271,14 @@
         "34-year-old woman 3 months after transsphenoidal resection of a craniopharyngioma presenting with sudden-onset severe polyuria (passing 7 liters/day of dilute colorless urine with nocturia every hour) and intense polydipsia craving ice-cold water",
         "Normal blood glucose (92 mg/dL, ruling out diabetes mellitus) and normal serum calcium/potassium; labs show high-normal serum sodium (147 mEq/L), high serum osmolality (302 mOsm/kg), and inappropriately dilute urine osmolality (110 mOsm/kg); during a supervised Water Deprivation Test, urine osmolality stays dilute (125 mOsm/kg) until Desmopressin (DDAVP) is given, which doubles urine osmolality to 480 mOsm/kg (>50% increase) (Central Diabetes Insipidus — Arginine Vasopressin Deficiency)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "34 वर्षीया महिला, क्रेनियोफेरिन्जियोमाको ट्रान्सस्फेनोइडल रिसेक्सनको 3 महिनापछि अचानक सुरु भएको गम्भीर पोलियुरिया (दिनमा 7 लिटर पातलो रंगहीन पिसाब, रातमा हरेक घण्टामा पिसाब लाग्ने) र बरफ जस्तै चिसो पानी पिउन अत्यन्त तीव्र तिर्खा सहित प्रस्तुत",
+        "रक्तको ग्लुकोज सामान्य (92 mg/dL, मधुमेह नकारिएको) र रक्तको क्याल्सियम/पोटासियम सामान्य; परीक्षणमा रक्तको सोडियम उच्च-सामान्य (147 mEq/L), रक्त ओस्मोलालिटी उच्च (302 mOsm/kg), र पिसाबको ओस्मोलालिटी अनुपयुक्त रूपमा पातलो (110 mOsm/kg); निगरानीमा गरिएको वाटर डेप्रिभेसन टेस्टमा डेस्मोप्रेसिन (DDAVP) दिएसम्म पिसाबको ओस्मोलालिटी पातलो नै रहने (125 mOsm/kg), DDAVP दिएपछि दोब्बर भई 480 mOsm/kg (>50% वृद्धि) हुने (केन्ट्रल डायबिटिज इन्सिपिडस — आर्जिनिन भासोप्रेसिन कमी)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after pituitary surgery I am urinating seven liters of clear water a day with constant thirst for ice water, normal blood sugar, high-normal sodium of 147, dilute urine osmolality of 110 that did not concentrate with water deprivation until Desmopressin doubled my urine concentration.",
@@ -1225,6 +1354,14 @@
         "66-year-old man recently diagnosed with small-cell lung cancer (and started on Sertraline SSRI) who presents with mild fatigue and nausea without edema, jugular venous distension, ascites, or orthostatic hypotension (clinically EUVOLEMIC)",
         "Labs confirm Syndrome of Inappropriate Antidiuretic Hormone Secretion (SIADH): hypotonic hyponatremia (serum Na 123 mEq/L, serum osmolality 256 mOsm/kg), inappropriately concentrated urine (urine osmolality 540 mOsm/kg >100 mOsm/kg), high urinary sodium (68 mEq/L >40 mEq/L), low serum uric acid (2.4 mg/dL), and completely normal TSH and morning serum cortisol (excluding hypothyroidism and adrenal insufficiency)",
         "No seizures or coma; no drug allergies"
+      ],
+      "history_ne": [
+        "66 वर्षीय पुरुष, हालै स्मल-सेल फोक्सो क्यान्सर पत्ता लागेको (र सेर्ट्रालिन SSRI सुरु गरिएको), सुन्निने, घाँटीको शिरा फैलिएको, पेटमा पानी जमेको वा उभिँदा रक्तचाप घट्ने बिना हल्का थकान र वाकवाकी सहित प्रस्तुत (नैदानिक रूपमा सामान्य भोल्युम — युभोलेमिक)",
+        "परीक्षणले सिन्ड्रोम अफ इनअप्रोप्रिएट एन्टिडाइयुरेटिक हार्मोन सेक्रेसन (SIADH) पुष्टि गर्छ: हाइपोटोनिक हाइपोनेट्रेमिया (रक्त Na 123 mEq/L, रक्त ओस्मोलालिटी 256 mOsm/kg), अनुपयुक्त रूपमा गाढा पिसाब (पिसाब ओस्मोलालिटी 540 mOsm/kg >100 mOsm/kg), पिसाबको सोडियम उच्च (68 mEq/L >40 mEq/L), रक्तको युरिक एसिड कम (2.4 mg/dL), र TSH तथा बिहानको रक्त कोर्टिसोल पूर्ण रूपमा सामान्य (हाइपोथाइरोइडिज्म र एड्रेनल इन्सफिसियन्सी नकारिएको)",
+        "दौरा वा कोमा छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have small-cell lung cancer and feel mildly nauseous and tired with no swelling or dehydration, and my labs show low sodium of 123, low serum osmolality of 256, concentrated urine osmolality of 540, high urine sodium of 68, and normal thyroid and cortisol tests.",
@@ -1300,6 +1437,14 @@
         "25-year-old woman (BMI 31 kg/m2) not currently seeking immediate pregnancy who presents with oligomenorrhea (only 4–5 menstrual periods per year since menarche), coarse dark facial and chin hair growth (hirsutism), persistent inflammatory acne, and velvety dark hyperpigmentation on the posterior neck (acanthosis nigricans)",
         "Labs confirm Polycystic Ovary Syndrome (PCOS — Rotterdam criteria): elevated free testosterone, elevated LH:FSH ratio (>2:1), negative pregnancy test, normal TSH, normal prolactin, normal 17-hydroxyprogesterone (excluding late-onset CAH), impaired fasting glucose/prediabetes (HbA1c 6.0%), and pelvic ultrasound showing bilateral polycystic ovaries ('string-of-pearls' peripheral follicles)",
         "No migraine with aura, DVT history, or smoking; no drug allergies"
+      ],
+      "history_ne": [
+        "25 वर्षीया महिला (BMI 31 kg/m2), हाल तुरुन्तै गर्भवती हुने इच्छा नभएकी, ओलिगोमेनोरिया (महिनावारी सुरु भएदेखि वर्षमा 4–5 पटक मात्र), अनुहार र चिउँडामा कडा र कालो रौँ बढ्ने (हिर्सुटिज्म), निरन्तर सुजनयुक्त दाना (इन्फ्लामेटरी एक्ने), र घाँटीको पछाडि मखमली कालो छाला गाढा हुने (एक्यान्थोसिस नाइग्रिकान्स) सहित प्रस्तुत",
+        "परीक्षणले पोलिसिस्टिक ओभरी सिन्ड्रोम (PCOS — रोटरडम मापदण्ड) पुष्टि गर्छ: फ्रि टेस्टोस्टेरोन बढेको, LH:FSH अनुपात बढेको (>2:1), गर्भावस्था परीक्षण नकारात्मक, TSH सामान्य, प्रोल्याक्टिन सामान्य, 17-हाइड्रोक्सिप्रोजेस्टेरोन सामान्य (ढिलो सुरु हुने CAH नकारिएको), खाली पेटको ग्लुकोज कमजोर/प्रिडायबिटिज (HbA1c 6.0%), र पेल्भिक अल्ट्रासाउन्डमा दुवै तर्फ पोलिसिस्टिक ओभरी ('मोतीको लहर' जस्तो परिधीय फोलिकल)",
+        "औरा सहितको माइग्रेन, DVT इतिहास वा धूमपान छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I only get four periods a year and have coarse chin hair, acne, dark velvety skin on my neck, prediabetes with HbA1c of 6.0%, high free testosterone, and multiple small ovarian follicles on ultrasound, and I do not want to get pregnant right now.",
@@ -1375,6 +1520,14 @@
         "65-year-old postmenopausal woman undergoing routine DEXA bone mineral density screening (recommended for all women >=65 years); DEXA scan shows a femoral neck T-score of -2.7 and lumbar spine T-score of -2.9 (T-score <=-2.5 confirms Osteoporosis)",
         "Normal serum calcium (9.4 mg/dL), normal phosphorus (3.5 mg/dL), normal alkaline phosphatase (72 U/L), normal 25-hydroxyvitamin D (34 ng/mL), normal PTH, normal eGFR (78 mL/min), and NO history of esophagitis, achalasia, or inability to sit/stand upright (Primary Postmenopausal Osteoporosis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "65 वर्षीया रजोनिवृत्त महिला, नियमित DEXA हड्डी खनिज घनत्व स्क्रिनिङ गराइरहेकी (>=65 वर्षका सबै महिलाका लागि सिफारिस); DEXA स्क्यानमा फेमोरल नेक टी-स्कोर -2.7 र लम्बर स्पाइन टी-स्कोर -2.9 (टी-स्कोर <=-2.5 ले ओस्टियोपोरोसिस पुष्टि गर्छ)",
+        "रक्तको क्याल्सियम सामान्य (9.4 mg/dL), फस्फोरस सामान्य (3.5 mg/dL), एल्कालाइन फस्फेटेज सामान्य (72 U/L), 25-हाइड्रोक्सिभिटामिन D सामान्य (34 ng/mL), PTH सामान्य, eGFR सामान्य (78 mL/min), र इसोफेजाइटिस, अकालासिया वा सीधा बस्न/उभिन नसक्ने इतिहास छैन (प्राइमरी पोस्टमेनोपजल ओस्टियोपोरोसिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my routine bone density DEXA scan at age sixty-five showed a T-score of minus 2.9 in my spine and minus 2.7 in my hip, with normal calcium, vitamin D, kidney function, and no swallowing or acid reflux problems.",
@@ -1450,6 +1603,14 @@
         "68-year-old man presenting with deep aching pain in his pelvis and right tibia, progressive bowing of his right shin, gradual hearing loss, and noticing that his hats no longer fit due to skull enlargement",
         "Labs show a strikingly ISOLATED elevation of serum Alkaline Phosphatase (860 U/L; normal GGT/bilirubin/transaminases confirming bone origin) alongside completely NORMAL serum calcium (9.5 mg/dL), normal phosphorus (3.6 mg/dL), and normal PTH; X-ray and radionuclide bone scan show mixed osteolytic/osteosclerotic 'cotton-wool' skull lesions, cortical thickening, and focal pelvic/tibial uptake (Paget Disease of Bone / Osteitis Deformans)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "68 वर्षीय पुरुष, पेल्भिस र दायाँ टिबियामा गहिरो खोल्ने दुखाइ, दायाँ पिंडुली क्रमशः बाँगिने, बिस्तारै सुनाइ घट्दै जाने, र खोपडी ठूलो भएकाले टोपी नमिल्ने भएको महसुस गर्दै प्रस्तुत",
+        "परीक्षणमा रक्तको एल्कालाइन फस्फेटेज मात्र उल्लेखनीय रूपमा बढेको (860 U/L; GGT/बिलिरुबिन/ट्रान्सएमिनेज सामान्य भएकाले हड्डीबाट आएको पुष्टि), साथै रक्तको क्याल्सियम पूर्ण रूपमा सामान्य (9.5 mg/dL), फस्फोरस सामान्य (3.6 mg/dL), र PTH सामान्य; एक्स-रे र रेडियोन्युक्लाइड हड्डी स्क्यानमा मिश्रित ओस्टियोलाइटिक/ओस्टियोस्क्लेरोटिक 'रुवाको डल्ला' जस्तो खोपडीका घाउ, कोर्टेक्स बाक्लो भएको, र पेल्भिस/टिबियामा केन्द्रित अपटेक (पेजेट हड्डी रोग / ओस्टियाइटिस डिफर्मान्स)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my hats have become too tight, my right shin bone is aching and bowing outward, my hearing has declined, and my blood test showed a very high alkaline phosphatase of 860 with normal liver tests, calcium, phosphorus, and PTH.",
@@ -1525,6 +1686,14 @@
         "48-year-old woman (not diabetic, takes no diabetes medications, works in healthcare) presenting with recurrent morning fasting episodes of confusion, diaphoresis, tremor, and palpitations relieved immediately by drinking juice (Whipple's Triad)",
         "Supervised 72-hour fast provokes symptomatic hypoglycemia (plasma glucose 38 mg/dL) with markedly elevated serum Insulin (24 uIU/mL), elevated C-peptide (4.8 ng/mL), elevated Proinsulin, and a NEGATIVE plasma/urine sulfonylurea drug screen; endoscopic ultrasound localizes a 1.3 cm pancreatic tail tumor (Insulinoma — MEN1 screen negative)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "48 वर्षीया महिला (मधुमेह छैन, मधुमेहको औषधि लिँदिनन्, स्वास्थ्य सेवामा कार्यरत), बिहान खाली पेटमा दोहोरिने भ्रम, पसिना आउने, कम्पन र मुटु ढुकढुक हुने एपिसोड, जुस पिएपछि तुरुन्तै घट्ने (ह्विप्पल ट्रायड)",
+        "निगरानीमा गरिएको 72-घण्टे उपवासले लक्षणयुक्त हाइपोग्लाइसिमिया (प्लाज्मा ग्लुकोज 38 mg/dL) उत्पन्न गर्छ, साथै रक्तको इन्सुलिन उल्लेखनीय रूपमा बढेको (24 uIU/mL), सी-पेप्टाइड बढेको (4.8 ng/mL), प्रोइन्सुलिन बढेको, र प्लाज्मा/पिसाब सल्फोनिलुरिया औषधि स्क्रिन नकारात्मक; इन्डोस्कोपिक अल्ट्रासाउन्डले प्यान्क्रियाजको पुच्छरमा 1.3 cm को ट्युमर स्थानीयकरण गर्छ (इन्सुलिनोमा — MEN1 स्क्रिन नकारात्मक)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am not diabetic, but when fasting I get sweating, shakiness, and confusion relieved by juice, and during a supervised fast my sugar dropped to 38 mg/dL with high insulin, high C-peptide, negative sulfonylurea screen, and a 1.3 cm pancreatic tail tumor.",
@@ -1600,6 +1769,14 @@
         "71-year-old man with Type 2 Diabetes Mellitus brought from a nursing home after 4 days of urinary tract infection and poor oral fluid intake with profound lethargy/obtundation, dry mucous membranes, poor skin turgor, and hypotension (88/52 mmHg)",
         "Labs confirm Hyperosmolar Hyperglycemic State (HHS): extreme hyperglycemia (blood glucose 890 mg/dL >600 mg/dL), markedly elevated effective serum osmolality (346 mOsm/kg >320 mOsm/kg), normal arterial pH (7.38 >7.30), normal serum bicarbonate (23 mEq/L >18 mEq/L), minimal/absent serum ketones, and serum potassium 4.5 mEq/L",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "71 वर्षीय पुरुष, टाइप 2 मधुमेह भएको, 4 दिनदेखि मूत्रमार्ग संक्रमण र मुखबाट तरल कम लिएको, गम्भीर अल्स्याइँ/मूर्छा (लेथार्जी/ओब्टन्डेसन), सुख्खा मुखको श्लेष्मा, छालामा तान्न सक्ने क्षमता कम, र निम्न रक्तचाप (88/52 mmHg) सहित नर्सिङ होमबाट ल्याइएको",
+        "परीक्षणले हाइपरओस्मोलार हाइपरग्लाइसेमिक स्टेट (HHS) पुष्टि गर्छ: अत्यधिक उच्च रक्त ग्लुकोज (रक्त ग्लुकोज 890 mg/dL >600 mg/dL), प्रभावकारी रक्त ओस्मोलालिटी उल्लेखनीय रूपमा बढेको (346 mOsm/kg >320 mOsm/kg), धमनी pH सामान्य (7.38 >7.30), रक्तको बाइकार्बोनेट सामान्य (23 mEq/L >18 mEq/L), रक्तमा कीटोन न्यूनतम/छैन, र रक्तको पोटासियम 4.5 mEq/L",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my seventy-one-year-old father with Type 2 diabetes became severely dehydrated and lethargic after a urinary infection with blood pressure of 88 over 52, blood sugar of 890 mg/dL, serum osmolality of 346, normal pH of 7.38, and no ketones.",
@@ -1674,6 +1851,13 @@
       "history": [
         "58-year-old man (BMI 32 kg/m2) with established atherosclerotic cardiovascular disease (prior myocardial infarction 2 years ago) and diabetic albuminuric chronic kidney disease (eGFR 54 mL/min, urine albumin-to-creatinine ratio 180 mg/g), newly diagnosed with Type 2 Diabetes Mellitus (HbA1c 8.4%)",
         "No history of pancreatitis, medullary thyroid carcinoma, or diabetic ketoacidosis; no drug allergies"
+      ],
+      "history_ne": [
+        "58 वर्षीय पुरुष (BMI 32 kg/m2), पहिले नै एथेरोस्क्लेरोटिक हृदयवाहिनी रोग (2 वर्ष अघि हृदयघात भएको) र मधुमेहजन्य एल्बुमिनुरियासहितको दीर्घ मृगौला रोग (eGFR 54 mL/min, पिसाब एल्बुमिन-टु-क्रिएटिनिन अनुपात 180 mg/g) भएको, नयाँ पत्ता लागेको टाइप 2 मधुमेह (HbA1c 8.4%)",
+        "प्यान्क्रियाटाइटिस, मेडुलरी थाइरोइड कार्सिनोमा वा डायबेटिक कीटोएसिडोसिसको इतिहास छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I had a heart attack two years ago and have mild protein in my urine with eGFR of 54, and my blood tests just confirmed Type 2 diabetes with an HbA1c of 8.4%.",
@@ -1749,6 +1933,14 @@
         "67-year-old woman with Type 2 Diabetes taking Metformin 1000 mg twice daily who underwent an emergent iodinated contrast CT angiogram 2 days ago without holding Metformin, now presenting with severe nausea, vomiting, abdominal pain, somnolence, and hyperventilation",
         "Labs show acute kidney injury (serum creatinine rose from 1.1 to 3.8 mg/dL, eGFR 14 mL/min) and severe high anion-gap lactic acidosis (arterial pH 7.14, serum bicarbonate 10 mEq/L, anion gap 28 mEq/L, serum lactate 11.4 mmol/L, blood glucose 118 mg/dL, negative ketones) (Metformin-Associated Lactic Acidosis — MALA)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "67 वर्षीया महिला, टाइप 2 मधुमेह भएकी, मेटफर्मिन 1000 mg दिनको दुई पटक लिइरहेकी, 2 दिन अघि मेटफर्मिन नरोकी आयोडिनयुक्त कन्ट्रास्टसहित आकस्मिक CT एन्जियोग्राम गराएकी, हाल गम्भीर वाकवाकी, बान्ता, पेट दुखाइ, निद्रा लाग्ने र छिटो गहिरो श्वास (हाइपरभेन्टिलेसन) सहित प्रस्तुत",
+        "परीक्षणमा तीव्र मृगौला क्षति (रक्त क्रिएटिनिन 1.1 बाट 3.8 mg/dL, eGFR 14 mL/min) र गम्भीर उच्च एनियन ग्याप ल्याक्टिक एसिडोसिस (धमनी pH 7.14, रक्त बाइकार्बोनेट 10 mEq/L, एनियन ग्याप 28 mEq/L, रक्त ल्याक्टेट 11.4 mmol/L, रक्त ग्लुकोज 118 mg/dL, कीटोन नकारात्मक) (मेटफर्मिन-सम्बन्धित ल्याक्टिक एसिडोसिस — MALA)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, two days after having a contrast CT scan while continuing my Metformin 1000 mg twice daily, I developed vomiting, belly pain, fast deep breathing, kidney creatinine rising to 3.8, pH of 7.14, and high lactate of 11.4 mmol/L.",
@@ -1824,6 +2016,14 @@
         "31-year-old woman 8 months after a complicated delivery with severe postpartum hemorrhage requiring 6 units of blood transfusion who failed to lactate (agalactia) after delivery, never resumed menstrual periods (secondary amenorrhea), lost axillary/pubic hair, and developed progressive fatigue, cold intolerance, and orthostatic dizziness",
         "Labs confirm Panhypopituitarism: low free T4 (0.45 ng/dL) with inappropriately low-normal TSH (0.8 mIU/L), low morning cortisol (2.8 mcg/dL) with low ACTH (9 pg/mL), undetectable prolactin (1.5 ng/mL), low estradiol with low LH/FSH, and low IGF-1; Pituitary MRI shows an 'empty sella' (Sheehan Syndrome — Postpartum Pituitary Necrosis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "31 वर्षीया महिला, जटिल प्रसवको 8 महिनापछि, प्रसवपछिको गम्भीर रक्तस्रावका कारण 6 युनिट रगत चढाउनु परेको, प्रसवपछि दुध नआएको (एग्यालाक्टिया), महिनावारी पुनः कहिल्यै सुरु नभएको (सेकेन्डरी एमेनोरिया), काखी/गुप्ताङ्गको रौँ झरेको, र बढ्दो थकान, जाडो सहन नसक्ने र उभिँदा रिंगटा लाग्ने",
+        "परीक्षणले प्यानहाइपोपिट्युटारिज्म पुष्टि गर्छ: फ्रि T4 कम (0.45 ng/dL) सहित अनुपयुक्त रूपमा न्यून-सामान्य TSH (0.8 mIU/L), बिहानको कोर्टिसोल कम (2.8 mcg/dL) सहित ACTH कम (9 pg/mL), प्रोल्याक्टिन नपत्ता लाग्ने (1.5 ng/mL), एस्ट्राडियोल कम सहित LH/FSH कम, र IGF-1 कम; पिट्युटरी MRI मा 'खाली सेला' (शीहान सिन्ड्रोम — प्रसवपछिको पिट्युटरी नेक्रोसिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after severe bleeding during childbirth eight months ago, I could never produce breastmilk, my periods never returned, I lost underarm hair, and I feel exhausted and cold, with low free T4, low cortisol, low prolactin, and an empty sella on pituitary MRI.",
@@ -1899,6 +2099,14 @@
         "49-year-old man with a previously undiagnosed non-functioning pituitary macroadenoma who developed sudden-onset excruciating 'thunderclap' retro-orbital headache, vomiting, acute bilateral outer visual field loss (bitemporal hemianopsia), right eye ptosis/diplopia (CN III palsy), and hypotension (84/50 mmHg)",
         "Emergent Brain/Pituitary MRI reveals acute hemorrhage and infarction inside a 2.4 cm pituitary macroadenoma compressing the optic chiasm and cavernous sinus (Pituitary Apoplexy)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "49 वर्षीय पुरुष, पहिले निदान नभएको नन-फंक्सनिङ पिट्युटरी म्याक्रोएडेनोमा भएको, अचानक सुरु भएको असह्य 'बिजुली चम्किएको' जस्तो आँखाको पछाडि टाउको दुखाइ, बान्ता, दुवै आँखाको बाहिरी दृष्टिक्षेत्र तीव्र रूपमा गुम्ने (बाइटेम्पोरल हेमियानोप्सिया), दायाँ आँखाको माथिल्लो पलक झर्ने/दोहोरो देखिने (CN III पाल्सी), र निम्न रक्तचाप (84/50 mmHg) सहित प्रस्तुत",
+        "आकस्मिक ब्रेन/पिट्युटरी MRI ले अप्टिक काइएज्म र क्याभर्नस साइनसमा दबाब दिइरहेको 2.4 cm को पिट्युटरी म्याक्रोएडेनोमाभित्र तीव्र रक्तस्राव र इन्फार्क्सन देखाउँछ (पिट्युटरी एपोप्लेक्सी)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I suddenly developed the worst headache of my life behind my eyes with vomiting, loss of peripheral vision on both sides, double vision with a drooping right eyelid, blood pressure of 84 over 50, and bleeding into a pituitary tumor on MRI.",
@@ -1974,6 +2182,14 @@
         "29-year-old woman with known Hashimoto's primary hypothyroidism (previously stable on Levothyroxine 100 mcg daily) who just had a positive home pregnancy test at 6 weeks gestation",
         "Repeat prenatal TSH is elevated at 5.4 mIU/L (above the 1st-trimester pregnancy upper target of <2.5 mIU/L); taking prenatal vitamins containing iron and calcium",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "29 वर्षीया महिला, हाशिमोटोको प्राइमरी हाइपोथाइरोइडिज्म भएकी (पहिले लेभोथाइरोक्सिन 100 mcg दैनिकमा स्थिर), भर्खरै 6 हप्ताको गर्भावस्थामा घरमा गर्भावस्था परीक्षण सकारात्मक आएको",
+        "दोहोर्याएर गरिएको प्रसवपूर्व TSH बढेको 5.4 mIU/L (पहिलो त्रैमासको गर्भावस्थामा लक्ष्य माथिल्लो सीमा <2.5 mIU/L भन्दा माथि); फलाम र क्याल्सियम भएका प्रसवपूर्व भिटामिन लिइरहेकी",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I take Levothyroxine 100 mcg for hypothyroidism and just found out I am six weeks pregnant, and my TSH today rose to 5.4 mIU/L while I am also taking prenatal iron and calcium vitamins.",
@@ -2048,6 +2264,13 @@
       "history": [
         "27-year-old pregnant woman at 8 weeks gestation (1st trimester) presenting with palpitations, heat intolerance, tremor, weight loss, diffuse goiter, suppressed TSH (<0.01 mIU/L), elevated free T4 (3.2 ng/dL), and positive TSH Receptor Antibodies (TRAb) (Newly Diagnosed Graves' Hyperthyroidism in 1st Trimester Pregnancy)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "27 वर्षीया गर्भवती महिला, 8 हप्ताको गर्भावस्था (पहिलो त्रैमास), मुटु ढुकढुक हुने, गर्मी सहन नसक्ने, कम्पन, तौल घट्ने, फैलिएको गोइटर, TSH दबिएको (<0.01 mIU/L), फ्रि T4 बढेको (3.2 ng/dL), र TSH रिसेप्टर एन्टिबडी (TRAb) सकारात्मक सहित प्रस्तुत (पहिलो त्रैमासको गर्भावस्थामा नयाँ पत्ता लागेको ग्रेभ्स हाइपरथाइरोइडिज्म)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am eight weeks pregnant in my first trimester and was just diagnosed with Graves' hyperthyroidism with palpitations, tremor, suppressed TSH below 0.01, high free T4, and positive TRAb antibodies.",
@@ -2123,6 +2346,14 @@
         "30-year-old pregnant woman at 26 weeks gestation (no pre-existing diabetes prior to pregnancy; BMI 30 kg/m2) undergoing routine 24–28 week Gestational Diabetes screening",
         "After a failed 1-hour 50 g glucose challenge screen (162 mg/dL >=140 mg/dL), her 3-hour 100 g Oral Glucose Tolerance Test (OGTT) meets Carpenter-Coustan criteria (fasting 102 mg/dL, 1-hr 194 mg/dL, 2-hr 168 mg/dL) (Gestational Diabetes Mellitus — GDM)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "30 वर्षीया गर्भवती महिला, 26 हप्ताको गर्भावस्था (गर्भावस्था अघि मधुमेह नभएको; BMI 30 kg/m2), 24–28 हप्तामा गरिने नियमित गर्भावस्था मधुमेह स्क्रिनिङ गराइरहेकी",
+        "1 घण्टे 50 g ग्लुकोज च्यालेन्ज स्क्रिन असफल भएपछि (162 mg/dL >=140 mg/dL), उनको 3 घण्टे 100 g मौखिक ग्लुकोज टोलरेन्स टेस्ट (OGTT) ले कार्पेन्टर-कुस्तान मापदण्ड पूरा गर्छ (खाली पेट 102 mg/dL, 1 घण्टामा 194 mg/dL, 2 घण्टामा 168 mg/dL) (गर्भावस्था मधुमेह — GDM)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, at twenty-six weeks pregnant, I failed my one-hour glucose screening and had two elevated values on my three-hour oral glucose tolerance test, confirming gestational diabetes.",
@@ -2198,6 +2429,14 @@
         "47-year-old woman presenting with mild fatigue, dry skin, and elevated LDL cholesterol (168 mg/dL)",
         "Repeat thyroid function tests 8 weeks apart show persistently elevated TSH at 11.4 mIU/L (>=10 mIU/L) with a completely NORMAL free T4 (1.1 ng/dL) and strongly positive Anti-Thyroid Peroxidase (anti-TPO) antibodies (Subclinical Hypothyroidism with TSH >=10 mIU/L)",
         "No ischemic heart disease; no drug allergies"
+      ],
+      "history_ne": [
+        "47 वर्षीया महिला, हल्का थकान, सुख्खा छाला र LDL कोलेस्टेरोल बढेको (168 mg/dL) सहित प्रस्तुत",
+        "8 हप्ताको अन्तरमा दोहोर्याइएको थाइरोइड फंक्सन टेस्टमा TSH लगातार बढेको 11.4 mIU/L (>=10 mIU/L), फ्रि T4 पूर्ण रूपमा सामान्य (1.1 ng/dL), र एन्टि-थाइरोइड पेरोक्सिडेज (एन्टि-TPO) एन्टिबडी बलियो रूपमा सकारात्मक (TSH >=10 mIU/L सहितको सबनैदानिक हाइपोथाइरोइडिज्म)",
+        "इस्केमिक हृदय रोग छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have mild fatigue and high LDL cholesterol, and repeat blood tests eight weeks apart show my TSH is persistently 11.4 mIU/L with a normal free T4 and positive anti-TPO antibodies.",
@@ -2273,6 +2512,14 @@
         "44-year-old woman (history of childhood neck radiation) who noticed a firm, painless 1.8 cm solitary right thyroid nodule moving upward with swallowing, with a 1.5 cm firm right cervical lymph node",
         "Initial workup already performed: serum TSH is NORMAL (1.6 mIU/L) and neck/thyroid Ultrasound shows a 1.8 cm solid hypoechoic nodule with irregular margins, taller-than-wide shape, and punctate microcalcifications (TI-RADS 5 high suspicion) (Suspicious Thyroid Nodule — Ready for Fine-Needle Aspiration [FNA] Biopsy)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "४४ वर्षीया महिला (बाल्यकालमा घाँटीमा विकिरण उपचारको इतिहास) — निल्ने बित्तिकै माथि सर्ने, दुखाइ नहुने, १.८ सेमीको एकल दायाँ थाइरोइड नोड्युल देखिएको, साथै १.५ सेमीको कडा दायाँ ग्रीवा लिम्फ नोड",
+        "प्रारम्भिक जाँचहरू पहिले नै गरिएका: सीरम TSH सामान्य (१.६ mIU/L) र घाँटी/थाइरोइड अल्ट्रासाउन्डमा अनियमित किनारा, चौडाइभन्दा उचाइ बढी भएको आकार र सूक्ष्म पङ्क्चुएट क्याल्सिफिकेसनसहितको १.८ सेमी ठोस हाइपोइकोइक नोड्युल (TI-RADS 5 उच्च शंका) देखिन्छ (शंकास्पद थाइरोइड नोड्युल — सूक्ष्म सुई प्रयोग गरेर कोष निकाल्ने [FNA] बायोप्सीका लागि तयार)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I found a painless 1.8 cm lump in my thyroid, and my TSH is normal at 1.6 mIU/L while my thyroid ultrasound showed a solid hypoechoic nodule with microcalcifications and irregular margins.",
@@ -2348,6 +2595,14 @@
         "34-year-old man presenting with a firm 2.2 cm painless thyroid nodule, chronic watery diarrhea, and facial flushing, with a family history of his father dying of a 'heart/adrenal tumor' and thyroid cancer",
         "FNA biopsy shows sheets of polygonal/spindle parafollicular C-cells within an amyloid stroma (Congo red apple-green birefringence); serum Calcitonin (1,450 pg/mL) and CEA are markedly elevated, and genetic testing confirms an autosomal dominant gain-of-function RET proto-oncogene mutation (Medullary Thyroid Carcinoma — MEN 2A/2B)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "३४ वर्षीय पुरुष — दुखाइ नहुने २.२ सेमीको कडा थाइरोइड नोड्युल, दीर्घकालीन पानीजस्तो पातलो दिसा र अनुहार रातो हुने/पोल्ने लक्षणसहित आएका; बुबाको 'हृदय/एड्रेनल ट्युमर' र थाइरोइड क्यान्सरका कारण मृत्यु भएको पारिवारिक इतिहास",
+        "FNA बायोप्सीमा एमिलोइड स्ट्रोमाभित्र बहुभुज/तर्कुजस्ता प्याराफोलिकुलर C-कोषहरूको समूह (कङ्गो रेडमा स्याउ-हरियो बाइरिफ्रिन्जेन्स); सीरम क्याल्सिटोनिन (१४५० pg/mL) र CEA उल्लेखनीय रूपमा बढेको, र आनुवंशिक परीक्षणले अटोसोमल डोमिनेन्ट गेन-अफ-फङ्सन RET प्रोटो-अन्कोजिन म्युटेसन पुष्टि गरेको (मेडुलरी थाइरोइड कार्सिनोमा — MEN 2A/2B)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have a 2.2 cm thyroid lump with chronic watery diarrhea and flushing, a family history of thyroid and adrenal tumors, a biopsy showing parafollicular C-cells with amyloid, very high calcitonin of 1,450 pg/mL, and a RET gene mutation.",
@@ -2423,6 +2678,14 @@
         "68-year-old postmenopausal woman with a multinodular goiter who presents with new-onset palpitations and was found on ECG to have new-onset Atrial Fibrillation alongside known osteoporosis (DEXA T-score -2.7)",
         "Repeat thyroid function tests 6 weeks apart confirm persistently suppressed TSH (<0.05 mIU/L; <0.1 mIU/L) with completely NORMAL free T4 (1.3 ng/dL) and NORMAL free T3 (3.4 pg/mL), and thyroid scintigraphy shows heterogeneous 'hot' autonomous hyperfunctioning nodules (Toxic Multinodular Goiter causing Grade 2 Subclinical Hyperthyroidism)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "६८ वर्षीया रजोनिवृत्तिपछिको महिला, मल्टिनोड्युलर गोइटरसहित; नयाँ सुरु भएको मुटु ढुकढुक हुने लक्षण लिएर आएकी, ECG गर्दा नयाँ सुरु भएको एट्रियल फिब्रिलेसन देखिएको र पहिले नै थाहा भएको ओस्टियोपोरोसिस (DEXA T-स्कोर -२.७) पनि रहेको",
+        "६ हप्ताको अन्तरमा दोहोर्‍याइएको थाइरोइड फङ्सन परीक्षणले लगातार दबिएको TSH (<०.०५ mIU/L; <०.१ mIU/L) पुष्टि गर्छ, जबकि फ्रि T4 (१.३ ng/dL) र फ्रि T3 (३.४ pg/mL) पूर्ण रूपमा सामान्य छन्; थाइरोइड सिन्टिग्राफीले विषम 'हट' स्वायत्त बढी सक्रिय नोड्युलहरू देखाउँछ (ग्रेड २ सबनैदानिक हाइपरथाइरोइडिज्म निम्त्याउने टक्सिक मल्टिनोड्युलर गोइटर)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am sixty-eight with osteoporosis and just developed new atrial fibrillation, and repeat blood tests show my TSH is persistently suppressed below 0.05 mIU/L while my free T4 and free T3 are completely normal, with autonomous hot nodules on my thyroid scan.",
@@ -2498,6 +2761,14 @@
         "62-year-old man recovering in the ICU on Day 5 after severe septic shock and ARDS (no prior history of thyroid disease, no goiter, no myxedema signs) on whom a routine thyroid panel was ordered",
         "Labs show low serum free T3 (1.2 pg/mL), low-normal free T4 (0.85 ng/dL), low-normal TSH (0.45 mIU/L), and markedly elevated reverse T3 (rT3) due to cytokine-mediated inhibition of peripheral 5'-deiodinase (Euthyroid Sick Syndrome / Nonthyroidal Illness Syndrome)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "गम्भीर सेप्टिक सक र ARDS पछि ICU मा रिकभरी हुँदै गरेका ५ औं दिनको ६२ वर्षीय पुरुष (थाइरोइड रोगको पूर्व इतिहास छैन, गोइटर छैन, मिक्सिडेमाका लक्षण छैनन्), जसको नियमित थाइरोइड प्यानल जाँच गरिएको",
+        "जाँचमा सीरम फ्रि T3 कम (१.२ pg/mL), फ्रि T4 सामान्यभन्दा कम (०.८५ ng/dL), TSH सामान्यभन्दा कम (०.४५ mIU/L), र साइटोकाइन-मध्यस्त पेरिफेरल 5'-डिआयोडिनेज अवरोधका कारण रिभर्स T3 (rT3) उल्लेखनीय रूपमा बढेको (युथाइरोइड सिक सिन्ड्रोम / नन्थाइरोइडल इल्नेस सिन्ड्रोम)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, while recovering in the ICU from severe sepsis without any prior thyroid disease, my routine blood panel showed low T3, low-normal TSH of 0.45, low-normal free T4, and elevated reverse T3.",
@@ -2573,6 +2844,14 @@
         "18-year-old young man evaluated for absent puberty (small prepubertal testes <4 mL, sparse pubic/axillary hair, high-pitched voice, eunuchoid proportions with arm span > height by 6 cm) and a lifelong complete inability to smell (anosmia — cannot smell coffee or peppermint)",
         "Labs confirm Hypogonadotropic Hypogonadism: markedly low morning serum Testosterone (48 ng/dL), inappropriately low LH (0.6 mIU/mL) and low FSH (0.8 mIU/mL), normal prolactin, normal TSH/cortisol, and Brain MRI showing absent olfactory bulbs and sulci (Kallmann Syndrome — ANOS1 / FGFR1 defective GnRH neuron migration)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "१८ वर्षीय युवक — यौवन विकास नभएको (पूर्व-यौवनकालीन साना अण्डकोष <४ mL, जघन/काखमा थोरै रौं, उच्च स्वर, हातको फैलावट उचाइभन्दा ६ सेमी बढी भएको युनुकोइड शरीर-अनुपात) र जन्मदेखि नै गन्ध सुँघ्न पूर्ण असमर्थता (एनोस्मिया — कफी वा पिपरमिन्टको गन्ध सुँघ्न नसक्ने) का लागि मूल्याङ्कन गरिएको",
+        "जाँचले हाइपोगोनाडोट्रोपिक हाइपोगोनाडिज्म पुष्टि गर्छ: बिहानको सीरम टेस्टोस्टेरोन उल्लेखनीय रूपमा कम (४८ ng/dL), अपेक्षाभन्दा कम LH (०.६ mIU/mL) र कम FSH (०.८ mIU/mL), प्रोल्याक्टिन सामान्य, TSH/कोर्टिसोल सामान्य, र मस्तिष्क MRI मा घ्राण बल्ब र सल्सी अनुपस्थित (कलमन सिन्ड्रोम — ANOS1 / FGFR1 दोषपूर्ण GnRH न्यूरोन माइग्रेसन)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, at age eighteen I have not gone through puberty, have small testes and no facial hair, and have never been able to smell anything since childhood, with low testosterone, low LH and FSH, and absent olfactory bulbs on MRI.",
@@ -2648,6 +2927,14 @@
         "26-year-old tall man (eunuchoid body proportions with long legs) evaluated for primary male infertility (azoospermia on semen analysis) and bilateral gynecomastia",
         "Exam reveals very small, firm testes (<3 mL volume), sparse facial/body hair, and normal sense of smell; labs show primary hypergonadotropic hypogonadism (low serum Testosterone 190 ng/dL, markedly elevated FSH 38 mIU/mL and LH 26 mIU/mL), and chromosome karyotype confirms 47,XXY (Klinefelter Syndrome)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "२६ वर्षीय अग्लो पुरुष (लामा खुट्टाहरूसहित युनुकोइड शरीर-अनुपात) — प्राथमिक पुरुष बाँझोपन (वीर्य परीक्षणमा एजुस्पर्मिया) र दुवैतर्फ स्तन बढेको (गाइनेकोमास्टिया) का लागि मूल्याङ्कन गरिएको",
+        "जाँचमा अत्यन्त साना, कडा अण्डकोष (<३ mL आयतन), अनुहार/शरीरमा थोरै रौं, र गन्ध सुँघ्ने क्षमता सामान्य; प्रयोगशालामा प्राथमिक हाइपरगोनाडोट्रोपिक हाइपोगोनाडिज्म (सीरम टेस्टोस्टेरोन १९० ng/dL कम, FSH ३८ mIU/mL र LH २६ mIU/mL उल्लेखनीय रूपमा बढेको), र क्रोमोजोम कार्योटाइपले 47,XXY पुष्टि गरेको (क्लाइनफेल्टर सिन्ड्रोम)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am twenty-six, tall with long legs, breast enlargement, very small firm testes, and zero sperm count, and my tests showed low testosterone, high FSH and LH, and a 47,XXY karyotype.",
@@ -2723,6 +3010,14 @@
         "38-year-old man presenting with recurrent calcium kidney stones, refractory multiple duodenal peptic ulcers with watery diarrhea (Zollinger-Ellison gastrinoma), and decreased libido with galactorrhea",
         "Labs show hypercalcemia (11.6 mg/dL) with elevated intact PTH (138 pg/mL; multiglandular parathyroid hyperplasia), markedly elevated fasting serum Gastrin (940 pg/mL), elevated Prolactin (180 ng/mL) with an 8 mm pituitary microadenoma on MRI, and a confirmed autosomal dominant MEN1 (menin tumor suppressor) mutation (Multiple Endocrine Neoplasia Type 1 / Wermer Syndrome)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "३८ वर्षीय पुरुष — बारम्बार क्याल्सियमयुक्त मिर्गौलाको ढुङ्गा, पानीजस्तो पातलो दिसासहित दोहोरिने र उपचारमा नटर्ने धेरै पित्ताशय-पूर्व (डुओडेनल) पेप्टिक अल्सर (जोलिन्जर-इलिसन ग्यास्ट्रिनोमा), र यौन इच्छा घटेको तथा दुग्ध-स्राव (ग्यालाक्टोरिया)",
+        "जाँचमा हाइपरक्याल्सेमिया (११.६ mg/dL), इन्ट्याक्ट PTH बढेको (१३८ pg/mL; बहुग्रन्थि प्याराथाइरोइड हाइपरप्लेसिया), उपवासको सीरम ग्यास्ट्रिन उल्लेखनीय रूपमा बढेको (९४० pg/mL), प्रोल्याक्टिन बढेको (१८० ng/mL) साथै MRI मा ८ मिमीको पिट्युटरी माइक्रोएडेनोमा, र अटोसोमल डोमिनेन्ट MEN1 (मेनिन ट्युमर सप्रेसर) म्युटेसन पुष्टि भएको (मल्टिपल इन्डोक्राइन नियोप्लासिया टाइप १ / वर्मर सिन्ड्रोम)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have kidney stones with high calcium and PTH, severe recurrent stomach ulcers with high gastrin, high prolactin with a pituitary microadenoma, and a confirmed MEN1 gene mutation.",
@@ -2798,6 +3093,14 @@
         "43-year-old woman with bipolar I disorder taking Lithium carbonate for 4 years who presents with severe polyuria (6.5 liters/day of dilute urine) and polydipsia",
         "Normal blood glucose (88 mg/dL), normal serum calcium (9.3 mg/dL), high-normal serum sodium (146 mEq/L), dilute urine osmolality (115 mOsm/kg); during a Water Deprivation Test, urine osmolality stays dilute (120 mOsm/kg) AND fails to concentrate (<10% change, 128 mOsm/kg) even after Desmopressin (DDAVP) is administered (Lithium-Induced Nephrogenic Diabetes Insipidus)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "४३ वर्षीया महिला, बाइपोलर I डिसअर्डरका लागि ४ वर्षदेखि लिथियम कार्बोनेट सेवन गरिरहेकी; गम्भीर पोलियुरिया (दिनमा ६.५ लिटर पातलो पिसाब) र धेरै पानी पिउने (पोलिडिप्सिया) लिएर आएकी",
+        "रक्त शर्करा सामान्य (८८ mg/dL), सीरम क्याल्सियम सामान्य (९.३ mg/dL), सीरम सोडियम सामान्यभन्दा माथि (१४६ mEq/L), पिसाबको ओस्मोलालिटी पातलो (११५ mOsm/kg); पानी नदिई खोज्ने परीक्षण (वाटर डेप्रिभेसन टेस्ट) मा पिसाबको ओस्मोलालिटी पातलो नै रहन्छ (१२० mOsm/kg) र डेस्मोप्रेसिन (DDAVP) दिएपछि पनि पिसाब गाढा हुन असफल हुन्छ (<१०% परिवर्तन, १२८ mOsm/kg) (लिथियम-प्रेरित नेफ्रोजेनिक डायबिटिज इन्सिपिडस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after taking Lithium for four years, I am urinating over six liters of clear water daily with constant thirst, normal blood sugar and calcium, and my urine failed to concentrate even after receiving Desmopressin.",
@@ -2873,6 +3176,14 @@
         "52-year-old woman with celiac malabsorption and minimal sun exposure presenting with diffuse deep bone pain, pelvic/rib tenderness, and symmetric proximal muscle weakness (difficulty climbing stairs and rising from a chair)",
         "Labs show low serum calcium (8.1 mg/dL), low serum phosphorus (2.0 mg/dL), markedly elevated Alkaline Phosphatase (420 U/L), elevated intact PTH (168 pg/mL; secondary hyperparathyroidism), and severely deficient 25-hydroxyvitamin D (6 ng/mL); pelvic X-ray reveals symmetric radiolucent cortical bands perpendicular to the bone shaft ('Looser zones' / pseudofractures) (Adult Osteomalacia)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "५२ वर्षीया महिला, सेलियाक मालाब्सोर्प्सन र घाममा न्यून सम्पर्क; शरीरभरि गहिरो हड्डी दुख्ने, श्रोणि/किनारामा दुखाइ हुने, र दुवैतर्फ समान रूपमा नजिकका मांसपेशी कमजोर हुने (सिँढी चढ्न र कुर्सीबाट उठ्न गाह्रो हुने) लक्षणसहित आएकी",
+        "जाँचमा सीरम क्याल्सियम कम (८.१ mg/dL), सीरम फस्फोरस कम (२.० mg/dL), अल्कालाइन फस्फाटेज उल्लेखनीय रूपमा बढेको (४२० U/L), इन्ट्याक्ट PTH बढेको (१६८ pg/mL; सेकेन्डरी हाइपरप्याराथाइरोइडिज्म), र २५-हाइड्रोक्सिभिटामिन D गम्भीर रूपमा कमी (६ ng/mL); श्रोणिको एक्स-रेमा हड्डीको लामो अक्षसँग लम्बवत् दुवैतर्फ समान रेडियोलुसेन्ट कोर्टिकल ब्यान्डहरू ('लुजर जोन' / स्युडोफ्र्याक्चर) देखिन्छ (वयस्क ओस्टियोमालासिया)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have celiac disease with diffuse aching bone pain, weak thigh muscles making it hard to climb stairs, low calcium of 8.1, low phosphorus of 2.0, high alkaline phosphatase of 420, high PTH of 168, very low vitamin D of 6 ng/mL, and Looser pseudofractures on my pelvic X-ray.",
@@ -2948,6 +3259,14 @@
         "26-year-old woman with well-controlled schizophrenia who was started on oral Risperidone 3 months ago and now presents with 2 months of secondary amenorrhea and bilateral milky nipple discharge (galactorrhea)",
         "Negative urine/serum pregnancy test, normal TSH (1.9 mIU/L), normal renal/hepatic function, and moderately elevated serum Prolactin (84 ng/mL; <100 ng/mL) without headaches or visual field changes (Antipsychotic / Risperidone-Induced Hyperprolactinemia)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "२६ वर्षीया महिला, राम्रोसँग नियन्त्रित सिजोफ्रेनिया; ३ महिना अघि मुखबाट रिस्पेरिडोन सुरु गरिएको, अहिले २ महिनादेखि सेकेन्डरी एमेनोरिया र दुवै स्तनबाट दूधजस्तो स्राव (ग्यालाक्टोरिया) लिएर आएकी",
+        "पिसाब/सीरम गर्भावस्था परीक्षण नकारात्मक, TSH सामान्य (१.९ mIU/L), मिर्गौला/कलेजो फङ्सन सामान्य, र सीरम प्रोल्याक्टिन मध्यम रूपमा बढेको (८४ ng/mL; <१०० ng/mL), टाउको दुखाइ वा दृष्टि-क्षेत्र परिवर्तन छैन (एन्टिसाइकोटिक / रिस्पेरिडोन-प्रेरित हाइपरप्रोल्याक्टिनेमिया)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, three months after starting Risperidone for my mental health, my periods stopped and I developed milky breast discharge, with a negative pregnancy test, normal TSH, and prolactin of 84 ng/mL.",
@@ -3023,6 +3342,14 @@
         "14-year-old boy (Tanner stage 3 puberty) brought in by anxious parents for a 2.5 cm, soft, rubbery, mobile, mildly tender subareolar breast disk on the left side for 4 months",
         "Exam confirms normal male Tanner 3 genital development with normal symmetric testicular volume (10 mL each, no testicular mass/nodule), no nipple discharge/skin dimpling/peau d'orange, normal height/weight, and NO medication, marijuana, or anabolic steroid use (Physiologic Pubertal Gynecomastia)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "१४ वर्षीय किशोर (टानर स्टेज ३ यौवन) — चिन्तित आमाबुबाले ४ महिनादेखि बायाँ स्तनको निप्पल-वरिपरि रहेको २.५ सेमीको नरम, रबरजस्तो, चल्ने, हल्का दुख्ने स्तन-डिस्कका लागि ल्याएका",
+        "जाँचले सामान्य पुरुष टानर ३ जननेन्द्रिय विकास र सामान्य समान अण्डकोष आयतन (प्रत्येक १० mL, अण्डकोषमा पिण्ड/नोड्युल छैन) पुष्टि गर्छ; निप्पलबाट स्राव, छालामा खाडल वा सुन्तलाको बोक्राजस्तो देखिने (प्यो डी'ओरेन्ज) छैन, उचाइ/तौल सामान्य, र औषधि, गाँजा वा एनाबोलिक स्टेरोइडको प्रयोग छैन (शारीरिक यौवनकालीन गाइनेकोमास्टिया)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our fourteen-year-old son in mid-puberty has a mildly tender 2.5 cm rubbery lump right under his left nipple for four months, with normal symmetric testes, no nipple discharge, and no drug or supplement use.",
@@ -3098,6 +3425,14 @@
         "35-year-old man with Type 1 Diabetes Mellitus for 18 years (HbA1c 6.1% on aggressive basal-bolus insulin) whose wife found him confused and slurring his words this morning with a fingerstick glucose of 38 mg/dL, WITHOUT any preceding sweating, tremor, or palpitations",
         "Continuous glucose monitor (CGM) review shows recurrent nocturnal and daytime blood glucose dips into the 40–55 mg/dL range over the past month due to defective sympathoadrenal epinephrine counterregulation (Hypoglycemia-Associated Autonomic Failure / Hypoglycemia Unawareness)",
         "Now awake and alert after oral glucose; no drug allergies"
+      ],
+      "history_ne": [
+        "३५ वर्षीय पुरुष, १८ वर्षदेखि टाइप १ डायबिटिज मेलिटस (आक्रामक बेसल-बोलस इन्सुलिनमा HbA1c ६.१%); आज बिहान श्रीमतीले उनलाई भ्रममा र शब्द लर्बराएको अवस्थामा भेटेकी, औंलाको रक्त शर्करा ३८ mg/dL, तर पहिले कुनै पसिना आउने, कम्पन वा मुटु ढुकढुक हुने लक्षण थिएन",
+        "कन्टिनियस ग्लुकोज मोनिटर (CGM) को समीक्षामा पछिल्लो महिनाभरि राति र दिनमा बारम्बार रक्त शर्करा ४०–५५ mg/dL सम्म झर्ने देखिएको, कारण सिम्पाथोएड्रेनल एपिनेफ्रिन प्रतिक्रिया प्रणालीमा कमी (हाइपोग्लाइसेमिया-सम्बन्धी अटोनोमिक फेल्युअर / हाइपोग्लाइसेमिया नबुझ्ने अवस्था)",
+        "मुखबाट ग्लुकोज दिएपछि अहिले सचेत र सतर्क; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have had Type 1 diabetes for eighteen years with an HbA1c of 6.1%, and my wife found me confused with a blood sugar of 38 mg/dL without me ever feeling shaky or sweaty beforehand, and my CGM shows frequent dips into the 40s.",
@@ -3173,6 +3508,14 @@
         "54-year-old woman with Type 2 Diabetes taking Empagliflozin (SGLT2 inhibitor) and Metformin who fasted for 24 hours before a colonoscopy without holding Empagliflozin, presenting with severe nausea, vomiting, abdominal pain, and deep Kussmaul respirations",
         "Crucial laboratory trap: fingerstick/serum blood glucose is only 174 mg/dL (<200–250 mg/dL due to ongoing SGLT2-mediated renal glucosuria!), YET arterial pH is 7.18, serum bicarbonate is 10 mEq/L, anion gap is 25 mEq/L, and serum beta-hydroxybutyrate is markedly elevated at 5.8 mmol/L (Euglycemic Diabetic Ketoacidosis — SGLT2 Inhibitor-Induced)",
         "Serum potassium 4.4 mEq/L; no drug allergies"
+      ],
+      "history_ne": [
+        "५४ वर्षीया महिला, टाइप २ डायबिटिज; एम्पाग्लिफ्लोजिन (SGLT2 इनहिबिटर) र मेटफर्मिन लिइरहेकी, कोलोनोस्कोपी अघि एम्पाग्लिफ्लोजिन नरोकी २४ घण्टा उपवास गरेकी; गम्भीर वाकवाकी, बान्ता, पेट दुख्ने र गहिरो कुसमाउल श्वास लिएर आएकी",
+        "निर्णायक प्रयोगशाला जाल: औंलाको/सीरम रक्त शर्करा मात्र १७४ mg/dL (SGLT2-मध्यस्त मिर्गौलाबाट ग्लुकोज गइरहेकाले <२००–२५० mg/dL!), तैपनि धमनी pH ७.१८, सीरम बाइकार्बोनेट १० mEq/L, एनायन ग्याप २५ mEq/L, र सीरम बिटा-हाइड्रोक्सिब्युटाइरेट ५.८ mmol/L सम्म उल्लेखनीय रूपमा बढेको (युग्लाइसेमिक डायबेटिक कीटोएसिडोसिस — SGLT2 इनहिबिटर-प्रेरित)",
+        "सीरम पोटासियम ४.४ mEq/L; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after fasting for a colonoscopy while continuing my Empagliflozin diabetes pill, I developed vomiting, belly pain, and deep rapid breathing, and although my blood sugar is only 174 mg/dL, my arterial pH is 7.18, bicarbonate is 10, anion gap is 25, and blood ketones are 5.8 mmol/L.",
@@ -3248,6 +3591,14 @@
         "63-year-old man with long-standing Type 2 Diabetes Mellitus and mild-to-moderate diabetic nephropathy (eGFR 46 mL/min, urine albumin-to-creatinine ratio 240 mg/g) taking Lisinopril 20 mg daily, found on routine labs to have persistent asymptomatic hyperkalemia (serum K+ 5.8 mEq/L) and a normal anion-gap hyperchloremic metabolic acidosis (Na 139, Cl 111, HCO3 17 mEq/L, anion gap 11 mEq/L)",
         "Urine pH is appropriately acidic at 5.1 (<5.5), plasma renin activity and plasma aldosterone are both low (Hyporeninemic Hypoaldosteronism — Type 4 Renal Tubular Acidosis)",
         "ECG shows normal sinus rhythm without peaked T waves or QRS widening; no drug allergies"
+      ],
+      "history_ne": [
+        "६३ वर्षीय पुरुष, पुरानो टाइप २ डायबिटिज मेलिटस र हल्का-देखि-मध्यम डायबेटिक नेफ्रोप्याथी (eGFR ४६ mL/min, पिसाब एल्बुमिन-क्रिएटिनिन अनुपात २४० mg/g); दैनिक लिसिनोप्रिल २० mg लिइरहेका; नियमित जाँचमा लगातार लक्षण नदेखिने हाइपरकालिमिया (सीरम K+ ५.८ mEq/L) र सामान्य एनायन-ग्याप भएको हाइपरक्लोरेमिक मेटाबोलिक एसिडोसिस (Na १३९, Cl १११, HCO3 १७ mEq/L, एनायन ग्याप ११ mEq/L) देखिएको",
+        "पिसाबको pH उपयुक्त रूपमा अम्लीय ५.१ (<५.५), प्लाज्मा रेनिन गतिविधि र प्लाज्मा एल्डोस्टेरोन दुवै कम (हाइपोरेनिनेमिक हाइपोएल्डोस्टेरोनिज्म — टाइप ४ रेनल ट्युबुलर एसिडोसिस)",
+        "ECG मा सामान्य साइनस रिदम, चुच्चो T वेभ वा QRS चौडाइ बढेको छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have diabetic kidney disease with an eGFR of 46 and take Lisinopril, and my routine blood tests showed high potassium of 5.8 mEq/L, bicarbonate of 17, chloride of 111, normal anion gap, and low renin and aldosterone.",
@@ -3323,6 +3674,14 @@
         "49-year-old woman who took oral Prednisolone 30 mg daily for 8 months for severe asthma/rheumatoid flare and abruptly stopped taking it 4 days ago, now presenting with severe fatigue, nausea, anorexia, myalgias, and orthostatic lightheadedness",
         "Crucial physical/lab contrast vs. Addison's disease: NO skin or mucosal hyperpigmentation, NORMAL serum potassium (4.2 mEq/L), mild dilutional hyponatremia (Na 131 mEq/L), low morning serum cortisol (2.1 mcg/dL), and LOW plasma ACTH (6 pg/mL) due to HPA-axis corticotroph suppression (Tertiary / Exogenous Glucocorticoid-Induced Adrenal Insufficiency)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "४९ वर्षीया महिला, गम्भीर दम/रुमेटोइड फ्लेयरका लागि ८ महिनादेखि दैनिक मुखबाट प्रेड्निसोलोन ३० mg लिइरहेकी र ४ दिन अघि अचानक बन्द गरेकी; अहिले गम्भीर थकान, वाकवाकी, भोक न लाग्ने, मांसपेशी दुख्ने र उभिँदा रिंगटा लाग्ने लक्षणसहित आएकी",
+        "एडिसन रोगसँग तुलना गर्दा महत्त्वपूर्ण शारीरिक/प्रयोगशाला भिन्नता: छाला वा श्लेष्मामा कालो दाग (हाइपरपिग्मेन्टेसन) छैन, सीरम पोटासियम सामान्य (४.२ mEq/L), हल्का डाइलुसनल हाइपोनेट्रेमिया (Na १३१ mEq/L), बिहानको सीरम कोर्टिसोल कम (२.१ mcg/dL), र HPA-अक्षको कर्टिकोट्रफ दमनका कारण प्लाज्मा ACTH कम (६ pg/mL) (टर्सियरी / बाह्य ग्लुकोकोर्टिकोइड-प्रेरित एड्रेनल इन्सफिसियन्सी)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after taking Prednisolone 30 mg daily for eight months and stopping it cold turkey four days ago, I feel exhausted and dizzy with nausea, normal skin color, normal potassium of 4.2, sodium of 131, low morning cortisol of 2.1, and low ACTH of 6.",
@@ -3398,6 +3757,14 @@
         "55-year-old man with chronic alcohol use disorder and daily Omeprazole (PPI) therapy for 3 years presenting with muscle tremors, hyperreflexia, paresthesias, and carpopedal cramps",
         "Labs show persistent hypocalcemia (7.4 mg/dL) and hypokalemia (2.8 mEq/L) that FAILED to improve despite IV Calcium Gluconate and IV Potassium Chloride yesterday; repeat chemistry panel reveals severe HYPOMAGNESEMIA (serum magnesium 0.7 mg/dL; normal 1.7–2.2 mg/dL) with inappropriately low-normal PTH (Hypomagnesemia-Induced Refractory Hypocalcemia & Hypokalemia)",
         "Normal QTc currently (445 ms), no arrhythmias; no drug allergies"
+      ],
+      "history_ne": [
+        "५५ वर्षीय पुरुष, दीर्घकालीन मद्यपान विकार र ३ वर्षदेखि दैनिक ओमेप्राजोल (PPI) सेवन; मांसपेशी कम्पन, बढेको रिफ्लेक्स, झमझम/सुइँसुइँ (प्यारेस्टेसिया) र हात-खुट्टा बाउँडिने खुम्चाइ (कार्पोपेडल क्र्याम्प) लिएर आएका",
+        "जाँचमा लगातार हाइपोक्याल्सेमिया (७.४ mg/dL) र हाइपोकालिमिया (२.८ mEq/L) देखिएको, हिजो IV क्याल्सियम ग्लुकोनेट र IV पोटासियम क्लोराइड दिएको बावजुद सुधार नभएको; दोहोर्‍याइएको केमिस्ट्री प्यानलमा गम्भीर हाइपोम्याग्नेसिमिया (सीरम म्याग्नेसियम ०.७ mg/dL; सामान्य १.७–२.२ mg/dL) र अपेक्षाभन्दा कम-सामान्य PTH देखिएको (हाइपोम्याग्नेसिमिया-प्रेरित नटर्ने हाइपोक्याल्सेमिया र हाइपोकालिमिया)",
+        "हाल QTc सामान्य (४४५ ms), हृदय गति अनियमितता (एरिद्मिया) छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have muscle cramps and tremors with low calcium of 7.4 and low potassium of 2.8 that did not budge after calcium and potassium infusions yesterday, and today's test showed very low magnesium of 0.7 mg/dL from alcohol and long-term Omeprazole use.",
@@ -3473,6 +3840,14 @@
         "61-year-old man with Stage 4 Chronic Kidney Disease (eGFR 22 mL/min) presenting with diffuse bone pain, pruritus, and proximal muscle weakness",
         "Labs show low-normal serum calcium (8.4 mg/dL), elevated serum phosphorus (6.4 mg/dL; hyperphosphatemia due to decreased renal phosphate excretion), low active 1,25-dihydroxyvitamin D (calcitriol, due to loss of renal 1-alpha-hydroxylase), and markedly elevated intact PTH (480 pg/mL) (Secondary Hyperparathyroidism of Chronic Kidney Disease / CKD-Mineral and Bone Disorder)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "६१ वर्षीय पुरुष, स्टेज ४ दीर्घकालीन मिर्गौला रोग (eGFR २२ mL/min); शरीरभरि हड्डी दुख्ने, चिलाउने (प्रुराइटिस) र नजिकका मांसपेशी कमजोर हुने लक्षणसहित आएका",
+        "जाँचमा सीरम क्याल्सियम सामान्यभन्दा कम (८.४ mg/dL), सीरम फस्फोरस बढेको (६.४ mg/dL; मिर्गौलाबाट फस्फेट उत्सर्जन घटेकाले हाइपरफस्फेटेमिया), सक्रिय १,२५-डाइहाइड्रोक्सिभिटामिन D (क्याल्सिट्रियोल) कम (मिर्गौलाको १-अल्फा-हाइड्रोक्सिलेज हराएकाले), र इन्ट्याक्ट PTH उल्लेखनीय रूपमा बढेको (४८० pg/mL) (दीर्घकालीन मिर्गौला रोगको सेकेन्डरी हाइपरप्याराथाइरोइडिज्म / CKD-मिनरल एन्ड बोन डिसअर्डर)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have Stage 4 chronic kidney disease with an eGFR of 22 and bone pain, and my labs show high phosphorus of 6.4 mg/dL, low-normal calcium of 8.4, low active calcitriol, and very high PTH of 480 pg/mL.",
@@ -3547,6 +3922,13 @@
       "history": [
         "76-year-old woman with known coronary artery disease (prior angina and coronary stent) newly diagnosed with overt Primary Hypothyroidism (TSH 46 mIU/L, free T4 0.35 ng/dL, elevated LDL 196 mg/dL, elevated CK 420 U/L) with fatigue, cold intolerance, and constipation",
         "Alert and hemodynamically stable (not myxedema coma); no drug allergies"
+      ],
+      "history_ne": [
+        "७६ वर्षीया महिला, पहिले नै थाहा भएको कोरोनरी धमनी रोग (पूर्वमा एन्जाइना र कोरोनरी स्टेन्ट); नयाँ पत्ता लागेको स्पष्ट प्राइमरी हाइपोथाइरोइडिज्म (TSH ४६ mIU/L, फ्रि T4 ०.३५ ng/dL, LDL बढेको १९६ mg/dL, CK बढेको ४२० U/L) सहित थकान, चिसो नसहने र कब्जियत",
+        "सचेत र हेमोडाइनामिक रूपमा स्थिर (मिक्सिडेमा कोमा होइन); औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am seventy-six years old with coronary artery disease and just tested positive for overt hypothyroidism with a TSH of 46 mIU/L, low free T4 of 0.35, and high cholesterol.",
@@ -3622,6 +4004,14 @@
         "2-week-old 46,XX newborn girl born with ambiguous genitalia (clitoromegaly and fused labioscrotal folds with normal internal uterus/ovaries on pelvic ultrasound) who presents in hypovolemic salt-wasting shock with vomiting, lethargy, hypotension (66/38 mmHg), hyponatremia (Na 121 mEq/L), hyperkalemia (K 6.8 mEq/L), and hypoglycemia (44 mg/dL)",
         "Labs show markedly elevated 17-hydroxyprogesterone (17-OHP >15,000 ng/dL), elevated serum androstenedione/testosterone, elevated plasma renin activity, low cortisol, and low aldosterone (Classic Salt-Wasting 21-Hydroxylase Deficiency Congenital Adrenal Hyperplasia — CYP21A2)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "२ हप्ताकी 46,XX नवजात शिशु (छोरी), अस्पष्ट जननेन्द्रिय (क्लिटोरिस ठूलो भएको र लेबियोस्क्रोटल भिल्काहरू जोडिएका, श्रोणि अल्ट्रासाउन्डमा भित्री पाठेघर/अण्डाशय सामान्य); हाइपोभोलेमिक नुन-गुमाउने सोकमा बान्ता, सुस्ती, निम्न रक्तचाप (६६/३८ mmHg), हाइपोनेट्रेमिया (Na १२१ mEq/L), हाइपरकालिमिया (K ६.८ mEq/L), र हाइपोग्लाइसेमिया (४४ mg/dL) लिएर आएकी",
+        "जाँचमा १७-हाइड्रोक्सिप्रोजेस्टेरोन (17-OHP >१५,००० ng/dL) उल्लेखनीय रूपमा बढेको, सीरम एन्ड्रोस्टेनडायोन/टेस्टोस्टेरोन बढेको, प्लाज्मा रेनिन गतिविधि बढेको, कोर्टिसोल कम, र एल्डोस्टेरोन कम (क्लासिक नुन-गुमाउने २१-हाइड्रोक्सिलेज कमीजन्य जन्मजात एड्रेनल हाइपरप्लेसिया — CYP21A2)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our two-week-old newborn daughter born with ambiguous genitalia is vomiting and lethargic with low blood pressure of 66 over 38, low sodium of 121, high potassium of 6.8, low blood sugar of 44, and markedly elevated 17-hydroxyprogesterone.",
@@ -3697,6 +4087,14 @@
         "10-year-old boy presenting with 1 year of growth deceleration (falling from 50th to <3rd height percentile), morning headaches, polyuria/polydipsia, and bumping into doorways on both sides (bitemporal hemianopsia on visual field testing)",
         "Brain/Sellar MRI demonstrates a suprasellar, partially cystic, calcified mass arising from Rathke's pouch remnants compressing the optic chiasm and pituitary stalk; labs show low IGF-1, low free T4 with low TSH, low morning cortisol with low ACTH, and hypernatremia/dilute urine (Craniopharyngioma with Panhypopituitarism & Central Diabetes Insipidus)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "१० वर्षीय बालक — १ वर्षदेखि वृद्धि सुस्त (उचाइ पर्सेन्टाइल ५० औंबाट <३ औंमा झरेको), बिहान टाउको दुख्ने, पोलियुरिया/पोलिडिप्सिया, र दुवै छेउका ढोकाको चौकटमा ठोक्किने (दृष्टि-क्षेत्र परीक्षणमा बाइटेम्पोरल हेमियानोप्सिया)",
+        "मस्तिष्क/सेलार MRI मा राथ्के थैलीका अवशेषबाट उत्पत्ति भएको, आंशिक रूपमा सिस्टिक र क्याल्सिफाइड, दृष्टि-नाडी क्रस (अप्टिक काइएज्म) र पिट्युटरी स्टाकमा दबाब दिने सुप्रासेलार पिण्ड देखिन्छ; जाँचमा IGF-1 कम, फ्रि T4 कमसँगै TSH कम, बिहानको कोर्टिसोल कमसँगै ACTH कम, र हाइपरनेट्रेमिया/पातलो पिसाब (क्रेनियोफ्यारिन्जियोमा — प्यानहाइपोपिट्युटरिज्म र सेन्ट्रल डायबिटिज इन्सिपिडस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, over the past year our ten-year-old son stopped growing, developed morning headaches, excessive thirst and urination, and loss of peripheral vision on both sides, with a calcified cystic suprasellar tumor compressing his optic chiasm and low pituitary hormones on MRI.",

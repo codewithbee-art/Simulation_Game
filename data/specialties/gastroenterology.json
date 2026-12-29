@@ -24,6 +24,14 @@
         "Osteoarthritis (takes Ibuprofen daily)",
         "Burning epigastric pain worse on an empty stomach",
         "No vomiting, melena, or weight loss"
+      ],
+      "history_ne": [
+        "ओस्टियोआर्थ्राइटिस (दैनिक आइबुप्रोफेन लिने)",
+        "खाली पेटमा बढ्ने माथिल्लो पेट (एपिग्यास्ट्रिक) क्षेत्रमा जलन/पोल्ने दुखाइ",
+        "बान्ता, कालो रक्तमिश्रित दिसा (मेलेना) वा तौल घट्ने छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "I have had a gnawing, burning pain in my upper stomach for two weeks. I take Ibuprofen every morning for my knee arthritis, but it does not help my stomach at all.",
@@ -98,6 +106,14 @@
         "Retrosternal burning after meals and when lying flat",
         "Worse with coffee, alcohol, and late-night meals",
         "No dysphagia, weight loss, vomiting, or GI bleeding"
+      ],
+      "history_ne": [
+        "खाना खाएपछि र सीधा सुत्दा छातीको हड्डी (स्टर्नम) पछाडि जलन हुने",
+        "कफी, मद्यपान र राति ढिलो खाना खाँदा बढ्ने",
+        "निल्न गाह्रो (डिस्फेगिया), तौल घट्ने, बान्ता वा खाने-नलीबाट रगत बग्ने (GI ब्लिडिङ) छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "There is a burning feeling behind my breastbone after dinner, and it wakes me up at night. It gets worse when I lie down or drink coffee.",
@@ -173,6 +189,14 @@
         "Gnawing epigastric pain occurring 2–3 hours after meals and waking him at 2 AM, relieved temporarily by eating or antacids, for 6 weeks",
         "Upper endoscopy showed a clean-based 1.2 cm duodenal bulb ulcer with positive rapid urease test (Helicobacter pylori); no alarm bleeding, vomiting, or weight loss",
         "Normal LFTs and renal function; no drug allergies"
+      ],
+      "history_ne": [
+        "६ हप्तादेखि खाना खाएको २–३ घण्टापछि हुने, राति २ बजे ब्युँझाउने माथिल्लो पेटमा कुटिरहेको/खोजिरहेको जस्तो दुखाइ, खाना वा एन्टासिडले अस्थायी रूपमा कम हुने",
+        "माथिल्लो ग्यास्ट्रोस्कोपीमा सफा फेद भएको १.२ सेमीको डुओडेनल बल्ब अल्सर र र्यापिड युरिएज परीक्षण सकारात्मक (हेलिकोब्याक्टर पाइलोरी); खतराका लक्षण — रगत बग्ने, बान्ता वा तौल घट्ने छैन",
+        "LFT र मिर्गौला फङ्सन सामान्य; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for six weeks I have had a gnawing upper stomach pain two hours after meals that wakes me at night and improves briefly when I eat. My endoscopy found a clean duodenal ulcer with positive H. pylori bacteria.",
@@ -248,6 +272,14 @@
         "Two episodes of coffee-ground/bright red hematemesis and tarry black melena stools over the past 6 hours with dizziness on standing",
         "History of knee osteoarthritis taking Naproxen 500mg BID; pale conjunctivae, cold extremities, hemoglobin 7.8 g/dL, BUN 42 mg/dL, creatinine 1.1 mg/dL (elevated BUN:creatinine ratio >30)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "पछिल्लो ६ घण्टामा दुई पटक कफीको धुलोजस्तो/चम्किलो रातो रगतको बान्ता (हेमाटेमेसिस) र टारजस्तो कालो मेलेना दिसा, साथै उभिँदा रिंगटा लाग्ने",
+        "घुँडाको ओस्टियोआर्थ्राइटिसको इतिहास, नाप्रोक्सेन ५०० mg दिनमा दुई पटक (BID) लिने; आँखाको सेतो भाग फिक्का, हात-खुट्टा चिसो, हेमोग्लोबिन ७.८ g/dL, BUN ४२ mg/dL, क्रिएटिनिन १.१ mg/dL (BUN:क्रिएटिनिन अनुपात >३० बढेको)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, over the past six hours I vomited dark coffee-ground blood twice and passed black tarry stools while taking Naproxen for my knees. I feel dizzy, my blood pressure is 92 over 56, and my hemoglobin dropped to 7.8.",
@@ -324,6 +356,15 @@
         "Serum lipase 1,480 U/L (>3x upper limit of normal), ALT 210 U/L (suggesting biliary/gallstone etiology); right upper quadrant ultrasound confirms multiple mobile gallstones without common bile duct dilation or cholangitis",
         "Alert, normal creatinine (0.9 mg/dL), normal hematocrit, no organ failure (mild acute biliary pancreatitis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "८ घण्टादेखि लगातार वाकवाकी र बान्तासहित सिधा मध्य-पीठसम्म फैलिने तीव्र, गम्भीर, लगातार माथिल्लो पेट (एपिग्यास्ट्रिक) दुखाइ",
+        "सीरम लाइपेज १४८० U/L (सामान्यको माथिल्लो सीमाभन्दा >३ गुणा), ALT २१० U/L (पित्त/पित्तथैलीको ढुङ्गा सम्भाव्य); दायाँ माथिल्लो पेटको अल्ट्रासाउन्डमा धेरै चल्ने पित्तथैलीका ढुङ्गा पुष्टि भएको, साझा पित्त नली फराकिलो भएको वा कोलान्जाइटिस छैन",
+        "सचेत, क्रिएटिनिन सामान्य (०.९ mg/dL), हेमाटोक्रिट सामान्य, अंग-विफलता छैन (हल्का तीव्र पित्तजन्य प्यान्क्रियाटाइटिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for eight hours I have had severe constant upper belly pain radiating straight through to my back with repeated vomiting. My serum lipase is 1,480 and my ultrasound showed gallstones without bile duct blockage.",
@@ -400,6 +441,15 @@
         "Completely afebrile, negative Murphy's sign, soft non-tender abdomen today; normal WBC (7,400/uL), normal bilirubin (0.8 mg/dL), normal ALP, and normal lipase",
         "Right upper quadrant ultrasound shows mobile gallstones with normal gallbladder wall thickness (<3 mm), no pericholecystic fluid, and normal common bile duct (4 mm)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "चिल्लो खाना खाएपछि १–२ घण्टासम्म रहने, एपिसोडबीच पूर्ण रूपमा निको हुने दायाँ माथिल्लो पेटको दुखाइका एपिसोडहरू",
+        "आज ज्वरो पूर्ण रूपमा छैन, मर्फी साइन नकारात्मक, पेट नरम र दुखाइ नभएको; WBC सामान्य (७,४००/uL), बिलिरुबिन सामान्य (०.८ mg/dL), ALP सामान्य, र लाइपेज सामान्य",
+        "दायाँ माथिल्लो पेटको अल्ट्रासाउन्डमा चल्ने पित्तथैलीका ढुङ्गा, पित्तथैलीको भित्ता सामान्य बाक्लो (<३ मिमी), पित्तथैली वरिपरि तरल छैन, र साझा पित्त नली सामान्य (४ मिमी)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after eating rich fried foods I get a sharp ache under my right ribs that lasts about an hour and goes away completely. My blood tests are totally normal and my ultrasound showed gallstones without gallbladder wall swelling or fever.",
@@ -476,6 +526,15 @@
         "Positive inspiratory arrest on deep RUQ palpation (Murphy's sign), WBC 15,800/uL, normal bilirubin (1.0 mg/dL), normal lipase",
         "Ultrasound shows an impacted gallstone in the gallbladder neck, thickened gallbladder wall (5 mm), pericholecystic fluid, and sonographic Murphy's sign",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "१४ घण्टादेखि लगातार गम्भीर दायाँ माथिल्लो पेट दुखाइ, साथै ज्वरो, वाकवाकी र बान्ता",
+        "दायाँ माथिल्लो पेट गहिरो छाम्दा सास तान्ने क्रम रोकिने (मर्फी साइन सकारात्मक), WBC १५,८००/uL, बिलिरुबिन सामान्य (१.० mg/dL), लाइपेज सामान्य",
+        "अल्ट्रासाउन्डमा पित्तथैलीको घाँटीमा फसेको ढुङ्गा, बाक्लो भित्ता (५ मिमी), पित्तथैली वरिपरि तरल, र सोनोग्राफिक मर्फी साइन सकारात्मक",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for fourteen hours I have had constant severe pain under my right ribs with fever and vomiting, and it hurts sharply when I breathe in while you press under my right ribs. My ultrasound showed a stone stuck in the gallbladder neck with a thickened wall.",
@@ -552,6 +611,15 @@
         "Zero alarm features: no nocturnal diarrhea waking her from sleep, no rectal bleeding, no unintentional weight loss, no family history of colon cancer/IBD",
         "Normal CBC (Hb 13.2 g/dL), normal CRP (<3 mg/L), negative celiac tissue transglutaminase IgA, and normal fecal calprotectin (<30 mcg/g)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "८ महिनादेखि हप्तामा >=२ दिन दोहोरिने बाङ्ग्रिने तल्लो पेट दुखाइ, दिसा गर्दा सिधै सम्बन्धित र दिनमा पहिलेभन्दा पातलो र बढी पटक दिसा हुने (IBS-D)",
+        "खतराका लक्षण शून्य: राति निद्राबाट ब्युँझाउने दिसा छैन, गुद्वारबाट रगत बग्ने छैन, अनजानमा तौल घट्ने छैन, कोलन क्यान्सर/IBD को पारिवारिक इतिहास छैन",
+        "CBC सामान्य (Hb १३.२ g/dL), CRP सामान्य (<३ mg/L), सेलियाक टिस्यु ट्रान्सग्लुटामिनेज IgA नकारात्मक, र दिसाको क्यालप्रोटेक्टिन सामान्य (<३० mcg/g)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for eight months I have had cramping lower belly pain two or three days a week that improves after having a loose bowel movement, mostly during stressful workdays, never waking me at night or causing blood or weight loss. My blood counts, CRP, celiac test, and fecal calprotectin are all normal.",
@@ -627,6 +695,14 @@
         "Recurrent cramping lower abdominal pain and bloating >=2 days/week for 7 months relieved partially by defecation, accompanied by hard lumpy stools (Bristol Type 1–2) <3 times/week (IBS-C)",
         "No alarm features (no rectal bleeding, weight loss, anemia, or family history of colon cancer); normal CBC, TSH, calcium, and fecal calprotectin",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "७ महिनादेखि हप्तामा >=२ दिन दोहोरिने बाङ्ग्रिने तल्लो पेट दुखाइ र पेट फुल्ने, दिसा गर्दा आंशिक रूपमा कम हुने, साथमा हप्तामा <३ पटक कडा र डल्लापरिएको दिसा (ब्रिस्टल टाइप १–२) (IBS-C)",
+        "खतराका लक्षण छैनन् (गुद्वारबाट रगत बग्ने, तौल घट्ने, रक्तअल्पता वा कोलन क्यान्सरको पारिवारिक इतिहास छैन); CBC, TSH, क्याल्सियम र दिसाको क्यालप्रोटेक्टिन सामान्य",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for seven months I have had lower belly cramps and bloating relieved by passing hard pellet-like stools twice a week, with no blood, weight loss, or family history of colon cancer. My blood counts, thyroid, and stool inflammation tests are all normal.",
@@ -702,6 +778,14 @@
         "Chronic bulky foul-smelling floating stools (steatorrhea), bloating, fatigue, and 5 kg unintentional weight loss over 6 months",
         "Iron-deficiency anemia (Hb 9.6 g/dL, MCV 71 fL, ferritin 8 ng/mL); markedly elevated serum anti-tissue transglutaminase IgA (tTG-IgA >10x ULN) with normal total serum IgA, and duodenal biopsy confirming villous atrophy, crypt hyperplasia, and intraepithelial lymphocytosis",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "६ महिनादेखि दीर्घकालीन रूपमा ठूलो, गन्हाउने, पानीमा तैरने दिसा (स्टिएटोरिया), पेट फुल्ने, थकान, र अनजानमा ५ किलो तौल घटेको",
+        "फलामको कमीले हुने रक्तअल्पता (Hb ९.६ g/dL, MCV ७१ fL, फेरिटिन ८ ng/mL); सीरम एन्टि-टिस्यु ट्रान्सग्लुटामिनेज IgA (tTG-IgA >ULN को १० गुणा) उल्लेखनीय रूपमा बढेको, कुल सीरम IgA सामान्य, र डुओडेनल बायोप्सीले भिल्लस एट्रोफी, क्रिप्ट हाइपरप्लेसिया र इन्ट्राएपिथेलियल लिम्फोसाइटोसिस पुष्टि गरेको",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for six months I have had bloating, bulky foul-smelling floating stools, fatigue, weight loss, and iron-deficiency anemia. My anti-tTG IgA blood test is over ten times normal, and my duodenal biopsy confirmed villous atrophy.",
@@ -777,6 +861,14 @@
         "Bloody mucoid diarrhea (4 stools/day), urgency, and tenesmus for 4 weeks; completely afebrile, normal pulse (82 bpm), hemoglobin 12.6 g/dL, CRP 8 mg/L (mild-to-moderate Truelove-Witts severity)",
         "Stool infectious panel and C. difficile negative; colonoscopy shows continuous, circumferential, friable erythematous mucosa with loss of vascular pattern extending 35 cm from the anal verge (left-sided ulcerative proctosigmoiditis) with crypt abscesses on biopsy",
         "Normal renal function (eGFR 94 mL/min); no sulfa/salicylate allergy"
+      ],
+      "history_ne": [
+        "४ हप्तादेखि रगत मिसिएको स्लेष्मायुक्त दिसा (दिनमा ४ पटक), दिसा आउने तीव्र इच्छा (अर्जेन्सी) र गुद्वारमा दिसा गरे पनि नखुलेको/अपूर्ण अनुभूति (टेनेस्मस); ज्वरो पूर्ण रूपमा छैन, नाडी सामान्य (८२ bpm), हेमोग्लोबिन १२.६ g/dL, CRP ८ mg/L (हल्कादेखि मध्यम ट्रुएलभ-विट्स गम्भीरता)",
+        "दिसाको संक्रामक प्यानल र ??. ???????? नकारात्मक; कोलोनोस्कोपीमा गुद्वारबाट ३५ सेमीसम्म फैलिएको, निरन्तर, वरिपरि घेर्ने, छोइँदा रगत बग्ने रातो श्लेष्मा र रक्तनलीको ढाँचा हराएको (बायाँतर्फी अल्सरेटिभ प्रोक्टोसिग्मोइडाइटिस), बायोप्सीमा क्रिप्ट एब्सेसहरू",
+        "मिर्गौला फङ्सन सामान्य (eGFR ९४ mL/min); सल्फा/सालिसिलेट एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for four weeks I have had bloody mucus diarrhea four times a day with rectal urgency, without fever or anemia. Stool infections are negative, and my colonoscopy confirmed continuous left-sided ulcerative colitis.",
@@ -853,6 +945,15 @@
         "Colonoscopy reveals patchy 'skip lesions' with deep longitudinal linear ulcers ('cobblestone' mucosa) in the terminal ileum and ascending colon with rectal sparing; biopsy confirms non-caseating transmural granulomas",
         "CT enterography shows mild ileal wall thickening without stricture, abscess, or fistula; current cigarette smoker (10/day)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "दायाँ तल्लो पेटमा बाङ्ग्रिने दुखाइ, रगत नमिसिएको पानीजस्तो पातलो दिसा (दिनमा ५ पटक), मुखमा एप्थस अल्सर, र २ महिनामा ४ किलो तौल घटेको",
+        "कोलोनोस्कोपीमा टर्मिनल आइलियम र आरोही कोलोनमा गहिरा लामो अनुदैर्ध्य रेखीय अल्सर ('कोबलस्टोन' श्लेष्मा) सहित छिटछिटिएका 'स्किप लेजन' र गुद्वार (रेक्टम) बचेको; बायोप्सीले नन-केसिएटिङ ट्रान्सम्युरल ग्र्यानुलोमा पुष्टि गर्छ",
+        "CT इन्टेरोग्राफीमा आइलियमको भित्ता हल्का बाक्लो भएको, तर साँघुरोपन (स्ट्रिक्चर), एब्सेस वा फिस्टुला छैन; हाल चुरोट पिउने (दिनमा १०)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two months I have had right lower belly pain, diarrhea, mouth sores, and weight loss. My colonoscopy showed patchy cobblestone ulcers in my terminal ileum with rectal sparing and non-caseating granulomas, and my CT scan ruled out an abscess or blockage.",
@@ -928,6 +1029,14 @@
         "Large-volume bright red hematemesis (2 episodes) and melena in a patient with known decompensated alcoholic cirrhosis, splenomegaly, and ascites",
         "Pale, diaphoretic, hypotensive (88/52 mmHg), tachycardic (124 bpm), hemoglobin 7.2 g/dL, platelets 58,000/uL, INR 1.8",
         "Alert (protecting airway), no penicillin/cephalosporin allergy"
+      ],
+      "history_ne": [
+        "पहिले नै थाहा भएको डिकम्पेन्सेटेड मद्यपानजन्य सिरोसिस, प्लिहा बढेको र पेटमा पानी जमेको (एसाइटिस) बिरामीमा प्रशस्त मात्रामा चम्किलो रातो रगतको बान्ता (२ पटक) र मेलेना",
+        "फिक्का, पसिना आएको, निम्न रक्तचाप (८८/५२ mmHg), छिटो नाडी (१२४ bpm), हेमोग्लोबिन ७.२ g/dL, प्लेटलेट ५८,०००/uL, INR १.८",
+        "सचेत (श्वासमार्ग सुरक्षित राखेको), पेनिसिलिन/सेफालोस्पोरिन एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have liver cirrhosis and just vomited large amounts of bright red blood twice with black stools. I feel faint, my blood pressure is 88 over 52, my heart rate is 124, and my hemoglobin is 7.2.",
@@ -1003,6 +1112,14 @@
         "Known decompensated cirrhosis presenting with sleep-wake reversal, confusion, disorientation to time/place, and flapping hand tremor (asterixis) for 24 hours after 4 days of severe constipation",
         "Grade II overt hepatic encephalopathy; diagnostic paracentesis rules out SBP (PMN 45/mm3), no GI bleeding, serum potassium 4.1 mmol/L, creatinine 1.0 mg/dL",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "थाहा भएको डिकम्पेन्सेटेड सिरोसिस; ४ दिनको गम्भीर कब्जियतपछि २४ घण्टादेखि निद्रा-जागरण उल्टिएको (दिनमा निद्रा, राति जागा), भ्रम, समय/ठाउँको बोध नभएको, र हात फैलाएर राख्दा हल्लिने कम्पन (एस्टेरिक्सिस)",
+        "ग्रेड II स्पष्ट हेपाटिक इन्सेफालोप्याथी; निदानका लागि गरिएको पेटको पानी निकाल्ने परीक्षण (प्यारासेन्टेसिस) ले स्पोन्टेनियस ब्याक्टेरियल पेरिटोनाइटिस (SBP) अस्वीकार गर्छ (PMN ४५/mm3), खाने-नलीबाट रगत बग्ने छैन, सीरम पोटासियम ४.१ mmol/L, क्रिएटिनिन १.० mg/dL",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my husband has liver cirrhosis and became constipated for four days, and since yesterday he has been confused, mixed up day and night, and has a flapping tremor in his outstretched hands. His belly fluid tap ruled out infection.",
@@ -1078,6 +1195,14 @@
         "Compensated-to-decompensated alcoholic cirrhosis (sober for 6 months) with new moderate abdominal distension (shifting dullness, fluid wave) and mild bilateral pitting ankle edema",
         "Diagnostic paracentesis confirms portal hypertension ascites (SAAG >=1.1 g/dL, total ascitic protein 1.4 g/dL) and rules out SBP (PMN 30/mm3); normal renal function (creatinine 0.9 mg/dL), serum sodium 136 mmol/L, potassium 4.1 mmol/L",
         "No hepatic encephalopathy or tense respiratory compromise; no drug allergies"
+      ],
+      "history_ne": [
+        "कम्पेन्सेटेडबाट डिकम्पेन्सेटेड हुँदै गएको मद्यपानजन्य सिरोसिस (६ महिनादेखि मद्यपान नगरेको); नयाँ मध्यम पेट फुलेको (सिफ्टिङ डलनेस, फ्लुइड वेभ) र दुवै घुँडादेखि तल खुट्टामा हल्का, थिच्दा खाडल बस्ने सुन्निने (पिटिङ एन्कल इडेमा)",
+        "निदानका लागि गरिएको प्यारासेन्टेसिसले पोर्टल हाइपरटेन्सनजन्य एसाइटिस पुष्टि गर्छ (SAAG >=१.१ g/dL, एसाइटिस तरलको कुल प्रोटिन १.४ g/dL) र SBP अस्वीकार गर्छ (PMN ३०/mm3); मिर्गौला फङ्सन सामान्य (क्रिएटिनिन ०.९ mg/dL), सीरम सोडियम १३६ mmol/L, पोटासियम ४.१ mmol/L",
+        "हेपाटिक इन्सेफालोप्याथी वा तनावपूर्ण श्वास समस्या छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I stopped drinking alcohol six months ago, and over the last month my belly has gradually swollen with fluid and my ankles are puffy. My diagnostic belly tap confirmed cirrhotic portal hypertension fluid with no infection, and my kidney and electrolyte tests are normal.",
@@ -1153,6 +1278,14 @@
         "Periumbilical dull abdominal pain starting 14 hours ago that migrated to the right lower quadrant (McBurney's point), accompanied by anorexia, nausea, and low-grade fever",
         "Focal RLQ tenderness with guarding, positive Rovsing's and psoas signs, WBC 14,600/uL with neutrophilia; abdominal ultrasound confirms a non-compressible blind-ending tubular appendix measuring 9 mm in diameter with appendicolith",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "१४ घण्टा अघि सुरु भएको नाभि वरिपरिको अस्पष्ट/हल्का पेट दुखाइ दायाँ तल्लो पेट (म्याकबर्नी बिन्दु) मा सरेको, साथमा भोक न लाग्ने, वाकवाकी र हल्का ज्वरो",
+        "दायाँ तल्लो पेटमा स्थानीय दुखाइ र पेटको मांसपेशी कडा हुने (गार्डिङ), रोभसिङ र सोआस साइन सकारात्मक, WBC १४,६००/uL र न्युट्रोफिलिया; पेटको अल्ट्रासाउन्डले थिच्दा नदबिने, बन्द टुप्पो भएको नलीजस्तो अपेन्डिक्स ९ मिमी व्यासको र अपेन्डिकोलिथसहित पुष्टि गर्छ",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, fourteen hours ago I developed dull pain around my belly button that moved to my lower right belly with nausea, loss of appetite, and mild fever. My ultrasound confirmed an inflamed 9 mm swollen appendix with a small stone inside.",
@@ -1228,6 +1361,14 @@
         "Constant left lower quadrant abdominal pain, low-grade fever (38.1°C), and mild constipation for 2 days without vomiting or generalized peritonitis",
         "Focal LLQ tenderness without rebound/rigidity; WBC 13,400/uL; contrast abdominal/pelvic CT confirms acute uncomplicated sigmoid diverticulitis (colonic wall thickening + pericolic fat stranding without abscess, perforation, or fistula)",
         "Immunocompetent, tolerating oral fluids well; no drug allergies"
+      ],
+      "history_ne": [
+        "२ दिनदेखि लगातार बायाँ तल्लो पेट दुखाइ, हल्का ज्वरो (३८.१°C) र हल्का कब्जियत, बान्ता वा सम्पूर्ण पेरिटोनाइटिस छैन",
+        "बायाँ तल्लो पेटमा स्थानीय दुखाइ, रिबाउन्ड/कडापन छैन; WBC १३,४००/uL; कन्ट्रास्टसहितको पेट/श्रोणि CT ले तीव्र जटिलता नभएको सिग्मोइड डाइभर्टिकुलाइटिस पुष्टि गर्छ (कोलोन भित्ता बाक्लो + कोलोन वरिपरिको बोसोमा तनाव/धुसान, एब्सेस, प्वाल वा फिस्टुला छैन)",
+        "रोगप्रतिरोधक क्षमता सामान्य, मुखबाट तरल पदार्थ राम्रोसँग सहन गर्न सक्ने; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two days I have had steady left lower belly pain and a mild fever of 38.1°C, while keeping liquids down easily. My CT scan confirmed uncomplicated sigmoid diverticulitis with no abscess or perforation.",
@@ -1304,6 +1445,15 @@
         "Gentle external perianal inspection reveals a superficial linear mucosal tear in the posterior midline (6 o'clock position) with internal anal sphincter spasm",
         "Afebrile, no perianal fluctuance/abscess or lateral atypical fissures; no nitrate use or severe hypotension",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "१ हप्तादेखि कडा दिसा गर्दा र गरेको १–२ घण्टासम्म हुने गम्भीर चिरिएको/चक्कुले काटेजस्तो गुद्वार दुखाइ, साथै शौचालयको कागजमा थोरै मात्रामा चम्किलो रातो रगतको लहर",
+        "गुद्वार वरिपरि बाहिरबाट हल्का निरीक्षणमा पछाडिको मध्यरेखामा (६ बजेको स्थान) सतही रेखीय श्लेष्मा च्यातिएको (फिसर) र भित्री गुद्वार स्फिंक्टरको ऐंठन/खुम्चाइ देखिन्छ",
+        "ज्वरो छैन, गुद्वार वरिपरि सुन्निने/पिलो (फोडा) वा छेउमा असामान्य दरार छैन; नाइट्रेट सेवन नगरेको वा गम्भीर रक्तचाप कम हुने अवस्था छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for a week I have had sharp tearing pain like passing glass every time I have a bowel movement, lasting an hour afterward, with a streak of bright red blood on the tissue after a bout of constipation. You saw a small tear at the back midline of my anus.",
@@ -1380,6 +1530,15 @@
         "Completely painless (no tearing anal pain), normal hemoglobin (14.4 g/dL), no weight loss or change in stool caliber, no family history of colorectal cancer",
         "Anoscopy confirms Grade II internal hemorrhoids above the dentate line without thrombosis or ulceration",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "3 हप्तादेखि दिसा गर्दा दुखाइ बिना चम्किलो रातो रगत ट्वाइलेटको भाँडामा थोपा-थोपा खस्ने, दिसा गरेपछि आफै माथि सर्ने मांसको टुक्रा बाहिर निस्कने (प्रोल्याप्स)",
+        "पूर्ण रूपमा दुखाइ नभएको (गुद्वारमा चिरिएको जस्तो दुखाइ छैन), हिमोग्लोबिन सामान्य (14.4 g/dL), तौल घटेको वा दिसाको आकारमा परिवर्तन नभएको, कोलोरेक्टल क्यान्सरको पारिवारिक इतिहास छैन",
+        "एनोस्कोपीले दाँतेदार रेखा (डेन्टेट लाइन) माथि थ्रोम्बोसिस वा अल्सर नभएको ग्रेड II आन्तरिक अर्श (हेमोरोइड) पुष्टि गर्छ",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three weeks I have noticed painless bright red blood dripping into the toilet bowl after passing stool, with a small lump that pops out during straining and goes right back in on its own afterward. My hemoglobin is normal at 14.4.",
@@ -1455,6 +1614,14 @@
         "Severe pain with swallowing (odynophagia) and retrosternal burning discomfort on swallowing solids and liquids for 5 days in a patient with newly diagnosed HIV (CD4 count 115 cells/uL)",
         "Scrapeable creamy white plaques also visible on the posterior oropharynx; normal renal function and normal LFTs",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "नयाँ पहिचान भएको HIV (CD4 काउन्ट 115 कोष/uL) भएको बिरामीमा 5 दिनदेखि निल्दा गम्भीर दुखाइ (ओडाइनोफेजिया) र ठोस तथा तरल पदार्थ निल्दा छातीको हड्डी पछाडि जलन/पोल्ने असहजता",
+        "घाँटीको पछाडिको भागमा पनि खुरदिन मिल्ने क्रीमजस्तो सेतो दाग (प्लेक) देखिन्छ; मिर्गौलाको कार्य क्षमता र LFT सामान्य",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have HIV with a CD4 count of 115, and for five days I have had sharp pain behind my breastbone every time I swallow food or water, along with white patches in the back of my throat.",
@@ -1530,6 +1697,14 @@
         "Abrupt-onset sharp retrosternal pain on swallowing (odynophagia) waking her up this morning after swallowing a Doxycycline 100mg capsule with a small sip of water right before lying down to sleep last night",
         "Immunocompetent, HIV-negative, no prior heartburn or dysphagia, tolerating liquids carefully today without hematemesis",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "हिजो राति सुत्नु अगाडि थोरै घुट्की पानीसँग डोक्सिसाइक्लिन 100 mg क्याप्सुल निलेपछि आज बिहान निद्राबाट झस्काउने गरी अचानक सुरु भएको निल्दा छातीको हड्डी पछाडि तीक्ष्ण दुखाइ (ओडाइनोफेजिया)",
+        "प्रतिरक्षा प्रणाली सक्षम, HIV नकारात्मक, पहिले छाती पोल्ने वा निल्न गाह्रो हुने समस्या नभएको, आज रगत बान्ता नगरी सावधानीपूर्वक तरल पदार्थ सहन सकिरहेको",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, last night I swallowed my Doxycycline capsule with just a tiny sip of water right before lying flat in bed, and I woke up with sharp burning pain behind my breastbone whenever I swallow.",
@@ -1605,6 +1780,14 @@
         "Abrupt-onset profuse nausea, non-bloody vomiting (4 episodes), and abdominal cramping starting 3 hours after eating creamy pastry/ham left unrefrigerated at a picnic",
         "Completely AFEBRILE (36.8°C), no bloody stools, alert, mild dehydration; two family members who ate the same pastry developed identical vomiting within 3 hours",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "पिकनिकमा फ्रिजबाहिर राखिएको क्रीमयुक्त पेस्ट्री/हाम खाएको 3 घण्टापछि अचानक सुरु भएको अत्यधिक वाकवाकी, रगत नभएको बान्ता (4 पटक) र पेट बटारिने दुखाइ",
+        "पूर्ण रूपमा ज्वरो छैन (36.8°C), रगत मिसिएको दिसा छैन, सचेत, हल्का जलवियोजन; उही पेस्ट्री खाएका दुई परिवारजनलाई पनि 3 घण्टाभित्र उस्तै बान्ता भएको",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, three hours after eating cream pastries left out in the warm sun at a picnic, I suddenly started vomiting repeatedly with stomach cramps—and two relatives who ate the same pastry got sick at the exact same time, with no fever or bloody diarrhea.",
@@ -1680,6 +1863,14 @@
         "Bloating, audible borborygmi, flatulence, abdominal cramps, and watery non-bloody diarrhea 1–2 hours specifically after drinking milk or eating ice cream/paneer, with zero symptoms when avoiding dairy",
         "No weight loss, normal hemoglobin (13.6 g/dL), negative celiac tTG-IgA, positive hydrogen breath test (>20 ppm rise after lactose load)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "दूध पिउने वा आइसक्रिम/पनिर खाने बित्तिकै 1–2 घण्टापछि पेट फुल्ने, आन्द्रा गुड्ने आवाज सुनिने, ग्यास हुने, पेट बटारिने र रगत नभएको पातलो दिसा हुने; दुग्धजन्य पदार्थ नखाँदा कुनै लक्षण नदेखिने",
+        "तौल घटेको छैन, हिमोग्लोबिन सामान्य (13.6 g/dL), सेलियाक tTG-IgA नकारात्मक, हाइड्रोजन ब्रेथ टेस्ट सकारात्मक (ल्याक्टोज दिइएपछि >20 ppm वृद्धि)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, whenever I drink milk or eat ice cream, within an hour I get bloating, loud stomach rumbling, gas, and watery diarrhea, yet I feel completely normal with zero weight loss or anemia when I skip dairy. My hydrogen breath test was positive.",
@@ -1755,6 +1946,14 @@
         "Incidental finding of bright echogenic 'fatty liver' on abdominal ultrasound with mildly elevated ALT (64 U/L) and AST (46 U/L) (ALT > AST ratio)",
         "BMI 31.4 kg/m2, waist circumference 104 cm, prediabetes (HbA1c 6.1%), triglycerides 210 mg/dL, HDL 38 mg/dL; drinks ZERO alcohol; HBsAg, anti-HCV, ANA, ceruloplasmin, and iron studies all negative",
         "Low fibrosis risk on FIB-4 score (0.92 < 1.3); no drug allergies"
+      ],
+      "history_ne": [
+        "पेटको अल्ट्रासाउन्डमा संयोगवश चम्किलो इकोजेनिक 'फ्याटी लिभर' देखिएको, ALT (64 U/L) र AST (46 U/L) हल्का बढेको (ALT > AST अनुपात)",
+        "BMI 31.4 kg/m2, कम्मरको परिधि 104 cm, प्रिडायबिटिज (HbA1c 6.1%), ट्राइग्लिसराइड 210 mg/dL, HDL 38 mg/dL; मद्यपान बिल्कुलै गर्दैन; HBsAg, एन्टि-HCV, ANA, सेरुलोप्लाज्मिन र फलाम सम्बन्धी परीक्षण सबै नकारात्मक",
+        "FIB-4 स्कोर अनुसार फाइब्रोसिसको जोखिम कम (0.92 < 1.3); औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I never drink alcohol, yet my routine ultrasound showed a fatty liver and my liver enzymes are mildly elevated at ALT 64 and AST 46, with a low FIB-4 fibrosis score of 0.92. What is the most effective treatment to reverse this?",
@@ -1830,6 +2029,14 @@
         "Acute severe epigastric-to-back abdominal pain and vomiting for 6 hours in a man with poorly controlled diabetes and familial hypertriglyceridemia",
         "Milky lipemic serum; serum lipase 1,120 U/L, fasting triglycerides markedly elevated at 2,480 mg/dL (>1,000 mg/dL), blood glucose 290 mg/dL, normal serum calcium (9.2 mg/dL), normal anion gap (no DKA)",
         "Ultrasound shows no gallstones; drinks zero alcohol; no drug allergies"
+      ],
+      "history_ne": [
+        "खराब नियन्त्रणमा रहेको मधुमेह र पारिवारिक हाइपरट्राइग्लिसराइडेमिया भएको पुरुषमा 6 घण्टादेखि पेटको माथिल्लो भागदेखि पीठसम्म फैलिने तीव्र गम्भीर पेट दुखाइ र बान्ता",
+        "दूधजस्तो लिपिमिक सीरम; सीरम लाइपेज 1,120 U/L, खाली पेटको ट्राइग्लिसराइड उल्लेखनीय रूपमा बढेको 2,480 mg/dL (>1,000 mg/dL), रक्त शर्करा 290 mg/dL, सीरम क्याल्सियम सामान्य (9.2 mg/dL), एनायन ग्याप सामान्य (DKA छैन)",
+        "अल्ट्रासाउन्डमा पित्तथैलीमा ढुंगा छैन; मद्यपान बिल्कुलै गर्दैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have diabetes and high triglycerides, and for six hours I have had severe upper belly pain shooting into my back with vomiting. My blood serum looked milky, my lipase is 1,120, and my triglycerides are 2,480 mg/dL without gallstones.",
@@ -1905,6 +2112,14 @@
         "Early satiety after a few bites, postprandial fullness, bloating, nausea, and vomiting of undigested food eaten 6 hours earlier for 2 months in a woman with 18-year type 1 diabetes and peripheral neuropathy",
         "Upper endoscopy (EGD) ruled out mechanical gastric outlet obstruction/ulcer/mass; 4-hour solid-phase gastric emptying scintigraphy confirms markedly delayed gastric retention (42% retained at 4 hours; normal <10%)",
         "Not taking GLP-1 agonists or opioids; no movement disorder or tardive dyskinesia history; no drug allergies"
+      ],
+      "history_ne": [
+        "18 वर्षदेखि टाइप 1 मधुमेह र परिधीय न्युरोप्याथी भएको महिलामा 2 महिनादेखि केही गाँस मात्र खाँदा पनि चाँडै पेट भरिने, खाना खाएपछि पेट भरिएको महसुस, पेट फुल्ने, वाकवाकी र 6 घण्टा अगाडि खाएको नपचेको खाना बान्ता हुने",
+        "माथिल्लो ग्यास्ट्रोस्कोपी (EGD) ले पेटको निकास मार्गमा यान्त्रिक अवरोध/अल्सर/पिण्ड अस्वीकार गर्‍यो; 4 घण्टाको ठोस-चरण ग्यास्ट्रिक एम्प्टीइङ सिन्टिग्राफीले पेटमा खाना निकै ढिलो खाली हुने पुष्टि गर्छ (4 घण्टामा 42% रहन्छ; सामान्य <10%)",
+        "GLP-1 एगोनिस्ट वा ओपियोइड सेवन गरेको छैन; चाल सम्बन्धी विकार वा टार्डिभ डिस्किनेसियाको इतिहास छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have had type 1 diabetes for eighteen years, and for two months I feel stuffed after three bites of food, nauseous, and vomit undigested breakfast hours later. My upper endoscopy ruled out any blockage, and my 4-hour gastric emptying scan showed 42% food retention.",
@@ -1981,6 +2196,15 @@
         "History of open appendectomy 8 years ago; hyperactive high-pitched tinkling bowel sounds, tympanic abdomen, soft without rebound/rigidity",
         "Abdominal CT confirms adhesive mechanical small bowel obstruction with transition point in the distal ileum, dilated proximal loops (>3.5 cm), and NO strangulation, pneumatosis, or closed-loop ischemia",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "18 घण्टादेखि हरेक केही मिनेटमा नाभि वरिपरि बटारिने पेट दुखाइ, पित्त मिसिएको बान्ता, पेट फुल्ने र दिसा वा ग्यास बिल्कुलै नजाने (अब्स्टिपेसन)",
+        "8 वर्ष अगाडि खुला एपेन्डेक्टोमी भएको इतिहास; आन्द्राको आवाज बढी सक्रिय र उच्च स्वरको टिन-टिन गर्ने, पेट टाइम्पानिक, नरम र रिबाउन्ड/कठोरता छैन",
+        "पेटको CT ले टाँसिने (एडहेसिभ) यान्त्रिक सानो आन्द्राको अवरोध पुष्टि गर्छ, ट्रान्जिसन पोइन्ट टाढाको इलियममा, नजिकका आन्द्राका पासोहरू फराकिला (>3.5 cm), र स्ट्र्यान्गुलेसन, न्युमाटोसिस वा क्लोज्ड-लुप इस्केमिया छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for eighteen hours I have had waves of crampy belly pain, green bilious vomiting, bloating, and zero gas or bowel movements after having had an appendectomy years ago. My CT scan showed an adhesive small bowel obstruction without strangulation.",
@@ -2056,6 +2280,14 @@
         "Sudden-onset severe, constant throbbing perianal pain and a tender bluish-purple lump at the anal verge starting 24 hours ago after heavy weightlifting",
         "Exam confirms an acutely thrombosed external hemorrhoid (below the dentate line, somatic sensory innervation) presenting within 72 hours of symptom onset, without necrosis or systemic fever",
         "No bleeding disorder or anticoagulant therapy; no drug allergies"
+      ],
+      "history_ne": [
+        "भारी वेटलिफ्टिङ गरेपछि 24 घण्टा अगाडिदेखि अचानक सुरु भएको गम्भीर, निरन्तर गुद्वार वरिपरि धड्किने दुखाइ र गुद्वारको छेउमा दुखाइ हुने नीलो-बैजनी गाँठो",
+        "जाँचले डेन्टेट रेखा मुनि (सोमाटिक संवेदी नसा भएको) भागमा तीव्र थ्रोम्बोसिस भएको बाह्य अर्श पुष्टि गर्छ, लक्षण सुरु भएको 72 घण्टाभित्र आएको, नेक्रोसिस वा शरीरभरि ज्वरो नभएको",
+        "रक्तस्राव सम्बन्धी विकार वा रगत पातलो बनाउने औषधि सेवन छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, yesterday after heavy lifting I suddenly developed a severely painful, throbbing bluish-purple lump right outside my anus that makes sitting unbearable.",
@@ -2131,6 +2363,14 @@
         "Progressive severe throbbing perianal pain exacerbated by sitting, coughing, or defecation with fever (38.4°C) for 3 days",
         "Physical exam reveals a warm, erythematous, exquisitely tender, fluctuant 3.5 cm perianal swelling adjacent to the anal verge",
         "Immunocompetent, non-diabetic, no heart valve disease, no necrotizing soft-tissue signs; no drug allergies"
+      ],
+      "history_ne": [
+        "3 दिनदेखि बस्दा, खोक्दा वा दिसा गर्दा झन् बढ्ने क्रमिक गम्भीर गुद्वार वरिपरि धड्किने दुखाइ र ज्वरो (38.4°C)",
+        "शारीरिक जाँचमा गुद्वारको छेउमा न्यानो, रातोपन भएको, अत्यन्त दुखाइ हुने, तरल/पस जमेको जस्तो 3.5 cm गुद्वार वरिपरि सुन्निएको",
+        "प्रतिरक्षा प्रणाली सक्षम, मधुमेह नभएको, हृदयको भल्भ रोग छैन, नेक्रोटाइजिङ नरम तन्तुका लक्षण छैनन्; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three days I have had worsening throbbing pain beside my anus that makes sitting or coughing agonizing, along with a fever of 38.4°C. You found a warm, red, fluctuant pus-filled swelling next to my anal opening.",
@@ -2206,6 +2446,14 @@
         "Infrequent hard lumpy bowel movements (1–2 times/week) with straining and incomplete evacuation for 6 months, without significant abdominal pain",
         "Zero alarm features (no rectal bleeding, iron-deficiency anemia, weight loss, or family history of colon cancer); normal CBC, TSH, serum calcium, and recent normal screening colonoscopy",
         "Not taking opioids, iron, or anticholinergics; no drug allergies"
+      ],
+      "history_ne": [
+        "6 महिनादेखि हप्तामा 1–2 पटक मात्र कडा र गाँठागाँठा परेको दिसा हुने, जोर लाग्ने र दिसा पूरा ननिस्किएको महसुस हुने, उल्लेखनीय पेट दुखाइ छैन",
+        "कुनै खतराको लक्षण छैन (मलमा रगत, फलामको कमीबाट हुने रक्तअल्पता, तौल घट्ने वा कोलोन क्यान्सरको पारिवारिक इतिहास छैन); CBC, TSH, सीरम क्याल्सियम सामान्य र हालै गरिएको स्क्रिनिङ कोलोनोस्कोपी सामान्य",
+        "ओपियोइड, फलाम वा एन्टिकोलिनर्जिक औषधि सेवन गरेको छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for six months I have only had hard bowel movements once or twice a week with straining, though I have no belly pain, blood, or weight loss. My blood counts, thyroid, calcium, and recent colonoscopy are all completely normal.",
@@ -2281,6 +2529,14 @@
         "Severe constant epigastric pain radiating to the back and vomiting starting 12 hours after a heavy alcohol binge in a man who drinks 8–10 drinks daily",
         "Serum lipase 1,640 U/L; also exhibiting early alcohol withdrawal signs (coarse hand tremor, diaphoresis, anxiety, tachycardia 114 bpm, BP 148/92 mmHg)",
         "Alert and oriented, normal bilirubin/ultrasound (no gallstones); no drug allergies"
+      ],
+      "history_ne": [
+        "दैनिक 8–10 पेय मद्यपान गर्ने पुरुषमा भारी मद्यपानपछि 12 घण्टामा सुरु भएको पीठसम्म फैलिने गम्भीर निरन्तर पेटको माथिल्लो भागको दुखाइ र बान्ता",
+        "सीरम लाइपेज 1,640 U/L; साथै मद्यपान बन्द गर्दा देखिने प्रारम्भिक लक्षणहरू (हात काँप्ने, पसिना आउने, चिन्ता, धड्कन बढ्ने 114 bpm, BP 148/92 mmHg) देखिएको",
+        "सचेत र समय-स्थान सम्बन्धी ज्ञान ठीक, बिलिरुबिन/अल्ट्रासाउन्ड सामान्य (पित्तथैलीमा ढुंगा छैन); औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I drink heavily every day, and twelve hours after a binge I developed severe upper belly pain shooting into my back, vomiting, shaking hands, sweating, and a racing heart. My lipase is 1,640 and my ultrasound showed no gallstones.",
@@ -2356,6 +2612,14 @@
         "Postprandial epigastric fullness, mild burning discomfort, and early satiety for 6 weeks in a 34-year-old woman",
         "Zero alarm features: age <60 years, no dysphagia, no persistent vomiting, no GI bleeding/melena, no unintentional weight loss, no family history of upper GI malignancy, normal hemoglobin (13.4 g/dL)",
         "Not taking NSAIDs or Aspirin; no drug allergies"
+      ],
+      "history_ne": [
+        "34 वर्षीया महिलामा 6 हप्तादेखि खाना खाएपछि पेटको माथिल्लो भाग भरिएको महसुस, हल्का पोल्ने असहजता र चाँडै पेट भरिने",
+        "कुनै खतराको लक्षण छैन: उमेर <60 वर्ष, निल्न गाह्रो हुने समस्या छैन, लगातार बान्ता छैन, GI रक्तस्राव/कालो दिसा छैन, अनजानमा तौल घटेको छैन, माथिल्लो GI क्यान्सरको पारिवारिक इतिहास छैन, हिमोग्लोबिन सामान्य (13.4 g/dL)",
+        "NSAID वा एस्पिरिन सेवन गरेको छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for six weeks I have had mild upper stomach burning and fullness after meals. I am thirty-four years old, take no painkillers, have normal hemoglobin, and have zero vomiting, weight loss, swallowing trouble, or dark stools.",
@@ -2431,6 +2695,14 @@
         "New-onset epigastric pain, progressive early satiety, and 7 kg unintentional weight loss over 2 months in a 66-year-old man",
         "Laboratory tests reveal new microcytic iron-deficiency anemia (Hb 10.2 g/dL, MCV 73 fL, ferritin 11 ng/mL); hemodynamically stable without acute hematemesis",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "66 वर्षीय पुरुषमा नयाँ सुरु भएको पेटको माथिल्लो भागको दुखाइ, बढ्दै गएको चाँडै पेट भरिने समस्या र 2 महिनामा अनजानमा 7 kg तौल घटेको",
+        "प्रयोगशाला परीक्षणले नयाँ माइक्रोसाइटिक फलामको कमीबाट हुने रक्तअल्पता देखाउँछ (Hb 10.2 g/dL, MCV 73 fL, फेरिटिन 11 ng/mL); तीव्र रगत बान्ता नभई रक्तप्रवाह स्थिर",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am sixty-six years old and over the past two months developed new upper stomach pain, feeling full after a few bites, seven kilos of unintentional weight loss, and new iron-deficiency anemia with a hemoglobin of 10.2.",
@@ -2506,6 +2778,14 @@
         "Progressive difficulty swallowing BOTH solids AND liquids simultaneously from onset for 9 months, accompanied by regurgitation of bland undigested food/saliva when lying flat and 5 kg weight loss",
         "Upper endoscopy ruled out mechanical tumor/stricture (pseudoachalasia excluded); barium esophagram shows a dilated esophagus tapering smoothly to a distal 'bird-beak' narrowing at the gastroesophageal junction, and high-resolution esophageal manometry confirms aperistalsis with impaired lower esophageal sphincter (LES) relaxation",
         "Good surgical candidate; no drug allergies"
+      ],
+      "history_ne": [
+        "9 महिनादेखि सुरुदेखि नै ठोस र तरल दुवै निल्न क्रमिक रूपमा गाह्रो हुने, साथै सुतेको बेला नपचेको खाना/थुक फर्केर आउने र 5 kg तौल घटेको",
+        "माथिल्लो इन्डोस्कोपीले यान्त्रिक पिण्ड/सङ्कुचन अस्वीकार गर्‍यो (स्युडोएकालासिया बाहेक); बेरियम इसोफेग्राममा खाद्यनली फराकिलो भई ग्यास्ट्रोइसोफेजियल जंक्सनमा सहज रूपमा साँगुरिँदै 'चराको चुचुरो' जस्तो देखिन्छ, र हाई-रेजोल्युसन इसोफेजियल म्यानोमेट्रीले खाद्यनलीमा क्रमबद्ध संकुचन नहुने (एपेरिस्टाल्सिस) र तल्लो इसोफेजियल स्फिन्क्टर (LES) शिथिल हुन कमी भएको पुष्टि गर्छ",
+        "शल्यक्रियाका लागि उपयुक्त उम्मेदवार; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for nine months I have had trouble swallowing both solid food and water right from the start, with undigested food coming back up at night. My endoscopy ruled out cancer, my barium swallow showed a 'bird-beak' narrowing, and manometry confirmed achalasia.",
@@ -2581,6 +2861,14 @@
         "10-year history of untreated chronic heartburn/GERD; over the past 4 months developed progressive dysphagia specifically to SOLID foods (meat, bread) while liquids pass easily, with no significant weight loss",
         "Upper endoscopy (EGD) reveals a smooth, concentric, benign-appearing distal peptic esophageal stricture with healed esophagitis; multiple biopsies negative for dysplasia or adenocarcinoma",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "10 वर्षदेखि उपचार नगरिएको दीर्घकालीन छाती पोल्ने/GERD; पछिल्लो 4 महिनामा विशेष गरी ठोस खाना (मासु, रोटी) निल्न क्रमिक रूपमा गाह्रो हुने, तरल पदार्थ सजिलै निल्न सक्ने, उल्लेखनीय तौल घटेको छैन",
+        "माथिल्लो इन्डोस्कोपी (EGD) ले टाढाको भागमा चिकना, गोलाकार, सौम्य देखिने पेप्टिक इसोफेजियल सङ्कुचन र निको भइसकेको इसोफेजाइटिस देखाउँछ; धेरै बायोप्सीहरू डिस्प्लेसिया वा एडेनोकार्सिनोमाका लागि नकारात्मक",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after ten years of chronic heartburn, over the past four months solid foods like meat and bread started sticking in my lower chest while liquids go down easily. My upper endoscopy and biopsies confirmed a benign peptic esophageal stricture with no cancer.",
@@ -2656,6 +2944,14 @@
         "12-year history of chronic GERD; screening upper endoscopy revealed a 3.5 cm salmon-colored columnar mucosal tongue extending above the gastroesophageal junction",
         "Four-quadrant Seattle protocol esophageal biopsies confirm specialized intestinal metaplasia with goblet cells (Barrett's esophagus) and NO dysplasia",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "12 वर्षदेखि दीर्घकालीन GERD; स्क्रिनिङ माथिल्लो इन्डोस्कोपीले ग्यास्ट्रोइसोफेजियल जंक्सन माथि 3.5 cm साल्मन रङको स्तम्भकार श्लेष्मा जिब्रोजस्तो भाग देखायो",
+        "चारै तर्फको सिएटल प्रोटोकल अनुसार गरिएको इसोफेजियल बायोप्सीले गोब्लेट कोषिका सहित विशेष आन्द्रा मेटाप्लासिया (ब्यारेट्स इसोफेगस) पुष्टि गर्छ र डिस्प्लेसिया छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have had chronic acid reflux for twelve years, and my screening upper endoscopy showed salmon-colored lining in my lower esophagus. My pathology report confirmed Barrett's esophagus with goblet cells and NO dysplasia.",
@@ -2731,6 +3027,14 @@
         "Intermittent solid-food dysphagia and an episode of chicken bolus food impaction in a 25-year-old atopic man with allergic rhinitis and asthma",
         "Upper endoscopy shows concentric mucosal rings ('trachealization / feline esophagus'), longitudinal linear furrows, and white exudates; esophageal biopsies show >15 eosinophils per high-power field (>=15 eos/HPF) unresponsive to prior PPI",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "एलर्जिक राइनाइटिस र दम भएको 25 वर्षीय एटोपिक पुरुषमा रही-रही ठोस खाना निल्न गाह्रो हुने र एक पटक कुखुराको मासुको टुक्रा खाद्यनलीमा अड्किएको (फुड इम्प्याक्सन)",
+        "माथिल्लो इन्डोस्कोपीमा गोलाकार श्लेष्मा रिंग (ट्राकियलाइजेसन/बिरालोको इसोफेगस जस्तो), लम्बवत रेखीय खोपिल्टा र सेतो स्राव देखिन्छ; इसोफेजियल बायोप्सीमा प्रति हाई-पावर फिल्ड >15 इओसिनोफिल (>=15 इओसिनोफिल/HPF) देखिन्छ, अघिल्लो PPI उपचारले सुधार नभएको",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "मौसमी एलर्जीजन्य राइनाइटिस र बाल्यकालको दम (अस्थमा)"
       ]
     },
     "dialogue": "Doctor, I have asthma and seasonal allergies, and for a year solid foods like chicken occasionally get stuck in my esophagus. My upper endoscopy showed concentric 'tracheal' rings and linear furrows, with biopsies confirming 32 eosinophils per high-power field.",
@@ -2806,6 +3110,14 @@
         "Unexplained chronic hepatitis/transaminitis (ALT 142 U/L, AST 128 U/L), mild dysarthria, and wing-beating hand tremor in a 19-year-old man",
         "Slit-lamp eye exam reveals bilateral golden-brown corneal Kayser-Fleischer rings; serum ceruloplasmin markedly low (9 mg/dL; normal 20–40 mg/dL), 24-hour urinary copper markedly elevated (280 mcg/24h)",
         "Coombs-negative hemolytic anemia (Hb 10.6 g/dL), viral hepatitis A/B/C and ANA negative; no drug allergies"
+      ],
+      "history_ne": [
+        "19 वर्षीय पुरुषमा अज्ञात कारणको दीर्घकालीन हेपाटाइटिस/ट्रान्सएमिनाइटिस (ALT 142 U/L, AST 128 U/L), हल्का उच्चारण गडबडी (डिसआर्थ्रिया) र हात पखेटा हाने जस्तो कम्पन",
+        "स्लिट-ल्याम्प आँखा जाँचले दुवै आँखाको कोर्नियामा सुनौलो-खैरो काइजर-फ्लाइसर रिंग देखाउँछ; सीरम सेरुलोप्लाज्मिन उल्लेखनीय रूपमा कम (9 mg/dL; सामान्य 20–40 mg/dL), 24 घण्टाको पिसाबमा तामा उल्लेखनीय रूपमा बढी (280 mcg/24 h)",
+        "कुम्ब्स नकारात्मक हेमोलिटिक रक्तअल्पता (Hb 10.6 g/dL), भाइरल हेपाटाइटिस A/B/C र ANA नकारात्मक; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am nineteen years old and have unexplained liver inflammation, slurred speech, and a hand tremor. My eye exam found golden-brown Kayser-Fleischer rings, my serum ceruloplasmin is very low at 9 mg/dL, and my 24-hour urine copper is high.",
@@ -2881,6 +3193,14 @@
         "Chronic fatigue, arthralgias in the 2nd and 3rd metacarpophalangeal (MCP) joints, bronze-gray skin hyperpigmentation, newly diagnosed diabetes, and mild hepatomegaly",
         "Transferrin saturation markedly elevated at 78% (>45%), serum ferritin 1,420 ng/mL, mildly elevated ALT (74 U/L), and homozygous HFE C282Y mutation confirmed",
         "Hemoglobin 15.6 g/dL (not anemic); no drug allergies"
+      ],
+      "history_ne": [
+        "दीर्घकालीन थकान, दोस्रो र तेस्रो मेटाकार्पोफेलेन्जियल (MCP) जोर्नीमा दुखाइ, काँसा-खैरो छालाको हाइपरपिग्मेन्टेसन, नयाँ पहिचान भएको मधुमेह र हल्का कलेजो बढेको",
+        "ट्रान्सफेरिन स्याचुरेसन उल्लेखनीय रूपमा बढेको 78% (>45%), सीरम फेरिटिन 1,420 ng/mL, ALT हल्का बढेको (74 U/L), र होमोजाइगस HFE C282Y म्युटेसन पुष्टि भएको",
+        "हिमोग्लोबिन 15.6 g/dL (रक्तअल्पता छैन); औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have fatigue, aching knuckles in my index and middle fingers, darkened bronze skin, new diabetes, and mild liver enzyme elevation. My transferrin saturation is 78%, ferritin is 1,420, hemoglobin is 15.6, and genetic testing confirmed HFE C282Y hemochromatosis.",
@@ -2956,6 +3276,14 @@
         "Fatigue, arthralgias, mild scleral icterus, and marked hepatocellular transaminitis (ALT 640 U/L, AST 580 U/L, total bilirubin 3.2 mg/dL, INR 1.2) for 6 weeks in a woman with autoimmune hypothyroidism",
         "Viral hepatitis A/B/C/E negative, zero alcohol or hepatotoxic drug exposure; positive ANA (1:640), positive anti-smooth muscle antibody (ASMA 1:320), markedly elevated serum IgG (2,950 mg/dL), and liver biopsy showing lymphoplasmacytic interface hepatitis",
         "Normal TPMT enzyme activity; no drug allergies"
+      ],
+      "history_ne": [
+        "स्वप्रतिरक्षा हाइपोथाइरोइडिज्म भएको महिलामा 6 हप्तादेखि थकान, जोर्नी दुखाइ, आँखाको सेतो भागमा हल्का कमला र उल्लेखनीय हेपाटोसेलुलर ट्रान्सएमिनाइटिस (ALT 640 U/L, AST 580 U/L, कुल बिलिरुबिन 3.2 mg/dL, INR 1.2)",
+        "भाइरल हेपाटाइटिस A/B/C/E नकारात्मक, मद्यपान वा कलेजोमा विषालु असर गर्ने औषधिको सम्पर्क बिल्कुलै छैन; ANA सकारात्मक (1:640), एन्टि-स्मुथ मसल एन्टिबडी सकारात्मक (ASMA 1:320), सीरम IgG उल्लेखनीय रूपमा बढेको (2,950 mg/dL), र कलेजो बायोप्सीमा लिम्फोप्लाज्मासाइटिक इन्टरफेस हेपाटाइटिस",
+        "TPMT इन्जाइमको सक्रियता सामान्य; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have autoimmune thyroid disease and for six weeks have had fatigue, joint aches, mild yellow eyes, and liver enzymes around 600, with negative viral hepatitis tests. My ANA, anti-smooth muscle antibody, and IgG are high, and my liver biopsy confirmed interface hepatitis.",
@@ -3032,6 +3360,15 @@
         "Cholestatic liver panel: Alkaline Phosphatase markedly elevated at 485 U/L (>3x ULN), GGT 390 U/L, total bilirubin 1.3 mg/dL, ALT 54 U/L; abdominal ultrasound shows normal non-dilated bile ducts (extrahepatic obstruction excluded)",
         "Strongly positive Antimitochondrial Antibody (AMA >1:320) and elevated serum IgM (Primary Biliary Cholangitis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "माथिल्लो पलकमा जान्थेलास्मा भएको 51 वर्षीया महिलामा 5 महिनादेखि क्रमिक रूपमा सुरु भएको शरीरभरि चिलाउने (रातमा बढी हुने तीव्र चिलाहट) र थकान",
+        "कोलेस्टेटिक कलेजो प्यानल: अल्कालाइन फस्फेटेज उल्लेखनीय रूपमा बढेको 485 U/L (>3 गुणा ULN), GGT 390 U/L, कुल बिलिरुबिन 1.3 mg/dL, ALT 54 U/L; पेटको अल्ट्रासाउन्डमा पित्त नलीहरू सामान्य र फराकिलो नभएको (बाह्य पित्त नली अवरोध बाहेक)",
+        "एन्टिमाइटोकन्ड्रियल एन्टिबडी बलियो सकारात्मक (AMA >1:320) र सीरम IgM बढेको (प्राइमरी बिलियरी कोलान्जाइटिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am fifty-one and for five months have had relentless all-over itching worse at night and fatigue, with yellowish cholesterol deposits on my eyelids. My alkaline phosphatase is 485, my bile ducts are normal on ultrasound, and my antimitochondrial antibody test is strongly positive.",
@@ -3107,6 +3444,14 @@
         "Known ulcerative colitis in remission; presents with 3 months of mild pruritus, fatigue, and persistently elevated Alkaline Phosphatase (390 U/L) and GGT (310 U/L) with total bilirubin 1.5 mg/dL",
         "Antimitochondrial antibody (AMA) negative; Magnetic Resonance Cholangiopancreatography (MRCP) demonstrates multifocal strictures and saccular dilations ('beads-on-a-string' appearance) of intrahepatic and extrahepatic bile ducts without dominant stricture or cholangitis",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "रिमिसनमा रहेको अल्सरेटिभ कोलाइटिस भएको; 3 महिनादेखि हल्का चिलाहट, थकान, र लगातार बढेको अल्कालाइन फस्फेटेज (390 U/L) र GGT (310 U/L) सहित कुल बिलिरुबिन 1.5 mg/dL",
+        "एन्टिमाइटोकन्ड्रियल एन्टिबडी (AMA) नकारात्मक; चुम्बकीय अनुनाद कोलान्जियोप्यान्क्रियाटोग्राफी (MRCP) ले कलेजोभित्र र बाहिरका पित्त नलीहरूमा धेरै ठाउँमा सङ्कुचन र थैलीजस्तो फराकिलोपन ('डोरीमा मोती' जस्तो देखिने) देखाउँछ, प्रमुख सङ्कुचन वा कोलान्जाइटिस नभएको",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have ulcerative colitis and over three months developed mild itching, fatigue, and elevated alkaline phosphatase of 390, with a negative antimitochondrial antibody test. My MRCP bile duct scan showed alternating strictures and dilations like 'beads on a string'.",
@@ -3182,6 +3527,14 @@
         "Compensated cirrhosis (Child-Pugh Class A) undergoing screening upper endoscopy, which found medium-to-large Grade 2–3 esophageal varices with red wale marks, with NO history of prior GI bleeding",
         "No asthma/COPD, no bradycardia (HR 82 bpm), BP 124/76 mmHg, no refractory ascites or hypotension",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "क्षतिपूर्ति भएको सिरोसिस (चाइल्ड-पुघ वर्ग A) का बिरामीमा स्क्रिनिङ माथिल्लो इन्डोस्कोपी गर्दा रातो निशान (रेड वेल मार्क) सहित मध्यमदेखि ठूलो ग्रेड 2–3 को इसोफेजियल भेरिसिस देखिएको, पहिले GI रक्तस्रावको इतिहास छैन",
+        "दम/COPD छैन, धड्कन कम हुने (ब्राडिकार्डिया) छैन (HR 82 bpm), BP 124/76 mmHg, उपचार नमान्ने जलोदर वा रक्तचाप कम हुने अवस्था छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have compensated liver cirrhosis and have never vomited blood, but my screening upper endoscopy found medium-to-large esophageal varices with red wale marks. My blood pressure is 124 over 76 and my heart rate is 82—how do we prevent a first variceal bleed?",
@@ -3257,6 +3610,14 @@
         "History of recurrent alcoholic pancreatitis (sober for 2 years); presents with chronic epigastric pain, 7 kg weight loss, and bulky, pale, greasy, foul-smelling floating stools with oil droplets in the toilet bowl (steatorrhea) for 4 months",
         "Abdominal CT shows diffuse pancreatic parenchymal calcifications and dilated beaded main pancreatic duct; fecal elastase-1 markedly low (<50 mcg/g; normal >200 mcg/g) confirming severe exocrine pancreatic insufficiency (EPI)",
         "HbA1c 6.6% (screening for pancreatogenic Type 3c diabetes); no drug allergies"
+      ],
+      "history_ne": [
+        "दोहोरिने मद्यपानजन्य प्यान्क्रियाटाइटिसको इतिहास (2 वर्षदेखि मद्यपान बन्द); 4 महिनादेखि दीर्घकालीन पेटको माथिल्लो भागको दुखाइ, 7 kg तौल घटेको, र ठूला, फिक्का, चिल्लो, गन्ध आउने, पानीमा तैरिने दिसा (स्टिएटोरिया) साथै ट्वाइलेटको भाँडामा तेलका थोपाहरू",
+        "पेटको CT ले प्यान्क्रियसमा फैलिएको क्याल्सिफिकेसन र फराकिलो, मोतीजस्तो देखिने मुख्य प्यान्क्रियाटिक नली देखाउँछ; फेकल इलास्टेज-1 उल्लेखनीय रूपमा कम (<50 mcg/g; सामान्य >200 mcg/g) भई गम्भीर बहिःस्रावी प्यान्क्रियाटिक अपर्याप्तता (EPI) पुष्टि गर्छ",
+        "HbA1c 6.6% (प्यान्क्रियाटोजेनिक टाइप ३सी मधुमेहको स्क्रिनिङ); औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I had recurrent pancreatitis years ago and quit drinking, and over four months I lost seven kilos and pass bulky, pale, greasy floating stools with oil droplets. My CT showed pancreatic calcifications and my fecal elastase test is below 50.",
@@ -3332,6 +3693,14 @@
         "Marked postprandial abdominal bloating within 30–60 minutes of eating, excessive flatulence, watery diarrhea, and macrocytic vitamin B12 deficiency (B12 145 pg/mL, normal folate) following prior small-bowel resection/stricturing Crohn's surgery",
         "Glucose/lactulose hydrogen-methane breath test demonstrates an early >=20 ppm hydrogen rise within 60 minutes (confirming Small Intestinal Bacterial Overgrowth — SIBO); celiac tTG-IgA negative",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "पहिले सानो आन्द्राको शल्यक्रिया/सङ्कुचन भएको क्रोन्स रोगको शल्यक्रिया भएपछि खाना खाएको 30–60 मिनेटभित्रै उल्लेखनीय पेट फुल्ने, अत्यधिक ग्यास हुने, पातलो दिसा, र म्याक्रोसाइटिक भिटामिन B12 कमी (B12 145 pg/mL, फोलेट सामान्य)",
+        "ग्लुकोज/ल्याक्टुलोज हाइड्रोजन-मिथेन ब्रेथ टेस्टमा 60 मिनेटभित्रै >=20 ppm हाइड्रोजन वृद्धि देखिएको (सानो आन्द्रामा ब्याक्टेरियाको अत्यधिक वृद्धि — SIBO पुष्टि); सेलियाक tTG-IgA नकारात्मक",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after prior small-bowel surgery I developed severe bloating right after meals, excessive gas, watery diarrhea, and low vitamin B12 with normal folate. My hydrogen breath test showed an early rise confirming small intestinal bacterial overgrowth.",
@@ -3407,6 +3776,14 @@
         "Sudden-onset mild-to-moderate crampy left lower quadrant abdominal pain followed within 12 hours by bright red/maroon bloody diarrhea in a 73-year-old man with atherosclerosis and recent dehydration",
         "Soft abdomen with mild LLQ tenderness and NO peritoneal rebound or guarding; WBC 13,200/uL, normal serum lactate (1.3 mmol/L); contrast CT shows segmental colonic wall thickening at the splenic flexure ('watershed' Griffith's point) with patent mesenteric arteries",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "एथेरोस्क्लेरोसिस र हालै जलवियोजन भएको 73 वर्षीय पुरुषमा अचानक सुरु भएको हल्कादेखि मध्यम बटारिने पेटको बायाँ तल्लो भागको दुखाइ, त्यसपछि 12 घण्टाभित्र चम्किलो रातो/गाढा रातो रगत मिसिएको पातलो दिसा",
+        "पेट नरम, बायाँ तल्लो भागमा हल्का दुखाइ, तर पेरिटोनियल रिबाउन्ड वा गार्डिङ छैन; WBC 13,200/uL, सीरम ल्याक्टेट सामान्य (1.3 mmol/L); कन्ट्रास्ट CT ले प्लिहाको मोड़ (स्प्लेनिक फ्लेक्सर, 'वाटरशेड' ग्रिफिथ पोइन्ट) मा खण्डीय रूपमा कोलोनको भित्ता बाक्लो भएको देखाउँछ, मेसेन्टेरिक धमनीहरू खुला छन्",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am seventy-three and yesterday after getting dehydrated I had sudden left-sided belly cramps followed by maroon bloody stools, though my belly is soft without severe guarding and my lactate is normal. My CT scan showed segmental swelling at the splenic flexure.",
@@ -3482,6 +3859,14 @@
         "Sudden-onset excruciating, agonizing periumbilical abdominal pain for 3 hours in a 76-year-old woman with untreated atrial fibrillation",
         "Striking physical exam discrepancy: 'pain far out of proportion to physical exam' (abdomen is completely soft, non-distended, without rebound or guarding despite severe agony)",
         "Elevated serum lactate (4.6 mmol/L), WBC 19,200/uL, D-dimer markedly elevated; no drug allergies"
+      ],
+      "history_ne": [
+        "उपचार नगरिएको एट्रियल फिब्रिलेसन भएको 76 वर्षीया महिलामा 3 घण्टादेखि अचानक सुरु भएको असह्य, अत्यन्त कष्टदायक नाभि वरिपरि पेट दुखाइ",
+        "शारीरिक जाँचसँगै उल्लेखनीय विसङ्गति: 'जाँचको तुलनामा दुखाइ निकै बढी' (गम्भीर दुखाइका बाबजुद पेट पूर्ण रूपमा नरम, नफुलेको, रिबाउन्ड वा गार्डिङ छैन)",
+        "सीरम ल्याक्टेट बढेको (4.6 mmol/L), WBC 19,200/uL, डी-डाइमर उल्लेखनीय रूपमा बढेको; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, three hours ago my grandmother—who has irregular atrial fibrillation—suddenly developed agonizing belly pain around her navel, yet her belly feels completely soft when examined and her blood lactate is 4.6.",
@@ -3557,6 +3942,14 @@
         "Accidentally swallowed a 20 mm lithium coin/button battery 1 hour ago; now complaining of retrosternal chest discomfort and difficulty swallowing saliva",
         "Chest X-ray shows a round radiopaque foreign body lodged in the mid-esophagus with a characteristic 'double-ring' / 'halo' step-off sign on AP view",
         "Airway patent without stridor; no drug allergies"
+      ],
+      "history_ne": [
+        "1 घण्टा अगाडि संयोगवश 20 mm लिथियम सिक्का/बटन ब्याट्री निलेको; अहिले छातीको हड्डी पछाडि असहजता र थुक निल्न गाह्रो भएको गुनासो",
+        "छातीको एक्स-रेले खाद्यनलीको मध्य भागमा अड्किएको गोलाकार रेडियोपेक विदेशी वस्तु देखाउँछ, AP भ्युमा विशेष 'डबल-रिंग'/'हेलो' स्टेप-अफ संकेत",
+        "श्वासमार्ग खुला छ, स्ट्रिडर छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, an hour ago I accidentally swallowed a flat round lithium button battery while holding it between my lips, and now it feels stuck behind my breastbone with trouble swallowing saliva. My chest X-ray showed a double-ring coin battery lodged in my esophagus.",
@@ -3632,6 +4025,14 @@
         "Asymptomatic 46-year-old man presenting for routine preventive health checkup asking when and how to screen for colorectal cancer",
         "Average risk: completely asymptomatic (no rectal bleeding, no change in bowel habits, no weight loss, normal hemoglobin 14.8 g/dL), no personal history of IBD or polyps, and no family history of colorectal cancer or advanced adenomas",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "लक्षण नभएको 46 वर्षीय पुरुष नियमित स्वास्थ्य जाँचका लागि आएका, कोलोरेक्टल क्यान्सरको स्क्रिनिङ कहिले र कसरी गर्ने भनी सोधिरहेका",
+        "सामान्य जोखिम: पूर्ण रूपमा लक्षण नभएको (गुद्वारबाट रगत छैन, दिसाको बानीमा परिवर्तन छैन, तौल घटेको छैन, हिमोग्लोबिन सामान्य 14.8 g/dL), IBD वा पोलिपको व्यक्तिगत इतिहास छैन, र कोलोरेक्टल क्यान्सर वा उन्नत एडेनोमाको पारिवारिक इतिहास छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I just turned forty-six, feel completely healthy with normal bowel habits and blood counts, and have no family history of colon cancer or polyps. Should I start colorectal cancer screening now, and what are my first-line options?",
@@ -3707,6 +4108,14 @@
         "Acute-onset watery non-bloody diarrhea (5 episodes/day), nausea, and 2 episodes of vomiting for 24 hours after caring for a family member with a similar 2-day stomach bug",
         "Afebrile to low-grade temperature (37.4°C), no blood or mucus in stool, alert, moist mucous membranes, tolerating small sips of liquids (mild/no severe dehydration)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "उस्तै 2 दिनको पेटको रोग भएको परिवारजनको हेरचाह गरेपछि 24 घण्टादेखि अचानक सुरु भएको पातलो, रगत नभएको दिसा (दिनमा 5 पटक), वाकवाकी र 2 पटक बान्ता",
+        "ज्वरो छैन वा हल्का बढेको (37.4°C), दिसामा रगत वा स्लेष्मा छैन, सचेत, श्लेष्मा झिल्ली ओसिलो, थोरै-थोरै घुट्की तरल पदार्थ सहन सकिरहेको (हल्का/गम्भीर जलवियोजन छैन)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, since yesterday I have had watery non-bloody diarrhea five times and vomited twice after taking care of my sister who had a two-day stomach virus. I have no high fever or blood in my stool and can keep small sips of water down.",

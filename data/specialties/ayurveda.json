@@ -24,6 +24,14 @@
         "Amlapitta (Hyperacidity & sour belching)",
         "Pitta-dominant Prakriti",
         "Eats spicy fried foods late at night"
+      ],
+      "history_ne": [
+        "अम्लपित्त (पेटको एसिड बढ्ने र अमिलो डकार आउने)",
+        "पित्त प्रधान प्रकृति",
+        "राति ढिलो पिरो र तारेको/भुटेको खाना खाने"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have burning acidity in my chest, sour burps, and heaviness after eating spicy food. I prefer an Ayurvedic treatment.",
@@ -97,6 +105,13 @@
       "history": [
         "Dry irritating cough and throat tickle for 4 days",
         "No high fever, clear chest on auscultation"
+      ],
+      "history_ne": [
+        "४ दिनदेखि सुख्खा चिढ्याउने खोकी र घाँटीमा चिलाउने",
+        "उच्च ज्वरो छैन, छाती सुन्दा (स्टेथोस्कोपले) सफा छ"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "I have had a dry, tickly cough and scratchy throat since the weather changed. No fever or chest pain—can you give me an Ayurvedic remedy?",
@@ -171,6 +186,14 @@
         "Chronic constipation (Vibandha) and hard stools for months",
         "Vata-dominant senior",
         "No red-flag weight loss or rectal bleeding"
+      ],
+      "history_ne": [
+        "महिनादेखि दीर्घकालीन कब्जियत (विबन्ध) र कडा दिसा",
+        "वात प्रधान वृद्ध व्यक्ति",
+        "चेतावनी दिने तौल घट्ने वा गुदद्वारबाट रगत बग्ने छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my digestion is sluggish and I pass hard, dry stools every two or three days. I want a gentle, non-habit-forming Ayurvedic medicine.",
@@ -245,6 +268,15 @@
         "Burning epigastrium and sour belching after spicy late-night meals",
         "Works rotating night shifts; drinks 4–5 cups of milk tea daily",
         "No dysphagia, vomiting of blood, or black stools"
+      ],
+      "history_ne": [
+        "३ महिनादेखि अम्लपित्त (दीर्घकालीन ग्यास्ट्राइटिस)",
+        "राति ढिलो पिरो खाना खाएपछि नाभिमाथि जलन र अमिलो डकार आउने",
+        "पालैपालो रात्रि पालीमा काम गर्ने; दैनिक ४–५ कप दूध चिया पिउने",
+        "निल्न गाह्रो हुने, रगत मिसिएको बान्ता वा कालो दिसा छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my stomach burns and I keep getting sour burps, especially after eating late at night after my shift. There is no vomiting or black stool. Please give me an Ayurvedic medicine for this acidity.",
@@ -328,6 +360,15 @@
         "Retrosternal burning and sour regurgitation on bending forward or lying down after dinner",
         "Hoarse voice in the morning; no chest pain, dysphagia, or weight loss",
         "Symptoms worsen after late spicy meals and tea"
+      ],
+      "history_ne": [
+        "२ महिनादेखि रिफ्लक्स (GERD) सहितको अम्लपित्त",
+        "रातको खानापछि अगाडि झुक्दा वा सुत्दा छातीको हड्डी पछाडि जलन र अमिलो पानी मुखमा आउने",
+        "बिहान भासिएको आवाज; छाती दुख्ने, निल्न गाह्रो हुने वा तौल घट्ने छैन",
+        "राति ढिलो पिरो खाना र चिया पिएपछि लक्षण बिग्रने"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I get a burning sensation behind my breastbone and sour water comes up my throat when I bend forward or lie down after dinner. My voice is hoarse every morning. There is no chest pain or trouble swallowing.",
@@ -410,6 +451,15 @@
         "Loose stools with mucus 3–4 times in the morning, relieved by passing stool",
         "Symptoms worsen with stress, milk, and cold foods",
         "No blood in stool, fever, or weight loss"
+      ],
+      "history_ne": [
+        "६ महिनादेखि ग्रहणी (पखालासहितको IBS)",
+        "बिहान ३–४ पटक सिंगान मिसिएको पातलो दिसा, दिसा गरेपछि आराम",
+        "तनाव, दूध र चिसो खानासँग लक्षण बिग्रने",
+        "दिसामा रगत, ज्वरो वा तौल घट्ने छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, every morning I pass loose stools with sticky mucus three or four times, and I feel unfinished even after going. It gets worse when I am tense or drink milk. There is no blood or fever.",
@@ -493,6 +543,15 @@
         "Bulky, greasy stools, bloating, and 4 kg weight loss",
         "Weakness, coated tongue, and poor appetite",
         "No blood in stool, fever, or night sweats; Hb 10.8 g/dL"
+      ],
+      "history_ne": [
+        "५ महिनादेखि दीर्घकालीन खाद्य पदार्थ नसोसिने (मालएब्जर्प्सन) सहितको ग्रहणी",
+        "ठूला र चिल्लो दिसा, पेट फुल्ने र ४ kg तौल घट्ने",
+        "कमजोरी, जिब्रोमा सेतो लेप र भोक नलाग्ने",
+        "दिसामा रगत, ज्वरो वा रातमा पसिना आउने छैन; Hb १०.८ g/dL"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for five months my stools have been bulky and greasy, my belly bloats after every meal, and I have lost about four kilos. I feel weak and have no appetite. Please help my digestion.",
@@ -576,6 +635,15 @@
         "Hard pellets alternating with mucus, bloating, and incomplete evacuation",
         "Worse in winter and with dry cold foods; no blood or weight loss",
         "Takes very little water and sits for long hours driving"
+      ],
+      "history_ne": [
+        "१ वर्षदेखि वातज ग्रहणी (कब्जियत प्रधान IBS)",
+        "कडा साना दानादार दिसा र सिंगान पालैपालो, पेट फुल्ने र दिसा पूरै ननिस्किएको महसुस",
+        "जाडोमा र सुख्खा चिसो खानासँग बिग्रने; रगत वा तौल घट्ने छैन",
+        "धेरै कम पानी पिउने र लामो समय गाडी चलाएर बस्ने"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I pass small hard lumps like goat droppings, sometimes with mucus, and my stomach feels bloated and never fully empty. Cold weather makes it worse. Please give me something gentle for this constipation.",
@@ -659,6 +727,15 @@
         "Hard stool every 3–4 days with straining and incomplete evacuation",
         "Low water intake and long sitting; walks less than 10 minutes a day",
         "No rectal bleeding, weight loss, or thyroid symptoms"
+      ],
+      "history_ne": [
+        "४ महिनादेखि विबन्ध (कब्जियत)",
+        "हरेक ३–४ दिनमा कडा दिसा, जोर लाग्ने र दिसा पूरै ननिस्किएको महसुस",
+        "पानी कम पिउने र लामो समय बस्ने; दिनमा १० मिनेटभन्दा कम हिँड्ने",
+        "गुदद्वारबाट रगत बग्ने, तौल घट्ने वा थाइरोइडका लक्षण छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I pass a hard stool only once every three or four days and have to strain a lot. I sit most of the day and drink very little water. Is there a gentle Ayurvedic medicine that will not become a habit?",
@@ -741,6 +818,15 @@
         "Painless bright red bleeding with hard stools and a prolapsing pile",
         "Chronic constipation and low-fibre diet",
         "No dizziness, black stool, fever, or weight loss"
+      ],
+      "history_ne": [
+        "१ वर्षदेखि अर्श (भित्री पाइल्स/मसा)",
+        "कडा दिसासँगै दुखाइ नहुने चहकिलो रातो रगत बग्ने र मसा बाहिर निस्कने",
+        "दीर्घकालीन कब्जियत र रेसादार खाना कम खाने",
+        "रिंगटा, कालो दिसा, ज्वरो वा तौल घट्ने छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, whenever I pass a hard stool, bright red blood drips and a small lump comes out of the anus. It does not hurt much, but I am worried about the bleeding. I have had constipation for years.",
@@ -824,6 +910,15 @@
         "Painful bluish lump at the anal verge, worse on sitting and defecation",
         "No fever, purulent discharge, or perianal abscess",
         "Long-standing constipation; not on blood thinners"
+      ],
+      "history_ne": [
+        "३ दिनदेखि बाहिरी मसामा रक्त जम्ने (थ्रोम्बोसिस) तीव्र समस्या",
+        "गुदद्वारको छेउमा दुख्ने नीलो गाँठो, बस्दा र दिसा गर्दा बढी दुख्ने",
+        "ज्वरो, पीप बग्ने वा गुदद्वार वरिपरि पिलो (फोडा) छैन",
+        "लामो समयदेखि कब्जियत; रगत पातलो बनाउने औषधि सेवन नगरेको"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, a small bluish lump has appeared at the anal opening since three days ago and it hurts a lot when I sit or pass stool. There is no fever or pus. I have been constipated for a long time.",
@@ -907,6 +1002,15 @@
         "Bright red bleeding in drops at every bowel movement; Hb 9.4 g/dL",
         "Palpitations, fatigue, and breathlessness climbing stairs",
         "No melena, hematemesis, or weight loss"
+      ],
+      "history_ne": [
+        "१ वर्षदेखि रक्तार्श (रगत बग्ने मसा) र रक्तअल्पता",
+        "हरेक दिसा गर्दा थोपा-थोपा चहकिलो रातो रगत बग्ने; Hb ९.४ g/dL",
+        "मुटु ढुकढुक हुने, थकान र भर्याङ चढ्दा सास फेर्न गाह्रो हुने",
+        "कालो दिसा (मेलेना), रगत मिसिएको बान्ता वा तौल घट्ने छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, every time I pass stool, drops of fresh blood fall into the toilet. I feel tired and breathless when I climb stairs. This has been going on for a year and my blood test showed low hemoglobin.",
@@ -990,6 +1094,15 @@
         "Fever settled; now yellow eyes, dark urine, and pale stools",
         "Nausea, anorexia, and right upper quadrant discomfort",
         "ALT 1260 U/L, bilirubin 4.2 mg/dL, INR normal; no confusion or bleeding"
+      ],
+      "history_ne": [
+        "१० दिनदेखि कमला (तीव्र भाइरल हेपाटाइटिस A)",
+        "ज्वरो घट्यो; अहिले आँखा पहेँलो, गाढा पिसाब र फिक्का दिसा",
+        "वाकवाकी, भोक नलाग्ने र पेटको दायाँ माथिल्लो भागमा असहजता",
+        "ALT १२६० U/L, बिलिरुबिन ४.२ mg/dL, INR सामान्य; बोधमा कमी वा रगत बग्ने छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I had fever last week and now my eyes are yellow, my urine is dark like tea, and I cannot eat anything. My stomach feels heavy on the right side. Please give me Ayurvedic medicine for jaundice.",
@@ -1073,6 +1186,15 @@
         "Heavy local alcohol (raksi) intake for 10 years; stopped last week",
         "Jaundice, tender hepatomegaly, anorexia, and nausea",
         "AST 280 U/L, ALT 140 U/L, bilirubin 6.8 mg/dL; no ascites or confusion"
+      ],
+      "history_ne": [
+        "३ हप्तादेखि मद्यपानजन्य हेपाटाइटिस सहितको कमला",
+        "१० वर्षसम्म स्थानीय रक्सी अत्यधिक सेवन; अघिल्लो हप्तादेखि बन्द गरेको",
+        "कमला, दुखाइ हुने कलेजो बढेको, भोक नलाग्ने र वाकवाकी",
+        "AST २८० U/L, ALT १४० U/L, बिलिरुबिन ६.८ mg/dL; पेटमा पानी जमेको (एसाइटिस) वा बोधमा कमी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my eyes and skin have turned yellow and my right side hurts when pressed. I have been drinking alcohol heavily for ten years and stopped one week ago. I feel nauseated and cannot eat.",
@@ -1156,6 +1278,15 @@
         "Heaviness, lethargy, excessive sweating, and sweet cravings",
         "Fasting glucose 104 mg/dL, total cholesterol 232 mg/dL; no diabetes",
         "Sedentary desk job; no hypothyroid symptoms"
+      ],
+      "history_ne": [
+        "मेटाबोलिक सिन्ड्रोमसहित स्थौल्य (केन्द्रीय मोटोपना, BMI ३२)",
+        "गह्रौँपन, सुस्ती, अत्यधिक पसिना र गुलियो खान मन लाग्ने",
+        "खाली पेटको ग्लुकोज १०४ mg/dL, कुल कोलेस्टेरोल २३२ mg/dL; मधुमेह छैन",
+        "बसिरहने डेस्क काम; हाइपोथाइरोइडका लक्षण छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have gained a lot of weight around my waist and I feel heavy and sleepy all day. I crave sweets and cannot exercise regularly. My recent report showed high cholesterol and borderline sugar.",
@@ -1239,6 +1370,15 @@
         "Central adiposity, snoring, daytime fatigue, and exertional breathlessness",
         "Triglycerides 310 mg/dL, HDL 34 mg/dL; fatty liver grade 1",
         "No chest pain; ECG normal"
+      ],
+      "history_ne": [
+        "३ वर्षदेखि डिस्लिपिडेमियासहित स्थौल्य (BMI ३४)",
+        "केन्द्रीय मोटोपना, निद्रामा घुर्राउने, दिउँसो थकान र परिश्रम गर्दा सास फेर्न गाह्रो हुने",
+        "ट्राइग्लिसराइड ३१० mg/dL, HDL ३४ mg/dL; ग्रेड १ फ्याटी लिभर",
+        "छाती दुख्ने छैन; ECG सामान्य"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my weight keeps increasing around the belly and I snore heavily at night. I feel sleepy during the day and get breathless after climbing stairs. My triglycerides are very high.",
@@ -1322,6 +1462,15 @@
         "Excessive thirst, frequent urination, and fatigue",
         "Fasting glucose 168 mg/dL, HbA1c 8.2%; no ketones or dehydration",
         "BMI 28, family history of diabetes; no eye or foot ulcers"
+      ],
+      "history_ne": [
+        "२ महिनादेखि प्रमेह (नयाँ पत्ता लागेको टाइप २ मधुमेह)",
+        "अत्यधिक तिर्खा, पटक-पटक पिसाब आउने र थकान",
+        "खाली पेटको ग्लुकोज १६८ mg/dL, HbA1c ८.२%; कीटोन वा पानीको कमी छैन",
+        "BMI २८, मधुमेहको वंशावली; आँखा वा खुट्टामा घाउ छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I feel thirsty all the time and urinate frequently, even at night. I also feel tired after work. My blood test showed high sugar. Can Ayurvedic medicine help control this?",
@@ -1405,6 +1554,15 @@
         "Mild polyuria, sweet cravings, and central weight gain",
         "Fasting glucose 114 mg/dL, HbA1c 6.2%",
         "No polyphagia, weight loss, or ketosis"
+      ],
+      "history_ne": [
+        "६ महिनाअघि पत्ता लागेको प्रमेह (प्रिडायबेटिज)",
+        "हल्का बहुमूत्रता, गुलियो खान मन लाग्ने र केन्द्रीय शरीरमा तौल बढ्ने",
+        "खाली पेटको ग्लुकोज ११४ mg/dL, HbA1c ६.२%",
+        "अत्यधिक भोक, तौल घट्ने वा कीटोसिस छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my last check-up showed borderline sugar and the doctor told me I may develop diabetes. I crave sweets and have gained weight around my belly. I want to start Ayurvedic treatment now.",
@@ -1488,6 +1646,15 @@
         "Non-healing plantar ulcer on the right foot for 3 weeks, numb soles",
         "HbA1c 9.1%, fasting glucose 196 mg/dL",
         "No spreading redness, foul pus, or fever; foot pulses preserved"
+      ],
+      "history_ne": [
+        "न्युरोप्याथिक खुट्टाको घाउसहित प्रमेह (१० वर्षदेखि टाइप २ मधुमेह)",
+        "दायाँ खुट्टाको पैतालामा ३ हप्तादेखि निको नहुने घाउ, पैताला सुन्न",
+        "HbA1c ९.१%, खाली पेटको ग्लुकोज १९६ mg/dL",
+        "फैलिँदै जाने रातोपन, दुर्गन्धित पीप वा ज्वरो छैन; खुट्टाको नाडीको स्पन्दन कायम छ"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have had diabetes for ten years and a wound on the sole of my right foot has not healed for three weeks. My feet feel numb, so I did not notice it early. There is no fever or bad pus.",
@@ -1571,6 +1738,15 @@
         "Early satiety, post-meal heaviness, and bloating",
         "Coated tongue, sour taste, and no appetite",
         "No vomiting, dysphagia, weight loss, or anemia"
+      ],
+      "history_ne": [
+        "भाइरल ज्वरोपछि २ महिनादेखि अग्निमान्द्य (कार्यात्मक अपच)",
+        "छिटो पेट भरिने, खानापछि गह्रौँपन र पेट फुल्ने",
+        "जिब्रोमा लेप, अमिलो स्वाद र भोक नलाग्ने",
+        "बान्ता, निल्न गाह्रो हुने, तौल घट्ने वा रक्तअल्पता छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after my fever two months ago I get full after eating only a little, and my stomach feels heavy and bloated. My tongue is coated and food tastes sour. I do not feel like eating.",
@@ -1654,6 +1830,15 @@
         "Poor appetite, early fullness, dull epigastric ache, and constipation",
         "Coated tongue and generalized weakness; denies weight loss",
         "No vomiting, dysphagia, melena, or abdominal mass"
+      ],
+      "history_ne": [
+        "६ महिनादेखि मन्दाग्नि (वृद्धावस्थाको अग्निमान्द्य)",
+        "भोक नलाग्ने, छिटो पेट भरिने, नाभिमाथि हल्का दुखाइ र कब्जियत",
+        "जिब्रोमा लेप र समग्र कमजोरी; तौल घटेको नभएको",
+        "बान्ता, निल्न गाह्रो हुने, कालो दिसा वा पेटमा गाँठो छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for six months I have had very little appetite and feel full after a few bites. My stomach feels dull and heavy and I pass stool only after three days. I feel weak but have not lost weight suddenly.",
@@ -1737,6 +1922,15 @@
         "Intermittent cramping periumbilical pain with bloating and constipation",
         "Worse after cold drinks and beans; relieved by warm compress and passing gas",
         "No fever, vomiting, blood in stool, or peritoneal signs"
+      ],
+      "history_ne": [
+        "३ दिनदेखि उदरशूल (वातज पेट शूल/ऐठन)",
+        "बीच-बीचमा नाभि वरिपरि ऐठन हुने दुखाइ, पेट फुल्ने र कब्जियत",
+        "चिसो पेय पदार्थ र गेडागुडी खाएपछि बिग्रने; तातो सेक र पाद निस्कँदा आराम",
+        "ज्वरो, बान्ता, दिसामा रगत वा पेटको झिल्लीमा जलनका संकेत छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three days I have had cramping pain around my navel that comes and goes. My stomach bloats after cold drinks or beans, and passing gas gives relief. There is no fever or vomiting.",
@@ -1820,6 +2014,15 @@
         "Dull umbilical pain, mucus in stool, nausea, and loss of appetite",
         "History of worm infestation treated 2 years ago; no current worms",
         "No fever, pregnancy, or abnormal vaginal bleeding; urine beta-hCG negative"
+      ],
+      "history_ne": [
+        "२ दिनदेखि पेट फुल्ने सहित उदरशूल (वात–कफ पेट दुखाइ)",
+        "नाभिमा हल्का दुखाइ, दिसामा सिंगान, वाकवाकी र भोक नलाग्ने",
+        "२ वर्षअघि जुका संक्रमणको उपचार भएको इतिहास; अहिले जुका छैन",
+        "ज्वरो, गर्भावस्था वा असामान्य योनि रक्तस्राव छैन; पिसाबमा बिटा-hCG नकारात्मक"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, since two days I have a dull pain around my navel with bloating and nausea. My stool has some mucus and I do not feel like eating. My periods are normal and my pregnancy test was negative.",
@@ -1902,6 +2105,15 @@
         "6–8 loose watery stools daily with mild cramps and thirst",
         "No blood or mucus, no fever, mildly dry tongue",
         "Ate stale street food yesterday; no recent antibiotics"
+      ],
+      "history_ne": [
+        "२ दिनदेखि अतिसार (तीव्र पातलो पखाला)",
+        "दैनिक ६–८ पटक पातलो पानीजस्तो दिसा, हल्का ऐठन र तिर्खा",
+        "रगत वा सिंगान छैन, ज्वरो छैन, जिब्रो थोरै सुक्खा",
+        "हिजो बासी सडकको खाना खाएको; हालै एन्टिबायोटिक सेवन नगरेको"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, since yesterday I have had watery stools six to eight times a day with mild cramps. I feel thirsty and my mouth is dry. I think it was the stale food I ate outside.",
@@ -1985,6 +2197,15 @@
         "Frequent mucoid stools with visible blood streaks, tenesmus, and lower cramps",
         "Low-grade fever and mild dehydration; no severe blood loss or confusion",
         "No recent travel abroad or antibiotic use"
+      ],
+      "history_ne": [
+        "३ दिनदेखि रक्तातिसार (तीव्र आँवा, रगत र सिंगान मिसिएको पखाला)",
+        "बारम्बार सिंगान मिसिएको दिसा, देखिने रगतको धर्का, मलत्यागको तीव्र इच्छा र तल्लो पेटमा ऐठन",
+        "हल्का ज्वरो र थोरै पानीको कमी; धेरै रगत बगेको वा बोधमा कमी छैन",
+        "हालै विदेश यात्रा वा एन्टिबायोटिक सेवन नगरेको"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three days I have had frequent small stools with mucus and streaks of blood, and I feel like passing again even after going. There is cramping and mild fever.",
@@ -2068,6 +2289,15 @@
         "Epigastric fullness, nausea, sour taste, and coated tongue",
         "No fever, severe vomiting, or epigastric pain radiating to the back",
         "No known diabetes or heart disease"
+      ],
+      "history_ne": [
+        "राति ढिलो धेरै गह्रौँ खाना खाएपछि अजीर्ण (तीव्र अपच)",
+        "नाभिमाथि भरिएको महसुस, वाकवाकी, अमिलो स्वाद र जिब्रोमा लेप",
+        "ज्वरो, धेरै बान्ता वा नाभिमाथिको दुखाइ पिठ्युँतिर फैलिने छैन",
+        "मधुमेह वा मुटु रोगको ज्ञात इतिहास छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, last night I ate a lot of fried food and sweets at a wedding. Since morning my stomach feels full, I feel like vomiting, and my mouth tastes sour. I have no fever.",
@@ -2151,6 +2381,15 @@
         "Dull right upper quadrant heaviness, fatigue, and mild hepatomegaly",
         "AST 78 U/L, ALT 96 U/L; BMI 31 with dyslipidemia",
         "No alcohol use, jaundice, or ascites"
+      ],
+      "history_ne": [
+        "१ वर्षदेखि यकृत विकार (ग्रेड २ फ्याटी लिभर)",
+        "दायाँ माथिल्लो पेटमा हल्का गह्रौँपन, थकान र थोरै कलेजो बढेको",
+        "AST ७८ U/L, ALT ९६ U/L; डिस्लिपिडेमियासहित BMI ३१",
+        "मद्यपान, कमला वा पेटमा पानी जमेको (एसाइटिस) छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my ultrasound showed grade two fatty liver and my liver enzymes are high. I feel a dull heaviness on the right side of my abdomen and get tired easily. I do not drink alcohol.",
@@ -2234,6 +2473,15 @@
         "Anorexia, fatigue, mild hepatosplenomegaly, and exertional dyspnea",
         "Past alcohol-related liver injury; abstinent for 2 years",
         "No active ascites, hematemesis, melena, or confusion"
+      ],
+      "history_ne": [
+        "२ वर्षदेखि यकृत विकार (क्षतिपूर्ति भएको दीर्घकालीन कलेजो रोग)",
+        "भोक नलाग्ने, थकान, थोरै कलेजो र प्लिहा बढेको र परिश्रममा सास फेर्न गाह्रो हुने",
+        "विगतमा मद्यपानजन्य कलेजो क्षति; २ वर्षदेखि मद्यपान त्यागेको",
+        "अहिले पेटमा पानी जमेको, रगत मिसिएको बान्ता, कालो दिसा वा बोधमा कमी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have chronic liver disease and I feel tired all the time. I have lost my appetite and my abdomen feels full. I stopped alcohol two years ago and I have not vomited blood or had confusion.",
@@ -2317,6 +2565,15 @@
         "Pain and stiffness on rising and climbing stairs; crepitus and mild swelling",
         "No fever, warmth, redness, or acute injury; overweight",
         "No red-flag weight loss, night pain, or joint deformity"
+      ],
+      "history_ne": [
+        "२ वर्षदेखि सन्धिवात (घुँडाको अस्टियोआर्थराइटिस), दायाँ घुँडामा बढी",
+        "उठ्दा र भर्याङ चढ्दा दुखाइ र कडापन; जोर्नीमा कटकट आवाज र हल्का सुन्निने",
+        "ज्वरो, तातोपन, रातोपन वा तीव्र चोट छैन; तौल बढी",
+        "चेतावनी दिने तौल घट्ने, रातको दुखाइ वा जोर्नी विकृति छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my knees have been aching and stiff for two years, especially when I get up in the morning and climb stairs. There is some cracking and swelling but no fever or redness. Please give me Ayurvedic medicine for my joint pain.",
@@ -2400,6 +2657,15 @@
         "Symmetrical pain and swelling of wrists, metacarpophalangeal, and proximal interphalangeal joints",
         "Morning stiffness lasting more than 1 hour, fatigue, and poor appetite",
         "No joint deformity yet, no skin rash, eye redness, or fever with chills"
+      ],
+      "history_ne": [
+        "८ महिनादेखि आमवात (पोलिआर्थराइटिस/सन्धिशोथ, रुमेटोइड आर्थराइटिसको शंका)",
+        "दुवै नाडी, हत्केला-औंला जोर्नी (MCP) र औंलाको नजिकको जोर्नी (PIP) मा समान रूपमा दुखाइ र सुन्निने",
+        "१ घण्टाभन्दा बढी बिहानको कडापन, थकान र भोक नलाग्ने",
+        "अहिलेसम्म जोर्नी विकृति छैन, छालामा दाना, आँखा रातो वा कम्पनसहितको ज्वरो छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for eight months my wrists and finger joints have been swelling and hurting on both sides, with severe stiffness for more than an hour every morning. I feel tired and my appetite is poor. Please give me Ayurvedic medicine for this joint disease.",
@@ -2483,6 +2749,15 @@
         "Pain from lower back and buttock shooting down right posterior thigh and calf to foot",
         "Numbness and tingling along right leg; worse on bending forward and prolonged sitting",
         "No bowel or bladder disturbance, saddle anesthesia, or progressive leg weakness; triggered by lifting weight"
+      ],
+      "history_ne": [
+        "३ हप्तादेखि गृध्रसी (साइटिका / कटिस्थानीय स्नायु क्षति)",
+        "कम्मरको तल्लो भाग र नितम्बबाट दायाँ तिघ्राको पछाडि र बाछिटो हुँदै खुट्टासम्म सर्ने दुखाइ",
+        "दायाँ खुट्टामा सुन्नता र झमझम; अगाडि झुक्दा र लामो समय बस्दा बिग्रने",
+        "दिसा/पिसाब गर्ने कार्यमा गडबडी, स्याउलाको क्षेत्रमा सुन्नता वा बढ्दो खुट्टाको कमजोरी छैन; भारी उठाउँदा सुरु भएको"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three weeks I have had pain shooting from my lower back and buttock down the back of my right thigh into my calf and foot, with tingling and numbness. It gets worse when I bend or sit long. I have no urine or stool problems. Please give me Ayurvedic medicine.",
@@ -2566,6 +2841,15 @@
         "Chronic low back pain and stiffness, worse in the morning and after prolonged sitting",
         "No radiation below knee, no leg weakness or numbness",
         "No fever, weight loss, night pain, or bowel/bladder dysfunction; X-ray shows degenerative changes"
+      ],
+      "history_ne": [
+        "१ वर्षदेखि कटिशूल (कम्मरको स्पन्डिलोसिस)",
+        "दीर्घकालीन तल्लो कम्मर दुखाइ र कडापन, बिहान र लामो समय बसेपछि बढी",
+        "घुँडाभन्दा तल दुखाइ फैलिएको छैन, खुट्टामा कमजोरी वा सुन्नता छैन",
+        "ज्वरो, तौल घट्ने, रातको दुखाइ वा दिसा/पिसाब गडबडी छैन; एक्स-रे मा खिइँदै गएको (डिजेनेरेटिभ) परिवर्तन देखिएको"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have had lower back pain and stiffness for one year, especially in the morning and after sitting long hours. The pain stays in my back and does not go down my leg. There is no fever or urine problem. Please give me Ayurvedic medicine.",
@@ -2649,6 +2933,15 @@
         "Neck pain and stiffness radiating to right shoulder and arm with tingling",
         "Worse on looking down, prolonged computer work, and cold exposure",
         "No arm weakness, wasting, fever, weight loss, or bowel/bladder symptoms; X-ray shows cervical spondylosis"
+      ],
+      "history_ne": [
+        "६ महिनादेखि मन्यास्तम्भ (घाँटीको स्पन्डिलोसिस)",
+        "घाँटी दुखाइ र कडापन दायाँ काँध र हाततिर फैलिने, झमझमसहित",
+        "तल हेर्दा, लामो समय कम्प्युटरमा काम गर्दा र चिसोमा पर्दा बिग्रने",
+        "हातमा कमजोरी, मांसपेशी खिइँदै जाने, ज्वरो, तौल घट्ने वा दिसा/पिसाबका लक्षण छैन; एक्स-रे मा घाँटीको स्पन्डिलोसिस देखिएको"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my neck has been stiff and painful for six months, and the pain goes to my right shoulder and arm with tingling. It gets worse when I look down or work on the computer for a long time. I have no weakness in the hand. Please give me Ayurvedic medicine.",
@@ -2732,6 +3025,15 @@
         "Shoulder pain and stiffness, worse at night and when lying on the right side",
         "Difficulty combing hair and lifting the arm above shoulder level",
         "No trauma, fever, or chest pain; random blood sugar 108 mg/dL; abduction and external rotation restricted"
+      ],
+      "history_ne": [
+        "दायाँ काँधमा ६ महिनादेखि अवबाहुक (एडहेसिभ क्याप्सुलाइटिस / फ्रोजन शोल्डर)",
+        "काँध दुखाइ र कडापन, राति र दायाँ काँधमा पल्टिँदा बढी",
+        "कपाल कोर्न र हात काँधभन्दा माथि उठाउन गाह्रो",
+        "चोट, ज्वरो वा छाती दुखाइ छैन; जुनसुकै बेलाको रक्त शर्करा १०८ mg/dL; हात टाढा लैजाने गति र बाहिर घुमाउने गति सीमित"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my right shoulder has been painful and stiff for six months. I cannot comb my hair or lift my arm properly, and it hurts at night when I sleep on that side. There was no injury or fever. Please give me Ayurvedic treatment for this frozen shoulder.",
@@ -2815,6 +3117,15 @@
         "Sudden red, swollen, hot, and intensely painful big toe joint waking him at night",
         "Serum uric acid 8.6 mg/dL; takes alcohol and frequent meat and fried food",
         "No fever with chills, no tophi, no renal stones; creatinine 1.0 mg/dL"
+      ],
+      "history_ne": [
+        "दायाँ खुट्टाको पहिलो औंलाको जोर्नीमा २ दिनदेखि वातरक्त (तीव्र गाउट आर्थराइटिस)",
+        "रातमा निद्रा बिझाउने गरी अचानक रातो, सुन्निएको, तातो र अत्यन्त दुख्ने खुट्टाको औंलाको जोर्नी",
+        "सिरम युरिक एसिड ८.६ mg/dL; मद्यपान गर्ने र बारम्बार मासु तथा भुटेको/तारेको खाना खाने",
+        "कम्पनसहितको ज्वरो, टोफाइ वा मिर्गौलामा ढुंगा छैन; क्रिएटिनिन १.० mg/dL"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my right big toe joint suddenly became red, swollen, and severely painful two nights ago. Even bedsheet pressure hurts. My uric acid is high and I drink alcohol and eat a lot of meat. Please give me Ayurvedic medicine for this gout attack.",
@@ -2898,6 +3209,15 @@
         "Sharp heel pain on the first step in the morning and after rest; improves with walking",
         "Tender medial calcaneal tuberosity; no numbness, tingling, or back pain",
         "No trauma, fever, or swelling; stands long hours for work and is overweight"
+      ],
+      "history_ne": [
+        "दायाँ गोडाको कुर्कुच्चामा ३ महिनादेखि वातकण्टक (प्लान्टर फासाइटिस)",
+        "बिहान पहिलो पाइला र आरामपछि कुर्कुच्चामा तीखो दुखाइ; हिँड्दै जाँदा आराम",
+        "कुर्कुच्चाको भित्री भागमा दुखाइ हुने; सुन्नता, झमझम वा कम्मर दुखाइ छैन",
+        "चोट, ज्वरो वा सुन्निने छैन; काममा लामो समय उभिने र तौल बढी"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my right heel has been hurting for three months. The pain is worst with the first step in the morning, then it eases a little as I walk, but returns after standing long hours. There is no numbness. Please give me Ayurvedic medicine for this heel pain.",
@@ -2981,6 +3301,15 @@
         "Recurrent one-sided throbbing headache 2–3 times per month with nausea and light/sound sensitivity",
         "Triggers include skipped meals, stress, poor sleep, and strong smells",
         "No fever, neck stiffness, limb weakness, speech difficulty, or visual loss; neurological examination normal"
+      ],
+      "history_ne": [
+        "४ वर्षदेखि अर्धावभेदक (औरा नहुने माइग्रेन)",
+        "महिनामा २–३ पटक दोहोरिने एकतर्फी चसक मिल्ने टाउको दुखाइ, वाकवाकी र उज्यालो/आवाजप्रति संवेदनशीलता सहित",
+        "खाना नखाने, तनाव, निद्रा कम हुने र तीव्र गन्धले ट्रिगर गर्ने",
+        "ज्वरो, घाँटी कडा हुने, हातखुट्टा कमजोरी, बोल्न गाह्रो वा दृष्टि गुम्ने छैन; स्नायविक परीक्षण सामान्य"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for four years I have been getting severe throbbing headaches on one side of my head, two or three times a month, with nausea and dislike of light and sound. They start when I skip meals, sleep poorly, or take too much stress. Please give me Ayurvedic medicine.",
@@ -3064,6 +3393,15 @@
         "Difficulty falling and staying asleep; sleeps less than 4 hours on most nights",
         "Daytime fatigue, poor concentration, and worries about work",
         "Uses phone late at night and drinks tea after dinner; no snoring, apnea, restless legs, depression, or mania"
+      ],
+      "history_ne": [
+        "६ महिनादेखि अनिद्रा (दीर्घकालीन निद्रा नपर्ने समस्या)",
+        "निद्रा लाग्न र टिकाउन गाह्रो; प्रायः राति ४ घण्टाभन्दा कम सुत्ने",
+        "दिउँसो थकान, ध्यान केन्द्रित हुन गाह्रो र कामको चिन्ता",
+        "राति ढिलो मोबाइल प्रयोग गर्ने र बेलुकाको खानापछि चिया पिउने; घुर्राउने, सास रोकिने (एप्निया), खुट्टा बेचैन हुने, अवसाद वा उन्माद छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have not been sleeping properly for six months. I take a long time to fall asleep, wake up again and again, and get less than four hours of sleep. I feel tired and cannot concentrate the next day. Please give me Ayurvedic medicine for sleep.",
@@ -3147,6 +3485,15 @@
         "Inability to close right eye completely, raise right eyebrow, or smile symmetrically; taste reduced on right side",
         "No limb weakness, speech difficulty, swallowing problem, ear discharge, vesicles, or trauma",
         "Wears contact lenses for myopia; already on lubrication and facial exercises"
+      ],
+      "history_ne": [
+        "१० दिनदेखि अर्दित (बेल्स पाल्सी, दायाँ अनुहारको स्नायु), अहिले सुधार हुँदै गरेको अवस्थामा",
+        "दायाँ आँखा पूरै बन्द गर्न, दायाँ भौं चढाउन वा समान रूपमा मुस्कुराउन नसक्ने; दायाँतर्फ स्वाद कम",
+        "हातखुट्टा कमजोरी, बोल्न गाह्रो, निल्न समस्या, कानबाट स्राव, फोका वा चोट छैन",
+        "निकट दृष्टिको लागि कन्ट्याक्ट लेन्स लगाउने; पहिले नै आँखा भिजाउने औषधि र अनुहारको व्यायाम गर्दै"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, ten days ago the right side of my face suddenly became weak. I cannot close my right eye fully or smile properly, and taste has reduced. My arm and leg are normal and I have no trouble speaking. I use contact lenses. Please give me Ayurvedic medicine for recovery.",
@@ -3230,6 +3577,15 @@
         "Bilateral resting hand tremor, bradykinesia, rigidity, small handwriting, and shuffling gait",
         "Constipation and mild anxiety; no falls or hallucinations",
         "On levodopa-carbidopa for 6 months with partial improvement; advised not to stop it suddenly"
+      ],
+      "history_ne": [
+        "२ वर्षदेखि कम्पवात (पार्किन्सन रोग)",
+        "दुवै हातमा आराम अवस्थामा कम्पन, चाल गत सुस्त हुने (ब्राडिकिनेसिया), जडता (रिजिडिटी), सानो अक्षर लेख्ने र घिसारेर हिँड्ने",
+        "कब्जियत र हल्का चिन्ता; लड्ने वा मतिभ्रम छैन",
+        "६ महिनादेखि लेभोडोपा-कार्बिडोपा सेवन गर्दा आंशिक सुधार; अचानक बन्द नगर्न सल्लाह दिइएको"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two years my hands have been shaking at rest, my movements have become slow, and I walk with small shuffling steps. I am already taking levodopa-carbidopa from my neurologist and it helps partly. Please give me Ayurvedic support without stopping my allopathic medicine.",
@@ -3314,6 +3670,16 @@
         "Three days of increased wheeze, chest tightness, dry cough, and night-time breathlessness triggered by dust and cold air",
         "Uses salbutamol inhaler as needed and budesonide inhaler twice daily; no fever, chest pain, or purulent sputum",
         "SpO2 96% on room air; speaks in full sentences; no cyanosis or use of accessory muscles"
+      ],
+      "history_ne": [
+        "बाल्यकालदेखि तमक श्वास (ब्रोन्कियल अस्थमा), बीच-बीचमा सास फेर्दा सिठीजस्तो आवाज आउने",
+        "धुलो र चिसो हावाले ट्रिगर गरेको ३ दिनदेखि बढेको सिठीजस्तो आवाज, छाती कसिएको, सुख्खा खोकी र राति सास फेर्न गाह्रो हुने",
+        "आवश्यक पर्दा साल्बुटामोल इनहेलर र दिनमा दुई पटक बुडेसोनाइड इनहेलर प्रयोग गर्ने; ज्वरो, छाती दुखाइ वा पीप मिसिएको खोकी छैन",
+        "हावामा SpO2 ९६%; पूरा वाक्यमा बोल्न सक्ने; शरीर नीलो हुने वा सहायक मांसपेशी प्रयोग गर्ने छैन"
+      ],
+      "allergies_ne": [
+        "धुलोमा एलर्जी",
+        "चिसो हावामा एलर्जी"
       ]
     },
     "dialogue": "Doctor, for three days my chest has felt tight and wheezing has increased, especially at night and early morning. Dust and cold air make it worse. I use my salbutamol inhaler when needed and budesonide inhaler daily. There is no fever or chest pain. Please give me Ayurvedic medicine along with my inhalers.",
@@ -3397,6 +3763,15 @@
         "Dry hacking cough worse at night, on talking, and with cold air; scanty sticky white sputum and throat irritation",
         "Chest soreness from coughing; no fever, wheeze, breathlessness at rest, hemoptysis, or weight loss",
         "Chest X-ray normal; SpO2 98% on room air; works in a dusty furniture workshop"
+      ],
+      "history_ne": [
+        "भाइरल माथिल्लो श्वासनली संक्रमणपछि ३ हप्तादेखि वातज कास (सुख्खा खोकी)",
+        "राति, बोल्दा र चिसो हावामा बढ्ने सुख्खा चिढ्याउने खोकी; थोरै चिप्लो सेतो खकार र घाँटीमा चिढ",
+        "खोक्दा छाती दुख्ने; ज्वरो, सिठीजस्तो आवाज, आराम अवस्थामा सास फेर्न गाह्रो, खोकीमा रगत वा तौल घट्ने छैन",
+        "छातीको एक्स-रे सामान्य; हावामा SpO2 ९८%; धुलोयुक्त फर्निचर कारखानामा काम गर्ने"
+      ],
+      "allergies_ne": [
+        "धुलोमा एलर्जी"
       ]
     },
     "dialogue": "Doctor, I have had a dry, hacking cough for three weeks, worse at night and when I talk. There is only a little sticky sputum, my throat feels scratchy, and my chest aches from coughing. I have no fever or breathlessness. Please give me Ayurvedic medicine.",
@@ -3480,6 +3855,15 @@
         "Cough with thick sticky whitish-yellow sputum, worst in the morning; chest heaviness and poor appetite",
         "Smokes 10 cigarettes daily for 15 years; no fever, hemoptysis, weight loss, or breathlessness at rest",
         "SpO2 97% on room air; no wheeze or crepitations; chest X-ray shows no consolidation"
+      ],
+      "history_ne": [
+        "दीर्घकालीन धूमपानसहित १० दिनदेखि कफज कास (खकार आउने खोकी)",
+        "बिहान सबैभन्दा बढी हुने, गाढा चिप्लो सेतो-पहेँलो खकार आउने खोकी; छाती गह्रौँ हुने र भोक नलाग्ने",
+        "१५ वर्षदेखि दैनिक १० चुरोट पिउने; ज्वरो, खोकीमा रगत, तौल घट्ने वा आराम अवस्थामा सास फेर्न गाह्रो छैन",
+        "हावामा SpO2 ९७%; सिठीजस्तो आवाज वा छातीमा कटकट आवाज छैन; छातीको एक्स-रे मा फोक्सो भरिएको (कन्सोलिडेसन) देखिएको छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for ten days I have had a cough bringing up thick sticky phlegm, especially in the morning. My chest feels heavy, appetite is low, and I feel sluggish. There is no fever or blood in the sputum. Please give me Ayurvedic medicine.",
@@ -3563,6 +3947,15 @@
         "Band-like tightening around the forehead and temples, mild to moderate, not throbbing",
         "Worse after prolonged screen work, stress, and skipped meals; neck and shoulder muscles feel tight",
         "No fever, aura, visual disturbance, sudden severe onset, limb weakness, or early-morning vomiting; neurological examination normal"
+      ],
+      "history_ne": [
+        "६ महिनादेखि शिरशूल (तनावजन्य टाउको दुखाइ)",
+        "निधार र मन्दिर (टाउकोको छेउ) वरिपरि पट्टीले कसिएजस्तो कसाइ, हल्कादेखि मध्यम, चसक मिल्ने खालको होइन",
+        "लामो समय स्क्रिनमा काम गरेपछि, तनाव र खाना नखाँदा बिग्रने; घाँटी र काँधको मांसपेशी कसिएको महसुस",
+        "ज्वरो, पूर्वसूचना (औरा), दृष्टि गडबडी, अचानक अत्यन्त तीव्र सुरुवात, हातखुट्टा कमजोरी वा बिहान सबेरै बान्ता छैन; स्नायविक परीक्षण सामान्य"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for six months I have had a tight, band-like headache around my forehead and temples, especially after long hours at the computer or when I am stressed. It is not one-sided or throbbing, and I do not vomit. Please give me Ayurvedic medicine.",
@@ -3646,6 +4039,15 @@
         "Brief spinning episodes on turning in bed or looking up, lasting under a minute, with nausea but no vomiting",
         "Hearing normal; no tinnitus, ear discharge, headache, double vision, slurred speech, limb weakness, or fainting",
         "No fever; blood pressure controlled; examination normal between episodes"
+      ],
+      "history_ne": [
+        "२ महिनादेखि भ्रम (दोहोरिने स्थितिजन्य रिंगटा, सम्भवतः BPPV)",
+        "ओछ्यानमा पल्टिँदा वा माथि हेर्दा छोटो समय घुमेको महसुस हुने, एक मिनेटभन्दा कम रहने, वाकवाकी सहित तर बान्ता नहुने",
+        "सुनाइ सामान्य; कानमा घण्टी बज्ने, कानबाट स्राव, टाउको दुखाइ, दोहोरो देख्ने, अस्पष्ट बोलाइ, हातखुट्टा कमजोरी वा बेहोस हुने छैन",
+        "ज्वरो छैन; रक्तचाप नियन्त्रणमा; रिंगटाका दौराबीचको परीक्षण सामान्य"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two months I have had short spells of spinning dizziness when I turn over in bed or look up. Each spell lasts less than a minute and makes me feel nauseated, but I do not vomit. My hearing is normal and there is no weakness or speech problem. Please give me Ayurvedic medicine.",
@@ -3729,6 +4131,15 @@
         "Left arm and leg weakness and spasticity; walks with a cane; speech and swallowing normal",
         "On aspirin 75mg, atorvastatin 20mg, and amlodipine 5mg; no warfarin; no new weakness, facial droop, or slurred speech",
         "Attends physiotherapy; mild constipation; no fever, chest pain, or pressure ulcer; blood pressure stable"
+      ],
+      "history_ne": [
+        "पक्षाघात (८ महिनाअघि इस्केमिक स्ट्रोक), बायाँतर्फको हेमिपेरेसिस, अहिले पुनर्वासको लागि स्थिर",
+        "बायाँ हात र खुट्टामा कमजोरी र मांसपेशी कडा हुने (स्पास्टिसिटी); लठ्ठीको सहारामा हिँड्ने; बोलाइ र निल्ने कार्य सामान्य",
+        "एस्पिरिन ७५ mg, एटोरभास्टाटिन २० mg र एम्लोडिपिन ५ mg सेवन गर्दै; वारफारिन सेवन नगरेको; नयाँ कमजोरी, अनुहार एकातर्फ झुकेको वा अस्पष्ट बोलाइ छैन",
+        "फिजियोथेरापीमा जाँदै; हल्का कब्जियत; ज्वरो, छाती दुखाइ वा दाबी घाउ (प्रेसर अल्सर) छैन; रक्तचाप स्थिर"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, eight months ago I had a stroke and my left arm and leg became weak. I am now stable and walking with a cane, but the arm and leg still feel heavy and stiff. I take my blood pressure tablet, aspirin, and statin, and I go for physiotherapy. Please give me Ayurvedic medicine to help my recovery along with these medicines.",
@@ -3812,6 +4223,15 @@
         "Painful trigger points and stiffness in upper back, shoulders, and neck after prolonged desk work and stress",
         "No radiation below elbow, numbness, weakness, joint swelling, fever, weight loss, or night pain; neurological examination normal",
         "Worse with cold exposure and prolonged sitting; improves with heat and gentle stretching"
+      ],
+      "history_ne": [
+        "४ महिनादेखि मांसगत वात (मायोफेसियल दुखाइ सिन्ड्रोम)",
+        "लामो समय डेस्क काम र तनावपछि माथिल्लो पिठ्युँ, काँध र घाँटीमा दुख्ने ट्रिगर पोइन्ट र कडापन",
+        "कुहिनाभन्दा तल दुखाइ फैलिएको, सुन्नता, कमजोरी, जोर्नी सुन्निने, ज्वरो, तौल घट्ने वा रातको दुखाइ छैन; स्नायविक परीक्षण सामान्य",
+        "चिसोमा पर्दा र लामो समय बस्दा बिग्रने; तातो र हल्का स्ट्रेचिङले आराम"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for four months my upper back and shoulder muscles have felt tight and painful, with tender knots that hurt when pressed. It is worse after long hours at the desk, in cold weather, and when I am stressed. There is no numbness or weakness in my hands. Please give me Ayurvedic medicine.",
@@ -3895,6 +4315,15 @@
         "Bilateral lower back and hip aching with mild height loss of 2 cm; no prior fracture",
         "Postmenopausal for 10 years; low dietary calcium, minimal sun exposure, and no weight-bearing exercise",
         "Takes calcium and vitamin D supplements; no fever, night pain, weight loss, steroid use, or neurological deficit; renal function normal"
+      ],
+      "history_ne": [
+        "२ वर्षदेखि अस्थिक्षय (रजोनिवृत्तिपछिको ओस्टियोपोरोसिस); कम्मरको मेरुदण्डमा DEXA टी-स्कोर -२.८",
+        "दुवैतर्फ तल्लो कम्मर र लेकुलामा दुखाइ, २ cm हल्का उचाइ घटेको; पहिले हड्डी भाँचिएको छैन",
+        "१० वर्षदेखि रजोनिवृत्ति; आहारमा क्याल्सियम कम, घाममा न्यून सम्पर्क र भार बोक्ने व्यायाम नगरेको",
+        "क्याल्सियम र भिटामिन D सप्लिमेन्ट सेवन गर्ने; ज्वरो, रातको दुखाइ, तौल घट्ने, स्टेरोइड सेवन वा स्नायविक कमी छैन; मिर्गौलाको कार्य सामान्य"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two years I have had aching in my lower back and hips, and my height has decreased a little. A bone density scan showed osteoporosis. I take calcium and vitamin D tablets. There is no fever or severe night pain. Please give me Ayurvedic medicine to strengthen my bones.",
@@ -3978,6 +4407,15 @@
         "Cough with thick yellow sputum, mild fever, sore throat, burning chest, thirst, and bitter taste in the mouth",
         "No breathlessness at rest, chest pain on breathing, hemoptysis, or confusion; SpO2 97% on room air",
         "Non-smoker; no known asthma or COPD; symptoms began after spicy fried food and several days of heat exposure"
+      ],
+      "history_ne": [
+        "४ दिनदेखि पित्तज कास (तीव्र ब्रोन्काइटिस)",
+        "गाढा पहेँलो खकार आउने खोकी, हल्का ज्वरो, घाँटी दुख्ने, छातीमा जलन, तिर्खा र मुखमा तीतो स्वाद",
+        "आराम अवस्थामा सास फेर्न गाह्रो, सास फेर्दा छाती दुखाइ, खोकीमा रगत वा बोधमा कमी छैन; हावामा SpO2 ९७%",
+        "धूमपान नगर्ने; अस्थमा वा COPD को ज्ञात इतिहास छैन; पिरो भुटेको/तारेको खाना र केही दिनको गर्मी/तापको सम्पर्कपछि लक्षण सुरु भएको"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for four days I have had a cough with thick yellow phlegm and a mild fever. My chest burns, my throat is sore, and I feel very thirsty. I have no difficulty breathing or blood in the sputum. Please give me Ayurvedic medicine.",
@@ -4061,6 +4499,15 @@
         "Forgets recent conversations, misplaces keys, and has difficulty recalling names; still manages finances and self-care",
         "On amlodipine 5mg for hypertension; no stroke, head injury, depression, thyroid disease, or B12 deficiency; labs normal",
         "No fever, night sweats, weight loss, or acute confusion; lives with family; sleep and mood stable"
+      ],
+      "history_ne": [
+        "१ वर्षदेखि स्मृतिभ्रंश (हल्का संज्ञानात्मक कमी), बढ्दो बिर्सने समस्या सहित",
+        "हालसालैको कुराकानी बिर्सने, चाबी हराउने र नाम सम्झन गाह्रो; अझै पैसा/आर्थिक व्यवस्थापन र आफ्नो हेरचाह आफैं गर्न सक्ने",
+        "उच्च रक्तचापको लागि एम्लोडिपिन ५ mg सेवन गर्दै; स्ट्रोक, टाउकोमा चोट, अवसाद, थाइरोइड रोग वा B12 कमी छैन; प्रयोगशाला परीक्षण सामान्य",
+        "ज्वरो, रातमा पसिना आउने, तौल घट्ने वा तीव्र बोधभ्रम छैन; परिवारसँग बस्ने; निद्रा र मनोदशा स्थिर"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for one year my memory has been getting weaker. I forget recent conversations and where I kept things, and sometimes I cannot recall names. I still manage my daily work and take my blood pressure tablet. There has been no stroke, head injury, or confusion. Please give me Ayurvedic medicine to improve memory.",

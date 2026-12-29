@@ -130,6 +130,8 @@ export const STRINGS = {
     'chart.pmh': 'Past Medical History / Clinical Notes',
     'chart.noHistory': 'No significant history recorded',
     'chart.note': '⚕ Always check allergies and PMH before choosing a drug, dose schedule and counselling points.',
+    'chart.clueUnlock': '🔍 Unlock Diagnostic Clue (Rs. 50)',
+    'chart.clueInsufficient': 'Insufficient Clinic Funds (Rs. 50 required)',
 
     /* Prescription pad */
     'rx.padAria': 'Digital prescription pad',
@@ -520,6 +522,8 @@ export const STRINGS = {
     'chart.pmh': 'पुरानो रोग इतिहास / क्लिनिकल नोट',
     'chart.noHistory': 'उल्लेखनीय इतिहास अभिलेख छैन',
     'chart.note': '⚕ औषधि, सेवन तालिका र परामर्श छान्नुअघि एलर्जी र पुरानो रोग इतिहास अवश्य जाँच्नुहोस्।',
+    'chart.clueUnlock': '🔍 रोग पहिचान संकेत खोल्नुहोस् (रु. ५०)',
+    'chart.clueInsufficient': 'अपर्याप्त क्लिनिक कोष (रु. ५० आवश्यक)',
 
     /* Prescription pad */
     'rx.padAria': 'डिजिटल प्रेस्क्रिप्शन प्याड',

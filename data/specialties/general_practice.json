@@ -24,6 +24,14 @@
         "10 weeks pregnant (first trimester)",
         "Dysuria and urinary frequency, no flank pain",
         "Urine dipstick: nitrites positive, leukocytes positive"
+      ],
+      "history_ne": [
+        "10 हप्ताको गर्भवती (पहिलो त्रैमासिक)",
+        "पिसाब गर्दा जलन/पोल्ने र पिसाब पटक-पटक आउने, कम्मर दुखाइ छैन",
+        "पिसाब डिपस्टिक: नाइट्राइट सकारात्मक, ल्युकोसाइट सकारात्मक"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, it burns every time I urinate and I feel like I have to go every twenty minutes. There is no back pain or fever, though. Also, I just found out I am ten weeks pregnant!",
@@ -99,6 +107,15 @@
         "Purulent yellow discharge with matted lashes in the right eye",
         "No vision loss, photophobia, or eye trauma",
         "Left eye unaffected"
+      ],
+      "history_ne": [
+        "कन्ट्याक्ट लेन्स प्रयोग गर्ने",
+        "दाहिने आँखामा पीप बग्ने पहेँलो स्राव र परेला टाँसिने",
+        "दृष्टि गुम्ने, उज्यालोमा असहज हुने (फोटोफोबिया) वा आँखामा चोट छैन",
+        "बायाँ आँखामा समस्या छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "My right eye has been red and gritty since yesterday, and when I wake up my eyelashes are stuck together with yellow discharge. I wear contact lenses.",
@@ -175,6 +192,15 @@
         "No aura; attacks last 6–24 hours",
         "Triggers: stress, poor sleep, skipped meals",
         "Neurologic examination normal; no fever or neck stiffness"
+      ],
+      "history_ne": [
+        "दोहोरिने एकतर्फी धड्किने टाउको दुखाइ, वाकवाकी र फोटोफोबिया सहित",
+        "आउरा छैन; दुखाइको आक्रमण 6–24 घण्टासम्म रहन्छ",
+        "ट्रिगर: तनाव, निद्रा नपर्ने, खाना छुटाउने",
+        "स्नायु जाँच सामान्य; ज्वरो वा घाँटी कडा हुने छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "I have a pounding, throbbing headache on the left side of my head, with nausea and light bothering me. This happens every few weeks when I am stressed or skip meals.",
@@ -252,6 +278,15 @@
         "Mild chest tightness with a scattered expiratory wheeze; SpO2 97% on room air",
         "No breathlessness at rest, pleuritic pain, hemoptysis, or night sweats",
         "Non-smoker; no asthma, COPD, or recent antibiotic use"
+      ],
+      "history_ne": [
+        "रुघापछि 5 दिनदेखि खोकी लागेको, पारदर्शीदेखि पहेँलो खकार आउने; अहिले ज्वरो छैन",
+        "हल्का छाती कसेको महसुस, बिखरिएको सास फेर्दा सिठीजस्तो आवाज (व्हिज); कोठाको हावामा SpO2 97%",
+        "आराम गर्दा सास फेर्न गाह्रो हुने, श्वास लिँदा छाती छुन्ने दुखाइ, खोक्दा रगत आउने वा रातमा पसिना आउने छैन",
+        "धूमपान नगर्ने; दम, COPD वा हालै एन्टिबायोटिक सेवन नगरेको"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have had a cough with phlegm for five days after a cold. I feel a little tight in my chest and wheezy, but I am not breathless and I have no fever now. I do not smoke. Please give me medicine for this bronchitis.",
@@ -334,6 +369,15 @@
         "Low-grade fever; no ear pain, wheeze, breathlessness, rash, or vomiting",
         "Tonsils mildly enlarged without exudate; chest clear; alert, drinking, and playing normally",
         "No known drug allergy; has not received aspirin or antibiotics for this illness"
+      ],
+      "history_ne": [
+        "3 दिनदेखि नाक बग्ने, नाक बन्द हुने, हाच्छिउँ आउने, हल्का घाँटी दुख्ने र सुख्खा खोकी",
+        "हल्का ज्वरो; कान दुख्ने, सास फेर्दा सिठीजस्तो आवाज, सास फेर्न गाह्रो हुने, दाना वा बान्ता छैन",
+        "टन्सिल हल्का बढेको, त्यसमा स्राव छैन; छाती सामान्य; सचेत, पिउन र खेल्न सामान्य रूपमा सकिरहेको",
+        "औषधिको एलर्जी थाहा छैन; यो रोगका लागि एस्पिरिन वा एन्टिबायोटिक लिएको छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my seven-year-old son has had a runny nose, sneezing and a sore throat for three days. He has a mild dry cough and a slight fever, but he is eating and playing normally. Please give him medicine for this cold.",
@@ -416,6 +460,15 @@
         "RR 24/min, SpO2 95% on room air, right lower zone crackles; CXR shows right lower lobe infiltrate",
         "CURB-65 score 0: no confusion, normal urea, RR <30, BP normal, age <65; no hypoxia at rest",
         "No recent antibiotics or hospital stay; nonsmoker; no COPD, diabetes, or heart failure"
+      ],
+      "history_ne": [
+        "4 दिनदेखि ज्वरो, पहेँलो-हरियो खकार आउने खोकी र दाहिने छातीमा श्वास लिँदा दुख्ने",
+        "श्वासको दर 24/min, कोठाको हावामा SpO2 95%, दाहिने तल्लो भागमा क्र्याकल्स सुनिन्छ; छातीको एक्स-रेले दाहिने तल्लो लोबमा इन्फिल्ट्रेट देखाउँछ",
+        "CURB-65 स्कोर 0: भ्रम/अलमल छैन, युरिया सामान्य, श्वासको दर <30, BP सामान्य, उमेर <65; आराम गर्दा अक्सिजन कमी छैन",
+        "हालै एन्टिबायोटिक सेवन वा अस्पताल भर्ना छैन; धूमपान नगर्ने; COPD, मधुमेह वा हार्ट फेलियर छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have had fever for four days with a cough bringing up yellow sputum, and it hurts on the right side of my chest when I breathe deeply. The chest X-ray showed pneumonia. I am tired but not confused or breathless at rest. Can I be treated at home?",
@@ -499,6 +552,15 @@
         "Pain stays in the lower back without radiation below the knee, numbness, or weakness",
         "No bowel or bladder dysfunction, saddle numbness, fever, night pain, weight loss, or cancer history",
         "Neurologic exam normal; straight leg raise negative; no red flags on history or examination"
+      ],
+      "history_ne": [
+        "भारी पानीको जार उठाएपछि 3 दिनदेखि अचानक सुरु भएको तल्लो पीठ दुखाइ; निहुरिँदा बढ्ने र आराम गर्दा घट्ने",
+        "दुखाइ तल्लो पीठमै सीमित, घुँडाभन्दा तल फैलिँदैन, सुन्निने वा कमजोरी छैन",
+        "आन्द्रा वा मूत्रथैलीको कार्यमा गडबडी, साडल जस्तो भाग (गुद्वार वरिपरि) सुन्निने, ज्वरो, रातमा दुख्ने, तौल घट्ने वा क्यान्सरको इतिहास छैन",
+        "स्नायु जाँच सामान्य; सिधा खुट्टा उठाउने परीक्षण नकारात्मक; इतिहास वा जाँचमा कुनै खतराको संकेत छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, three days ago I lifted a heavy water jar and suddenly felt a catch in my lower back. Now it aches when I bend or stand for long. The pain stays in my back and does not go down my leg. I have no numbness or trouble passing urine. Please give me medicine.",
@@ -581,6 +643,15 @@
         "No nausea, vomiting, photophobia, or phonophobia; not aggravated by routine activity",
         "No fever, neck stiffness, visual change, or focal neurologic deficit; fundus normal",
         "Sleeps poorly and skips meals on busy days; no medication overuse or head trauma"
+      ],
+      "history_ne": [
+        "4 दिनदेखि दुवैतर्फ थिचिएको/कसिएको पट्टीजस्तो टाउको दुखाइ, हल्कादेखि मध्यम, तनाव र स्क्रिनमा काम गर्दा बढ्ने",
+        "वाकवाकी, बान्ता, फोटोफोबिया वा आवाजमा असहजता (फोनोफोबिया) छैन; दैनिक सामान्य क्रियाकलापले बढाउँदैन",
+        "ज्वरो, घाँटी कडा हुने, दृष्टिमा परिवर्तन वा केन्द्रित स्नायु घाटा छैन; फन्डस सामान्य",
+        "व्यस्त दिनहरूमा निद्रा राम्रो नपर्ने र खाना छुटाउने; औषधिको अत्यधिक सेवन वा टाउकोमा चोट छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have had a tight, pressing headache on both sides of my head for four days. It feels like a tight band across my forehead and gets worse when I am stressed or look at the computer for too long. There is no vomiting and light does not really bother me. Please give me something for it.",
@@ -662,6 +733,15 @@
         "Attacks last 4–24 hours and cluster around menstrual periods; current attack began 3 hours ago",
         "Neurologic examination normal; no fever, neck stiffness, focal weakness, or visual loss",
         "Not pregnant; no coronary or cerebrovascular disease; no ergot or triptan use in past 24 hours"
+      ],
+      "history_ne": [
+        "दोहोरिने गम्भीर दाहिनेतर्फ धड्किने टाउको दुखाइ, वाकवाकी, फोटोफोबिया र फोनोफोबिया सहित; दृष्टि वा संवेदी आउरा छैन",
+        "आक्रमण 4–24 घण्टासम्म रहन्छ र महिनावारी वरिपरि धेरै हुने; हालको आक्रमण 3 घण्टा अगाडि सुरु भएको",
+        "स्नायु जाँच सामान्य; ज्वरो, घाँटी कडा हुने, केन्द्रित कमजोरी वा दृष्टि गुम्ने छैन",
+        "गर्भवती छैन; कोरोनरी वा मस्तिष्क रक्तनली रोग छैन; पछिल्लो 24 घण्टामा एर्गोट वा ट्रिप्टान सेवन गरेको छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have had a severe throbbing headache on the right side since this morning. Light and sound bother me and I feel like vomiting. I get this every month around my period, always without warning signs. I have no fever or weakness. Please give me medicine to stop the attack quickly.",
@@ -745,6 +825,15 @@
         "Morning stiffness under 30 minutes; mild bony swelling without redness, heat, fever, or trauma",
         "eGFR 52 mL/min; on ramipril and hydrochlorothiazide for hypertension; BMI 31",
         "No peptic ulcer, GI bleed, or anticoagulant use; takes paracetamol only occasionally"
+      ],
+      "history_ne": [
+        "दुवै घुँडामा ओस्टियोआर्थ्राइटिस भएको, 2 हप्तादेखि दाहिने घुँडा दुखाइ र कडापन बढेको, हिँड्दा र सिँढी चढ्दा बढी हुने",
+        "बिहानको कडापन 30 मिनेटभन्दा कम; हड्डीमा हल्का सुन्निने, रातोपन, तातोपन, ज्वरो वा चोट छैन",
+        "eGFR 52 mL/min; उच्च रक्तचापका लागि रामिप्रिल र हाइड्रोक्लोरोथाइजाइड सेवन गरिरहेको; BMI 31",
+        "पेप्टिक अल्सर, GI रक्तस्राव वा रगत पातलो बनाउने औषधि सेवन छैन; प्यारासिटामोल कहिलेकाहीँ मात्र लिने"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my right knee arthritis has flared up over the last two weeks. It hurts when I walk or climb stairs and feels stiff in the morning for a few minutes. It is not red or hot and I have no fever. I have kidney disease and take blood pressure medicine, so I am worried about painkillers. What can I use?",
@@ -827,6 +916,15 @@
         "Similar self-limiting attack 1 year ago; no joint trauma, fever/chills, or overlying skin break",
         "On hydrochlorothiazide for hypertension; BMI 29; uric acid 8.4 mg/dL; creatinine normal (eGFR >90)",
         "No tophi, kidney stones, or peptic ulcer; not on allopurinol or anticoagulants"
+      ],
+      "history_ne": [
+        "2 दिनदेखि दाहिने खुट्टाको पहिलो MTP जोर्नी अचानक गम्भीर रूपमा रातो, तातो र सुन्निएको; तौल राख्न वा ओछ्यानको चादर छुँदा पनि सहन नसक्ने",
+        "1 वर्ष अगाडि उस्तै आफैँ निको हुने आक्रमण भएको; जोर्नीमा चोट, ज्वरो/कम्पन वा माथिको छालामा चिरा छैन",
+        "उच्च रक्तचापका लागि हाइड्रोक्लोरोथाइजाइड सेवन गरिरहेको; BMI 29; युरिक एसिड 8.4 mg/dL; क्रिएटिनिन सामान्य (eGFR >90)",
+        "टोफाइ (युरिक एसिड जमेको गाँठो), मिर्गौलामा ढुंगा वा पेप्टिक अल्सर छैन; एलोप्युरिनोल वा रगत पातलो बनाउने औषधि सेवन गरेको छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I woke up two nights ago with terrible pain, swelling and redness at the base of my right big toe. Even the bedsheet touching it is painful and I cannot walk properly. I had a similar attack last year. I take a water tablet for blood pressure. Please give me something for this gout attack.",
@@ -911,6 +1009,16 @@
         "Itchy watery eyes and nasal blockage; no fever, facial pain, purulent discharge, or wheeze",
         "Pale boggy nasal turbinates with clear mucus; throat and chest clear",
         "Recurrent spring symptoms for 2 years; uses decongestant nasal spray intermittently; no hypertension or heart disease"
+      ],
+      "history_ne": [
+        "3 हप्तादेखि हाच्छिउँ आउने, पारदर्शी पानीजस्तो नाक बग्ने, नाक चिलाउने र बन्द हुने, धुलो भएको कोठामा र बिहान सबेरै बढी",
+        "आँखा चिलाउने र पानी बग्ने, नाक बन्द हुने; ज्वरो, अनुहार दुख्ने, पीप बग्ने वा सास फेर्दा सिठीजस्तो आवाज छैन",
+        "नाकको टर्बिनेट फिक्का र सुन्निएको, पारदर्शी स्राव; घाँटी र छाती सामान्य",
+        "2 वर्षदेखि वसन्तमा दोहोरिने लक्षण; नाकको डिकन्जेस्टेन्ट स्प्रे कहिलेकाहीँ प्रयोग गर्ने; उच्च रक्तचाप वा हृदय रोग छैन"
+      ],
+      "allergies_ne": [
+        "धुलोमा एलर्जी",
+        "परागकणमा एलर्जी"
       ]
     },
     "dialogue": "Doctor, for the past three weeks my nose has been running with clear water and I keep sneezing, especially in dusty places and early in the morning. My nose and eyes itch and my nose feels blocked. There is no fever or thick discharge. I have tried a decongestant spray from the pharmacy. Please give me proper treatment.",
@@ -993,6 +1101,15 @@
         "Alert, drinking ORS, passing urine; mouth slightly dry, eyes not sunken, skin pinch normal, no lethargy",
         "No blood or mucus in stool, no bilious vomiting, no abdominal distension or severe pain",
         "No recent antibiotics or hospital stay; other family members well; immunizations up to date"
+      ],
+      "history_ne": [
+        "2 दिनदेखि दिनमा 5–6 पटक पातलो रगत नभएको दिसा र 2 पटक बान्ता; नाभि वरिपरि हल्का बटारिने दुखाइ",
+        "सचेत, ORS पिइरहेको, पिसाब बन्दै गरेको; मुख अलिकति सुख्खा, आँखा गडेको छैन, छाला चिम्डा गर्दा सामान्य, सुस्त छैन",
+        "दिसामा रगत वा स्लेष्मा छैन, पित्त मिसिएको बान्ता छैन, पेट फुलेको वा गम्भीर दुखाइ छैन",
+        "हालै एन्टिबायोटिक सेवन वा अस्पताल भर्ना छैन; अन्य परिवारजन स्वस्थ; खोप पूरा भएको"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my four-year-old son has had watery diarrhea since yesterday, about five or six times a day, and he vomited twice this morning. There is no blood in the stool, he is still drinking and passing urine, and he is active though a bit tired. Please give him medicine for this diarrhea.",
@@ -1075,6 +1192,15 @@
         "Tonsillar exudates and tender anterior cervical lymph nodes; modified Centor score 4",
         "No drooling, trismus, muffled voice, neck swelling, or difficulty breathing; able to swallow fluids",
         "History of peptic ulcer disease; no penicillin allergy; not pregnant; no recent antibiotics"
+      ],
+      "history_ne": [
+        "2 दिनदेखि गम्भीर घाँटी दुख्ने, निल्दा दुखाइ (ओडाइनोफेजिया) र ज्वरो; खोकी, नाक बग्ने वा आँखाको पातलो झिल्ली सुन्निने (कन्जन्क्टिभाइटिस) छैन",
+        "टन्सिलमा स्राव र अगाडिको गर्दनको लिम्फ नोड दुखाइ हुने; परिमार्जित सेन्टर स्कोर 4",
+        "थुक बहने, मुख नखुल्ने (ट्रिस्मस), अस्पष्ट स्वर, घाँटी सुन्निने वा सास फेर्न गाह्रो हुने छैन; तरल पदार्थ निल्न सक्ने",
+        "पेप्टिक अल्सर रोगको इतिहास; पेनिसिलिन एलर्जी छैन; गर्भवती छैन; हालै एन्टिबायोटिक सेवन गरेको छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, it hurts a lot when I swallow and my throat feels raw. I have had fever since yesterday and my neck is tender. I have no cough or runny nose. I think my tonsils have white spots. I am not allergic to any medicine. Please give me something to cure this throat infection.",
@@ -1157,6 +1283,15 @@
         "Night waking and chest tightness; speaks in full sentences, RR 22/min, SpO2 95%, PEF 75% of predicted",
         "Bilateral expiratory wheeze; no accessory muscle use, cyanosis, drowsiness, or inability to speak",
         "Afebrile; no purulent sputum, chest pain, or signs of pneumonia"
+      ],
+      "history_ne": [
+        "हल्का इन्टरमिटेन्ट दम भएको, साल्बुटामोल कहिलेकाहीँ प्रयोग गर्ने; धुलो भएको भण्डारण कोठा सफा गरेपछि 2 दिनदेखि सास फेर्दा सिठीजस्तो आवाज र खोकी",
+        "रातमा निद्रा खुल्ने र छाती कसेको; पूरा वाक्यमा बोल्न सक्ने, श्वासको दर 22/min, SpO2 95%, PEF अनुमानित मानको 75%",
+        "दुवैतर्फ सास फेर्दा सिठीजस्तो आवाज; सहायक श्वास मांसपेशी प्रयोग नगरेको, नीलो पर्ने (सायनोसिस), निद्रालु/सुस्ती वा बोल्न नसक्ने अवस्था छैन",
+        "ज्वरो छैन; पीपयुक्त खकार, छाती दुखाइ वा निमोनियाका लक्षण छैन"
+      ],
+      "allergies_ne": [
+        "धुलोमा एलर्जी"
       ]
     },
     "dialogue": "Doctor, my asthma has been bothering me since I helped clean a dusty store room two days ago. My chest feels tight and wheezy, especially at night, and I have been using my blue inhaler more often. I can speak normally and I am not breathless at rest. Please give me medicine to settle this attack.",
@@ -1239,6 +1374,15 @@
         "Low-grade fever in the first few days; no periorbital swelling, visual change, severe headache, or neck stiffness",
         "Purulent discharge in right middle meatus; upper molars nontender; lungs and throat clear",
         "No recent dental work, facial trauma, or hospital stay; no diabetes or immunosuppression; not on antibiotics"
+      ],
+      "history_ne": [
+        "12 दिनदेखि नाक बन्द हुने, बाक्लो पहेँलो-हरियो स्राव, दाहिने गाला र निधारमा दबाब, अगाडि निहुरिँदा बढ्ने, र गन्ध कम हुने",
+        "सुरुका केही दिन हल्का ज्वरो; आँखा वरिपरि सुन्निने, दृष्टिमा परिवर्तन, गम्भीर टाउको दुखाइ वा घाँटी कडा हुने छैन",
+        "दाहिने मध्य मिटस (नाकको भित्री मार्ग) मा पीप बग्ने स्राव; माथिल्लो चराक दाँतमा दुखाइ छैन; फोक्सो र घाँटी सामान्य",
+        "हालै दाँतको उपचार, अनुहारमा चोट वा अस्पताल भर्ना छैन; मधुमेह वा प्रतिरक्षा कमजोरी छैन; एन्टिबायोटिक सेवन गरेको छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my nose has been blocked for almost two weeks and thick yellow-green mucus keeps coming out. My right cheek and forehead feel heavy and press harder when I bend down, and my smell is reduced. I had mild fever in the first few days. My vision is fine and my eyes are not swollen. I have already used a decongestant spray at home. Please give me medicine for this sinus infection.",
@@ -1322,6 +1466,15 @@
         "Pain spreads to the right upper shoulder and trapezius but does not go down the arm; no numbness, tingling, or weakness",
         "No trauma, fever, headache, dizziness, or weight loss; cervical spine range reduced by pain and muscle spasm",
         "Neurologic exam normal with preserved power and reflexes; no night pain or history of malignancy"
+      ],
+      "history_ne": [
+        "लामो समय कम्प्युटरमा काम गरेपछि र बेठीक तरिकाले सुतेपछि 4 दिनदेखि दाहिने घाँटी दुख्ने र कडा हुने; टाउको घुमाउँदा बढ्ने",
+        "दुखाइ दाहिने माथिल्लो काँध र ट्रापेजियसमा फैलिन्छ तर हात तलसम्म जाँदैन; सुन्निने, झन्झनाउने वा कमजोरी छैन",
+        "चोट, ज्वरो, टाउको दुखाइ, रिंगटा वा तौल घटेको छैन; दुखाइ र मांसपेशीको ऐठनले गर्दा घाँटीको मेरुदण्डको गति घटेको",
+        "स्नायु जाँच सामान्य, बल र प्रतिक्रिया (रिफ्लेक्स) कायम; रातमा दुख्ने वा क्यान्सरको इतिहास छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my neck has been stiff and painful on the right side for four days. I sit at a computer all day, and it started after I slept in a bad position. The ache spreads to my shoulder, but it does not go down my arm and my hand feels normal. I have no fever or injury. Please give me something for the pain.",
@@ -1404,6 +1557,15 @@
         "Right great-toe numbness and tingling; no leg weakness, foot drop, or difficulty climbing stairs",
         "Straight leg raise positive on the right at 45 degrees; ankle jerk preserved; power normal; no saddle numbness",
         "No bowel or bladder dysfunction, fever, weight loss, cancer history, or steroid/anticoagulant use; no red flags"
+      ],
+      "history_ne": [
+        "4 हप्तादेखि तल्लो पीठ दुखाइ दाहिने खुट्टामा घुँडाभन्दा तल खुट्टाको माथिल्लो भागसम्म बज्रिँदै जाने; बस्दा, खोक्दा र अगाडि निहुरिँदा बढ्ने",
+        "दाहिने खुट्टाको बुढी औंलामा सुन्निने र झन्झनाउने; खुट्टामा कमजोरी, खुट्टा झुक्ने (फुट ड्रप) वा सिँढी चढ्न गाह्रो हुने छैन",
+        "दाहिनेतर्फ 45 डिग्रीमा सिधा खुट्टा उठाउने परीक्षण सकारात्मक; गोलीगाँठाको प्रतिक्रिया कायम; बल सामान्य; साडल भागमा सुन्निने छैन",
+        "आन्द्रा वा मूत्रथैलीको कार्यमा गडबडी, ज्वरो, तौल घट्ने, क्यान्सरको इतिहास वा स्टेरोइड/रगत पातलो बनाउने औषधि सेवन छैन; कुनै खतराको संकेत छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for about a month my lower back pain has been shooting down my right leg below the knee to the top of my foot, like an electric current. It gets worse when I sit or cough. My big toe feels slightly numb and tingly, but I can walk on my heels and climb stairs normally. I have no fever and no trouble passing urine or stool. Please give me medicine for this nerve pain.",
@@ -1486,6 +1648,15 @@
         "No trauma, fever, chills, skin break, or previous gout; swelling is localized anteriorly and fluctuant, not warm or red",
         "Full knee extension and flexion preserved; no joint-line tenderness or effusion; overlying skin intact",
         "eGFR 56 mL/min; on losartan for hypertension; no diabetes, immunosuppression, or anticoagulant use"
+      ],
+      "history_ne": [
+        "भुइँमा टाइल बिछ्याउन लामो समय घुँडा टेकेपछि 5 दिनदेखि दाहिने घुँडाको टुप्पोमा सीधै दुखाइ नभएको वा हल्का दुखाइ हुने सुन्निने",
+        "चोट, ज्वरो, कम्पन, छालामा चिरा वा पहिले गाउट भएको छैन; सुन्निने अगाडिको भागमा सीमित र तरल जमेको जस्तो, न्यानो वा रातो छैन",
+        "घुँडा पूरा सिधा गर्ने र बटार्ने क्षमता कायम; जोर्नीको रेखामा दुखाइ वा जोर्नीमा पानी जमेको छैन; माथिको छाला अक्षत",
+        "eGFR 56 mL/min; उच्च रक्तचापका लागि लोसार्टान सेवन गरिरहेको; मधुमेह, प्रतिरक्षा कमजोरी वा रगत पातलो बनाउने औषधि सेवन छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for five days the front of my right knee has been swollen after I spent hours kneeling to lay tiles. It is only mildly tender, not red or hot, and I have no fever. I can bend and straighten my knee. I have mild kidney disease and take losartan for blood pressure. What medicine is safe for this swelling?",
@@ -1568,6 +1739,15 @@
         "Rash strictly unilateral and does not cross the midline; mild allodynia; no vesicles near the eye, nose tip, or ear",
         "No fever, cough, breathlessness, weakness, confusion, or bladder/bowel symptoms; chest exam clear",
         "Immunocompetent; on amlodipine only; eGFR >90; no history of shingles or varicella vaccine"
+      ],
+      "history_ne": [
+        "3 दिनदेखि दाहिने तल्लो छातीको भित्तामा जलनयुक्त दुखाइ, त्यसपछि T8 डर्माटोमको पट्टीमा रातो आधारमा समूहमा पारदर्शी फोका",
+        "दाना कडाइका साथ एकतर्फी र मध्यरेखा नाघ्दैन; हल्का एलोडाइनिया; आँखा, नाकको टुप्पो वा कान नजिक फोका छैनन्",
+        "ज्वरो, खोकी, सास फेर्न गाह्रो हुने, कमजोरी, भ्रम वा मूत्रथैली/आन्द्राका लक्षण छैन; छातीको जाँच सामान्य",
+        "प्रतिरक्षा प्रणाली सक्षम; एम्लोडिपिन मात्र सेवन गरिरहेको; eGFR >90; शिङ्गल्सको इतिहास वा चिकनपक्स खोप नभएको"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, three days ago I felt burning and stinging on the right side of my lower chest. Yesterday a band of small water blisters appeared on red skin, only on that one side and not crossing the middle of my back. Even my blouse touching it hurts. My eyes are fine and I feel otherwise well. Please give me medicine for this rash.",
@@ -1650,6 +1830,15 @@
         "Erythema about 8 cm across with indistinct margins; no fluctuance, abscess, bullae, crepitus, or necrosis",
         "No fever or chills, normal blood pressure, no confusion, no pain out of proportion; walking normally",
         "No diabetes, immunosuppression, kidney disease, or animal bite; no penicillin allergy; eGFR >90"
+      ],
+      "history_ne": [
+        "कीराले टोकेपछि 3 दिनदेखि बायाँ तल्लो खुट्टामा फैलिँदै गएको न्यानो, रातो, दुखाइ हुने क्षेत्र; औंलाको बीचमा हल्का सुन्निने र चिलाउने",
+        "करिब 8 cm फैलिएको रातोपन, किनारा अस्पष्ट; तरल जमेको, पिलो (फोडा), फोका, क्रेपिटस वा नेक्रोसिस छैन",
+        "ज्वरो वा कम्पन छैन, रक्तचाप सामान्य, भ्रम छैन, अत्यधिक दुखाइ छैन; सामान्य रूपमा हिँडिरहेको",
+        "मधुमेह, प्रतिरक्षा कमजोरी, मिर्गौला रोग वा जनावरको टोकाइ छैन; पेनिसिलिन एलर्जी छैन; eGFR >90"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, three days ago I got a small itchy bite on my left leg. Now the skin around it has become red, warm and tender, and the redness seems to be spreading slowly. I feel fine in myself, have no fever, and the area is not bubbly or black. I also have some itching between my toes. Please give me medicine for this skin infection.",
@@ -1732,6 +1921,15 @@
         "Uses budesonide-formoterol inhaler twice daily for COPD and does not rinse the mouth afterwards",
         "No difficulty swallowing, chest pain, fever, weight loss, or recent antibiotics; eats regular diet",
         "No diabetes, HIV, cancer therapy, or long-term oral steroids; dentures not worn; dentition fair"
+      ],
+      "history_ne": [
+        "2 हप्तादेखि जिब्रो र गालाको भित्री भागमा खुरदिन मिल्ने सेतो, दहीजस्तो दाग, खाना खाएपछि हल्का पोल्ने",
+        "COPD का लागि दिनमा दुई पटक बुडेसोनाइड-फोर्मोटेरोल इनहेलर प्रयोग गर्ने र पछि मुख कुल्ने नगर्ने",
+        "निल्न गाह्रो हुने, छाती दुखाइ, ज्वरो, तौल घटेको वा हालै एन्टिबायोटिक सेवन छैन; सामान्य आहार खान्छ",
+        "मधुमेह, HIV, क्यान्सर उपचार वा लामो समय मुखबाट स्टेरोइड सेवन छैन; नक्कली दाँत (डेन्चर) लगाउँदैन; दाँतको अवस्था ठीक"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for the past two weeks I have white, sticky patches on my tongue and inside my cheeks. They scrape off and leave a red sore spot that burns a little when I eat. I use my COPD inhaler every day but do not rinse my mouth after using it. It does not hurt to swallow and I have no fever. Please give me medicine for these white patches.",
@@ -1814,6 +2012,15 @@
         "Tried fixed sleep and wake times, no daytime naps, reduced tea, and no screen in bed with partial benefit",
         "No low mood, anhedonia, suicidal thoughts, excessive worry, manic symptoms, or alcohol use; no restless legs, snoring, or witnessed apnea",
         "No sedative or sleeping-pill use; no falls; not pregnant; eGFR >90; takes no regular medicines"
+      ],
+      "history_ne": [
+        "परिवारमा तनावपूर्ण घटनापछि 3 हप्तादेखि सुत्न गाह्रो हुने र निद्रा बिचमा खुल्ने; एक घण्टाभन्दा बढी जागै बस्ने, दिउँसो थकान",
+        "सुत्ने र उठ्ने समय निश्चित गर्ने, दिउँसो निदाउने नगर्ने, चिया घटाउने र ओछ्यानमा स्क्रिन नहेर्ने प्रयास गर्दा आंशिक फाइदा भएको",
+        "उदास मन, रुचि घट्ने (एनहेडोनिया), आत्महत्याको विचार, अत्यधिक चिन्ता, म्यानिक लक्षण वा मद्यपान छैन; खुट्टा बेचैन हुने, घुर्ने वा कसैले देखेको सास रोकिने (एप्निया) छैन",
+        "सेडेटिभ वा निद्राको औषधि सेवन नगरेको; लडेको छैन; गर्भवती छैन; eGFR >90; नियमित औषधि लिँदैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three weeks I have not been sleeping well since a stressful family matter. I take a long time to fall asleep and wake up several times, and I feel tired during the day. I have already tried keeping a regular sleep time, avoiding daytime naps and tea at night, and keeping my phone away in bed, but it is only slightly better. I do not feel sad or worried all the time and I am not taking any sleeping tablets. Please give me something to help me sleep.",
@@ -1896,6 +2103,15 @@
         "No panic attacks, suicidal ideas, self-harm, manic episodes, or alcohol/substance use; no fainting or chest pain",
         "Not pregnant; no thyroid disorder or cardiac disease; TSH and ECG normal; not on regular medicines",
         "Mild functional limitation at work; willing to try talking therapy and medication"
+      ],
+      "history_ne": [
+        "4 महिनादेखि काम र परिवारबारे नियन्त्रण गर्न गाह्रो हुने अत्यधिक चिन्ता, साथै बेचैनी, मांसपेशी तन्किने, निद्रा नपर्ने र चाँडै थकाइ लाग्ने",
+        "प्यानिक अट्याक, आत्महत्या गर्ने विचार, आफैँलाई हानि गर्ने, म्यानिक एपिसोड वा मद्यपान/लागूपदार्थ सेवन छैन; बेहोस हुने वा छाती दुखाइ छैन",
+        "गर्भवती छैन; थाइरोइड विकार वा हृदय रोग छैन; TSH र ECG सामान्य; नियमित औषधि सेवन गरेको छैन",
+        "काममा हल्का कार्यात्मक सीमा; काउन्सेलिङ (कुराकानी थेरापी) र औषधि लिन तयार"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for the past four months I have been worrying constantly about my job and family, even when there is no reason. I feel restless, my shoulders stay tense, I sleep badly and tire easily. I have no thoughts of harming myself and I do not drink or take drugs. My thyroid test and ECG were normal. I cannot concentrate well at work. Could you give me medicine that is safe for long-term anxiety?",
@@ -1979,6 +2195,15 @@
         "Lifelong vegetarian; type 2 diabetes on metformin 1g twice daily for 5 years; no alcohol use",
         "Hb 9.8 g/dL, MCV 112 fL, vitamin B12 110 pg/mL, folate normal; eGFR >90; no fever or weight loss",
         "Reduced vibration sense in both feet; normal power, reflexes, and coordination; no gait ataxia or memory problem"
+      ],
+      "history_ne": [
+        "6 महिनादेखि थकान, दुवै खुट्टामा झन्झनाउने र सुन्निने, जिब्रो दुख्ने र रातो हुने, र अँध्यारोमा हल्का अस्थिरता",
+        "जन्मदेखि शाकाहारी; टाइप 2 मधुमेहका लागि 5 वर्षदेखि मेटफर्मिन 1g दिनमा दुई पटक सेवन गरिरहेको; मद्यपान गर्दैन",
+        "Hb 9.8 g/dL, MCV 112 fL, भिटामिन B12 110 pg/mL, फोलेट सामान्य; eGFR >90; ज्वरो वा तौल घटेको छैन",
+        "दुवै खुट्टामा कम्पनको संवेदना घटेको; बल, प्रतिक्रिया र समन्वय सामान्य; हिँडाइमा अस्थिरता (गेट अट्याक्सिया) वा सम्झना समस्या छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for six months I have been feeling tired and my feet tingle and feel numb. My tongue is sore and red, and in dim light I feel a little unsteady. I have been vegetarian all my life and take metformin for diabetes. A blood test showed large red cells and low vitamin B12. Please give me treatment for this deficiency.",
@@ -2061,6 +2286,15 @@
         "No focal bone pain, fractures, fever, weight loss, or morning stiffness; proximal muscle power mildly reduced",
         "25(OH)D 11 ng/mL, calcium 8.9 mg/dL, phosphate 2.8 mg/dL, alkaline phosphatase 118 U/L, PTH elevated; eGFR >90",
         "Not pregnant; no kidney stones, hypercalcemia, sarcoidosis, or malabsorption; no regular medicines"
+      ],
+      "history_ne": [
+        "6 महिनादेखि तल्लो पीठ र तिघ्रामा हल्का लगातार दुखाइ, सिँढी चढ्दा मांसपेशी कमजोरी र थकान; घरभित्रको काम र पहिरनका कारण घाममा सीमित सम्पर्क",
+        "कुनै निश्चित हड्डीमा दुखाइ, हड्डी भाँचिएको, ज्वरो, तौल घटेको वा बिहान कडा हुने छैन; शरीरको नजिकको (प्रोक्सिमल) मांसपेशीको बल हल्का घटेको",
+        "25(OH)D 11 ng/mL, क्याल्सियम 8.9 mg/dL, फस्फेट 2.8 mg/dL, अल्कालाइन फस्फेटेज 118 U/L, PTH बढेको; eGFR >90",
+        "गर्भवती छैन; मिर्गौलामा ढुंगा, हाइपरक्याल्सेमिया, सार्कोइडोसिस वा पोषण नसोसिने समस्या छैन; नियमित औषधि सेवन गरेको छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for six months my lower back and thighs have ached and I feel weak when climbing stairs. I work indoors and hardly get any sunlight. A blood test showed my vitamin D is very low. I have no fever or weight loss, and I do not have kidney stones. Please give me medicine to build my vitamin D up safely.",
@@ -2143,6 +2377,15 @@
         "No hearing loss, tinnitus, ear fullness, headache, photophobia, or imbalance between attacks",
         "Dix-Hallpike test positive on the right with torsional upbeating nystagmus, latency, and fatigue; neurologic exam normal; gait normal",
         "No diplopia, dysarthria, dysphagia, focal weakness, or numbness; no cardiovascular disease or recent head trauma; not on sedatives"
+      ],
+      "history_ne": [
+        "2 हप्तादेखि ओछ्यानमा पल्टिँदा, सुत्दा वा माथि हेर्दा सुरु हुने 1 मिनेटभन्दा कम रहने छोटो-छोटो घुमिरहेको जस्तो रिंगटा (भर्टिगो); आक्रमणका बेला हल्का वाकवाकी",
+        "सुनाइ कम हुने, कानमा घण्टी बज्ने, कान भरिएको महसुस, टाउको दुखाइ, फोटोफोबिया वा आक्रमणबीच असन्तुलन छैन",
+        "दाहिनेतर्फ डिक्स-हलपाइक परीक्षण सकारात्मक, घुमाउरो माथितिर फर्किने निस्टागमस, लेटेन्सी र फटिग सहित; स्नायु जाँच सामान्य; हिँडाइ सामान्य",
+        "दोहोरो देखिने, उच्चारण गडबडी, निल्न गाह्रो हुने, केन्द्रित कमजोरी वा सुन्निने छैन; हृदय तथा रक्तनली रोग वा हालै टाउकोमा चोट छैन; सेडेटिभ सेवन गरेको छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two weeks I have had sudden spells of spinning when I turn over in bed or look up. Each attack lasts less than a minute and makes me feel sick, but between attacks I am fine. My hearing is normal and there is no ringing in my ears. I have no weakness, slurred speech, or headache. The doctor found that turning my head to the right brings on the spinning. Please give me medicine to control these attacks.",
@@ -2225,6 +2468,15 @@
         "Pain is reproduced by palpation of the left third and fourth costochondral junctions; no swelling, warmth, or redness over the ribs",
         "No pressure-type chest pain, radiation to jaw or arm, breathlessness, sweating, nausea, syncope, or palpitations; pain is not exertional",
         "ECG sinus rhythm and chest X-ray normal; no fever, trauma, calf swelling, or cardiac risk factors; no family history of early heart disease"
+      ],
+      "history_ne": [
+        "भारी बेन्च प्रेस र खोकीको झोक्कापछि 4 दिनदेखि बायाँ स्टर्नमको छेउमा तीक्ष्ण छाती दुखाइ; गहिरो श्वास लिँदा, शरीर मोड्दा र उक्त ठाउँमा थिच्दा बढ्ने",
+        "बायाँ तेस्रो र चौथो कोस्टोकोन्ड्रल जंक्सनमा छुँदा दुखाइ पुनः उत्पन्न हुन्छ; पसलीमाथि सुन्निने, तातोपन वा रातोपन छैन",
+        "थिचिएको जस्तो छाती दुखाइ, बङ्गारा वा हातमा फैलिने, सास फेर्न गाह्रो हुने, पसिना आउने, वाकवाकी, बेहोस हुने वा मुटु ढुकढुक हुने छैन; दुखाइ श्रम गर्दा बढ्दैन",
+        "ECG मा साइनस रिदम र छातीको एक्स-रे सामान्य; ज्वरो, चोट, बाटुलीको पछाडि सुन्निने वा हृदय रोगका जोखिम कारक छैनन्; सानै उमेरमा हृदय रोगको पारिवारिक इतिहास छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, four days ago after bench pressing at the gym and a bout of coughing, I got a sharp pain on the left side of my chest next to the breastbone. It hurts more when I take a deep breath or twist, and pressing on the rib spot reproduces the exact pain. I have no breathlessness, sweating, or pain on walking. My ECG and chest X-ray are normal. Please give me medicine for this chest wall pain.",
@@ -2307,6 +2559,15 @@
         "No fever, chills, flank pain, nausea, vomiting, or gross hematuria; no vaginal discharge or itching",
         "Not pregnant; regular periods; using barrier contraception; no new sexual partner or STI symptoms",
         "Urine dipstick nitrite and leukocyte esterase positive; no costovertebral angle tenderness; eGFR >90; no recent antibiotics"
+      ],
+      "history_ne": [
+        "2 दिनदेखि पिसाब गर्दा पोल्ने, पिसाब पटक-पटक र तुरुन्तै आउने, र तल्लो पेटको माथिल्लो भागमा भारीपन; पिसाब धमिलो",
+        "ज्वरो, कम्पन, कम्मर दुखाइ, वाकवाकी, बान्ता वा दृश्य रूपमा पिसाबमा रगत छैन; योनिबाट स्राव वा चिलाहट छैन",
+        "गर्भवती छैन; महिनावारी नियमित; बाधा गर्ने गर्भनिरोधक प्रयोग गरिरहेको; नयाँ यौन साथी वा यौन संचारित संक्रमणका लक्षण छैन",
+        "पिसाब डिपस्टिकमा नाइट्राइट र ल्युकोसाइट एस्टरेज सकारात्मक; कम्मरको हड्डी-मेरुदण्ड कोणमा दुखाइ छैन; eGFR >90; हालै एन्टिबायोटिक सेवन गरेको छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two days it has burned when I pass urine and I need to go very often. There is a heavy, aching feeling in my lower belly, but no fever, back pain, or vomiting. I am not pregnant and I have no medicine allergy. Please give me medicine for this urine infection.",
@@ -2389,6 +2650,15 @@
         "Wears soft contact lenses; removed them yesterday; no eye injury, foreign body, or recent eye drops",
         "Visual acuity normal; diffuse conjunctival injection with purulent discharge; cornea clear, pupil round, no photophobia or severe pain",
         "No overnight lens wear or swimming with lenses; no herpes infection or immunosuppression; no known drug allergy"
+      ],
+      "history_ne": [
+        "3 दिनदेखि दाहिने आँखामा बालुवा परेको जस्तो र पोल्ने, रातोपन, र बिहान परेला टाँसिने बाक्लो पहेँलो-सेतो स्राव; बायाँ आँखामा हल्का समस्या",
+        "सफ्ट कन्ट्याक्ट लेन्स लगाउने; हिजो खोलेको; आँखामा चोट, विदेशी वस्तु वा हालै आँखाको ड्रप प्रयोग गरेको छैन",
+        "दृष्टि तीक्ष्णता सामान्य; आँखाको सेतो भागमा फैलिएको रातोपन र पीप बग्ने स्राव; कोर्निया स्पष्ट, नानी गोलाकार, फोटोफोबिया वा गम्भीर दुखाइ छैन",
+        "रातभर लेन्स नलगाउने वा लेन्स लगाएर पौडी नखेल्ने; हर्पेस संक्रमण वा प्रतिरक्षा कमजोरी छैन; औषधिको एलर्जी थाहा छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three days my right eye has been red and gritty, with thick yellow-white discharge that glues my lashes together in the morning. I wear soft contact lenses, but I stopped using them yesterday. My vision is fine, and there is no severe pain or light sensitivity. Please give me eye drops for this infection.",
@@ -2472,6 +2742,16 @@
         "Clear watery discharge without stickiness or yellow crusting; no eye pain, photophobia, vision change, or foreign body",
         "Bilateral diffuse pink conjunctiva with mild chemosis and watery discharge; cornea clear, pupils normal, no ciliary flush",
         "Recurrent spring/summer symptoms for 3 years; sneezing and runny nose in dust; uses no contact lenses; no asthma or severe drug allergy"
+      ],
+      "history_ne": [
+        "5 दिनदेखि दुवै आँखा चिलाउने, पानी बग्ने र रातो हुने, पलक हल्का सुन्निएको, बाहिर र धुलो भएको कोठामा बढी",
+        "सफा पानीजस्तो स्राव, टाँसिने वा पहेँलो खोबा छैन; आँखा दुखाइ, फोटोफोबिया, दृष्टिमा परिवर्तन वा विदेशी वस्तु छैन",
+        "दुवै आँखाको सेतो भाग फैलिएर गुलाबी, हल्का सुन्निने (केमोसिस) र पानीजस्तो स्राव; कोर्निया स्पष्ट, नानी सामान्य, सिलियरी फ्लस छैन",
+        "3 वर्षदेखि वसन्त/गर्मीमा दोहोरिने लक्षण; धुलोमा हाच्छिउँ र नाक बग्ने; कन्ट्याक्ट लेन्स प्रयोग गर्दैन; दम वा गम्भीर औषधि एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "धुलोमा एलर्जी",
+        "परागकणमा एलर्जी"
       ]
     },
     "dialogue": "Doctor, for five days both my eyes have been itchy, watery and red. It gets worse outdoors or in dusty rooms, and the discharge is clear like water, not thick or sticky. My vision is fine and there is no pain or light sensitivity. Please give me eye drops for this allergy.",
@@ -2554,6 +2834,15 @@
         "A few localized lesions; no spreading redness, swelling, warmth, fluctuance, or pus-filled abscess",
         "Alert and drinking well; no fever, tender neck glands, joint pain, or blood in urine; chest and ears normal",
         "No recent antibiotics or hospital stay; no eczema or immunosuppression; immunizations up to date"
+      ],
+      "history_ne": [
+        "4 दिनदेखि नाक र माथिल्लो ओठ वरिपरि साना रातो घाउ, फुटेर सुनौलो महजस्तो रङको खोबा बनेको; हल्का चिलाहट",
+        "केही सीमित घाउ मात्र; फैलिँदो रातोपन, सुन्निने, तातोपन, तरल जमेको वा पीप भरिएको पिलो छैन",
+        "सचेत र राम्रोसँग पिइरहेको; ज्वरो, घाँटीको ग्रन्थि दुख्ने, जोर्नी दुखाइ वा पिसाबमा रगत छैन; छाती र कान सामान्य",
+        "हालै एन्टिबायोटिक सेवन वा अस्पताल भर्ना छैन; एक्जिमा वा प्रतिरक्षा कमजोरी छैन; खोप पूरा भएको"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my six-year-old daughter has had sores around her nose and mouth for four days. They started as small red bumps, burst, and now have golden-yellow crusts. She is eating and drinking normally, has no fever, and the redness is not spreading. Please give us cream for this.",
@@ -2635,6 +2924,15 @@
         "Applied hydrocortisone cream from a pharmacy for 5 days; the patch spread and became less itchy for a day before worsening",
         "Single 4 cm annular plaque with active scaly border; no pustules, deep swelling, or discharge; no nail or scalp lesions",
         "Not diabetic or immunosuppressed; no fever, joint pain, or oral antifungal use; has a pet cat at home"
+      ],
+      "history_ne": [
+        "3 हप्तादेखि बायाँ माथिल्लो हातमा बढ्दै गएको औंठी आकारको चिलाउने दाग, रातो, खप्पर परेको, उठेको किनारा र बीचको भाग सफा भएको",
+        "फार्मेसीबाट लिएको हाइड्रोकोर्टिसोन क्रिम ५ दिन लगाएको; दाग फैलिएको र एक दिन जलन कम भएपछि फेरि बिग्रिएको",
+        "एउटै ४ सेमी वृत्ताकार (एन्युलर) प्लाक, सक्रिय पपडीयुक्त किनारासहित; पिलो, गहिरो सुन्निने वा बग्ने स्राव छैन; नङ वा टाउकोको छालामा घाउ छैन",
+        "मधुमेह वा प्रतिरक्षा क्षमता कमी नभएको; ज्वरो, जोर्नी दुख्ने वा मुखबाट एन्टिफङ्गल औषधि सेवन नगरेको; घरमा पाल्तु बिरालो छ"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three weeks I have had an itchy ring-shaped patch on my left upper arm. It is red and scaly at the outer edge and clearer in the middle, and it keeps getting bigger. I used a steroid cream from the pharmacy for five days, but it spread even more. I have no fever or joint pain. Please give me the right cream.",
@@ -2716,6 +3014,15 @@
         "Foul-smelling macerated skin between the third to fifth toes; no thick discoloured nails or scalp scaling",
         "No spreading redness, warmth, swelling, pus, fever, or leg pain; no ulcers; walking normally",
         "Not diabetic or immunosuppressed; wears plastic shoes and cotton socks at work; no known drug allergy or oral antifungal use"
+      ],
+      "history_ne": [
+        "२ महिनादेखि औंलाको बीच र पैतालामा चिलाउने, छाला उप्किने र सेतो भिजेको छाला, बन्द जुत्तामा लामो समय बसेपछि बिग्रने",
+        "तेस्रोदेखि पाँचौं औंलाको बीचमा दुर्गन्धयुक्त गलेको छाला; बाक्लो र रङ बिग्रेको नङ वा टाउकोको छालामा पपडी छैन",
+        "फैलिँदै गएको रातोपन, तातोपन, सुन्निने, पीप, ज्वरो वा खुट्टा दुख्ने छैन; घाउ छैन; सामान्य रूपमा हिँडिरहेको",
+        "मधुमेह वा प्रतिरक्षा क्षमता कमी नभएको; काममा प्लास्टिकको जुत्ता र सुती मोजा लगाउने; औषधिको ज्ञात एलर्जी वा मुखबाट एन्टिफङ्गल औषधि सेवन नगरेको"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two months the skin between my toes and on my soles has been itchy and peeling. After long hours in closed shoes, the skin between my toes turns white and soggy and smells bad. There is no spreading redness, swelling, or fever. Please give me a cream for this.",
@@ -2797,6 +3104,15 @@
         "Multiple small erythematous papules, linear burrows in finger webs, and excoriations; no widespread crusting or pustules",
         "No fever, spreading redness, painful swelling, or dark urine; no systemic symptoms",
         "Not using topical steroids; no known drug allergy; sleeps in a shared room; no new travel or immunosuppression"
+      ],
+      "history_ne": [
+        "३ हप्तादेखि रातमा बढी हुने तीव्र चिलाउने, विशेष गरी औंलाको फाँट, नाडी, कम्मरको रेखा र जघन भागमा; साथी र कान्छा भाइलाई पनि चिलाउने",
+        "धेरै साना राता दाना, औंलाको फाँटमा रेखीय सुरुङ र कोरिएका घाउ; फैलिएको पपडी वा पिलो छैन",
+        "ज्वरो, फैलिँदै गएको रातोपन, दुख्ने सुन्निने वा गाढा पिसाब छैन; प्रणालीगत लक्षण छैन",
+        "लगाउने स्टेरोइड प्रयोग नगरेको; औषधिको ज्ञात एलर्जी छैन; साझा कोठामा सुत्ने; नयाँ यात्रा वा प्रतिरक्षा क्षमता कमी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three weeks I have had severe itching, especially at night. There are small bumps between my fingers and on my wrists, waist, and groin. My wife and younger brother are also itching. I have no fever or pus. Please give me medicine for this.",
@@ -2878,6 +3194,15 @@
         "Rash is sharply confined to areas where the jewellery touches; no fever, widespread rash, pustules, or honey-coloured crusting",
         "No lip, tongue, or eyelid swelling, breathlessness, or eye redness; no new medicines or foods",
         "Similar milder reaction to costume jewellery 2 years ago; no history of eczema or immunosuppression; uses no regular medicines"
+      ],
+      "history_ne": [
+        "नयाँ धातुको गहना लगाएपछि १ हप्तादेखि दुवै कानको लोती र नाडीमा चिलाउने रातो दाग र साना फोका; नाडीमा थोरै पानी बग्ने",
+        "दाग गहना टाँसिने ठाउँमा मात्र स्पष्ट रूपमा सीमित; ज्वरो, फैलिएको दाग, पिलो वा महजस्तो पहेँलो पपडी छैन",
+        "ओठ, जिब्रो वा पलक सुन्निने, सास फेर्न गाह्रो हुने वा आँखा रातो हुने छैन; नयाँ औषधि वा खानेकुरा लिएको छैन",
+        "२ वर्षअघि नक्कली गहनाबाट यस्तै हल्का प्रतिक्रिया भएको; एक्जिमा वा प्रतिरक्षा क्षमता कमीको इतिहास छैन; नियमित औषधि सेवन नगर्ने"
+      ],
+      "allergies_ne": [
+        "निकलमा एलर्जी"
       ]
     },
     "dialogue": "Doctor, for one week I have had an itchy red rash with tiny watery bumps on my earlobes and wrists after wearing new metal jewellery. It is only where the jewellery touches my skin and a little fluid oozes on my wrist. I have no fever and my lips and eyes are not swollen. Please give me a cream.",
@@ -2959,6 +3284,15 @@
         "No lip, tongue, or throat swelling, breathlessness, wheeze, dizziness, fainting, or abdominal pain and vomiting",
         "Widespread blanching wheals on trunk and limbs; lungs clear; no purpura, blistering, or palmar/plantar lesions; BP and pulse normal",
         "Took ibuprofen one day before the first wheals; no previous similar episode, new foods, or infection; no regular medicines"
+      ],
+      "history_ne": [
+        "टाउको दुखाइका लागि आइबुप्रोफेन लिएपछि २ दिनदेखि धडा, हात र खुट्टामा अचानक उठेका चिलाउने राता डाबर; एउटै डाबर केही घण्टामै सर्ने र मेटिने",
+        "ओठ, जिब्रो वा घाँटी सुन्निने, सास फेर्न गाह्रो हुने, घर्किंदो आवाज, रिंगटा, बेहोस हुने वा पेट दुखेर बान्ता हुने छैन",
+        "धडा र हातखुट्टामा फैलिएका थिच्दा फिक्का हुने डाबर; फोक्सो सफा; पुरपुरा, फोका वा हत्केला/पैतालामा घाउ छैन; रक्तचाप र नाडी सामान्य",
+        "पहिलो डाबर आउनुभन्दा एक दिन अघि आइबुप्रोफेन लिएको; पहिले यस्तै घटना, नयाँ खानेकुरा वा संक्रमण छैन; नियमित औषधि सेवन नगर्ने"
+      ],
+      "allergies_ne": [
+        "आइबुप्रोफेन एलर्जी (शंकास्पद)"
       ]
     },
     "dialogue": "Doctor, two days ago I took ibuprofen for a headache, and soon after that I broke out in raised, itchy red welts on my body, arms and legs. They move around and fade in a few hours. My lips and tongue are not swollen, I can breathe normally, and I have no dizziness or vomiting. Please give me medicine for this allergy.",
@@ -3041,6 +3375,15 @@
         "Mild erythema, dryness, and excoriations without weeping, pustules, honey-coloured crusts, or fever",
         "History of atopic eczema since age 2; emollient used irregularly; no asthma or food allergy",
         "No recent antibiotics or steroid creams; growth, activity, and sleep otherwise normal; no known drug allergy"
+      ],
+      "history_ne": [
+        "धुलो मौसमपछि २ हप्तादेखि बढ्दै गएको गाला तथा कुहिना र घुँडाको भित्री भागमा चिलाउने सुख्खा राता दाग; रातमा कोर्ने",
+        "हल्का रातोपन, सुख्खापन र कोरिएका घाउ, पानी बग्ने, पिलो, महजस्तो पहेँलो पपडी वा ज्वरो बिना",
+        "२ वर्षको उमेरदेखि एटोपिक एक्जिमाको इतिहास; मोइस्चराइजर अनियमित प्रयोग गर्ने; दम वा खानेकुराको एलर्जी छैन",
+        "हालै एन्टिबायोटिक वा स्टेरोइड क्रिम प्रयोग नगरेको; वृद्धि, गतिविधि र निद्रा अन्यथा सामान्य; औषधिको ज्ञात एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "धुलोमा एलर्जी"
       ]
     },
     "dialogue": "Doctor, my seven-year-old son's eczema has been worse for two weeks. He has dry, red, itchy patches on his cheeks and inside his elbows and knees, and he scratches at night. The skin is not weeping or crusted and he has no fever. Please give us a cream for this flare.",
@@ -3122,6 +3465,15 @@
         "Patches are well-demarcated with fine branny scale that is more visible when stretched; no vesicles, pustules, or honey-coloured crusts",
         "KOH microscopy of skin scrapings shows short hyphae and yeast cells (spaghetti and meatballs); no fever, weight loss, or systemic symptoms",
         "Works outdoors in warm weather and sweats heavily; not diabetic, immunosuppressed, or on long-term steroids; no prior antifungal treatment"
+      ],
+      "history_ne": [
+        "३ महिनादेखि छाती, माथिल्लो पिठ्युँ र काँधमा हल्का चिलाउने, अण्डाकार, फिक्का र हल्का खैरो पपडीयुक्त दाग, पसिना आउँदा बिग्रने",
+        "दागहरू स्पष्ट सीमांकित, तान्दा बढी देखिने मसिनो चोक्टाजस्तो पपडीसहित; फोका, पिलो वा महजस्तो पहेँलो पपडी छैन",
+        "छालाको खरानीको KOH माइक्रोस्कोपीमा छोटा हाइफी र यीस्ट कोषहरू (स्पेगेटी र मिटबलजस्तो) देखिएको; ज्वरो, तौल घट्ने वा प्रणालीगत लक्षण छैन",
+        "न्यानो मौसममा बाहिर काम गर्ने र धेरै पसिना आउने; मधुमेह, प्रतिरक्षा क्षमता कमी वा दीर्घकालीन स्टेरोइड सेवन नभएको; पहिले एन्टिफङ्गल उपचार नगरेको"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three months I have had pale and light-brown patches on my chest, back, and shoulders. They are only mildly itchy but become more scaly and noticeable when I sweat. I have no fever and I feel well otherwise. Please give me a cream or lotion for these patches.",
@@ -3203,6 +3555,15 @@
         "Pregnant at 16 weeks by dating ultrasound; no fever, facial swelling, or systemic symptoms",
         "Uses a gentle cleanser and oil-free sunscreen; no topical retinoid, oral antibiotic, or hormonal acne therapy during this pregnancy",
         "No history of drug allergy, kidney disease, or tendon disorder; blood tests and antenatal check-up normal"
+      ],
+      "history_ne": [
+        "३ महिनादेखि गाला, चिउँडो र निधारमा लगातार सुजनयुक्त दाना र पिलो; गहिरो गाँठो, सिस्ट वा दाग छैन",
+        "डेटिङ अल्ट्रासाउन्डअनुसार १६ हप्ताको गर्भवती; ज्वरो, अनुहार सुन्निने वा प्रणालीगत लक्षण छैन",
+        "हल्का क्लेन्जर र तेलरहित सनस्क्रिन प्रयोग गर्ने; यो गर्भावस्थामा लगाउने रेटिनोइड, मुखबाट एन्टिबायोटिक वा हार्मोनल दाना उपचार लिएको छैन",
+        "औषधि एलर्जी, मिर्गौला रोग वा टेन्डन विकारको इतिहास छैन; रक्त परीक्षण र गर्भवती जाँच सामान्य"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three months my face has had red pimples and small pus-filled bumps on the cheeks, chin, and forehead. I am 16 weeks pregnant, and I am worried about which acne medicine is safe for my baby. I have no fever or swelling, and I am not using any acne tablets or creams now. Please give me a treatment that is safe in pregnancy.",
@@ -3285,6 +3646,15 @@
         "Right ear canal red, swollen, moist, and tender with debris; tympanic membrane intact with normal landmarks; no mastoid tenderness or facial weakness",
         "Hearing only mildly muffled; no fever, severe headache, neck stiffness, or dizziness; left ear normal",
         "Not diabetic or immunosuppressed; no ear surgery or perforation; no cotton buds or hearing aid use; no recent antibiotic drops"
+      ],
+      "history_ne": [
+        "स्थानीय पोखरीमा पौडी खेलेपछि ४ दिनदेखि दाहिने कान दुख्ने, चिलाउने र पानीजस्तो स्राव बग्ने; कान तान्दा वा थिच्दा दुखाइ बढ्ने",
+        "दाहिने कानको नली रातो, सुन्निएको, ओसिलो र दुखाइ हुने, भित्र मलबा देखिने; कानको पर्दा अक्षत र सामान्य संरचनासहित; मास्टोइडमा दुखाइ वा अनुहारको कमजोरी छैन",
+        "सुनाइ थोरै मात्र कम भएको; ज्वरो, तीव्र टाउको दुखाइ, घाँटी अड्किने वा रिंगटा छैन; बायाँ कान सामान्य",
+        "मधुमेह वा प्रतिरक्षा क्षमता कमी नभएको; कानको शल्यक्रिया वा कानको पर्दा प्वाल परेको छैन; कुनै कपासको बड वा श्रवण यन्त्र प्रयोग नगरेको; हालै एन्टिबायोटिक थोपा प्रयोग नगरेको"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for four days my right ear has been painful and itchy with watery discharge. It started after I swam in a pond, and it hurts more when I pull my ear or press in front of it. I can hear a little less clearly, but I have no fever, severe headache, or dizziness. Please give me ear drops.",
@@ -3366,6 +3736,15 @@
         "Uses cotton buds regularly to clean the ears; otoscopy shows hard dark-brown cerumen blocking both canals, right more than left",
         "Tympanic membranes not visible due to wax; no ear canal redness, swelling, pus, or foreign body; no mastoid tenderness",
         "No diabetes, immunosuppression, ear surgery, perforation, or hearing aid; no recent ear drops; not pregnant"
+      ],
+      "history_ne": [
+        "२ महिनादेखि क्रमशः दुवै कान कम सुन्ने र भरिएको महसुस, दाहिने कानमा बढी; कान दुख्ने, स्राव बग्ने, कान गुन्गुनाउने वा रिंगटा छैन",
+        "कान सफा गर्न नियमित कपासको बड प्रयोग गर्ने; ओटोस्कोपीमा दुवै कानको नली अवरुद्ध गर्ने कडा गाढा खैरो कानको मैल, दायाँ बायाँभन्दा बढी",
+        "मैलका कारण कानको पर्दा देखिँदैन; कानको नलीमा रातोपन, सुन्निने, पीप वा बाह्य वस्तु छैन; मास्टोइडमा दुखाइ छैन",
+        "मधुमेह, प्रतिरक्षा क्षमता कमी, कानको शल्यक्रिया, कानको पर्दा प्वाल वा श्रवण यन्त्र छैन; हालै कानमा थोपा प्रयोग नगरेको; गर्भवती छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two months both my ears have felt blocked and I hear less clearly, especially on the right. I clean my ears with cotton buds every week, and there is no pain, discharge, or ringing. Please give me ear drops to soften the wax.",
@@ -3447,6 +3826,15 @@
         "Hb 8.2 g/dL, MCV 70 fL, ferritin 6 ng/mL, and low transferrin saturation; stool occult blood negative; pregnancy test negative",
         "No black stool, vomiting blood, fever, weight loss, night sweats, chronic diarrhea, or joint pain; no NSAID use or prior blood transfusion",
         "Diet low in iron-rich foods; no known hemoglobinopathy and Hb electrophoresis normal; not pregnant; no orthostatic drop or resting chest pain"
+      ],
+      "history_ne": [
+        "६ महिनादेखि थकान, भर्याङ चढ्दा सास फेर्न गाह्रो हुने, मुटु ढुकढुक हुने र शरीर फिक्का देखिने; महिनावारी धेरै हुने, ७ दिन रहने र जमेको रगत जाने",
+        "Hb 8.2 g/dL, MCV 70 fL, फेरिटिन 6 ng/mL र ट्रान्सफेरिन संतृप्ति कम; दिसामा लुकेको रगत नकारात्मक; गर्भावस्था परीक्षण नकारात्मक",
+        "कालो दिसा, रगत बान्ता, ज्वरो, तौल घट्ने, रातमा पसिना आउने, दीर्घकालीन पखाला वा जोर्नी दुख्ने छैन; NSAID सेवन वा पहिले रगत चढाएको छैन",
+        "फलामयुक्त खानेकुरा कम भएको आहार; हेमोग्लोबिनोप्याथी ज्ञात छैन र Hb इलेक्ट्रोफोरेसिस सामान्य; गर्भवती छैन; उभिँदा रक्तचाप घट्ने वा विश्राममा छाती दुख्ने छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for six months I have felt very tired and get breathless when I climb stairs. My periods are heavy and last seven days with clots. My blood test showed low hemoglobin, but I have no black stool or vomiting blood. Please give me iron medicine.",
@@ -3529,6 +3917,15 @@
         "Periods regular every 28–30 days and last 5 days with normal flow; no fever, abnormal discharge, dyspareunia, or intermenstrual bleeding; pregnancy test negative and pelvic examination normal",
         "Treated for peptic ulcer disease 2 years ago with H. pylori eradication; no current epigastric pain, vomiting, or melena; not taking NSAIDs or anticoagulants",
         "No prior pelvic surgery or infertility; pelvic ultrasound normal; no known drug allergy or chronic kidney disease"
+      ],
+      "history_ne": [
+        "१ वर्षदेखि हरेक महिनावारीको पहिलो–दोस्रो दिन पेटको तल्लो भागमा बाटुलो दुखाइ, कम्मरको तल्लो भाग र तिघ्रामा फैलिने, वाकवाकी लाग्ने; आराम र तातोपानीको सिकाइले कम हुने",
+        "महिनावारी हरेक २८–३० दिनमा नियमित, ५ दिन रहने र रक्तस्राव सामान्य; ज्वरो, असामान्य स्राव, यौनसम्पर्कमा दुखाइ वा महिनावारीबीच रगत जाने छैन; गर्भावस्था परीक्षण नकारात्मक र पेल्भिक जाँच सामान्य",
+        "२ वर्षअघि पेप्टिक अल्सर रोगको उपचार एच. पाइलोरी उन्मूलनसहित गरेको; हाल नाभिको माथि पेट दुख्ने, बान्ता वा कालो दिसा छैन; NSAID वा रगत पातलो बनाउने औषधि सेवन नगरेको",
+        "पहिले पेल्भिक शल्यक्रिया वा बाँझोपन छैन; पेल्भिक अल्ट्रासाउन्ड सामान्य; औषधिको ज्ञात एलर्जी वा दीर्घकालीन मिर्गौला रोग छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, every month on the first two days of my period I have severe cramping in my lower belly and back, and sometimes I feel nauseated. It has been happening for a year, but my periods are regular and I have no fever or abnormal discharge. I had a stomach ulcer two years ago, so I am afraid to take painkillers like ibuprofen. Please advise me.",
@@ -3610,6 +4007,15 @@
         "No fever, pelvic pain, dysuria, abnormal bleeding, or deep dyspareunia; no new sexual partner",
         "Not pregnant, not diabetic or immunosuppressed, no recent antibiotics or steroids, and no previous recurrent episodes",
         "KOH microscopy shows budding yeast and pseudohyphae; vaginal pH 4.2; saline wet mount negative for clue cells and trichomonads; no cervical motion tenderness"
+      ],
+      "history_ne": [
+        "५ दिनदेखि योनिबाहिर चिलाउने, पोल्ने, रातोपन र गन्ध नआउने बाक्लो सेतो दहीजस्तो स्राव; महिनावारी अघि लक्षण बिग्रने",
+        "ज्वरो, तल्लो पेट दुख्ने, पिसाब गर्दा पोल्ने, असामान्य रक्तस्राव वा गहिरो यौनसम्पर्कमा दुखाइ छैन; नयाँ यौनसाथी छैन",
+        "गर्भवती छैन, मधुमेह वा प्रतिरक्षा क्षमता कमी छैन, हालै एन्टिबायोटिक वा स्टेरोइड लिएको छैन, र पहिले पटक-पटक दोहोरिने घटना भएको छैन",
+        "KOH माइक्रोस्कोपीमा मुकुलनशील यीस्ट र स्यूडोहाइफी; योनि pH 4.2; सलाइन वेट माउन्टमा क्लु कोष र ट्राइकोमोनास नकारात्मक; गर्भाशय ग्रीवा हल्लाउँदा दुखाइ छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for five days I have had severe itching and soreness around the vagina with thick white curdy discharge. It does not smell bad, and I have no fever or lower belly pain. Please give me medicine for this infection.",
@@ -3691,6 +4097,15 @@
         "No fever, pelvic pain, dysuria, abnormal bleeding, or deep dyspareunia; not pregnant; no new sexual partner",
         "Speculum examination shows thin discharge coating the vaginal walls without vulvar or vaginal erythema; vaginal pH 5.0; whiff test positive with KOH",
         "Saline wet mount shows clue cells with no trichomonads or yeast; no recent antibiotics or douching; no diabetes or immunosuppression; first episode"
+      ],
+      "history_ne": [
+        "१ हप्तादेखि पातलो खैरोसेतो एकनासको योनि स्राव, माछाजस्तो गन्ध आउने, यौनसम्पर्कपछि बिग्रने; हल्का असहजता तर उल्लेखनीय चिलाउने वा पोल्ने छैन",
+        "ज्वरो, तल्लो पेट दुख्ने, पिसाब गर्दा पोल्ने, असामान्य रक्तस्राव वा गहिरो यौनसम्पर्कमा दुखाइ छैन; गर्भवती छैन; नयाँ यौनसाथी छैन",
+        "स्पेकुलम जाँचमा योनिको भित्तामा पातलो स्राव लागेको, योनिबाहिर वा योनिमा रातोपन बिना; योनि pH 5.0; KOH राख्दा गन्ध परीक्षण सकारात्मक",
+        "सलाइन वेट माउन्टमा क्लु कोष देखिएको, ट्राइकोमोनास वा यीस्ट छैन; हालै एन्टिबायोटिक लिएको वा योनि धुने नगरेको; मधुमेह वा प्रतिरक्षा क्षमता कमी छैन; पहिलो पटक भएको"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for one week I have had thin grey-white discharge with a fishy smell, especially after sex. I have no fever or belly pain and not much itching. Please give me medicine for this discharge.",
@@ -3773,6 +4188,15 @@
         "No diabetes, CKD, gout, or pregnancy; BMI 27; high-salt diet, sedentary work, occasional alcohol, nonsmoker; father has hypertension",
         "ECG normal sinus rhythm; potassium 4.1 mmol/L, creatinine 0.9 mg/dL, eGFR >90, urine albumin negative, fundus normal; no target-organ damage",
         "Not taking NSAIDs, decongestants, steroids, or herbal stimulants; no known drug allergy"
+      ],
+      "history_ne": [
+        "२ हप्ताको अन्तरमा क्लिनिकका दुई भ्रमणमा रक्तचाप 146/94 र 144/92 mmHg; घरमा नापेको औसत 142/90; टाउको दुख्ने, छाती दुख्ने, सास फेर्न गाह्रो हुने, दृष्टि परिवर्तन वा शरीरको कुनै भाग कमजोर हुने छैन",
+        "मधुमेह, CKD, गाउट वा गर्भावस्था छैन; BMI 27; नुनयुक्त आहार, बसिरहेर काम, कहिलेकाहीँ मद्यपान, धूमपान नगर्ने; बुबालाई उच्च रक्तचाप छ",
+        "ECG सामान्य साइनस लय; पोटासियम 4.1 mmol/L, क्रिएटिनिन 0.9 mg/dL, eGFR >90, पिसाबमा एल्ब्युमिन नकारात्मक, आँखाको पर्दा सामान्य; लक्ष्य अंगमा क्षति छैन",
+        "NSAID, नाकको जाम हटाउने औषधि, स्टेरोइड वा जडीबुटी उत्तेजक सेवन नगरेको; औषधिको ज्ञात एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my blood pressure was high at two check-ups, 146 over 94 and 144 over 92. I feel fine, with no headache or chest pain. My father also has high blood pressure. Please give me medicine and tell me what lifestyle changes to make.",
@@ -3855,6 +4279,15 @@
         "Fasting glucose 158 mg/dL on two occasions, HbA1c 8.4%, random glucose 224 mg/dL; urine ketones negative; eGFR 82, creatinine 0.9 mg/dL, potassium 4.2 mmol/L, ALT normal",
         "BMI 27 with central obesity; no heart failure, liver disease, pancreatitis, or recurrent hypoglycemia; not taking steroids; no known drug allergy",
         "Fundoscopy shows no retinopathy; foot examination normal with intact sensation and pulses; urine albumin negative; not pregnant"
+      ],
+      "history_ne": [
+        "३ महिनादेखि धेरै प्यास लाग्ने, रातमा पिसाब लाग्ने र थकान; वाकवाकी, बान्ता, पेट दुख्ने, फलफूलजस्तो सासको गन्ध, धमिलो देखाइ वा खुट्टामा घाउ छैन",
+        "दुई पटक खाली पेटको शर्करा 158 mg/dL, HbA1c 8.4%, जुनसुकै बेलाको शर्करा 224 mg/dL; पिसाबमा कीटोन नकारात्मक; eGFR 82, क्रिएटिनिन 0.9 mg/dL, पोटासियम 4.2 mmol/L, ALT सामान्य",
+        "BMI 27, केन्द्रीय मोटोपनासहित; मुटु फेल हुने, कलेजो रोग, प्याङ्क्रियाज शोथ वा बारम्बार रक्तशर्करा कम हुने समस्या छैन; स्टेरोइड सेवन नगरेको; औषधिको ज्ञात एलर्जी छैन",
+        "फन्डोस्कोपीमा रेटिनोप्याथी छैन; खुट्टाको जाँच सामान्य, संवेदना र नाडी स्पन्दन अक्षत; पिसाबमा एल्ब्युमिन नकारात्मक; गर्भवती छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three months I have been thirsty and passing urine often at night, and I feel tired. My blood tests showed fasting sugar 158 and HbA1c 8.4. I have no vomiting or belly pain. Please give me medicine to control my diabetes.",
@@ -3938,6 +4371,15 @@
         "Persistent fatigue, cold intolerance, constipation, dry skin, and 3 kg weight gain over 3 months; no chest pain, breathlessness, or compressive neck swelling",
         "TSH 16 mIU/L and free T4 0.7 ng/dL (low); anti-TPO positive; pregnancy test negative; ECG normal sinus rhythm; no amiodarone or iodine contrast exposure",
         "No malabsorption or celiac symptoms; calcium and iron are taken at least 4 hours from levothyroxine; no known drug allergy; not pregnant or planning pregnancy"
+      ],
+      "history_ne": [
+        "हासिमोटो थाइरोइडाइटिसजन्य हाइपोथाइरोइडिजम ३ वर्षदेखि ज्ञात, लेभोथाइरोक्सिन १०० mcg दैनिक; खाली पेटमा बिहानको खाजाभन्दा ४५ मिनेट अघि लिने र क्याल्सियम/फलामलाई ४ घण्टाको अन्तरमा राख्ने; नियमित रूपमा सेवन गर्ने",
+        "लगातार थकान, जाडो नसहने, कब्जियत, सुख्खा छाला र ३ महिनामा ३ kg तौल बढेको; छाती दुख्ने, सास फेर्न गाह्रो हुने वा घाँटीमा दबाब दिने सुन्निने छैन",
+        "TSH 16 mIU/L र फ्री T4 0.7 ng/dL (कम); एन्टी-TPO सकारात्मक; गर्भावस्था परीक्षण नकारात्मक; ECG सामान्य साइनस लय; एमियोडारोन वा आयोडिन कन्ट्रास्टको सम्पर्क छैन",
+        "खाद्य पदार्थ नसोसिने वा सिलियाक रोगका लक्षण छैनन्; क्याल्सियम र फलाम लेभोथाइरोक्सिनबाट कम्तीमा ४ घण्टा अन्तरमा लिने; औषधिको ज्ञात एलर्जी छैन; गर्भवती छैन वा गर्भावस्थाको योजना छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have been taking levothyroxine 100 micrograms every morning on an empty stomach for my thyroid, but for three months I have felt more tired, cold, constipated, and my skin is dry. My TSH is still high at 16. I take calcium four hours later and I do not miss my tablets. Please adjust my medicine.",
@@ -4020,6 +4462,15 @@
         "No dysphagia, odynophagia, weight loss, vomiting, coffee-ground vomit, melena, or anemia; appetite normal",
         "No nocturnal choking, chronic cough, hoarseness, or exertional chest pain; no NSAID use, smoking, or significant alcohol intake",
         "Abdomen soft and non-tender; BMI 26; no alarm features; not pregnant; no known drug allergy or peptic ulcer history"
+      ],
+      "history_ne": [
+        "३ महिनादेखि पिरो, तारेको र राति ढिलो खाना खाएपछि छाती जल्ने र अमिलो तरल मुखसम्म आउने, सुत्दा वा अगाडि झुक्दा बिग्रने; हल्का पेट फुल्ने",
+        "निल्न गाह्रो हुने, खाँदा दुख्ने, तौल घट्ने, बान्ता, कफीको मैलाजस्तो बान्ता, कालो दिसा वा रक्तअल्पता छैन; भोक सामान्य",
+        "रातमा घाँटी अड्किने, दीर्घकालीन खोकी, स्वर बस्ने वा परिश्रममा छाती दुख्ने छैन; NSAID सेवन, धूमपान वा उल्लेखनीय मद्यपान नगरेको",
+        "पेट नरम र दुखाइरहित; BMI 26; खतराका लक्षण छैन; गर्भवती छैन; औषधिको ज्ञात एलर्जी वा पेप्टिक अल्सरको इतिहास छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three months I have had burning in my chest and sour water coming up after spicy and fried food, especially when I lie down after eating. I have no trouble swallowing, weight loss, vomiting, or black stool. Please give me medicine and diet advice.",

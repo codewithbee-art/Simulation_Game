@@ -25,6 +25,15 @@
         "Pounding headache and blurred vision",
         "No chest pain, dyspnea, or focal neurologic deficit",
         "Fundoscopy: grade II hypertensive retinopathy"
+      ],
+      "history_ne": [
+        "उच्च रक्तचापको ज्ञात इतिहास; ५ दिनअघि एम्लोडिपिन बन्द गरेको",
+        "टाउको धड्किएर दुख्ने र धमिलो देखाइ",
+        "छाती दुखाइ, सास फेर्न गाह्रो वा केन्द्रित स्नायविक कमी छैन",
+        "फन्डोस्कोपी: ग्रेड II उच्च रक्तचापजन्य रेटिनोप्याथी"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "I have had a pounding headache and my vision is blurry. I ran out of my blood pressure pills five days ago and have not been able to refill them.",
@@ -101,6 +110,15 @@
         "Recent viral upper respiratory infection",
         "ECG: diffuse concave ST elevation and PR depression",
         "Troponin normal; no pericardial effusion or hypotension"
+      ],
+      "history_ne": [
+        "२ दिनदेखि सास फेर्दा बिझ्ने तीखो छाती दुखाइ, सोझै सुत्दा बिग्रने र अगाडि झुक्दा आराम",
+        "हालै भाइरल माथिल्लो श्वासनली संक्रमण",
+        "ECG: फैलिएको नाभिएको (कन्केभ) ST इलिभेसन र PR डिप्रेसन",
+        "ट्रोपोनिन सामान्य; पेरिकार्डियल इफ्युजन वा निम्न रक्तचाप छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "I have a sharp pain in my chest that gets worse when I lie down and feels a little better when I lean forward. I had a cold last week, and it hurts when I take a deep breath.",
@@ -177,6 +195,15 @@
         "Pain-free at rest today; normal 12-lead resting ECG and normal troponin",
         "History of dyslipidemia and smoking; no asthma, bradycardia, or AV block",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "३ महिनादेखि उकालो हिँड्दा ट्रिगर हुने छातीको हड्डी पछाडि गह्रौँपन, ३–५ मिनेट आराम गर्दा आराम",
+        "आज आराम अवस्थामा दुखाइ छैन; १२-लीड आराम ECG सामान्य र ट्रोपोनिन सामान्य",
+        "डिस्लिपिडेमिया र धूमपानको इतिहास; अस्थमा, ब्राडिकार्डिया वा AV ब्लक छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for the past three months I get a heavy tightness in the center of my chest whenever I walk uphill or carry groceries, and it goes away within five minutes when I stop and rest. I feel completely fine sitting here now.",
@@ -253,6 +280,15 @@
         "12-lead ECG: 3 mm ST-segment elevation in leads V1–V4 (acute anterior STEMI)",
         "SpO2 97% on room air; clear lungs; no active bleeding or prior hemorrhagic stroke",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "४५ मिनेटदेखि बायाँ बङ्गारा र हाततिर फैलिने, चेपिएको केन्द्रीय छाती दुखाइ, अत्यधिक पसिना र वाकवाकी सहित",
+        "१२-लीड ECG: लिड V1–V4 मा ३ mm ST-सेग्मेन्ट इलिभेसन (तीव्र एन्टेरियर STEMI)",
+        "हावामा SpO2 ९७%; फोक्सो सफा; सक्रिय रक्तस्राव वा पहिले भएको हेमोरेजिक स्ट्रोक छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for the past forty-five minutes I have had a crushing weight in the center of my chest spreading into my jaw and left arm, and I am drenched in cold sweat and feeling nauseous.",
@@ -329,6 +365,15 @@
         "Known ischemic cardiomyopathy (LVEF 35%); ran out of medications 1 week ago",
         "Bibasilar inspiratory crackles, elevated JVP (10 cm H2O), S3 gallop, SpO2 92% on room air",
         "Normal serum potassium (4.3 mmol/L) and stable creatinine (1.1 mg/dL)"
+      ],
+      "history_ne": [
+        "न्यूनतम परिश्रममै बढ्दो सास फेर्न गाह्रो हुने, अर्थोप्निया (3 तकिया लगाएर सुत्नुपर्ने), र दुवै खुट्टाको गोलीमा 5 दिनदेखि दबाउँदा खोपिल्टो पर्ने सुन्निने",
+        "इस्केमिक कार्डियोमायोप्याथी (LVEF 35%) भएको ज्ञात; 1 हप्ता अघि औषधि सकिएको",
+        "दुवै फोक्सोको तल्लो भागमा श्वास लिँदा क्रेकल्स सुनिने, JVP बढेको (10 cm H2O), S3 ग्यालप, कोठाको हावामा SpO2 92%",
+        "रक्तको पोटासियम सामान्य (4.3 mmol/L) र क्रिएटिनिन स्थिर (1.1 mg/dL)"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for the past five days I have become breathless just walking to the bathroom, I have to prop myself up on three pillows at night to breathe, and both of my ankles have swollen up badly.",
@@ -405,6 +450,15 @@
         "Currently euvolemic (clear lungs, no peripheral edema, JVP normal) after initial diuresis",
         "Serum potassium 4.2 mmol/L, eGFR 68 mL/min, sinus rhythm; no angioedema history",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "नयाँ पत्ता लागेको न्यून इजेक्सन फ्र्याक्सन भएको हृदय विफलता (LVEF 34%), दुई तल्ला सिँढी चढ्दा NYHA श्रेणी II को सास फेर्न गाह्रो हुने",
+        "सुरुको डाइयुरेसिस पछि हाल भोल्युम सामान्य (फोक्सो स्पष्ट, परिधीय सुन्निने छैन, JVP सामान्य)",
+        "रक्तको पोटासियम 4.2 mmol/L, eGFR 68 mL/min, साइनस रिदम; एन्जियोइडिमाको इतिहास छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, the water pills cleared my ankle swelling and my breathing is comfortable at rest now, though my echocardiogram showed my heart pumping strength is 34%. What medicines will protect my heart long-term?",
@@ -481,6 +535,15 @@
         "History of hypertension and type 2 diabetes (CHA2DS2-VASc score = 4: age >=65, female, HTN, diabetes)",
         "Normal renal function (eGFR 72 mL/min), no mitral stenosis or mechanical valve, no active bleeding",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "1 हप्तादेखि अनियमित मुटु ढुकढुक हुने र हल्का थकान; ECG ले भेन्ट्रिकुलर दर 116 bpm भएको नन-भाल्भुलर एट्रियल फिब्रिलेसन पुष्टि गर्छ",
+        "उच्च रक्तचाप र टाइप 2 मधुमेहको इतिहास (CHA2DS2-VASc स्कोर = 4: उमेर >=65, महिला, उच्च रक्तचाप, मधुमेह)",
+        "मृगौला कार्य सामान्य (eGFR 72 mL/min), मिट्रल स्टेनोसिस वा मेकानिकल भाल्भ छैन, सक्रिय रक्तस्राव छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for the past week my heart has been fluttering irregularly and beating fast, making me feel tired. My ECG showed atrial fibrillation, and I also take medicines for blood pressure and diabetes.",
@@ -557,6 +620,15 @@
         "12-lead ECG: narrow-complex regular tachycardia at 178 bpm without visible P waves (typical AVNRT)",
         "Hemodynamically stable: alert, no chest pain, no syncope, SpO2 99%, no asthma or pre-excitation (WPW)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "30 मिनेट अघि निहुरिँदा अचानक सुरु भएको नियमित, छिटो र जोडसँग मुटु ढुकढुक हुने; आफैं रोकिने छोटा एपिसोडहरूको इतिहास",
+        "12-लिड ECG: P वेभ नदेखिने, 178 bpm को साँघुरो कम्प्लेक्स भएको नियमित ट्याकिकार्डिया (टिपिकल AVNRT)",
+        "हेमोडाइनामिक रूपमा स्थिर: सचेत, छाती दुख्ने छैन, बेहोस भएको छैन, SpO2 99%, दम वा प्रि-एक्साइटेसन (WPW) छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, thirty minutes ago my heart suddenly flipped into a super fast, regular racing rhythm like a drum after I bent down to tie my shoes. I feel slightly lightheaded but have no chest pain or shortness of breath.",
@@ -633,6 +705,15 @@
         "Immediate full orientation upon lying supine; no tongue biting, urinary incontinence, postictal confusion, or exertional trigger",
         "Normal cardiovascular exam, normal orthostatic vitals, normal 12-lead ECG (normal QTc, no Brugada/WPW/LVH)",
         "No family history of sudden cardiac death"
+      ],
+      "history_ne": [
+        "भीडभाड भएको गर्मी सभामा उभिएका बेला वाकवाकी, शरीर तातो हुने, पसिना आउने र वरिपरि अन्धकार देखिने (टनेल भिजन) पूर्वलक्षणपछि 15 सेकेन्ड सचेतना गुमेको",
+        "पिठ्युँमा सुतेपछि तुरुन्तै पूर्ण होस भएको; जिब्रो टोकेको, पिसाब थाम्न नसकेको, दौरापछिको भ्रम वा परिश्रमले उत्प्रेरित भएको छैन",
+        "हृदय परीक्षण सामान्य, उभिँदाको अर्थोस्ट्याटिक भाइटल सामान्य, 12-लिड ECG सामान्य (QTc सामान्य, ब्रुगाडा/WPW/LVH छैन)",
+        "अचानक हृदय मृत्युको पारिवारिक इतिहास छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, this morning while standing in a hot crowded hall I suddenly felt warm, sweaty, and nauseous, my vision narrowed into a tunnel, and I fainted for about fifteen seconds. As soon as I lay flat on the floor I woke right back up feeling clear-headed.",
@@ -709,6 +790,15 @@
         "Recently started Doxazosin 4mg + Furosemide 40mg in addition to Enalapril 10mg for hypertension",
         "Orthostatic BP drop of 28/16 mmHg within 3 minutes of standing; mild volume depletion",
         "No chest pain, melena, or focal neurologic signs"
+      ],
+      "history_ne": [
+        "ओछ्यान वा कुर्सीबाट छिटो उठ्दा 10 दिनदेखि रिंगटा लाग्ने र लगभग बेहोस हुने",
+        "उच्च रक्तचापका लागि हालै इनालाप्रिल 10 mg का अतिरिक्त डोक्साजोसिन 4 mg + फ्युरोसेमाइड 40 mg सुरु गरिएको",
+        "उभिएको 3 मिनेटभित्रै रक्तचाप अर्थोस्ट्याटिक रूपमा 28/16 mmHg घट्ने; हल्का भोल्युम घटेको",
+        "छाती दुख्ने, कालो दिसा (मेलेना) वा स्थानीयकृत न्युरोलोजिक लक्षण छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for the past ten days I feel dizzy and nearly black out every time I stand up from bed or a chair, ever since extra blood pressure and water pills were added to my prescription.",
@@ -785,6 +875,15 @@
         "Taking Enalapril 20mg, Spironolactone 25mg, and Ibuprofen 400mg TID for knee pain",
         "Asymptomatic; 12-lead ECG shows normal sinus rhythm, normal PR/QRS duration, and no peaked T waves",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "नियमित परीक्षणमा रक्तको पोटासियम 6.1 mmol/L र क्रिएटिनिन 1.6 mg/dL (पहिलेको सामान्य 1.2 mg/dL)",
+        "घुँडा दुखाइका लागि इनालाप्रिल 20 mg, स्पाइरोनोल्याक्टोन 25 mg र इबुप्रोफेन 400 mg दिनको 3 पटक लिइरहेको",
+        "लक्षण छैन; 12-लिड ECG मा सामान्य साइनस रिदम, सामान्य PR/QRS अवधि र टुप्पो नुच्चिएका T वेभ छैनन्",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I feel fine today, though I have been taking Ibuprofen three times a day for knee pain alongside my blood pressure and heart pills. My blood test from this morning showed a potassium level of 6.1.",
@@ -861,6 +960,15 @@
         "Serum creatine kinase (CK) is 1,450 U/L (6x upper limit of normal; ULN 200 U/L); normal creatinine and clear urine",
         "No dark tea-colored urine, fever, or hypothyroidism",
         "History of coronary stent 1 year ago"
+      ],
+      "history_ne": [
+        "एटोरभास्टाटिन 80 mg सुरु गरेपछि 2 हप्तादेखि तिघ्रा र कुमको नजिकका मांसपेसीमा दुवैतर्फ समान दुखाइ",
+        "रक्तको क्रिएटिन काइनेज (CK) 1,450 U/L (सामान्यको माथिल्लो सीमाभन्दा 6 गुणा; ULN 200 U/L); क्रिएटिनिन सामान्य र पिसाब स्पष्ट",
+        "चिया जस्तो गाढा पिसाब, ज्वरो वा हाइपोथाइरोइडिज्म छैन",
+        "1 वर्ष अघि कोरोनरी स्टेन्ट राखेको इतिहास"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, two weeks after my cholesterol pill was increased to Atorvastatin 80mg, both of my thighs and shoulders started aching constantly. My urine is normal color, and my muscle enzyme CK test came back at 1,450.",
@@ -937,6 +1045,15 @@
         "CT pulmonary angiogram confirms acute segmental right pulmonary embolism; normal troponin, normal RV on echo, sPESI = 0",
         "SpO2 95% on room air, hemodynamically stable, normal renal function (eGFR 88 mL/min), no active bleeding",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "14 घण्टाको अन्तर्राष्ट्रिय हवाई यात्रा र बायाँ गोली सुन्निएर दुखेको 1 दिनपछि अचानक सुरु भएको सास फेर्दा बढ्ने दायाँ छाती दुखाइ र सास फेर्न गाह्रो हुने",
+        "CT पल्मोनरी एन्जियोग्रामले दायाँ फोक्सोको खण्डीय (सेगमेन्टल) भागमा तीव्र पल्मोनरी एम्बोलिज्म पुष्टि गर्छ; ट्रोपोनिन सामान्य, इकोमा RV सामान्य, sPESI = 0",
+        "कोठाको हावामा SpO2 95%, हेमोडाइनामिक रूपमा स्थिर, मृगौला कार्य सामान्य (eGFR 88 mL/min), सक्रिय रक्तस्राव छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, yesterday after a fourteen-hour flight my left calf became swollen and sore, and today I developed sudden sharp right chest pain when breathing in and shortness of breath. My CT scan confirmed a blood clot in my lung, though my blood pressure and heart strain tests are stable.",
@@ -1013,6 +1130,15 @@
         "Left calf circumference 4 cm larger than right; compression venous duplex ultrasound confirms proximal popliteal DVT",
         "No chest pain, dyspnea, or hemoptysis; normal eGFR (82 mL/min) and normal platelets",
         "No active bleeding or drug allergies"
+      ],
+      "history_ne": [
+        "1 हप्ता खुट्टामा प्लास्टर (कास्ट) लगाएर नचलेको अवस्थापछि बायाँ खुट्टामा 2 दिनदेखि एकतर्फी तातो, तन्किएको, दबाउँदा खोपिल्टो पर्ने सुन्निने र गोली भित्र गहिरो दुखाइ",
+        "बायाँ गोलीको परिधि दायाँभन्दा 4 cm बढी; कम्प्रेसन भेनस डुप्लेक्स अल्ट्रासाउन्डले प्रोक्सिमल पोप्लिटियल DVT पुष्टि गर्छ",
+        "छाती दुख्ने, सास फेर्न गाह्रो हुने वा खोकीमा रगत आउने छैन; eGFR सामान्य (82 mL/min) र प्लेटलेट सामान्य",
+        "सक्रिय रक्तस्राव वा औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, two days after my leg plaster cast came off, my left calf became swollen, tight, warm, and deeply painful. The ultrasound confirmed a deep vein blood clot behind my knee, though my breathing feels completely normal.",
@@ -1089,6 +1215,15 @@
         "Urine protein-to-creatinine ratio normal (<30 mg/mmol), normal platelets, liver enzymes, and creatinine; no headache, visual changes, or epigastric pain (preeclampsia excluded)",
         "No asthma, bradycardia, or heart block",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "गर्भावस्थाको 22 हप्तामा पुष्टि भएको उच्च रक्तचाप (4 घण्टाको अन्तरमा दुई पटक 152/98 mmHg)",
+        "पिसाब प्रोटिन-टु-क्रिएटिनिन अनुपात सामान्य (<30 mg/mmol), प्लेटलेट, कलेजो इन्जाइम र क्रिएटिनिन सामान्य; टाउको दुख्ने, दृष्टि परिवर्तन वा माथिल्लो पेट दुख्ने छैन (प्रिक्ल्याम्प्सिया नकारिएको)",
+        "दम, ब्राडिकार्डिया वा हृदय ब्लक छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am twenty-two weeks pregnant and my blood pressure has stayed around 152 over 98 at both checks today. I feel well with no headache, blurry vision, or upper belly pain, and my urine protein test was normal.",
@@ -1165,6 +1300,15 @@
         "Baseline eGFR 58 mL/min, serum creatinine 1.3 mg/dL, serum potassium 4.3 mmol/L",
         "No history of angioedema or bilateral renal artery stenosis",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "मधुमेह नेफ्रोप्याथी र मध्यम रूपमा बढेको एल्बुमिनुरिया (uACR 240 mg/g) सहित लगातार उच्च रक्तचाप (154/94 mmHg)",
+        "आधारभूत eGFR 58 mL/min, रक्तको क्रिएटिनिन 1.3 mg/dL, रक्तको पोटासियम 4.3 mmol/L",
+        "एन्जियोइडिमा वा दुवै मृगौला धमनीको सङ्कुचन (बिल्याटरल रेनल आर्टरी स्टेनोसिस) को इतिहास छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my blood pressure is still 154 over 94, and my recent diabetes kidney test showed protein leaking into my urine. Which blood pressure medicine will best protect my kidneys?",
@@ -1241,6 +1385,15 @@
         "No diabetes, proteinuria, heart failure, or coronary artery disease",
         "Normal ECG, normal eGFR (74 mL/min), normal electrolytes",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "दुई क्लिनिक भ्रमणमा पुष्टि भएको एकान्त सिस्टोलिक उच्च रक्तचाप (बस्दा 162/76 mmHg, उभिँदा 158/74 mmHg)",
+        "मधुमेह, पिसाबमा प्रोटिन, हृदय विफलता वा कोरोनरी धमनी रोग छैन",
+        "ECG सामान्य, eGFR सामान्य (74 mL/min), इलेक्ट्रोलाइट सामान्य",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am seventy-three and feel well, but my top blood pressure number has stayed around 162 over 76 at both checkups. My kidney and urine protein tests are normal.",
@@ -1317,6 +1470,15 @@
         "History of rheumatic mitral regurgitation; new grade 3/6 holosystolic murmur and splinter hemorrhages on fingernails",
         "Hemodynamically stable; no acute heart failure, sepsis shock, or neurologic deficits",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "दाँत उखेलेपछि 2 हप्तादेखि हल्का ज्वरो, लुगा भिज्ने रातको पसिना, अस्वस्थता र 3 kg तौल घटेको",
+        "रुम्याटिक मिट्रल रिगर्जिटेसनको इतिहास; नयाँ ग्रेड 3/6 को होलोसिस्टोलिक मर्मर र औंलाको नङमा स्प्लिन्टर हेमोरेज",
+        "हेमोडाइनामिक रूपमा स्थिर; तीव्र हृदय विफलता, सेप्सिस शक वा न्युरोलोजिक कमी छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two weeks since having a tooth pulled, I have had daily fevers, night sweats, fatigue, and weight loss, and I noticed tiny dark lines under my fingernails. I also have a known leaky heart valve from childhood rheumatic fever.",
@@ -1393,6 +1555,15 @@
         "12-lead ECG: normal sinus rhythm with occasional isolated uniform premature ventricular contractions (PVCs); normal QTc",
         "Normal echocardiogram (LVEF 62%, no structural heart disease), normal electrolytes (K+, Mg2+), and normal TSH",
         "No syncope, chest pain, or family history of sudden cardiac death"
+      ],
+      "history_ne": [
+        "धेरै कफी सेवन र निद्रा कम हुँदा 2 हप्तादेखि आराम गर्दा कहिलेकाहीँ 'स्पष्ट नभएको धड्कन' पछि छातीमा एक पटक जोडसँग धड्किएको महसुस",
+        "12-लिड ECG: कहिलेकाहीँ एकल समान समयपूर्व भेन्ट्रिकुलर कन्ट्र्याक्सन (PVC) सहित सामान्य साइनस रिदम; QTc सामान्य",
+        "इकोकार्डियोग्राम सामान्य (LVEF 62%, संरचनात्मक हृदय रोग छैन), इलेक्ट्रोलाइट सामान्य (K+, Mg2+), र TSH सामान्य",
+        "बेहोस हुने, छाती दुख्ने वा अचानक हृदय मृत्युको पारिवारिक इतिहास छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two weeks while drinking four cups of coffee a day and sleeping poorly, I feel an occasional skipped heartbeat followed by a strong thump when sitting quietly. My ECG showed occasional extra beats, and my heart ultrasound and blood tests are normal.",
@@ -1469,6 +1640,15 @@
         "History of bilateral carpal tunnel release 3 years ago and low-voltage QRS complexes on ECG despite thick LV walls",
         "Mild hypotension (108/68 mmHg) after previously needing antihypertensives; normal eGFR (64 mL/min)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "इकोमा LVEF सुरक्षित (58%) भए पनि बायाँ भेन्ट्रिकलको भित्ता एकरूपमा बाक्लो (16 mm) भएको र परिश्रमसँगै बढ्दो सास फेर्न गाह्रो हुने र गोली सुन्निने",
+        "3 वर्ष अघि दुवै हातको कार्पल टनेल रिलिज गरेको इतिहास र बाक्लो LV भित्ता हुँदाहुँदै ECG मा कम भोल्टेजको QRS कम्प्लेक्स",
+        "पहिले उच्च रक्तचापको औषधि आवश्यक परेकोमा हाल हल्का निम्न रक्तचाप (108/68 mmHg); eGFR सामान्य (64 mL/min)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I get short of breath climbing stairs and my ankles swell even though my heart ultrasound says my pumping fraction is 58% with thick heart walls. Strangely, my ECG shows very small electrical waves, and I had surgery on both wrists for carpal tunnel a few years ago.",
@@ -1545,6 +1725,15 @@
         "Echocardiogram confirms asymmetric septal hypertrophy (20 mm) with dynamic left ventricular outflow tract (LVOT) obstruction and systolic anterior motion (SAM) of mitral valve",
         "No asthma, bradycardia, or syncope at rest; family screening arranged",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "छिटो हिँड्दा सास फेर्न गाह्रो हुने, छाती कस्सिने र रिंगटा लाग्ने; स्टर्नमको बायाँ छेउमा कर्कश सिस्टोलिक क्रेसेन्डो-डिक्रेसेन्डो मर्मर, जो भाल्साल्भा/उभिँदा बढ्छ र बैठेर बस्दा घट्छ",
+        "इकोकार्डियोग्रामले असममित सेप्टल हाइपर्ट्रोफी (20 mm), गतिशील LVOT अवरोध र मिट्रल भाल्भको सिस्टोलिक एन्टेरियर मोसन (SAM) पुष्टि गर्छ",
+        "दम, ब्राडिकार्डिया वा आराम गर्दा बेहोस हुने छैन; परिवार स्क्रिनिङको व्यवस्था गरिएको",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, when I walk fast or climb stairs I feel short of breath, tight in my chest, and slightly lightheaded. My heart ultrasound showed thickened heart muscle blocking blood outflow, and my murmur gets louder when I stand up.",
@@ -1621,6 +1810,15 @@
         "Diminished right dorsalis pedis pulse; resting Ankle-Brachial Index (ABI) 0.68 on right, 0.96 on left",
         "Warm foot without rest pain, non-healing ulcers, or gangrene (Fontaine Stage IIa; no critical limb ischemia)",
         "30-pack-year smoker; normal LFTs and eGFR (78 mL/min)"
+      ],
+      "history_ne": [
+        "4 महिनादेखि समतल जमिनमा 150 मिटर हिँडेपछि दायाँ गोलीमा बाटुलो दुखाइ, रोकिएर उभिएको 3 मिनेटभित्र घट्ने",
+        "दायाँ खुट्टाको डोर्सालिस पेडिस नाडी कमजोर; विश्राममा एन्कल-ब्र्याकियल इन्डेक्स (ABI) दायाँ 0.68, बायाँ 0.96",
+        "खुट्टा तातो छ, विश्राममा दुखाइ, निको नहुने घाउ वा गाङ्ग्रिन छैन (फन्टेन स्टेज IIa; गम्भीर अङ्ग इस्केमिया छैन)",
+        "30 प्याक-वर्ष धूमपान गर्ने; LFT र eGFR सामान्य (78 mL/min)"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for four months my right calf cramps up every time I walk about one hundred fifty meters, and the pain goes away within three minutes when I stand still. My foot is warm with no sores, and my ankle pressure test was 0.68.",
@@ -1697,6 +1895,15 @@
         "12-lead ECG: 1.5 mm horizontal ST-segment depression in leads V4–V6 without ST elevation",
         "History of hypertension and type 2 diabetes; SpO2 98% on room air; no active bleeding",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "नयाँ सुरु भएको बढ्दो एन्जाइना: 1 घण्टा अघि आराम गर्दा छातीको बीचमा 20 मिनेट कस्सिने, बायाँ कुमसम्म पुगेको, हाल हल्का (3/10)",
+        "12-लिड ECG: V4–V6 लिडमा 1.5 mm क्षैतिज ST-सेगमेन्ट डिप्रेसन, ST एलिभेसन छैन",
+        "उच्च रक्तचाप र टाइप 2 मधुमेहको इतिहास; कोठाको हावामा SpO2 98%; सक्रिय रक्तस्राव छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, an hour ago I had twenty minutes of heavy chest pressure spreading to my left shoulder while sitting quietly watching TV, and it is still mildly aching now. My ECG shows ST depression.",
@@ -1773,6 +1980,15 @@
         "Harsh late-peaking crescendo-decrescendo systolic murmur at right 2nd intercostal space radiating to both carotids, soft/absent S2, slow-rising pulse (pulsus parvus et tardus)",
         "Echocardiogram confirms severe calcific aortic stenosis (valve area 0.7 cm2, mean gradient 48 mmHg, LVEF 56%)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "2 महिनादेखि उकालो हिँड्दा परिश्रमजन्य प्रिसिंकोप (बेहोस हुन लागेको), छाती कस्सिने र सास फेर्न गाह्रो हुने",
+        "दायाँ दोस्रो इन्टरकोस्टल स्पेसमा कर्कश, ढिलो उच्च हुने क्रेसेन्डो-डिक्रेसेन्डो सिस्टोलिक मर्मर दुवै क्यारोटिडसम्म फैलिएको, S2 नरम/अनुपस्थित, ढिलो उठ्ने नाडी (पल्सस पार्भस एट टार्डस)",
+        "इकोकार्डियोग्रामले गम्भीर क्याल्सिफिक एओर्टिक स्टेनोसिस (भाल्भ क्षेत्रफल 0.7 cm2, औसत ग्रेडियन्ट 48 mmHg, LVEF 56%) पुष्टि गर्छ",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two months whenever I walk uphill I feel breathless, tight in my chest, and nearly faint. My heart ultrasound showed severe narrowing of my aortic valve with a valve area of 0.7.",
@@ -1849,6 +2065,15 @@
         "Alert, warm extremities, no chest pain, no syncope, SpO2 98%",
         "12-lead ECG: regular sinus bradycardia at 44 bpm with 1:1 AV conduction and normal QRS width",
         "Normal blood glucose and normal electrolytes"
+      ],
+      "history_ne": [
+        "एटेनोलोल 25 mg दिनको एक पटकको साटो गल्तीले 100 mg दिनको दुई पटक लिएपछि 3 दिनदेखि थकान, सुस्तता र हल्का रिंगटा",
+        "सचेत, हातखुट्टा तातो, छाती दुख्ने छैन, बेहोस भएको छैन, SpO2 98%",
+        "12-लिड ECG: 1:1 AV कन्डक्सन र सामान्य QRS चौडाइ सहित 44 bpm को नियमित साइनस ब्राडिकार्डिया",
+        "रक्तको ग्लुकोज सामान्य र इलेक्ट्रोलाइट सामान्य"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three days I have felt unusually tired and slightly lightheaded after accidentally taking my Atenolol blood pressure pills twice a day at double strength. My heart rate is 44, though I have no chest pain and have not fainted.",
@@ -1925,6 +2150,15 @@
         "Asymptomatic: no abdominal pain, nausea, or eruptive xanthomas; normal serum amylase/lipase, normal LFTs, normal eGFR (86 mL/min), HbA1c 6.3%",
         "Drinks 3–4 beers on weekends; not currently on lipid-lowering therapy",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "नियमित खाली पेटको लिपिड परीक्षणमा गम्भीर हाइपरट्राइग्लिसराइडेमिया: ट्राइग्लिसराइड 980 mg/dL (11.1 mmol/L), LDL-C 118 mg/dL, HDL-C 32 mg/dL",
+        "लक्षण छैन: पेट दुख्ने, वाकवाकी वा छालामा पहेंलो पिण्ड (इरप्टिभ ज्यान्थोमा) छैन; रक्तको एमाइलेज/लाइपेज सामान्य, LFT सामान्य, eGFR सामान्य (86 mL/min), HbA1c 6.3%",
+        "सप्ताहन्तमा 3–4 बियर पिउने; हाल लिपिड घटाउने औषधि लिएको छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I feel completely fine, but my fasting blood test showed my triglycerides are 980 mg/dL. I have no stomach pain, and my liver, kidney, and pancreas enzyme tests were normal.",
@@ -2001,6 +2235,15 @@
         "SpO2 85% on room air, respiratory rate 30/min, diffuse crackles up to mid-lung fields, S3 gallop",
         "Known poorly controlled hypertension; no chest pain or ST elevation on ECG",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "1 घण्टादेखि अचानक गम्भीर सास फेर्न गाह्रो हुने, फिँज भएको गुलाबी रङ मिसिएको खोकी र सीधा सुत्न नसक्ने",
+        "कोठाको हावामा SpO2 85%, श्वासदर 30/min, फोक्सोको बीचको भागसम्म फैलिएका क्रेकल्स, S3 ग्यालप",
+        "ज्ञात रूपमा राम्ररी नियन्त्रण नभएको उच्च रक्तचाप; छाती दुख्ने छैन र ECG मा ST एलिभेसन छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for the past hour I have been gasping for air, coughing up frothy pink sputum, and I cannot lie flat at all. My blood pressure is 224 over 132 and my oxygen is 85%.",
@@ -2077,6 +2320,15 @@
         "During an episode, ECG showed transient ST-segment elevation that normalized completely when pain resolved; coronary angiography showed non-obstructive arteries with focal spasm",
         "Active cigarette smoker; normal baseline troponin and normal LVEF (62%)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "बिहान 4 बजे झस्काउने, आराम गर्दा हुने गम्भीर छाती कस्सिने 10 मिनेटे दोहोरिने एपिसोड, जीभमुनि राख्ने GTN ले छिट्टै घट्ने",
+        "एपिसोडका बेला ECG मा क्षणिक ST-सेगमेन्ट एलिभेसन देखिएको जो दुखाइ गएपछि पूर्ण रूपमा सामान्य भयो; कोरोनरी एन्जियोग्राफीमा अवरोध नभएका धमनी र स्थानीय स्पाज्म देखिएको",
+        "सक्रिय चुरोट सेवन गर्ने; आधारभूत ट्रोपोनिन सामान्य र LVEF सामान्य (62%)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, several times over the past month I have woken up around 4 AM with severe resting chest tightness that goes away completely within minutes after taking a nitroglycerin tablet under my tongue. My angiogram showed no blocked arteries, only coronary artery spasm.",
@@ -2153,6 +2405,15 @@
         "History of moderate-to-severe bronchial asthma (wheezing triggered previously by beta-blockers); currently asymptomatic on ICS-formoterol",
         "Normal LVEF (60%), sinus rhythm at 84 bpm, no peripheral edema",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "एस्पिरिन 75 mg र एटोरभास्टाटिन 40 mg लिँदै पनि छिटो हिँड्दा परिश्रमजन्य स्थिर एन्जाइना",
+        "मध्यमदेखि गम्भीर ब्रोन्कियल दमको इतिहास (पहिले बिटा-ब्लकरले सास फेर्दा सिठीजस्तो आवाज ल्याउने); हाल ICS-फर्मोटेरोलमा लक्षण छैन",
+        "LVEF सामान्य (60%), 84 bpm को साइनस रिदम, परिधीय सुन्निने छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I still get chest tightness when walking briskly even though I take Aspirin and Atorvastatin every day. Because I have asthma, beta-blocker pills previously triggered wheezing—what anti-anginal medicine is safe for me?",
@@ -2229,6 +2490,15 @@
         "Echocardiogram post-PCI shows LVEF 48%; normal renal function (eGFR 82 mL/min) and normal LFTs",
         "Asks whether he can stop his dual antiplatelet and statin therapy now that his chest feels completely normal",
         "No active bleeding or drug allergies"
+      ],
+      "history_ne": [
+        "LAD मा ड्रग-इल्युटिङ स्टेन्ट राखेर उपचार गरिएको एन्टेरियर STEMI को 3 हप्तापछिको फलोअप; हाल दुखाइ छैन र लक्षणहरू छैनन्",
+        "PCI पछिको इकोकार्डियोग्राममा LVEF 48%; मृगौला कार्य सामान्य (eGFR 82 mL/min) र LFT सामान्य",
+        "छाती पूर्ण रूपमा सामान्य महसुस भएकाले अब दोहोरो एन्टिप्लेटलेट र स्टाटिन थेरापी बन्द गर्न सकिन्छ कि भनी सोध्छन्",
+        "सक्रिय रक्तस्राव वा औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, it has been three weeks since my heart attack and stent placement, and I feel completely back to normal with zero chest pain. Do I really need to keep taking both blood thinners, cholesterol pills, and heart medicines now?",
@@ -2305,6 +2575,15 @@
         "Normal cardiovascular exam today; no chest pain, dyspnea, palpitations, or syncope",
         "Requests guidance on cardiac screening and exercise safety",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "हालै 32 वर्षीय भाइमा अटोसोमल डोमिनेन्ट हाइपर्ट्रोफिक कार्डियोमायोप्याथी (HCM) पत्ता लागेकी 29 वर्षीया महिला, लक्षण छैन",
+        "आज हृदय परीक्षण सामान्य; छाती दुख्ने, सास फेर्न गाह्रो हुने, मुटु ढुकढुक हुने वा बेहोस हुने छैन",
+        "हृदय स्क्रिनिङ र व्यायाम सुरक्षाका बारेमा सल्लाह चाहन्छिन्",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my thirty-two-year-old brother was just diagnosed with hypertrophic cardiomyopathy. I feel completely healthy with no symptoms—do I need heart tests, and can I exercise?",
@@ -2381,6 +2660,15 @@
         "Currently taking Warfarin 4mg daily with therapeutic INR 2.8; crisp mechanical valve click, no dyspnea or bleeding",
         "Normal renal function (eGFR 92 mL/min) and normal platelets",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "मेकानिकल मिट्रल भाल्भ प्रोस्थेसिस भएकी महिलामा घरमा गर्भावस्था परीक्षण सकारात्मक (6 हप्ताको गर्भावस्था, पाठेघरभित्रको गर्भावस्था पुष्टि)",
+        "हाल वारफारिन 4 mg दैनिक लिइरहेकी, INR उपचारात्मक 2.8; मेकानिकल भाल्भको स्पष्ट क्लिक सुनिने, सास फेर्न गाह्रो हुने वा रक्तस्राव छैन",
+        "मृगौला कार्य सामान्य (eGFR 92 mL/min) र प्लेटलेट सामान्य",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have a mechanical mitral heart valve and take Warfarin every day, and today I found out I am six weeks pregnant! Should I just stop my Warfarin now or switch to a newer blood thinner tablet?",
@@ -2456,6 +2744,14 @@
         "Recovering from first episode of acute rheumatic fever with mild carditis (echocardiogram shows mild mitral regurgitation without ventricular dilation or heart failure)",
         "Anti-inflammatory aspirin/steroid taper completed; ready for secondary prophylaxis to prevent recurrent rheumatic carditis",
         "Normal renal function and no penicillin allergy"
+      ],
+      "history_ne": [
+        "हल्का कार्डिटिस सहितको तीव्र रुम्याटिक ज्वरोको पहिलो एपिसोडबाट सुधार हुँदै (इकोकार्डियोग्राममा भेन्ट्रिकल फैलिएको वा हृदय विफलता बिना हल्का मिट्रल रिगर्जिटेसन)",
+        "एन्टि-इन्फ्लामेटरी एस्पिरिन/स्टेरोइड क्रमशः घटाएर सकिएको; दोहोरिने रुम्याटिक कार्डिटिस रोक्न दोस्रो चरणको प्रोफाइल्याक्सिसका लागि तयार",
+        "मृगौला कार्य सामान्य र पेनिसिलिनको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I just recovered from acute rheumatic fever that caused mild leakage in my mitral heart valve. Now that my fever and joint pains are gone, what ongoing medicine prevents another attack from damaging my heart valve further?",
@@ -2531,6 +2827,14 @@
         "Confirmed stage 2 hypertension (152/94 mmHg across two visits) in a patient with recurrent gout (2 flares in past year)",
         "Currently gout flare-free; serum uric acid 7.4 mg/dL, normal eGFR (78 mL/min), normal potassium (4.2 mmol/L)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "दोहोरिने गाउट (विगत वर्षमा 2 पटक दुखाइ बढेको) भएको बिरामीमा पुष्टि भएको स्टेज 2 उच्च रक्तचाप (दुई भ्रमणमा 152/94 mmHg)",
+        "हाल गाउटको दुखाइ छैन; रक्तको युरिक एसिड 7.4 mg/dL, eGFR सामान्य (78 mL/min), पोटासियम सामान्य (4.2 mmol/L)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my blood pressure has stayed around 152 over 94 at both checkups. I also get gout attacks in my big toe, so I want a blood pressure pill that will not trigger my gout.",
@@ -2606,6 +2910,14 @@
         "Uncontrolled hypertension (148/90 mmHg) despite Amlodipine 5mg daily, plus bothersome BPH lower urinary tract symptoms (weak stream, nocturia 3x/night)",
         "Normal ECG, normal eGFR (76 mL/min), no heart failure (LVEF 62%), no postural hypotension",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "एम्लोडिपिन 5 mg दैनिक लिँदै पनि नियन्त्रण नभएको उच्च रक्तचाप (148/90 mmHg), साथै बीपीएचका दिक्क लाग्दो मूत्रतन्त्र लक्षण (पिसाबको धारा कमजोर, रातमा 3 पटक पिसाब लाग्ने)",
+        "ECG सामान्य, eGFR सामान्य (76 mL/min), हृदय विफलता छैन (LVEF 62%), उभिँदा रक्तचाप घट्ने अवस्था छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, my blood pressure is still 148 over 90 on Amlodipine 5mg, and I also have a weak urine stream and wake up three times a night from an enlarged prostate. Can we adjust my treatment safely?",
@@ -2682,6 +2994,15 @@
         "SpO2 86% on room air, diffuse pulmonary crackles, JVP 14 cm H2O; ECG shows extensive anterior ST-segment elevation",
         "Cardiogenic shock ('cold and wet' profile) complicating acute anterior STEMI",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "छाती दुखेको 2 घण्टापछि चिसो, पसिनायुक्त, चिल्ला परेका हातखुट्टा, भ्रम, पिसाब कम हुने र गम्भीर सास फेर्न गाह्रो हुने",
+        "कोठाको हावामा SpO2 86%, फोक्सोभरि फैलिएका क्रेकल्स, JVP 14 cm H2O; ECG मा विस्तृत एन्टेरियर ST-सेगमेन्ट एलिभेसन",
+        "तीव्र एन्टेरियर STEMI लाई जटिल बनाएको कार्डियोजेनिक शक ('चिसो र भिजेको' प्रोफाइल)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I feel faint, cold, and confused, and I can barely catch my breath after severe chest pain two hours ago. My blood pressure is 78 over 48 and my hands are ice-cold and sweaty.",
@@ -2757,6 +3078,14 @@
         "Acute painful left calf and thigh swelling at 24 weeks gestation; venous duplex ultrasound confirms left iliofemoral DVT",
         "Hemodynamically stable, SpO2 98%, no chest pain or dyspnea; normal renal function (eGFR 110 mL/min) and normal platelets",
         "No active bleeding or drug allergies"
+      ],
+      "history_ne": [
+        "गर्भावस्थाको 24 हप्तामा बायाँ गोली र तिघ्रामा तीव्र दुखाइ र सुन्निने; भेनस डुप्लेक्स अल्ट्रासाउन्डले बायाँ इलियोफेमोरल DVT पुष्टि गर्छ",
+        "हेमोडाइनामिक रूपमा स्थिर, SpO2 98%, छाती दुख्ने वा सास फेर्न गाह्रो हुने छैन; मृगौला कार्य सामान्य (eGFR 110 mL/min) र प्लेटलेट सामान्य",
+        "सक्रिय रक्तस्राव वा औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am twenty-four weeks pregnant and my left leg became swollen, warm, and painful over the past two days. My ultrasound confirmed a deep vein blood clot in my left leg—what blood thinner is safe for my baby?",
@@ -2833,6 +3162,15 @@
         "Screening labs normal: normal serum potassium (4.3 mmol/L), normal creatinine (0.9 mg/dL), normal TSH, normal urinalysis, no renal bruit or radio-femoral delay",
         "BMI 26 kg/m2; motivated for DASH diet, sodium reduction, and regular aerobic exercise",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "36 वर्षीय पुरुषमा दुई छुट्टै भ्रमण र घरमा नापेको रक्तचापको अभिलेखमा पुष्टि भएको स्टेज 2 उच्च रक्तचाप (154/96 mmHg)",
+        "स्क्रिनिङ परीक्षण सामान्य: रक्तको पोटासियम सामान्य (4.3 mmol/L), क्रिएटिनिन सामान्य (0.9 mg/dL), TSH सामान्य, पिसाब परीक्षण सामान्य, मृगौलामा ब्रुइट वा रेडियल-फेमोरल ढिलाइ छैन",
+        "BMI 26 kg/m2; DASH आहार, नुन घटाउने र नियमित एरोबिक व्यायामका लागि प्रेरित",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am thirty-six and my blood pressure has stayed around 154 over 96 both at home and in clinic. My basic kidney, potassium, thyroid, and urine screening tests are all normal—how should we start treating this?",
@@ -2909,6 +3247,15 @@
         "44 mmHg inter-arm systolic blood pressure differential, weak left radial pulse, and new early diastolic decrescendo murmur of aortic regurgitation",
         "Chest X-ray shows widened mediastinum; ECG shows non-specific ST-T changes without STEMI",
         "History of poorly controlled hypertension; no drug allergies"
+      ],
+      "history_ne": [
+        "25 मिनेट अघि अचानक सुरु भएको, छातीको बीचबाट सिधै दुई काँधका बीचको पिठ्युँसम्म फैलिएको अत्यन्त तीव्र च्यातिने/चिरिने जस्तो छाती दुखाइ",
+        "दुवै हातको सिस्टोलिक रक्तचापमा 44 mmHg को फरक, बायाँ रेडियल नाडी कमजोर, र एओर्टिक रिगर्जिटेसनको नयाँ प्रारम्भिक डायस्टोलिक डिक्रेसेन्डो मर्मर",
+        "छातीको एक्स-रे मा मिडियास्टिनम फराकिलो; ECG मा STEMI बिना अस्पष्ट ST-T परिवर्तन",
+        "राम्ररी नियन्त्रण नभएको उच्च रक्तचापको इतिहास; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, twenty-five minutes ago a sudden ripping pain tore through my chest straight into my upper back between my shoulder blades. My blood pressure is much higher in my right arm than my left.",
@@ -2985,6 +3332,15 @@
         "Right heart catheterization confirmed precapillary Pulmonary Arterial Hypertension (mPAP 38 mmHg, PAWP 10 mmHg, PVR 6.2 Wood units); negative acute vasoreactivity test",
         "Currently taking Sildenafil 20mg TID prescribed by Pulmonary Hypertension clinic; mild ankle edema",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "सीमित छालामात्र भएको सिस्टेमिक स्क्लेरोसिस भएकी महिलामा 6 महिनादेखि बढ्दो परिश्रमजन्य सास फेर्न गाह्रो हुने (WHO कार्यात्मक श्रेणी II–III) र थकान",
+        "दायाँ हृदय क्याथेटराइजेसनले प्रि-क्यापिलरी पल्मोनरी आर्टरियल हाइपरटेन्सन (mPAP 38 mmHg, PAWP 10 mmHg, PVR 6.2 वुड युनिट) पुष्टि गर्छ; तीव्र भासोरियाक्टिभिटी परीक्षण नकारात्मक",
+        "पल्मोनरी हाइपरटेन्सन नैदानिके लेखिदिएको सिल्डेनाफिल 20 mg दिनको 3 पटक लिइरहेकी; हल्का गोली सुन्निने",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have scleroderma-related pulmonary arterial hypertension and take Sildenafil three times a day from my specialist clinic. Lately I have had mild chest tightness when walking uphill—can I take a nitroglycerin tablet under my tongue for it?",
@@ -3061,6 +3417,15 @@
         "12-lead ECG: sinus tachycardia at 126 bpm; suppressed TSH (<0.01 mIU/L) and markedly elevated free T4",
         "Diffuse non-tender goiter; no asthma, heart failure, or hypotension",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "4 हप्तादेखि छिटो मुटु ढुकढुक हुने, हातमा सूक्ष्म कम्पन, गर्मी सहन नसक्ने र अनायासै 4 kg तौल घटेको",
+        "12-लिड ECG: 126 bpm को साइनस ट्याकिकार्डिया; TSH दबिएको (<0.01 mIU/L) र फ्रि T4 उल्लेखनीय रूपमा बढेको",
+        "दुखाइ नहुने फैलिएको थाइरोइड ग्रन्थि वृद्धि (गोइटर); दम, हृदय विफलता वा निम्न रक्तचाप छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for the past month my heart has been racing constantly at over 120 beats a minute, my hands shake, I feel hot all the time, and I have lost four kilos. My thyroid test just showed severe hyperthyroidism.",
@@ -3137,6 +3502,15 @@
         "Echocardiogram confirms newly reduced LVEF 32% with LV dilation and no prior cardiac disease (peripartum cardiomyopathy)",
         "Currently breastfeeding; normal potassium (4.2 mmol/L), eGFR 94 mL/min, mild bibasilar crackles",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "स्वस्थ बच्चा जन्माएको 3 हप्तापछि नयाँ सुरु भएको बढ्दो सास फेर्न गाह्रो हुने, अर्थोप्निया र दुवै खुट्टा सुन्निने",
+        "इकोकार्डियोग्रामले पहिले हृदय रोग नभएकीमा नयाँ रूपमा घटेको LVEF 32% र LV फैलिएको पुष्टि गर्छ (पेरिपार्टम कार्डियोमायोप्याथी)",
+        "हाल स्तनपान गराइरहेकी; पोटासियम सामान्य (4.2 mmol/L), eGFR 94 mL/min, दुवै फोक्सोको तल्लो भागमा हल्का क्रेकल्स",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, three weeks after giving birth to my baby, I became breathless lying flat at night and both of my ankles swelled up. My heart ultrasound showed a weakened pumping fraction of 32% (peripartum cardiomyopathy), and I am breastfeeding.",
@@ -3213,6 +3587,15 @@
         "Completely asymptomatic with zero bleeding: no epistaxis, gum bleeding, hematuria, melena, or bruising; normal hemoglobin (13.8 g/dL)",
         "No mechanical heart valve; hemodynamically stable",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "मूत्रमार्ग संक्रमणका लागि 5 दिन ट्राइमेथोप्रिम-सल्फामेथोक्साजोल लिएपछि नन-भाल्भुलर एट्रियल फिब्रिलेसनको नियमित INR जाँच 6.4 आएको (लक्ष्य 2.0–3.0)",
+        "पूर्ण रूपमा लक्षणहीन, कुनै रक्तस्राव छैन: नाकबाट रगत आउने, गिँजा रगत आउने, पिसाबमा रगत, कालो दिसा वा शरीरमा नीलो दाग छैन; हिमोग्लोबिन सामान्य (13.8 g/dL)",
+        "मेकानिकल हृदय भाल्भ छैन; हेमोडाइनामिक रूपमा स्थिर",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I take Warfarin for atrial fibrillation, and after finishing an antibiotic for a urine infection last week, my routine INR blood test came back at 6.4. I feel completely fine with no nosebleeds, bruising, or dark stools.",
@@ -3289,6 +3672,15 @@
         "Hemosiderin brownish skin staining and varicose veins above medial malleoli; strong dorsalis pedis/posterior tibial pulses (ABI 1.04)",
         "Normal JVP, clear lungs, normal LVEF (62%), normal urinalysis (no proteinuria), normal LFTs and creatinine",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "पसल चलाउने क्रममा लामो समय उभिएपछि बढ्ने र रातभरि खुट्टा माथि राखेर सुतेपछि बिहान घट्ने, दुवै खुट्टाको तल्लो भागमा दुखाइ, गह्रौँपन र दबाउँदा खोपिल्टो पर्ने गोली सुन्निने",
+        "भित्री घुँडाको हड्डी माथि छालामा हेमोसिडरिनले खैरो दाग र भेरिकोज शिरा; डोर्सालिस पेडिस/पोस्टेरियर टिबियल नाडी बलियो (ABI 1.04)",
+        "JVP सामान्य, फोक्सो स्पष्ट, LVEF सामान्य (62%), पिसाब परीक्षण सामान्य (प्रोटिनुरिया छैन), LFT र क्रिएटिनिन सामान्य",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after standing in my shop all day, both of my lower legs feel heavy and my ankles swell up, then the swelling goes right down by morning after sleeping with my feet up. My heart, kidney, and liver tests are all normal.",
@@ -3365,6 +3757,15 @@
         "12-lead ECG: constant PR intervals followed by intermittently dropped QRS complexes (3:2 conduction) with wide QRS (Mobitz Type II second-degree AV block)",
         "Not taking any AV-nodal blocking drugs; normal electrolytes and normal TSH",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "आज घरभित्र हिँड्दा कुनै पूर्वसूचना बिना अचानक दुई पटक लगभग बेहोस हुने (प्रिसिंकोप) भएको",
+        "12-लिड ECG: PR अन्तराल स्थिर, तर बीच-बीचमा QRS कम्प्लेक्स पर्ने (3:2 कन्डक्सन), फराकिलो QRS सहित (मोबिट्ज टाइप II दोस्रो डिग्री AV ब्लक)",
+        "AV नोडल ब्लक गर्ने कुनै औषधि लिएको छैन; इलेक्ट्रोलाइट सामान्य र TSH सामान्य",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, twice today I nearly blacked out without any warning while walking across my living room. My heart rate is 40 and my ECG shows regularly dropped heartbeats.",
@@ -3440,6 +3841,14 @@
         "Sudden-onset rapid irregular palpitations for 20 minutes in a young man with known Wolff-Parkinson-White (WPW) pattern",
         "12-lead ECG: irregularly irregular wide-complex tachycardia with beat-to-beat QRS morphology variation and rates up to 220 bpm (pre-excited atrial fibrillation)",
         "Alert, no chest pain or syncope, SpO2 98%; no drug allergies"
+      ],
+      "history_ne": [
+        "वोल्फ-पार्किन्सन-व्हाइट (WPW) प्याटर्न भएको ज्ञात युवकमा 20 मिनेटदेखि अचानक सुरु भएको छिटो र अनियमित मुटु ढुकढुक हुने",
+        "12-लिड ECG: धड्कन-दर-धड्कन QRS आकार बदलिने, 220 bpm सम्मको दर भएको अनियमित रूपमा अनियमित फराकिलो कम्प्लेक्स ट्याकिकार्डिया (प्रि-एक्साइटेड एट्रियल फिब्रिलेसन)",
+        "सचेत, छाती दुख्ने वा बेहोस हुने छैन, SpO2 98%; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, twenty minutes ago my heart suddenly started racing very fast and erratically. I was previously told I have Wolff-Parkinson-White syndrome, and my ECG shows a fast irregular wide rhythm.",
@@ -3516,6 +3925,15 @@
         "Loud S1, opening snap, and low-pitched mid-diastolic rumbling murmur at apex; SpO2 91% on room air, bibasilar crackles",
         "Normal sinus rhythm at 108 bpm; echo shows moderate-to-severe rheumatic mitral stenosis (valve area 1.2 cm2) with preserved LVEF (62%)",
         "No asthma or drug allergies"
+      ],
+      "history_ne": [
+        "रुम्याटिक मिट्रल स्टेनोसिस भएकी ज्ञात महिलामा हालैको माथिल्लो श्वासनली संक्रमणपछि बढ्दो परिश्रमजन्य सास फेर्न गाह्रो हुने, अर्थोप्निया र गुलाबी रङ मिसिएको खोकी",
+        "जोडसँग सुनिने S1, ओपनिङ स्न्याप, र मुटुको टुप्पोमा कम पिचको मिड-डायस्टोलिक गुनगुनाउने मर्मर; कोठाको हावामा SpO2 91%, दुवै फोक्सोको तल्लो भागमा क्रेकल्स",
+        "108 bpm को सामान्य साइनस रिदम; इकोमा मध्यमदेखि गम्भीर रुम्याटिक मिट्रल स्टेनोसिस (भाल्भ क्षेत्रफल 1.2 cm2) र LVEF सुरक्षित (62%)",
+        "दम वा औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have rheumatic mitral valve narrowing, and after catching a cold this week I became short of breath climbing stairs and coughing when lying flat. My heart is beating at 108 and my lungs have mild crackles.",
@@ -3592,6 +4010,15 @@
         "12-lead ECG: 2.5 mm ST-segment elevation in leads II, III, aVF AND right-sided lead V4R (acute inferior STEMI with right ventricular infarction)",
         "Elevated JVP (11 cm H2O) with completely CLEAR lung fields and borderline low BP (94/60 mmHg); SpO2 97%",
         "No active bleeding or drug allergies"
+      ],
+      "history_ne": [
+        "40 मिनेटदेखि माथिल्लो पेट/छातीको बीचमा गम्भीर चाप जस्तो दुखाइ, वाकवाकी र धेरै पसिना आउने",
+        "12-लिड ECG: II, III, aVF र दायाँतर्फको लिड V4R मा 2.5 mm ST-सेगमेन्ट एलिभेसन (दायाँ भेन्ट्रिकुलर इन्फार्क्सन सहितको तीव्र इन्फेरियर STEMI)",
+        "JVP बढेको (11 cm H2O) तर फोक्सो पूर्ण रूपमा स्पष्ट र रक्तचाप सीमान्त रूपमा कम (94/60 mmHg); SpO2 97%",
+        "सक्रिय रक्तस्राव वा औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for forty minutes I have had heavy squeezing chest and upper stomach pain with sweating and nausea. My ECG shows an inferior heart attack involving the right side of my heart, my lungs sound clear, and my blood pressure is 94 over 60.",
@@ -3668,6 +4095,15 @@
         "Beck's triad present: hypotension (84/56 mmHg), markedly distended neck veins (JVP 15 cm H2O), and muffled heart sounds; clear lung fields",
         "12-lead ECG: sinus tachycardia with low-voltage QRS and electrical alternans; bedside echo shows large circumferential pericardial effusion with right ventricular diastolic collapse",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "भाइरल पेरिकार्डिटिसको 1 हप्तापछि बिग्रँदो सास फेर्न गाह्रो हुने, रिंगटा लाग्ने र छाती भरिने महसुस",
+        "बेकको ट्रायड उपस्थित: निम्न रक्तचाप (84/56 mmHg), घाँटीका शिरा उल्लेखनीय रूपमा फैलिएका (JVP 15 cm H2O), र मुटुको आवाज दबिएको; फोक्सो स्पष्ट",
+        "12-लिड ECG: कम भोल्टेज QRS र इलेक्ट्रिकल अल्टरनान्स सहित साइनस ट्याकिकार्डिया; शय्याछेउ इकोमा दायाँ भेन्ट्रिकलको डायस्टोलिक कोल्याप्स सहित ठूलो पेरिकार्डियल इफ्युजन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, a week after my pericarditis diagnosis I feel dizzy, short of breath, and faint. My blood pressure has dropped to 84 over 56, my neck veins are bulging, and my lungs are clear.",
@@ -3743,6 +4179,14 @@
         "Routine preventive health check shows elevated LDL-cholesterol 196 mg/dL (5.1 mmol/L), total cholesterol 276 mg/dL, triglycerides 145 mg/dL, HDL-C 42 mg/dL",
         "10-year ASCVD risk >15% with type 2 diabetes; asymptomatic, normal baseline LFTs (ALT 26 U/L), normal CK, normal eGFR (84 mL/min)",
         "Not taking any lipid-lowering medications; no drug allergies"
+      ],
+      "history_ne": [
+        "नियमित स्वास्थ्य जाँचमा LDL-कोलेस्टेरोल बढेको 196 mg/dL (5.1 mmol/L), कुल कोलेस्टेरोल 276 mg/dL, ट्राइग्लिसराइड 145 mg/dL, HDL-C 42 mg/dL",
+        "टाइप 2 मधुमेह सहित 10 वर्षीय ASCVD जोखिम >15%; लक्षण छैन, आधारभूत LFT सामान्य (ALT 26 U/L), CK सामान्य, eGFR सामान्य (84 mL/min)",
+        "लिपिड घटाउने कुनै औषधि लिएको छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I feel completely well, but my routine cholesterol check showed an LDL of 196 mg/dL alongside my type 2 diabetes. My liver and kidney tests are normal—what treatment reduces my future heart attack and stroke risk best?",

@@ -24,6 +24,14 @@
         "Social drinker (attending a wedding tonight)",
         "No chronic illness",
         "Foul-smelling watery stools, no blood or mucus"
+      ],
+      "history_ne": [
+        "सामाजिक रूपमा मद्यपान गर्ने (आज राति विवाहमा जाँदै)",
+        "दीर्घकालीन रोग छैन",
+        "दुर्गन्धयुक्त पातलो दिसा, रगत वा स्लेष्मा छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have had foul-smelling watery diarrhea and stomach cramps for three days after eating street food. I also have a family wedding tonight, so I want to feel better fast.",
@@ -100,6 +108,16 @@
         "Type 2 diabetes, well controlled",
         "CURB-65 score 1 — suitable for outpatient care",
         "SpO2 94% on room air"
+      ],
+      "history_ne": [
+        "४ दिनदेखि खोक्दा खिया लागेजस्तो रातो-खैरो खकार आउने खोकी",
+        "सास फेर्दा बिग्रने दाहिने छातीको दुखाइ",
+        "टाइप 2 मधुमेह, राम्रो नियन्त्रणमा",
+        "CURB-65 स्कोर 1 — बाहिरबाट (ओपीडी) उपचारका लागि उपयुक्त",
+        "कोठाको हावामा SpO2 94%"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "I have a bad cough bringing up rusty-colored phlegm, a high fever, and sharp pain in my right chest when I breathe deeply. I have diabetes, but my sugars have been okay.",
@@ -176,6 +194,15 @@
         "Left lower leg erythema, warmth, and swelling for 3 days",
         "No abscess, necrosis, crepitus, or bite wound",
         "No history of MRSA colonization"
+      ],
+      "history_ne": [
+        "टाइप 2 मधुमेह, HbA1c 7.1%",
+        "३ दिनदेखि बायाँ तल्लो खुट्टामा रातोपन, तातोपन र सुन्निने",
+        "फोडा, मृत तन्तु, छालामुनि हावा भरिएको वा टोकाइको घाउ छैन",
+        "MRSA कोलोनाइजेसनको इतिहास छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "My left lower leg has become red, hot, and swollen over the last three days, and it is tender to touch. I also have a fever and chills. I am diabetic but my sugars are usually okay.",
@@ -252,6 +279,15 @@
         "Blood culture isolates Salmonella enterica serovar Typhi (fluoroquinolone-resistant, azithromycin-susceptible); tolerating oral fluids well without peritonitis or GI bleeding",
         "Not pregnant; normal LFTs and normal renal function",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "६ दिनदेखि सिँढीजस्तै बढ्ने उच्च ज्वरो, सामान्य निधार दुखाइ, जिब्रोमा लेप, सापेक्षिक ब्राडिकार्डिया (तापक्रम 39.4°C हुँदा पनि HR 82), र हल्का पेट असहजता",
+        "रक्त कल्चरमा साल्मोनेला इन्टेरिका सिरोभर टाइफी पहिचान (फ्लोरोक्विनोलोन-प्रतिरोधी, एजिथ्रोमाइसिन-संवेदनशील); मुखबाट तरल पदार्थ राम्ररी सहन सकेको, पेरिटोनाइटिस वा GI रक्तस्राव बिना",
+        "गर्भवती छैन; LFT सामान्य र मिर्गौला कार्य सामान्य",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have had a rising high fever for six days with a dull headache, loss of appetite, and mild tummy ache, yet my pulse is only 82. My blood culture just grew typhoid bacteria resistant to ciprofloxacin, and I am keeping liquids down fine.",
@@ -328,6 +364,15 @@
         "Dengue NS1 antigen positive; platelets 138,000/uL, hematocrit 42% (normal baseline)",
         "No warning signs: no persistent vomiting, no severe abdominal pain, no mucosal bleeding, no lethargy, tolerating oral fluids well",
         "Normal LFTs and no drug allergies"
+      ],
+      "history_ne": [
+        "काठमाडौंमा मनसुनको प्रकोपका बेला ३ दिनदेखि अचानक उच्च ज्वरो, आँखाको पछाडि तीव्र टाउको दुखाइ, मांसपेशी दुखाइ ('हड्डी भाँचिएजस्तो ज्वरो'), र छाला रातो/तातो हुने",
+        "डेंगु NS1 एन्टिजेन सकारात्मक; प्लेटलेट 138,000/uL, हिमाटोक्रिट 42% (सामान्य आधारभूत)",
+        "खतराका लक्षण छैनन्: लगातार बान्ता छैन, गम्भीर पेट दुखाइ छैन, श्लेष्माबाट रगत बगेको छैन, सुस्ती छैन, मुखबाट तरल पदार्थ राम्ररी सहन सकेको",
+        "LFT सामान्य र औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three days I have had a sudden high fever, severe pain behind my eyes, and intense body aches. My Dengue NS1 test is positive, my platelets are 138,000, and I have no tummy pain, bleeding, or vomiting.",
@@ -404,6 +449,15 @@
         "Peripheral blood smear and RDT confirm Plasmodium vivax mono-infection (parasitemia 0.4%); quantitative G6PD enzyme activity is NORMAL",
         "Alert, tolerating oral therapy, no jaundice, severe anemia, or renal dysfunction",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "कैलाली (तराई) बाट फर्किएपछि हरेक ४८ घण्टामा कम्पन, लुगा भिज्ने पसिना र टाउको दुखाइसहित आउने तेर्तियन ज्वरोको झट्का",
+        "परिधीय रक्त स्मियर र RDT ले प्लाज्मोडियम भाइभ्याक्स एक्लै संक्रमण पुष्टि गर्छ (परजीवी संक्रमण 0.4%); मात्रात्मक G6PD इन्जाइम सक्रियता सामान्य",
+        "सजग, मुखबाट उपचार सहन सकेको, कमला, गम्भीर रक्तअल्पता वा मिर्गौला कार्यविधि बिग्रेको छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after visiting Kailali I have had high fevers with violent shivering chills every second day. My blood smear confirmed Plasmodium vivax malaria without falciparum, and my G6PD enzyme test is completely normal.",
@@ -480,6 +534,15 @@
         "Painless 8 mm necrotic black crusted eschar with erythematous halo found in the left axilla, plus regional lymphadenopathy",
         "Scrub typhus IgM ELISA positive; normal SpO2 (98%), alert, not pregnant or breastfeeding",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "ग्रामीण चितवनमा घाँस/झ्याउ काटेपछि ५ दिनदेखि उच्च ज्वरो, तीव्र टाउको दुखाइ, मांसपेशी दुखाइ, र सामान्यीकृत दानेदार रातो दाग",
+        "बायाँ काखीमा दुखाइ नहुने ८ मिमी मृत तन्तुयुक्त कालो पपडी परेको घाउ, वरिपरि रातो घेरा, साथै त्यही क्षेत्रको लिम्फ नोड बढेको",
+        "स्क्रब टाइफस IgM ELISA सकारात्मक; SpO2 सामान्य (98%), सजग, गर्भवती वा स्तनपान गराइरहेकी छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, five days after cutting grass in the fields, I developed a high fever, severe headache, body aches, and a faint body rash. You also noticed a painless black scab under my left arm, and my scrub typhus test is positive.",
@@ -555,6 +618,14 @@
         "Abrupt high fever, severe headache, photophobia, vomiting, and marked nuchal rigidity for 12 hours",
         "Positive Kernig and Brudzinski signs; alert (GCS 15), normal fundoscopy, no focal neurological deficits or papilledema",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "१२ घण्टादेखि अचानक उच्च ज्वरो, तीव्र टाउको दुखाइ, उज्यालोमा आँखा नचल्ने, बान्ता, र घाँटी कडा भएर नअड्किने",
+        "केर्निग र ब्रुड्जिन्स्की लक्षण सकारात्मक; सजग (GCS 15), फन्डोस्कोपी सामान्य, केन्द्रित स्नायविक घाटा वा प्यापिलिडेमा छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, since last night I have had a severe headache, high fever, vomiting, painful bright-light sensitivity, and my neck is so stiff I cannot touch my chin to my chest.",
@@ -631,6 +702,15 @@
         "Chest X-ray shows right upper lobe cavitary infiltrate; sputum GeneXpert MTB/RIF detects Mycobacterium tuberculosis with NO rifampicin resistance",
         "Baseline LFTs normal (ALT 24 U/L, bilirubin 0.7 mg/dL), normal visual acuity/color vision, HIV negative",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "४ हप्तादेखि खोक्दा खकार आउने, खकारमा रगतका धर्का, लुगा भिज्ने रातको पसिना, बेलुका हल्का ज्वरो, र ६ kg तौल घटेको",
+        "छातीको एक्स-रेमा दाहिने माथिल्लो लोबमा गुफाजस्तो खाली ठाउँसहितको छाया; खकारको जीनएक्सपर्ट MTB/RIF ले माइकोब्याक्टेरियम ट्युबरकुलोसिस पहिचान गर्छ, रिफाम्पिसिन प्रतिरोध छैन",
+        "आधारभूत LFT सामान्य (ALT 24 U/L, बिलिरुबिन 0.7 mg/dL), दृष्टि तीक्ष्णता/रङ देख्ने क्षमता सामान्य, HIV नकारात्मक",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have had a cough bringing up blood-streaked phlegm for four weeks along with evening fevers, night sweats, and six kilos of weight loss. My sputum GeneXpert test confirmed tuberculosis with no rifampicin resistance.",
@@ -706,6 +786,14 @@
         "Abrupt high fever, severe bilateral calf tenderness, headache, and bilateral non-purulent conjunctival suffusion for 3 days after wading barefoot in flooded paddy fields",
         "Leptospira IgM positive; normal bilirubin (0.9 mg/dL), normal creatinine (1.0 mg/dL), SpO2 98% (mild anicteric leptospirosis without Weil disease)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "जलमग्न धान खेतमा खाली खुट्टा हिँडेपछि ३ दिनदेखि अचानक उच्च ज्वरो, दुवै बाटुलो पैतालामा तीव्र दुखाइ, टाउको दुखाइ, र दुवै आँखाको सेतो भागमा पीप बिना रगत जमेजस्तो रातोपन",
+        "लेप्टोस्पाइरा IgM सकारात्मक; बिलिरुबिन सामान्य (0.9 mg/dL), क्रिएटिनिन सामान्य (1.0 mg/dL), SpO2 98% (वेइल रोग नभएको हल्का, कमला नदेखिने लेप्टोस्पाइरोसिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, three days after wading barefoot through flooded rice fields, I developed a high fever, severe aching in both calf muscles, and red eyes without pus. My liver and kidney blood tests are normal and my leptospirosis test is positive.",
@@ -782,6 +870,15 @@
         "Moderate dehydration (sunken eyes, dry mucosa, delayed skin pinch 2 sec, alert and drinking eagerly); stool RDT positive for Vibrio cholerae O1",
         "Normal urine output; no persistent vomiting or severe hypovolemic shock",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "स्थानीय हैजा प्रकोपको बेला प्रचुर मात्रामा दुखाइ नहुने 'चामल-पानी जस्तो' पातलो दिसा (18 घण्टामा 12 पटक), साथमा मांसपेशी बाउँडिने र तिर्खा लाग्ने",
+        "मध्यम जलवियोजन (आँखा भित्र धसिएको, श्लेष्मा सुख्खा, छाला पिच गर्दा 2 सेकेन्ड ढिलो फर्किने, सचेत र तृष्णापूर्वक पिउँदै); दिसाको RDT मा भिब्रियो कोलेरा O1 सकारात्मक",
+        "पिसाब उत्पादन सामान्य; लगातार बान्ता भएको वा गम्भीर हाइपोभोलेमिक सक भएको छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, since yesterday I have passed twelve large painless watery stools looking like rice water with leg cramps and intense thirst. My stool test confirmed cholera, and I am alert and able to drink fluids.",
@@ -857,6 +954,14 @@
         "Frequent small-volume bloody mucoid stools, high fever, severe lower abdominal cramping, and painful tenesmus for 2 days",
         "Stool microscopy shows abundant fecal leukocytes and RBCs without trophozoites; tolerating oral fluids well, not pregnant",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "2 दिनदेखि पटक-पटक थोरै मात्रामा रगत र सिँगान मिसिएको दिसा, उच्च ज्वरो, तल्लो पेटमा गम्भीर बाउँडिने दुखाइ, र दुखाइसहित मल त्याग्ने बारम्बार इच्छा (टेनिस्मस)",
+        "दिसाको माइक्रोस्कोपीमा प्रचुर मल श्वेतरक्तकोष र RBC देखिन्छ, ट्रोफोजोइट छैन; मुखबाट तरल पदार्थ राम्ररी सहन सक्दै, गर्भवती छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two days I have had high fever, painful cramping, straining, and frequent small stools mixed with bright blood and mucus. My stool microscopy showed white blood cells and red blood cells without amoebae.",
@@ -933,6 +1038,15 @@
         "Liver ultrasound shows a single well-circumscribed 4.5 cm hypoechoic lesion in the right hepatic lobe; Entamoeba histolytica serology strongly positive",
         "No signs of imminent rupture (lesion <5 cm, right lobe, no peritoneal signs or pleural effusion); normal bilirubin",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "7 दिनदेखि पेटको दाहिने माथिल्लो भागमा हल्का बोझिलो दुखाइ, उच्च ज्वरो, रातमा पसिना आउने, र दाहिने तल्लो इन्टरकोस्टल स्पेसमा दुखाइ हुने",
+        "कलेजोको अल्ट्रासाउन्डमा दाहिने कलेजो लोबमा एउटै स्पष्ट सीमा भएको 4.5 cm हाइपोइकोइक घाउ देखिन्छ; इन्टामिबा हिस्टोलिटिका सेरोलोजी बलियो रूपमा सकारात्मक",
+        "चाँडै फुट्ने संकेत छैन (घाउ <5 cm, दाहिने लोब, पेरिटोनियल संकेत वा प्लेउरल इफ्युजन छैन); बिलिरुबिन सामान्य",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for a week I have had a high fever, sweats, and deep aching pain under my right ribs. My liver ultrasound showed a 4.5 cm amoebic liver abscess in the right lobe without signs of rupture, and my amoeba blood test is strongly positive.",
@@ -1009,6 +1123,15 @@
         "Marked right costovertebral angle tenderness; urine dipstick positive for leukocyte esterase, nitrites, and pyuria",
         "Hemodynamically stable, tolerating oral fluids without vomiting, not pregnant, no urinary obstruction or stones on bedside ultrasound",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "2 दिनदेखि उच्च ज्वरो, कम्किरिने, दाहिने कम्मर/कोस्टोभर्टेब्रल एङ्गलमा दुखाइ, र पटक-पटक पिसाब आउने/पिसाब गर्दा पोल्ने",
+        "दाहिने कोस्टोभर्टेब्रल एङ्गलमा उल्लेखनीय दुखाइ; पिसाबको डिपस्टिकमा ल्युकोसाइट एस्टरेज, नाइट्राइट र प्युरिया सकारात्मक",
+        "हिमोडाइनामिक रूपमा स्थिर, बान्ता नगरी मुखबाट तरल पदार्थ सहन सक्दै, गर्भवती छैन, बेडसाइड अल्ट्रासाउन्डमा पिसाब बाटोमा अवरोध वा ढुंगा छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two days I have had a high fever, chills, burning urination, and deep aching pain in my right lower back below my ribs. I am keeping liquids down fine, not pregnant, and my bedside kidney scan showed no blockage.",
@@ -1085,6 +1208,15 @@
         "Completely afebrile, no flank/CVA tenderness, no nausea/vomiting, no vaginal discharge",
         "Not pregnant; normal renal function (eGFR >90 mL/min)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "2 दिनदेखि पिसाब गर्दा पोल्ने दुखाइ (डिस्युरिया), पटक-पटक पिसाब आउने, हतारिने, र पिसाब थैली माथिको भागमा हल्का असहजता",
+        "पूर्ण रूपमा ज्वरो छैन, कम्मर/कोस्टोभर्टेब्रल एङ्गलमा दुखाइ छैन, वाकवाकी/बान्ता छैन, योनि स्राव छैन",
+        "गर्भवती छैन; मिर्गौला कार्य सामान्य (eGFR >90 mL/min)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two days I have had burning pain whenever I urinate, needing to go every thirty minutes, and mild lower belly discomfort. I have no fever, back pain, or nausea, and I am not pregnant.",
@@ -1160,6 +1292,14 @@
         "Burning, tingling pain over the left T6 chest wall for 3 days followed 36 hours ago by grouped clear vesicles on an erythematous base stopping abruptly at the midline",
         "No ophthalmic/trigeminal involvement, immunocompetent, normal renal function (eGFR 78 mL/min)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "3 दिनदेखि बायाँ T6 छातीको भित्तामा पोल्ने र झमझमाउने दुखाइ, त्यसपछि 36 घण्टाअघिदेखि रातो आधारमा समूहमा रहेका स्पष्ट पानीका फोका देखा परेको र मध्यरेखामा आएर अचानक बन्द हुने",
+        "आँखा/ट्राइजेमिनल संलग्नता छैन, प्रतिरक्षा सक्षम, मिर्गौला कार्य सामान्य (eGFR 78 mL/min)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, three days ago the left side of my ribs started burning and tingling painfully, and yesterday morning clusters of small clear blisters appeared in a band stopping right at the middle of my chest and back.",
@@ -1236,6 +1376,15 @@
         "Exudative tonsillitis, palatal petechiae, and palpable spleen tip 2 cm below left costal margin; heterophile Monospot test positive and CBC shows 62% lymphocytes with >10% atypical lymphocytes",
         "No airway compromise or stridor; normal LFTs mildly elevated (ALT 68 U/L)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "6 दिनदेखि गम्भीर घाँटी दुखाइ, अत्यधिक थकान, ज्वरो, र दुखाइ हुने पछाडि र अगाडि दुवैतर्फका गर्दन लिम्फ नोड बढेको",
+        "पीप निस्कने टन्सिलाइटिस, तालुको छालामा पेटेकिया, र बायाँ रिबको तल्लो किनाराभन्दा 2 cm तल प्लिहाको टुप्पो महसुस हुने; हेटेरोफाइल मोनोस्पट टेस्ट सकारात्मक र CBC मा 62% लिम्फोसाइटसँगै >10% असामान्य लिम्फोसाइट",
+        "श्वासमार्गमा अवरोध वा स्ट्राइडर छैन; LFT सामान्य तर ALT हल्का बढेको (68 U/L)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for six days I have had a bad sore throat, swollen glands in the front and back of my neck, fever, and extreme exhaustion. My Monospot test came back positive for glandular fever, and you felt a slightly enlarged spleen.",
@@ -1311,6 +1460,14 @@
         "Deep bleeding transdermal dog bites on the right calf 1 hour ago from an unprovoked stray dog that ran away (WHO Category III exposure)",
         "Never previously vaccinated against rabies; tetanus booster received 2 years ago",
         "Hemodynamically stable; no drug allergies"
+      ],
+      "history_ne": [
+        "1 घण्टाअघि बिनाकारण आक्रमण गरेर भागेको आवारा कुकुरले दाहिने पिंडुलीमा गहिरो, रगत बग्ने र छाला छिचोल्ने गरी टोकेको (WHO श्रेणी III एक्सपोजर)",
+        "रेविजविरुद्ध पहिले कहिल्यै खोप नलिएको; 2 वर्षअघि धनुष्टकारको बुस्टर खोप लिएको",
+        "हिमोडाइनामिक रूपमा स्थिर; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, an hour ago a stray dog bit me deeply on my right calf, drawing blood, and ran away. I have never had a rabies vaccine before—what exact treatment do I need today?",
@@ -1386,6 +1543,14 @@
         "Purulent yellowish urethral discharge and burning dysuria starting 4 days after unprotected sexual contact",
         "Urethral Gram stain shows intracellular Gram-negative diplococci within polymorphonuclear leukocytes; NAAT sent for Neisseria gonorrhoeae and Chlamydia trachomatis",
         "No testicular pain/swelling (no epididymitis), afebrile; no drug allergies"
+      ],
+      "history_ne": [
+        "असुरक्षित यौन सम्पर्कको 4 दिनपछि सुरु भएको मूत्रमार्गबाट पीपजस्तो पहेँलो स्राव र पिसाब गर्दा पोल्ने दुखाइ",
+        "मूत्रमार्गको ग्राम स्टेनमा पोलिमोर्फोन्युक्लियर ल्युकोसाइटभित्र कोषभित्रै रहेका ग्राम-नकारात्मक डिप्लोकोकाई देखिन्छ; नाइसेरिया गोनोरी र क्लामिडिया ट्राकोमाटिसका लागि NAAT पठाइएको",
+        "अण्डकोषमा दुखाइ/सुन्निने छैन (एपिडिडिमाइटिस छैन), ज्वरो छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, four days after unprotected sex I developed a thick yellow discharge from my penis and burning when I urinate. My urethral smear showed intracellular Gram-negative diplococci.",
@@ -1461,6 +1626,14 @@
         "Single painless, clean-based, indurated genital ulcer (chancre) on the glans penis for 10 days with painless bilateral inguinal lymphadenopathy",
         "RPR titer positive (1:32) and Treponema pallidum TPPA positive (primary syphilis); HIV test negative",
         "No neurologic, ocular, or otic symptoms; no penicillin allergy"
+      ],
+      "history_ne": [
+        "10 दिनदेखि लिङ्गको टुप्पोमा एउटै दुखाइ नहुने, सफा फेद भएको, कडा भएको जननेन्द्रियको घाउ (च्याङ्कर), साथमा दुखाइ नहुने दुवैतर्फको इनग्वाइनल लिम्फ नोड बढेको",
+        "RPR टाइटर सकारात्मक (1:32) र ट्रेपोनेमा पालिडम TPPA सकारात्मक (प्राथमिक सिफिलिस); HIV परीक्षण नकारात्मक",
+        "न्यूरोलजिक, आँखा वा कानसम्बन्धी लक्षण छैन; पेनिसिलिनको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, ten days ago a single completely painless firm sore appeared on my penis with swollen non-tender groin glands. My RPR and syphilis antibody blood tests both came back positive, and my HIV test is negative.",
@@ -1536,6 +1709,14 @@
         "Painless 2.5 cm black necrotic eschar surrounded by marked non-pitting gelatinous edema on the right forearm 5 days after skinning a dead goat",
         "Wound Gram stain shows large Gram-positive boxcar-shaped bacilli (Bacillus anthracis); afebrile to low-grade fever, normal chest X-ray (no widened mediastinum), hemodynamically stable",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "मरेको बाख्राको छाला काढेको 5 दिनपछि दाहिने अग्रबाहुमा दुखाइ नहुने 2.5 cm कालो मृत ऊतकको खत (एस्कार), वरिपरि उल्लेखनीय दबाउँदा खोपिल्टो नपर्ने जेलीजस्तो सुन्निने",
+        "घाउको ग्राम स्टेनमा ठूला ग्राम-सकारात्मक बाकसजस्तो आकारका दण्डाणु (ब्यासिलस एन्थ्रासिस) देखिन्छ; ज्वरो छैनदेखि हल्का ज्वरोसम्म, छातीको एक्स-रे सामान्य (मिडियास्टिनम चौडा भएको छैन), हिमोडाइनामिक रूपमा स्थिर",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, five days after skinning a dead goat, a painless itchy bump on my right forearm turned into a black scab surrounded by marked firm swelling. My wound smear showed large boxcar-shaped Gram-positive rods, and my chest X-ray is normal.",
@@ -1612,6 +1793,15 @@
         "CBC shows pancytopenia (Hb 8.2 g/dL, WBC 2,400/uL, platelets 68,000/uL); rK39 rapid diagnostic test strongly positive and splenic/bone-marrow aspirate confirms Leishmania donovani amastigotes",
         "Normal renal function (creatinine 0.9 mg/dL) and normal serum potassium (4.2 mmol/L); HIV negative",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "पूर्वी तराईको ग्रामीण क्षेत्र (सप्तरी)का बासिन्दामा 6 हप्तादेखि लामो समय रहेको अनियमित ज्वरो, उल्लेखनीय तौल घट्ने, छाला कालो हुने, र दुखाइ नहुने धेरै ठूलो प्लिहा बढेको (बायाँ रिबको तल्लो किनाराभन्दा 8 cm तल)",
+        "CBC मा प्यानसाइटोपेनिया (Hb 8.2 g/dL, WBC 2,400/uL, प्लेटलेट 68,000/uL); rK39 र्यापिड डायग्नोस्टिक टेस्ट बलियो रूपमा सकारात्मक र प्लिहा/अस्थि मज्जाको एस्पिरेटले लेस्मानिया डोनोभानी अमास्टिगोट पुष्टि गरेको",
+        "मिर्गौला कार्य सामान्य (क्रिएटिनिन 0.9 mg/dL) र सीरम पोटासियम सामान्य (4.2 mmol/L); HIV नकारात्मक",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I live in Saptari and for six weeks I have had persistent fevers, severe weight loss, low blood counts, and a markedly enlarged spleen. My rK39 test and bone marrow aspirate confirmed kala-azar (visceral leishmaniasis).",
@@ -1687,6 +1877,14 @@
         "Watery diarrhea (7 episodes/day) and lower abdominal cramping starting 5 days after completing a 10-day course of Clindamycin for a dental abscess",
         "Stool PCR/toxin assay positive for Clostridioides difficile toxin B; WBC 11,400/uL (<15,000/uL), serum creatinine 0.9 mg/dL (<1.5 mg/dL) — non-severe CDI",
         "No hypotension, ileus, or abdominal distension; no drug allergies"
+      ],
+      "history_ne": [
+        "दाँतको पिलोका लागि 10 दिनको क्लिन्डामाइसिन कोर्स पूरा गरेको 5 दिनपछि सुरु भएको पातलो दिसा (दिनमा 7 पटक) र तल्लो पेटमा बाउँडिने दुखाइ",
+        "दिसाको PCR/टक्सिन परीक्षणमा क्लोस्ट्रिडियोइड्स डिफिसाइल टक्सिन B सकारात्मक; WBC 11,400/uL (<15,000/uL), सीरम क्रिएटिनिन 0.9 mg/dL (<1.5 mg/dL) — गम्भीर नभएको CDI",
+        "रक्तचाप कम भएको छैन, आन्द्रा अड्किएको (इलियस) वा पेट फुल्ने छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, five days after finishing Clindamycin for a tooth infection, I developed watery diarrhea seven times a day and lower belly cramps. My stool test confirmed Clostridioides difficile infection, and my white blood cell count is 11,400 with normal kidney tests.",
@@ -1762,6 +1960,14 @@
         "Routine first-trimester antenatal screening urine culture at 14 weeks gestation grows >100,000 CFU/mL Escherichia coli (susceptible to Nitrofurantoin, Cephalexin, and Fosfomycin)",
         "Completely asymptomatic: no dysuria, frequency, urgency, fever, or flank tenderness",
         "Normal renal function and normal G6PD; no drug allergies"
+      ],
+      "history_ne": [
+        "गर्भावस्थाको 14 हप्तामा गरिएको नियमित पहिलो त्रैमासिक प्रसवपूर्व स्क्रिनिङ पिसाब कल्चरमा >100,000 CFU/mL एस्केरिचिया कोलाई बढेको (नाइट्रोफुरान्टोइन, सेफालेक्सिन र फस्फोमाइसिनप्रति संवेदनशील)",
+        "पूर्ण रूपमा लक्षणविहीन: पिसाब गर्दा पोल्ने, पटक-पटक पिसाब आउने, हतारिने, ज्वरो वा कम्मरमा दुखाइ छैन",
+        "मिर्गौला कार्य सामान्य र G6PD सामान्य; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I am fourteen weeks pregnant and feel completely fine with no burning or fever, but my routine antenatal urine culture grew over 100,000 colonies of E. coli. Do I need antibiotics even without symptoms?",
@@ -1838,6 +2044,15 @@
         "Recently started high-dose Budesonide-Formoterol inhaler for asthma without rinsing her mouth afterward",
         "No dysphagia or odynophagia (no esophageal candidiasis), HIV negative, immunocompetent",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "4 दिनदेखि मुख दुख्ने, स्वाद बिग्रिएको, र जिब्रो तथा गालाको भित्री श्लेष्मामा क्रिमी सेतो दहीजस्ता थोप्ला (प्लाक) देखिएको, जुन सजिलै खुरछराउँदा रातो जीवित आधार देखिने",
+        "दमको लागि हालै उच्च मात्राको बुडेसोनाइड-फर्मोटेरोल इनहेलर सुरु गरेको, पछि मुख कुलो नगरेको",
+        "निल्न गाह्रो हुने वा निल्दा दुख्ने छैन (इसोफेजियल क्यान्डिडियासिस छैन), HIV नकारात्मक, प्रतिरक्षा सक्षम",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, since starting my steroid asthma inhaler without rinsing my mouth, my tongue feels sore and has white cottage-cheese patches that wipe off easily leaving red spots underneath. I have no pain when swallowing food.",
@@ -1913,6 +2128,14 @@
         "Abrupt-onset severe sore throat, painful swallowing, fever (38.7°C), tonsillar exudates, and tender anterior cervical lymphadenopathy for 2 days",
         "Complete ABSENCE of cough, rhinorrhea, hoarseness, or conjunctivitis (Centor score = 4); Rapid Strep Antigen Test (RADT) positive for Group A Streptococcus",
         "No trismus, uvular deviation, or airway compromise; no penicillin allergy"
+      ],
+      "history_ne": [
+        "2 दिनदेखि अचानक सुरु भएको गम्भीर घाँटी दुखाइ, निल्दा दुख्ने, ज्वरो (38.7°C), टन्सिलमा पीप निस्कने, र दुखाइ हुने अगाडिका गर्दन लिम्फ नोड बढेको",
+        "खोकी, नाक बग्ने, स्वर बस्ने वा आँखाको पर्दामा रातोपन पूर्ण रूपमा अनुपस्थित (सेन्टोर स्कोर = 4); र्यापिड स्ट्रेप एन्टिजेन टेस्ट (RADT) मा समूह A स्ट्रेप्टोकोकस सकारात्मक",
+        "मुख खोल्न गाह्रो हुने (ट्राइज्मस), नरिवल (युभुला) एकातर्फ सर्ने वा श्वासमार्गमा अवरोध छैन; पेनिसिलिनको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, since yesterday I have had a sudden high fever, severe pain when swallowing, white spots on my swollen tonsils, and tender glands in the front of my neck, with zero cough or runny nose. My rapid strep throat test came back positive.",
@@ -1988,6 +2211,14 @@
         "Intensely pruritic, raised, erythematous serpiginous (snake-like) linear track advancing 1–2 cm daily on the plantar aspect of the right foot for 6 days after walking barefoot on damp sandy soil",
         "Afebrile, no purulence or regional lymphangitis; not pregnant",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "भिजेको बालुवामा खाली खुट्टा हिँडेको 6 दिनपछि दाहिने पैतालाको तल्लो भागमा अत्यधिक चिलाउने, उठेको, रातो, सर्पजस्तै घुमाउरो रेखीय दाग दिनदिनै 1–2 cm अघि बढ्ने",
+        "ज्वरो छैन, पीप वा स्थानीय लिम्फ्याङ्गाइटिस छैन; गर्भवती छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, six days after walking barefoot on damp sandy ground, an intensely itchy raised reddish snake-like winding line appeared on the sole of my right foot and moves forward a little each day.",
@@ -2063,6 +2294,14 @@
         "High fever with chills, headache, and malaise for 2 days after returning from Banke/Bardiya border area",
         "Peripheral smear and RDT confirm Plasmodium falciparum mono-infection (parasitemia 0.8%); alert (GCS 15), tolerating oral liquids without vomiting, normal bilirubin, normal creatinine, normal Hb (13.4 g/dL) — uncomplicated falciparum malaria",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "बाँके/बर्दिया सीमा क्षेत्रबाट फर्केको 2 दिनदेखि कम्किरिनेसहित उच्च ज्वरो, टाउको दुख्ने र ग्लानि",
+        "पेरिफेरल स्मियर र RDT ले प्लाज्मोडियम फाल्सिपारम एकल संक्रमण पुष्टि गरेको (प्यारासाइटिमिया 0.8%); सचेत (GCS 15), बान्ता नगरी मुखबाट तरल पदार्थ सहन सक्दै, बिलिरुबिन सामान्य, क्रिएटिनिन सामान्य, Hb सामान्य (13.4 g/dL) — जटिलता नभएको फाल्सिपारम मलेरिया",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, two days after returning from the border area I developed high fever with chills and headache. My blood smear confirmed Plasmodium falciparum malaria, and I am alert, keeping fluids down, and have normal liver, kidney, and blood counts.",
@@ -2139,6 +2378,15 @@
         "Hepatosplenomegaly; Brucella serum agglutination titer 1:640 and blood culture isolating Brucella melitensis",
         "No endocarditis murmur, focal neurological signs, or spondylitis red flags; normal LFTs and renal function",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "दुग्ध व्यवसायी भई नपास्चुराइज्ड दूध पिउने व्यक्तिमा 3 हप्तादेखि घटबढ हुने साँझको ज्वरो, प्रचुर गन्धयुक्त रातमा पसिना आउने, तल्लो कम्मर/स्याक्रोइलियक दुखाइ र जोर्नी दुख्ने",
+        "कलेजो र प्लिहा बढेको; ब्रुसेला सीरम एग्लुटिनेसन टाइटर 1:640 र रक्त कल्चरमा ब्रुसेला मेलिटेन्सिस पृथक",
+        "इन्डोकार्डाइटिसको मर्मर, केन्द्रित न्यूरोलजिक संकेत वा स्पोन्डिलाइटिसका खतराका संकेत छैन; LFT र मिर्गौला कार्य सामान्य",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I raise goats and drink fresh unpasteurized milk, and for three weeks I have had wave-like evening fevers, drenching night sweats, and lower back and joint aches. My blood culture and agglutination test confirmed brucellosis.",
@@ -2214,6 +2462,14 @@
         "New-onset focal-to-bilateral tonic-clonic seizure yesterday; currently alert, afebrile, normal fundoscopy (no papilledema), and normal neurological exam",
         "Contrast brain MRI shows 2 viable vesicular/colloidal Taenia solium parenchymal cysts with scolex and mild perilesional edema (no intraventricular obstruction or giant cysts); ocular fundoscopy ruled out retinal cysticerci",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "हिजो नयाँ सुरु भएको केन्द्रितबाट दुवैतर्फ फैलिने टोनिक-क्लोनिक झट्का; हाल सचेत, ज्वरो छैन, फन्डोस्कोपी सामान्य (प्यापिलिडिमा छैन), र न्यूरोलजिक परीक्षण सामान्य",
+        "कन्ट्रास्ट ब्रेन MRI मा स्कोलेक्ससहित 2 वटा जीवित भेसिकुलर/कोलोइडल टेनिया सोलियम प्यारेन्काइमल सिस्ट र हल्का घाउ वरपरको सुन्निने देखिन्छ (इन्ट्राभेन्ट्रिकुलर अवरोध वा ठूला सिस्ट छैनन्); आँखाको फन्डोस्कोपीले रेटिनल सिस्टिसर्काई रोक्न पुष्टि गरेको",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, yesterday I had my first-ever seizure, though I feel completely alert now with normal vision. My brain MRI showed two active parenchymal neurocysticercosis cysts with mild surrounding swelling, and my eye exam is normal.",
@@ -2290,6 +2546,15 @@
         "Pre-immunosuppression screening shows peripheral eosinophilia (1,450/uL) and Strongyloides stercoralis rhabditiform larvae on stool examination; currently asymptomatic",
         "Normal LFTs and renal function; no Loa loa exposure",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "ग्रामीण नेपालमा खाली खुट्टा खेती गर्ने इतिहास; नयाँ पहिचान भएको पेम्फिगस भल्गारिसका लागि आउँदो हप्तादेखि दैनिक 60 mg उच्च मात्राको प्रेड्निसोलोन सुरु गर्ने तय भएको",
+        "प्रतिरक्षा दमन अघिको स्क्रिनिङमा पेरिफेरल इओसिनोफिलिया (1,450/uL) र दिसा परीक्षणमा स्ट्र्रोङ्गिलोइडिस स्टर्कोरालिसका र्याब्डिटिफर्म लार्भा देखिएको; हाल लक्षणविहीन",
+        "LFT र मिर्गौला कार्य सामान्य; लोआ लोआ एक्सपोजर छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, before starting high-dose Prednisolone next week for my skin condition, my screening blood test showed high eosinophils and my stool test found Strongyloides stercoralis worms. How should we treat this before I start steroids?",
@@ -2365,6 +2630,14 @@
         "Hollow-bore needlestick injury to left index finger 2 hours ago while drawing blood from a known HBsAg-positive, HBeAg-positive patient (source HIV and HCV negative)",
         "Student nurse who has NEVER received Hepatitis B vaccination (baseline HBsAg negative, anti-HBs negative)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "2 घण्टाअघि HBsAg-सकारात्मक र HBeAg-सकारात्मक ज्ञात बिरामीको रगत तान्ने क्रममा बायाँ चोर औंलामा खोक्रो सुईले चुभेको (स्रोत HIV र HCV नकारात्मक)",
+        "हेपाटाइटिस B खोप कहिल्यै नलिएकी नर्सिङ विद्यार्थी (आधारभूत HBsAg नकारात्मक, एन्टि-HBs नकारात्मक)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, two hours ago I accidentally pricked my finger with a blood-drawing needle from a Hepatitis B-positive patient. I have never received the Hepatitis B vaccine before—what post-exposure protection do I need right away?",
@@ -2440,6 +2713,14 @@
         "Deep hollow-bore needlestick injury 3 hours ago from a patient with untreated HIV infection (high viral load; HBsAg and HCV negative)",
         "Baseline rapid 4th-generation HIV Ag/Ab test negative; normal baseline eGFR (96 mL/min) and normal LFTs",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "3 घण्टाअघि उपचार नपाएको HIV संक्रमण भएको बिरामीबाट (उच्च भाइरल लोड; HBsAg र HCV नकारात्मक) गहिरो खोक्रो सुईले चुभेको",
+        "आधारभूत चौथो पुस्ताको र्यापिड HIV Ag/Ab परीक्षण नकारात्मक; आधारभूत eGFR सामान्य (96 mL/min) र LFT सामान्य",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, three hours ago I sustained a deep hollow-bore needlestick injury from a patient with untreated HIV. My baseline rapid HIV test is negative and my kidney function is normal—what post-exposure prophylaxis should I start right now?",
@@ -2515,6 +2796,14 @@
         "Deep soil- and manure-contaminated puncture/laceration wound on the left foot 3 hours ago while gardening with a rusty spade",
         "Has NEVER received any tetanus toxoid vaccinations in his life (0 prior doses); no jaw stiffness or muscle spasms yet",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "3 घण्टाअघि खिया लागेको खनजोत गर्ने औजार (फाल)ले बगैंचाको काम गर्दा बायाँ खुट्टामा माटो र गोबरले दूषित गहिरो घोच्ने/चिर्ने घाउ",
+        "जीवनमा कहिल्यै धनुष्टकार टक्सोइड खोप नलिएको (पहिले 0 मात्रा); अझै बङ्गारा बाउँडिने वा मांसपेशी खुम्चिने छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, three hours ago I stepped on a dirty garden spade covered in soil and manure, leaving a deep puncture wound on my foot. I have never had a tetanus shot in my entire life—what exact tetanus protection do I need today?",
@@ -2590,6 +2879,14 @@
         "Abrupt-onset fiery red, shiny, warm, indurated plaque on the right cheek/malar area with sharply demarcated raised borders ('peau d'orange' texture) for 2 days",
         "High fever and chills; hemodynamically stable, alert, tolerating oral therapy, no orbital cellulitis (normal eye movements/vision) or cavernous sinus signs",
         "No penicillin allergy"
+      ],
+      "history_ne": [
+        "2 दिनदेखि दाहिने गाला/मालार क्षेत्रमा अचानक सुरु भएको आगोजस्तो रातो, चम्किलो, तातो, कडा भएको प्लाक, स्पष्ट सीमा भएको उठेको किनारा ('सुन्तलाको बोक्राजस्तो' बनावट)",
+        "उच्च ज्वरो र कम्किरिने; हिमोडाइनामिक रूपमा स्थिर, सचेत, मुखबाट उपचार सहन सक्दै, अर्बिटल सेलुलाइटिस (आँखा चल्ने/देख्ने क्षमता सामान्य) वा क्याभर्नस साइनसका संकेत छैन",
+        "पेनिसिलिनको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, two days ago I suddenly developed chills and a high fever, and a bright red, hot, raised shiny patch with sharp borders spread rapidly across my right cheek. My vision and eye movements are completely normal.",
@@ -2665,6 +2962,14 @@
         "Rapidly spreading dusky violaceous swelling, hemorrhagic bullae, skin anesthesia, and wooden-hard subcutaneous induration on the right thigh over 8 hours in a man with type 2 diabetes",
         "Excruciating pain far out of proportion to initial skin findings; tachycardic (124 bpm), hypotensive (92/56 mmHg), serum lactate 4.8 mmol/L",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "टाइप 2 मधुमेह भएको पुरुषमा 8 घण्टामा दाहिने तिघ्रामा छिटो फैलिँदै गएको मलिन बैजनी सुन्निने, रगत भरिएका फोका, छालामा सुन्निने (संवेदनहीनता), र काठजस्तै कडा भएको छालामुनिको कडापन",
+        "सुरुको छालाको देखिने अवस्थाभन्दा धेरै बढी असह्य दुखाइ; मुटुको धड्कन छिटो (124 bpm), रक्तचाप कम (92/56 mmHg), सीरम ल्याक्टेट 4.8 mmol/L",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, over the past eight hours my right thigh developed excruciating pain far worse than it looks, and now purple blood-blisters and numb skin are spreading rapidly. My blood pressure is 92 over 56 and my heart is racing at 124.",
@@ -2740,6 +3045,14 @@
         "Worsening unilateral severe left throat pain, muffled 'hot-potato' voice, drooling, and trismus (difficulty opening mouth >2 cm) 5 days after tonsillitis",
         "Marked left peritonsillar swelling with inferior-medial displacement of the left tonsil and contralateral deviation of the uvula to the right",
         "Airway patent without stridor; no penicillin allergy"
+      ],
+      "history_ne": [
+        "टन्सिलाइटिसको 5 दिनपछि बिग्रँदै गएको एकतर्फी गम्भीर बायाँ घाँटी दुखाइ, दबिएको 'तातो आलुजस्तो' स्वर, र्याल बग्ने, र मुख खोल्न गाह्रो (2 cm भन्दा बढी खोल्न नसक्ने)",
+        "बायाँ टन्सिल वरपर उल्लेखनीय सुन्निने, बायाँ टन्सिल तल र भित्रतर्फ सरेको, र नरिवल (युभुला) विपरीततर्फ दाहिने सर्केको",
+        "श्वासमार्ग खुला, स्ट्राइडर छैन; पेनिसिलिनको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, five days after a sore throat, the left side of my throat became severely swollen, I can barely open my mouth, my voice sounds muffled, and I am drooling. You saw my left tonsil pushed inward and my uvula pushed to the right.",
@@ -2815,6 +3128,14 @@
         "Anorexia, nausea, right upper quadrant discomfort, dark tea-colored urine, and scleral icterus (jaundice) for 4 days",
         "IgM anti-HAV positive (acute Hepatitis A); ALT 1,420 U/L, AST 1,180 U/L, total bilirubin 5.4 mg/dL, INR 1.1 (normal coagulation), alert with NO hepatic encephalopathy",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "4 दिनदेखि भोक नलाग्ने, वाकवाकी लाग्ने, पेटको दाहिने माथिल्लो भागमा असहजता, गाढा चिया रङको पिसाब, र आँखाको सेतो भाग पहेँलो हुने (कमला)",
+        "IgM एन्टि-HAV सकारात्मक (तीव्र हेपाटाइटिस A); ALT 1,420 U/L, AST 1,180 U/L, कुल बिलिरुबिन 5.4 mg/dL, INR 1.1 (रक्त जम्ने क्षमता सामान्य), सचेत, कलेजो मस्तिष्करोग (हेपाटिक इन्सेफ्यालोप्याथी) छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for four days I have felt nauseous with no appetite, dark tea-colored urine, and yellow eyes. My Hepatitis A IgM test is positive, my liver enzymes are over 1,000, and my blood clotting INR is normal at 1.1 with clear alertness.",
@@ -2890,6 +3211,14 @@
         "High fever, chills, severe burning dysuria, urinary frequency, perineal/pelvic pain, and an exquisitely tender, warm, boggy prostate on gentle digital rectal exam for 2 days",
         "Midstream urine dipstick positive for pyuria and nitrites; hemodynamically stable, voiding spontaneously without acute urinary retention",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "2 दिनदेखि उच्च ज्वरो, कम्किरिने, गम्भीर पोल्ने डिस्युरिया, पटक-पटक पिसाब आउने, पेरिनियल/पेल्भिक दुखाइ, र हल्का डिजिटल रेक्टल परीक्षणमा अत्यन्त दुखाइ हुने, तातो, नरम सुन्निएको प्रोस्टेट",
+        "मिडस्ट्रिम पिसाब डिपस्टिकमा प्युरिया र नाइट्राइट सकारात्मक; हिमोडाइनामिक रूपमा स्थिर, तीव्र पिसाब रोकिने अवस्था बिना स्वतः पिसाब गर्दै",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two days I have had a high fever, chills, painful urination, and deep aching between my scrotum and rectum. My gentle rectal exam found a very tender, warm, swollen prostate gland, and I can still pass urine on my own.",
@@ -2965,6 +3294,14 @@
         "Gradually worsening unilateral right scrotal pain, swelling, erythema, and dysuria over 3 days in a sexually active 24-year-old man",
         "Normal horizontal-to-vertical testicular lie, intact cremasteric reflex, pain relieved with scrotal elevation (positive Prehn sign), and hyperemic epididymis on Doppler ultrasound (testicular torsion ruled out)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "यौन सक्रिय 24 वर्षीय पुरुषमा 3 दिनमा बिस्तारै बिग्रँदै गएको एकतर्फी दाहिने अण्डकोष दुखाइ, सुन्निने, रातोपन, र डिस्युरिया",
+        "अण्डकोषको तेर्सोबाट ठाडो अवस्थिति सामान्य, क्रेमास्टेरिक रिफ्लेक्स अक्षुण्ण, अण्डकोष उचाल्दा दुखाइ कम हुने (प्रेह्न साइन सकारात्मक), र डप्लर अल्ट्रासाउन्डमा एपिडिडिमिसमा रक्तप्रवाह बढेको (अण्डकोष मरोडिएको नभएको पुष्टि)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, over the past three days my right testicle and scrotum gradually became swollen, warm, and painful along with burning urination. My ultrasound confirmed intact blood flow with epididymitis and ruled out torsion.",
@@ -3041,6 +3378,15 @@
         "Bimanual pelvic exam elicits marked cervical motion tenderness, uterine tenderness, and bilateral adnexal tenderness; urine pregnancy test NEGATIVE",
         "Tolerating oral fluids, no rebound tenderness or tubo-ovarian abscess on pelvic ultrasound",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "3 दिनदेखि दुवैतर्फको तल्लो पेट/पेल्भिक दुखाइ, सिँगान र पीप मिसिएको पाठेघरको घाँटी स्राव, र हल्का ज्वरो",
+        "दुई हातले गरिने पेल्भिक परीक्षणमा पाठेघरको घाँटी हल्लाउँदा उल्लेखनीय दुखाइ, पाठेघरमा दुखाइ, र दुवैतर्फ एड्नेक्सल दुखाइ हुने; पिसाब गर्भावस्था परीक्षण नकारात्मक",
+        "मुखबाट तरल पदार्थ सहन सक्दै, रिबाउन्ड टेन्डरनेस छैन, पेल्भिक अल्ट्रासाउन्डमा ट्युबो-ओभरियन पिलो छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three days I have had bilateral lower belly pain, fever, and abnormal vaginal discharge. My pregnancy test is negative, my pelvic ultrasound ruled out an abscess, and my pelvic exam showed cervical motion and adnexal tenderness.",
@@ -3116,6 +3462,14 @@
         "Profuse frothy yellowish-green malodorous vaginal discharge, vulvar irritation, and dysuria for 5 days",
         "Vaginal pH 5.8 (>4.5), punctate cervical hemorrhages ('strawberry cervix'), and wet-mount microscopy revealing motile flagellated pear-shaped protozoa (Trichomonas vaginalis)",
         "Not pregnant; no pelvic tenderness (no PID); no drug allergies"
+      ],
+      "history_ne": [
+        "5 दिनदेखि प्रचुर झागदार पहेँलो-हरियो गन्धयुक्त योनि स्राव, योनि बाहिरको भागमा जलन, र पिसाब गर्दा पोल्ने",
+        "योनि pH 5.8 (>4.5), पाठेघरको घाँटीमा थोप्लाथोप्ला रगत बग्ने ('स्ट्रबेरी पाठेघरको घाँटी'), र भिज माउन्ट माइक्रोस्कोपीमा चल्ने, कशेरुकाजस्तो (लट्टाइजस्तो) नाशपाती आकारका प्रोटोजोआ (ट्राइकोमोनास भ्याजाइनालिस)",
+        "गर्भवती छैन; पेल्भिक दुखाइ छैन (पेल्भिक इन्फ्लामेटरी डिजिज छैन); औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for five days I have had a frothy yellowish-green smelly vaginal discharge and itching. My wet-mount test showed motile Trichomonas parasites and a high vaginal pH of 5.8, and I am not pregnant.",
@@ -3191,6 +3545,14 @@
         "Progressive severe localized mid-lumbar back pain worse at night/rest and unresponsive to analgesics for 2 weeks, accompanied by low-grade fever, elevated ESR (88 mm/hr) and CRP (94 mg/L)",
         "Focal percussion tenderness over L3–L4 spinous processes; completely intact lower-extremity motor strength, sensation, reflexes, and bowel/bladder sphincter tone (no epidural cord compression)",
         "Recent Staphylococcus aureus skin furuncle 3 weeks ago; no drug allergies"
+      ],
+      "history_ne": [
+        "2 हप्तादेखि बिस्तारै बिग्रँदै गएको, राति/आराम गर्दा बढ्ने र दुखाइ निवारक औषधिबाट नघट्ने गम्भीर स्थानीय मध्य-कम्मर दुखाइ, साथमा हल्का ज्वरो, ESR (88 mm/hr) र CRP (94 mg/L) बढेको",
+        "L3–L4 स्पाइनस प्रोसेसमाथि टकटकाउँदा स्थानीय दुखाइ; तल्लो अङ्गको मोटर शक्ति, संवेदना, रिफ्लेक्स, र आन्द्रा/पिसाब थैलीको स्फिंक्टर टोन पूर्ण रूपमा अक्षुण्ण (एपिड्युरल मेरुदण्ड दबाब छैन)",
+        "3 हप्ताअघि स्टाफिलोकोकस अरियस छालाको फोडा भएको; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two weeks I have had deep worsening lower back pain that wakes me at night and never improves with rest, along with fevers and high ESR/CRP markers after a recent skin boil. My leg strength, feeling, and bladder control are completely normal.",
@@ -3266,6 +3628,14 @@
         "Acute hot, erythematous, tensely swollen, exquisitely painful right knee over 24 hours with inability to bear weight or tolerate even 5 degrees of passive range of motion",
         "High fever (38.9°C), WBC 16,800/uL, CRP 142 mg/L; no history of gout or trauma",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "24 घण्टामा दाहिने घुँडा तातो, रातो, तन्किएर सुन्निएको, अत्यन्त दुखाइ हुने, वजन धान्न नसक्ने र निष्क्रिय चलाउँदा 5 डिग्री पनि सहन नसक्ने अवस्था",
+        "उच्च ज्वरो (38.9°C), WBC 16,800/uL, CRP 142 mg/L; गाउट वा चोटपटकको इतिहास छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, since yesterday my right knee became hot, red, and terribly swollen with high fever, and I cannot put any weight on it or bear even the slightest movement of the joint.",
@@ -3341,6 +3711,14 @@
         "Right upper quadrant abdominal pain, high spiking fever with rigors, and scleral jaundice (Charcot's triad) for 24 hours",
         "Total bilirubin 4.8 mg/dL, alkaline phosphatase 410 U/L, WBC 17,400/uL; ultrasound shows dilated common bile duct (12 mm) with an impacted distal CBD gallstone",
         "Alert, no penicillin allergy"
+      ],
+      "history_ne": [
+        "24 घण्टादेखि पेटको दाहिने माथिल्लो भागमा दुखाइ, कम्किरिनेसहित उच्च उकालो-ओरालो हुने ज्वरो, र आँखाको सेतो भाग पहेँलो हुने (चार्कोट ट्रायड)",
+        "कुल बिलिरुबिन 4.8 mg/dL, अल्कालाइन फस्फाटेज 410 U/L, WBC 17,400/uL; अल्ट्रासाउन्डमा फैलिएको साझा पित्त नली (12 mm) र त्यसको टाढाको भागमा अड्किएको पित्तथैलीको ढुंगा",
+        "सचेत, पेनिसिलिनको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, since yesterday I have had severe pain under my right ribs, high shaking chills, and yellow eyes. My blood tests show high bilirubin and white blood cells, and my ultrasound found a gallstone blocking my main bile duct.",
@@ -3416,6 +3794,14 @@
         "Decompensated alcoholic cirrhosis with tense ascites presenting with new diffuse abdominal pain, fever, and mild hepatic encephalopathy (asterixis) for 24 hours",
         "Diagnostic paracentesis ascitic fluid absolute polymorphonuclear (PMN) neutrophil count is 680 cells/mm3 (>=250 cells/mm3); ascitic fluid inoculated into blood culture bottles",
         "Serum creatinine 1.2 mg/dL, total bilirubin 4.4 mg/dL; no drug allergies"
+      ],
+      "history_ne": [
+        "क्षय भइसकेको मद्यपानजन्य सिरोसिस र तन्किएको उदरजल (जलोदर) भएको बिरामीमा 24 घण्टादेखि नयाँ फैलिएको पेट दुखाइ, ज्वरो, र हल्का कलेजो मस्तिष्करोग (एस्टेरिक्सिस)",
+        "निदानात्मक पेरासेन्टेसिसमा उदरजलको निरपेक्ष पोलिमोर्फोन्युक्लियर (PMN) न्यूट्रोफिल गणना 680 कोष/mm3 (>=250 कोष/mm3); उदरजल रक्त कल्चरको बोतलमा राखिएको",
+        "सीरम क्रिएटिनिन 1.2 mg/dL, कुल बिलिरुबिन 4.4 mg/dL; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, I have liver cirrhosis with belly fluid, and since yesterday I developed a fever, generalized tummy pain, and mild drowsiness. My diagnostic belly tap showed 680 neutrophils per cubic millimeter.",
@@ -3491,6 +3877,14 @@
         "Painful, erythematous, swollen right eyelid and periorbital tissues for 2 days following acute ethmoid sinusitis",
         "Proptosis (bulging right eye), painful restricted extraocular eye movements (ophthalmoplegia), and diplopia (distinguishing orbital cellulitis from preseptal cellulitis); visual acuity 20/30, pupils equal and reactive",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "तीव्र इथमोइड साइनसाइटिसपछि 2 दिनदेखि दुखाइ हुने, रातो, सुन्निएको दाहिने आँखाको पलक र आँखा वरपरका तन्तु",
+        "प्रोप्टोसिस (दाहिने आँखा बाहिर निस्केको), आँखा बाहिरतिर सार्दा दुखाइ हुने र सीमित गति (ओफ्थाल्मोप्लेजिया), र दोहोरो देख्ने (डिप्लोपिया) (अर्बिटल सेलुलाइटिस र प्रिसेप्टल सेलुलाइटिस छुट्याउने); दृष्टि क्षमता 20/30, नानीहरू समान र प्रकाशमा सङ्कुचित हुने",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, two days after a sinus infection my right eyelid became red and swollen, and today my right eye is bulging forward, hurts when I move it, and gives me double vision.",
@@ -3566,6 +3960,14 @@
         "Worsening deep ear pain, high fever, and tender erythematous swelling behind the right ear displacing the pinna (auricle) downward and outward 7 days after acute otitis media",
         "Mastoid bone percussion tenderness, bulging erythematous tympanic membrane; intact facial nerve (CN VII), alert without meningismus",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "तीव्र ओटाइटिस मिडियाको 7 दिनपछि बिग्रँदै गएको गहिरो कान दुखाइ, उच्च ज्वरो, र दाहिने कान पछाडि दुखाइ हुने रातो सुन्निने, जसले कानको बाहिरी भाग (औरिकल) तल र बाहिरतिर सारेको",
+        "मास्टोइड हड्डीमा टकटकाउँदा दुखाइ, उठेको रातो कानको पर्दा; अनुहार स्नायु (CN VII) अक्षुण्ण, सचेत, मेनिङ्गिस्मस छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, a week after an ear infection I developed high fever, severe pain behind my right ear, and red swelling pushing my outer ear forward and outward.",
@@ -3641,6 +4043,14 @@
         "Itchy, well-demarcated annular (ring-shaped) erythematous scaly plaques with raised active advancing borders and central clearing on the right forearm and neck for 2 weeks",
         "KOH skin scraping shows branching septate hyphae; localized skin involvement without scalp (tinea capitis) or nail (onychomycosis) disease",
         "Not pregnant; no drug allergies"
+      ],
+      "history_ne": [
+        "2 हप्तादेखि दाहिने अग्रबाहु र गर्दनमा चिलाउने, स्पष्ट सीमा भएको गोलो (औंठी आकारको) रातो, सेतो पपडी भएको प्लाक, उठेको सक्रिय फैलिँदै गएको किनारा र बीचको भाग सफा भएको",
+        "KOH छालाको स्क्र्यापिङमा हाँगा बाटेका, पर्दा (सेप्टा) भएका कवकका तन्तु (हाइफे) देखिन्छ; टाउकोको छाला (टिनिया केपिटिस) वा नङ (ओनिकोमाइकोसिस) रोग नभई स्थानीय छालामा मात्र संलग्न",
+        "गर्भवती छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two weeks I have had itchy circular red scaly patches on my forearm and neck with raised outer edges and clearer centers. My skin scraping KOH test showed fungal hyphae.",
@@ -3717,6 +4127,15 @@
         "Two family members at home have identical nocturnal itching; skin scraping confirms Sarcoptes scabiei mites/eggs",
         "No secondary impetiginization; not pregnant",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "3 हप्तादेखि औंलाका जोर्नीहरू, नम्र मणिबन्धको भित्री भाग, काखी र कम्मरको रेखामा अत्यधिक चिलाउने दाना, कोरिएको घाउ र रेखीय सुरुङ, राति निकै बिग्रने",
+        "घरमा दुई जना परिवारका सदस्यलाई पनि राति उस्तै चिलाउने; छालाको स्क्र्यापिङले सार्कोप्टेस स्केबिएईको सुरुवा/अण्डा पुष्टि गरेको",
+        "दोस्रो पटक भएको इम्पेटिगो (पीपजन्य संक्रमण) छैन; गर्भवती छैन",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three weeks I have had unbearable itching—especially at night—with tiny bumps and thin lines between my fingers, on my wrists, and around my waist, and two of my family members at home have the exact same itch.",

@@ -25,6 +25,15 @@
         "Nocturnal cough and wheeze for 3 days after a viral cold",
         "Using blue reliever inhaler more than 6 times a day",
         "Speaks in short sentences; mild intercostal retractions"
+      ],
+      "history_ne": [
+        "हल्का दीर्घकालीन (पर्सिस्टेन्ट) दमको ज्ञात इतिहास",
+        "भाइरल रुघाखोकीपछि 3 दिनदेखि रातिमा खोकी र सास फेर्दा सिठीजस्तो आवाज",
+        "दिनमा 6 पटकभन्दा बढी निलो राहत दिने इनहेलर प्रयोग गर्दै",
+        "छोटा वाक्यमा बोल्ने; हल्का रूपमा पसलको बीच भित्र तानिने"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "My chest feels tight and I keep coughing at night. I cannot run in the playground without getting wheezy, and my blue inhaler is not lasting as long as it used to.",
@@ -100,6 +109,15 @@
         "Bulging, erythematous right tympanic membrane",
         "No ear discharge or mastoid tenderness",
         "Attends daycare; up to date on immunizations"
+      ],
+      "history_ne": [
+        "2 दिनदेखि दाहिने कान दुख्ने र ज्वरो",
+        "दाहिने कानको पर्दा उठेको र रातो",
+        "कानबाट स्राव वा मास्टोइडमा दुखाइ छैन",
+        "डेकेयरमा जाने; खोपहरू नियमित रूपमा पूरा गरिएको"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "My ear hurts so much, and I have a fever. It started two days ago after I had a runny nose. My mom says I keep tugging at my right ear.",
@@ -175,6 +193,14 @@
         "6-month-old previously healthy term infant presenting in winter with 3 days of profuse rhinorrhea and cough, now with tachypnea (RR 56/min), subcostal retractions, diffuse polyphonic wheezes and fine crackles, and SpO2 89% on room air",
         "Nasal swab positive for Respiratory Syncytial Virus (RSV); chest X-ray shows bilateral hyperinflation and peribronchial cuffing without focal lobar consolidation (Acute Viral Bronchiolitis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "पहिले स्वस्थ रहेको 6 महिनाको पूर्णकालीन शिशु, जाडोमा 3 दिनदेखि प्रचुर नाक बग्ने र खोकी लिएर आएको, हाल छिटो सास (RR 56/min), पसलमुनि भित्र तानिने, फैलिएका बहुस्वरीय सिठीजस्ता आवाज र सूक्ष्म क्रेकल्स, र कोठाको हावामा SpO2 89%",
+        "नाकको स्वाबमा श्वासप्रश्वास सिन्सिटियल भाइरस (RSV) सकारात्मक; छातीको एक्स-रे मा दुवैतर्फ फोक्सो बढी फुल्दो र ब्रोन्कस वरपर बाक्लो भएको देखिन्छ, केन्द्रित लोबर दबाब (कन्सोलिडेसन) छैन (तीव्र भाइरल ब्रोन्कियोलाइटिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after three days of a runny nose and cough, our six-month-old baby boy is breathing fast with rib retractions, wheezing, and an oxygen saturation of 89% on room air, and his RSV swab is positive.",
@@ -250,6 +276,14 @@
         "2-year-old girl with 2 days of frequent watery non-bloody diarrhea (7 episodes/day) and 3 episodes of non-bilious vomiting",
         "Exam shows mild-to-moderate dehydration (~5–6%): slightly dry mucous membranes, mildly decreased tears, thirsty drinking eagerly, normal capillary refill (<2 sec), normal mental status, warm extremities, and slightly reduced urine output (Viral Rotavirus/Norovirus Gastroenteritis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "2 वर्षीया बालिकामा 2 दिनदेखि पटक-पटक रगत नभएको पातलो दिसा (दिनमा 7 पटक) र 3 पटक पित्तविहीन बान्ता",
+        "परीक्षणमा हल्कादेखि मध्यम जलवियोजन (~5–6%): अलिकति सुख्खा श्लेष्मा, अलिकति कम आँसु, तिर्खाएर तृष्णापूर्वक पिउँदै, केशिका भरण सामान्य (<2 सेकेन्ड), मानसिक अवस्था सामान्य, हातखुट्टा न्यानो, र अलिकति कम पिसाब उत्पादन (भाइरल रोटाभाइरस/नोरोभाइरस ग्यास्ट्रोएन्टेराइटिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our two-year-old daughter has had watery diarrhea and vomiting for two days and looks mildly dry with slightly dry lips and fewer tears, though she is alert, has warm hands, and eagerly drinks fluids.",
@@ -325,6 +359,14 @@
         "3-year-old boy with 6 consecutive days of high spiking fever (39.6°C) unresponsive to antibiotics, extreme irritability, bilateral painless non-exudative conjunctival injection with limbal sparing, bright red cracked lips with 'strawberry tongue', polymorphous maculopapular rash, swollen erythematous hands/feet, and a single tender 2.0 cm left anterior cervical lymph node ('CRASH & Burn')",
         "Elevated ESR (78 mm/hr), CRP (84 mg/L), leukocytosis, and thrombocytosis (platelets 610,000/uL) (Complete Kawasaki Disease)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "3 वर्षीय बालकमा लगातार 6 दिनदेखि एन्टिबायोटिकले नघटेको उच्च उकालो-ओरालो ज्वरो (39.6°C), अत्यधिक चिडचिडापन, दुवैतर्फ दुखाइ नहुने र पीप ननिस्कने आँखाको पर्दामा रातोपन (लिम्बल किनारा सफा), चिरिएका चम्किला राता ओठ र 'स्ट्रबेरी जिब्रो', बहुरूपी म्याकुलोप्यापुलर दाना, सुन्निएका राता हात/खुट्टा, र बायाँ अगाडिका गर्दनमा एउटै दुखाइ हुने 2.0 cm लिम्फ नोड ('क्र्यास एन्ड बर्न')",
+        "ESR (78 mm/hr) र CRP (84 mg/L) बढेको, श्वेतरक्तकोष बढेको (ल्युकोसाइटोसिस), र प्लेटलेट बढेको (थ्रोम्बोसाइटोसिस, प्लेटलेट 610,000/uL) (पूर्ण कावासाकी रोग)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our three-year-old son has had a 39.6°C fever for six days straight along with red non-pus eyes, cracked red lips, a strawberry tongue, rash, swollen red hands and feet, and a swollen neck gland.",
@@ -400,6 +442,14 @@
         "Unvaccinated 4-year-old boy presenting with abrupt-onset high fever (39.8°C), toxic anxious appearance, muffled voice, severe dysphagia with continuous drooling, inspiratory stridor, and sitting upright leaning forward with neck extended and chin thrust forward ('tripod / sniffing position') over 6 hours",
         "No barking cough (distinguishing Haemophilus influenzae type b Epiglottitis from viral croup); lateral neck radiograph if obtained shows swollen 'thumbprint sign' epiglottis",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "खोप नलिएको 4 वर्षीय बालकमा 6 घण्टामा अचानक सुरु भएको उच्च ज्वरो (39.8°C), विषाक्त चिन्तित देखिने, भित्रबाट निस्किएको स्वर, लगातार र्याल बग्नेसहित गम्भीर निल्न गाह्रो, सास फेर्दा सिठीजस्तो आवाज, र ठाडो बसी अगाडि झुकेर गर्दन लम्ब्याएर र चिउँडो अगाडि सारेको ('त्रिपोड / सुँघ्ने मुद्रा')",
+        "कुकुरजस्तो भुक्ने खोकी छैन (हेमोफिलस इन्फ्लुएन्जा टाइप बी एपिग्लोटाइटिस र भाइरल क्रुप छुट्याउने); गरिएको भए घाँटीको ल्याटरल रेडियोग्राफमा सुन्निएको 'औंलाको छापजस्तो संकेत' (थम्बप्रिन्ट साइन) एपिग्लोटिस",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our unvaccinated four-year-old son suddenly developed a 39.8°C fever, drooling, muffled voice, stridor, and is sitting leaning forward with his chin out refusing to lie down, without any barking cough.",
@@ -475,6 +525,14 @@
         "10-month-old previously healthy boy presenting with sudden, severe, intermittent episodes of colicky abdominal pain every 15 minutes during which he screams inconsolably and draws his knees tightly up to his chest, separated by periods of lethargy, followed by non-bilious then bilious vomiting and dark red mucoid 'currant jelly' stools",
         "Abdominal exam reveals a sausage-shaped mass in the right upper quadrant with emptiness in the right lower quadrant (Dance's sign); abdominal ultrasound confirms a classic 'target / doughnut sign' (Ileocolic Intussusception)",
         "No signs of free air/peritonitis or shock; no drug allergies"
+      ],
+      "history_ne": [
+        "पहिले स्वस्थ रहेको 10 महिनाको बालकमा हरेक 15 मिनेटमा अचानक गम्भीर, आउने-जाने पेट बाउँडिने दुखाइ, जुन बेला रोएर शान्त नहुने र घुँडा छातीमा कसेर तान्ने, बीचमा सुस्त हुने अवधि, त्यसपछि पित्तविहीन र त्यसपछि पित्तयुक्त बान्ता, र गाढा रातो सिँगानजस्तो 'करेन्ट जेली' दिसा",
+        "पेट परीक्षणमा दाहिने माथिल्लो भागमा ससेज आकारको पिण्ड र दाहिने तल्लो भाग खाली (डान्स साइन); पेटको अल्ट्रासाउन्डले शास्त्रीय 'लक्ष्य / डोनट संकेत' पुष्टि गरेको (आइलियोकोलिक इन्टुससेप्सन)",
+        "पेटमा स्वतन्त्र हावा/पेरिटोनाइटिस वा सकका संकेत छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our ten-month-old baby boy suddenly screams and pulls his knees to his chest every fifteen minutes, looks lethargic in between, vomited, and passed dark red 'currant jelly' stool, with a 'target sign' on his belly ultrasound.",
@@ -550,6 +608,14 @@
         "4-week-old firstborn term baby boy presenting with progressive, forceful, non-bilious 'projectile' vomiting immediately after every feed for 5 days, remaining ravenously hungry ('hungry vomiter') right after vomiting",
         "Exam shows mild dehydration, visible gastric peristaltic waves across the left upper quadrant, and a firm, mobile, olive-shaped mass palpated in the right epigastrium; venous blood gas and labs show classic hypochloremic, hypokalemic metabolic alkalosis (Na 134, K 2.9 mEq/L, Cl 86 mEq/L, HCO3 33 mEq/L, pH 7.51); ultrasound confirms thickened pyloric muscle (>3 mm thickness, >15 mm channel length) (Hypertrophic Pyloric Stenosis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "4 हप्ताको पहिलो सन्तान पूर्णकालीन बालकमा 5 दिनदेखि प्रत्येक दूध चुसाइपछि तुरुन्तै बिस्तारै बढ्दै गएको, जोरसँग हुने, पित्तविहीन 'फालझैं' बान्ता, बान्तापछि पनि अत्यधिक भोकले 'भोकाएको बान्ता गर्ने' अवस्था",
+        "परीक्षणमा हल्का जलवियोजन, बायाँ माथिल्लो पेटमा देखिने पेटको मांसपेशीको लहर, र दाहिने माथिल्लो उदरमध्य भागमा कडा, चल्ने, जैतुन आकारको पिण्ड महसुस हुने; शिराको रक्त ग्यास र प्रयोगशालामा शास्त्रीय हाइपोक्लोरेमिक, हाइपोकालेमिक मेटाबोलिक एल्कालोसिस (Na 134, K 2.9 mEq/L, Cl 86 mEq/L, HCO3 33 mEq/L, pH 7.51); अल्ट्रासाउन्डले पाइलोरस मांसपेशी बाक्लो भएको (>3 mm बाक्लोपन, >15 mm नली लम्बाई) पुष्टि गरेको (हाइपरट्रोफिक पाइलोरिक स्टेनोसिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our four-week-old firstborn son forcefully projectile-vomits non-green milk after every feed and immediately cries for more milk, and his blood tests show low potassium and chloride with metabolic alkalosis and a thickened pylorus on ultrasound.",
@@ -625,6 +691,14 @@
         "10-day-old previously healthy full-term newborn girl who abruptly started having bright green BILIOUS vomiting and inconsolable crying 3 hours ago",
         "Exam shows mild epigastric fullness, tachycardia (HR 156 bpm), and early lethargy; abdominal X-ray shows paucity of distal bowel gas ('double-bubble' with sparse distal gas), and emergent Upper GI contrast series demonstrates a 'corkscrew' appearance of the duodenum with duodenojejunal junction to the right of midline (Intestinal Malrotation with Acute Midgut Volvulus)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "पहिले स्वस्थ रहेको 10 दिनकी पूर्णकालीन नवजात बालिकामा 3 घण्टाअघि अचानक चम्किलो हरियो पित्तयुक्त बान्ता र रोएर शान्त नहुने अवस्था सुरु भएको",
+        "परीक्षणमा हल्का माथिल्लो उदर भरण, छिटो मुटुको धड्कन (HR 156 bpm), र सुरुको सुस्ती; पेटको एक्स-रे मा टाढाको आन्द्रामा हावा न्यून ('डबल बबल' र टाढा थोरै हावा), र आकस्मिक माथिल्लो जठरआन्द्रा कन्ट्रास्ट श्रृंखलाले ग्रहणीमा 'कर्कस्क्रु' जस्तो देखिने र डुओडेनोजेजुनल जंक्सन मध्यरेखाभन्दा दाहिने भएको देखाएको (आन्द्रा घुम्ने विकारसहित तीव्र मिडगट भोल्भुलस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our ten-day-old newborn girl abruptly began vomiting bright green bilious fluid three hours ago with inconsolable crying, and her upper GI contrast study showed a 'corkscrew' duodenum.",
@@ -700,6 +774,14 @@
         "18-month-old developmentally normal boy with no prior afebrile seizures who had a single 2-minute generalized tonic-clonic convulsion at home when his temperature spiked to 39.1°C during a viral upper respiratory illness",
         "Seizure stopped spontaneously before arrival; child is now completely awake, alert, interactive, non-toxic, with NO neck stiffness/meningeal signs, normal fontanelle/neurologic exam, and no recurrence within 24 hours (Simple Febrile Seizure)",
         "Up to date on Hib and pneumococcal vaccines; no drug allergies"
+      ],
+      "history_ne": [
+        "विकास सामान्य रहेको 18 महिनाको बालक, पहिले ज्वरोबिना झट्का नभएको, भाइरल माथिल्लो श्वासमार्ग संक्रमणको बेला ज्वरो 39.1°C पुग्दा घरमा 2 मिनेटको एक पटक सामान्यीकृत टोनिक-क्लोनिक झट्का भएको",
+        "आउनुअघि नै झट्का आफैं रोकिएको; बालक हाल पूर्ण रूपमा ब्युँझिएको, सचेत, अन्तरक्रियाशील, विषाक्त नदेखिने, गर्दन कडा हुने/मेनिन्जियल संकेत छैन, तालु (फन्टानेल)/न्यूरोलजिक परीक्षण सामान्य, र 24 घण्टाभित्र दोहोरिएको छैन (सरल ज्वरोजन्य झट्का)",
+        "हिब र न्यूमोकोकल खोपहरू नियमित पूरा गरिएको; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our eighteen-month-old son had a two-minute whole-body shaking seizure at home when his fever spiked to 39.1°C with a cold, and now he is completely awake, alert, and acting normally with no neck stiffness.",
@@ -775,6 +857,14 @@
         "6-year-old boy presenting 10 days after a viral upper respiratory infection with symmetric, non-blanching raised reddish-purple spots (palpable purpura) concentrated over his buttocks and extensor lower legs, bilateral ankle and knee joint pain/swelling, and mild crampy abdominal pain",
         "Crucial lab pattern: completely NORMAL platelet count (310,000/uL) and normal PT/INR/aPTT (excluding ITP/meningococcemia), normal serum creatinine (0.5 mg/dL), and trace microscopic hematuria on urinalysis (Henoch-Schönlein Purpura / IgA Vasculitis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "भाइरल माथिल्लो श्वासमार्ग संक्रमणको 10 दिनपछि 6 वर्षीय बालकमा नितम्ब र तल्लो खुट्टाको बाहिरी (एक्सटेन्सर) भागमा बढी केन्द्रित, दबाउँदा नहराउने, उठेका रातो-बैजनी थोप्लाहरू (दुखाइ हुने प्युरपुरा), दुवैतर्फ खुट्टाको गोली र घुँडाको जोर्नी दुख्ने/सुन्निने, र हल्का बाउँडिने पेट दुखाइ",
+        "महत्त्वपूर्ण प्रयोगशाला ढाँचा: प्लेटलेट गणना पूर्ण रूपमा सामान्य (310,000/uL) र PT/INR/aPTT सामान्य (ITP/मेनिङ्गोकोकेमिया हटाउने), सीरम क्रिएटिनिन सामान्य (0.5 mg/dL), र पिसाब परीक्षणमा सूक्ष्म रूपमा थोरै रगत (हेमोचुरिया) (हेनोक-शोनलाइन प्युरपुरा / IgA भास्कुलाइटिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, ten days after a cold, our six-year-old son developed raised purple spots on his buttocks and legs, swollen painful ankles, and mild belly cramps, with a completely normal platelet count of 310,000.",
@@ -850,6 +940,14 @@
         "7-year-old girl presenting with 2 days of high fever (38.9°C), severe sore throat, tonsillar exudates, palatal petechiae, 'strawberry tongue', circumoral pallor, and a diffuse, finely papular erythematous blanching rash that feels like rough 'sandpaper' and accentuates in the axillary/antecubital skin creases (Pastia's lines)",
         "Rapid Strep antigen test (RADT) positive for Group A Streptococcus (pyrogenic exotoxin-producing Streptococcus pyogenes — Scarlet Fever)",
         "No penicillin allergy"
+      ],
+      "history_ne": [
+        "7 वर्षीया बालिकामा 2 दिनदेखि उच्च ज्वरो (38.9°C), गम्भीर घाँटी दुखाइ, टन्सिलमा पीप, तालुमा पेटेकिया, 'स्ट्रबेरी जिब्रो', मुख वरपर फिक्का देखिने, र खस्रो 'बालुवाको कागजजस्तो' महसुस हुने, दबाउँदा हराउने फैलिएको सूक्ष्म दानेदार रातो दाना, जुन काखी/कुहिनाको भित्री मोडमा बढी देखिने (पास्टिया रेखा)",
+        "र्यापिड स्ट्रेप एन्टिजेन टेस्ट (RADT) मा समूह A स्ट्रेप्टोकोकस सकारात्मक (पाइरोजेनिक एक्सोटक्सिन उत्पादन गर्ने स्ट्रेप्टोकोकस पाइोजेनिस — स्कार्लेट फिभर)",
+        "पेनिसिलिनको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for two days our seven-year-old daughter has had a 38.9°C fever, sore throat with white tonsil spots, a bright red strawberry tongue, and a fine red rash that feels like rough sandpaper, with a positive rapid Strep test.",
@@ -925,6 +1023,14 @@
         "11-month-old happy, playful infant who had 3 days of high spiking fever (39.5°C) with remarkably mild symptoms (well-appearing, feeding well, negative urinalysis), followed TODAY by abrupt resolution of fever (36.8°C) and simultaneous appearance of blanching pink maculopapules starting on the trunk/neck and spreading to extremities (sparing the face)",
         "Completely alert, interactive, normal fontanelle, clear lungs, no conjunctivitis or cough (Roseola Infantum / Exanthem Subitum — Human Herpesvirus 6 [HHV-6])",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "11 महिनाको खुसी, खेल्ने शिशु, जसलाई 3 दिन उच्च उकालो-ओरालो ज्वरो (39.5°C) भयो तर लक्षणहरू उल्लेखनीय रूपमा हल्का थिए (राम्रो देखिने, राम्ररी खाने, पिसाब परीक्षण नकारात्मक); आज अचानक ज्वरो उतरेको (36.8°C) र साथसाथै धड़ाको/गर्दनबाट सुरु भई हातखुट्टासम्म फैलिएको, दबाउँदा हराउने गुलाबी म्याकुलोप्यापुल (अनुहार बचेको)",
+        "पूर्ण रूपमा सचेत, अन्तरक्रियाशील, तालु सामान्य, फोक्सो सफा, आँखाको पर्दामा रातोपन वा खोकी छैन (रोजिओला इन्फेन्टम / एक्जान्थेम सबिटम — मानव हर्पिसभाइरस 6 [HHV-6])",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our eleven-month-old baby had a high fever of 39.5°C for three days while acting surprisingly well, and today her fever suddenly disappeared just as a pink spotted rash broke out on her chest and belly.",
@@ -1000,6 +1106,14 @@
         "7-year-old previously healthy girl (NO sickle cell disease or spherocytosis) presenting 4 days after a mild low-grade cold with bright red confluent erythema over both cheeks ('slapped cheek' appearance) sparing the nasal bridge and perioral area, followed by a symmetric lacy, reticular erythematous rash on her arms and trunk",
         "Completely afebrile, energetic, normal hemoglobin (12.8 g/dL) and reticulocyte count (Erythema Infectiosum / Fifth Disease — Parvovirus B19)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "पहिले स्वस्थ रहेको 7 वर्षीया बालिका (सिकल सेल रोग वा स्फेरोसाइटोसिस छैन), हल्का कम ज्वरोको रुघाखोकीको 4 दिनपछि दुवै गालामा चम्किलो रातो मिलेर बनेको रातोपन ('हानेको गाला' जस्तो), नाकको हड्डी र मुख वरपरको भाग बचेको, त्यसपछि हात र धड़मा सममित जालीदार (लेसी, रेटिकुलर) रातो दाना",
+        "पूर्ण रूपमा ज्वरो छैन, ऊर्जावान, हिमोग्लोबिन सामान्य (12.8 g/dL) र रेटिक्युलोसाइट गणना सामान्य (एरिथेमा इन्फेक्सियोसम / पाँचौं रोग — पार्भोभाइरस B19)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after a mild cold a few days ago, our seven-year-old daughter developed bright red cheeks that look like she was slapped and a lacy net-like pink rash on her arms, though she has no fever and feels completely fine.",
@@ -1075,6 +1189,14 @@
         "3-year-old daycare boy presenting in late summer with 2 days of low-grade fever (38.2°C), sore mouth, and small painful shallow oval vesicles/ulcers on the posterior pharynx, tongue, and buccal mucosa accompanied by non-pruritic oval gray-white vesicles on erythematous bases on his palms, soles, and buttocks",
         "Alert, pink mucous membranes, moist tears, tolerating cold fluids slowly (Hand-Foot-and-Mouth Disease — Coxsackievirus A16 / Enterovirus)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "डेकेयरमा जाने 3 वर्षीय बालक, वर्षाको अन्त्यमा 2 दिनदेखि हल्का ज्वरो (38.2°C), मुख दुख्ने, र घाँटीको पछाडिको भाग, जिब्रो र गालाको भित्री श्लेष्मामा साना दुख्ने, सतही, अण्डाकार फोका/घाउ, साथमा हत्केला, पैताला र नितम्बमा रातो आधारमा चिलाउँदै नहुने अण्डाकार खैरो-सेतो फोका",
+        "सचेत, गुलाबी श्लेष्मा, आँसुले भिजेको, चिसो तरल पदार्थ बिस्तारै सहन सक्दै (हात-खुट्टा-मुख रोग — कोक्साकीभाइरस A16 / इन्टेरोभाइरस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our three-year-old boy from daycare has a mild fever of 38.2°C, painful mouth sores, and small oval blisters on the palms of his hands, soles of his feet, and buttocks.",
@@ -1150,6 +1272,14 @@
         "20-month-old pale toddler who drinks 36 ounces (>1 liter) of whole cow's milk from a bottle daily with minimal iron-rich solid foods",
         "Alert, hemodynamically stable (HR 124 bpm, no heart failure); CBC shows microcytic hypochromic anemia: Hb 8.4 g/dL, low MCV 62 fL, elevated RDW 18.8%, mild reactive thrombocytosis (platelets 485,000/uL), low serum ferritin 6 ng/mL, low serum iron, and elevated TIBC (Toddler Nutritional Iron-Deficiency Anemia)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "शरीर फिक्का देखिने 20 महिनाको बच्चा, जसले दिनमा बोतलबाट 36 औंस (>1 लिटर) गाईको फुल क्रीम दूध पिउने र फलामयुक्त ठोस खाना न्यून खाने",
+        "सचेत, हिमोडाइनामिक रूपमा स्थिर (HR 124 bpm, मुटु फेल भएको छैन); CBC मा सूक्ष्मकायिक हाइपोक्रोमिक एनिमिया: Hb 8.4 g/dL, MCV कम 62 fL, RDW बढेको 18.8%, हल्का प्रतिक्रियात्मक थ्रोम्बोसाइटोसिस (प्लेटलेट 485,000/uL), सीरम फेरिटिन कम 6 ng/mL, सीरम फलाम कम, र TIBC बढेको (बच्चाको पोषणजन्य फलाम कमी एनिमिया)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our twenty-month-old son drinks over thirty-six ounces of whole cow's milk every day and looks pale, and his blood tests showed a hemoglobin of 8.4 g/dL, small MCV of 62 fL, high RDW, and very low ferritin of 6 ng/mL.",
@@ -1225,6 +1355,14 @@
         "4-year-old immunized girl presenting with 2 days of abrupt high fever (39.1°C), productive cough, pleuritic right chest/upper abdominal pain, and tachypnea (RR 38/min; >30/min threshold for ages 1–5y)",
         "Focal bronchial breath sounds, dullness to percussion, and crackles at the right lung base; SpO2 96% on room air, alert, drinking fluids well without retractions or cyanosis; chest X-ray shows focal right lower lobe lobar consolidation (Typical Bacterial Community-Acquired Pneumonia — Streptococcus pneumoniae)",
         "No penicillin allergy"
+      ],
+      "history_ne": [
+        "खोप लिएकी 4 वर्षीया बालिकामा 2 दिनदेखि अचानक उच्च ज्वरो (39.1°C), खकार आउने खोकी, श्वास फेर्दा बढ्ने दाहिने छाती/माथिल्लो पेट दुखाइ, र छिटो सास (RR 38/min; 1–5 वर्ष उमेरको सीमा >30/min)",
+        "दाहिने फोक्सोको तल्लो भागमा केन्द्रित ब्रोन्कियल श्वास आवाज, टकटकाउँदा बज्ने ध्वनि, र क्रेकल्स; कोठाको हावामा SpO2 96%, सचेत, भित्र तानिने वा नीलोपन बिना तरल पदार्थ राम्ररी पिउँदै; छातीको एक्स-रे मा दाहिने तल्लो लोबमा केन्द्रित लोबर कन्सोलिडेसन (सामान्य जीवाणुजन्य समुदायमा प्राप्त निमोनिया — स्ट्रेप्टोकोकस न्यूमोनिए)",
+        "पेनिसिलिनको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our four-year-old daughter has had a 39.1°C fever, cough, fast breathing of 38 breaths per minute, and focal crackles at her right lung base with a right lower lobe pneumonia on chest X-ray, though her oxygen is 96% and she is drinking well.",
@@ -1300,6 +1438,14 @@
         "16-day-old full-term newborn boy brought to the emergency department for a rectal temperature of 38.4°C (>=38.0°C in a neonate <=28 days old), poor feeding, and mild irritability",
         "Anterior fontanelle soft, no localized source on exam (Serious Bacterial Infection / Neonatal Sepsis & Meningitis rule-out: Group B Streptococcus, Escherichia coli, Listeria monocytogenes)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "16 दिनको पूर्णकालीन नवजात बालकलाई गुद्वारको तापक्रम 38.4°C (<=28 दिनको नवजातमा >=38.0°C), कम खाने, र हल्का चिडचिडापनका लागि आकस्मिक विभागमा ल्याइएको",
+        "अगाडिको तालु नरम, परीक्षणमा स्थानीय संक्रमणको स्रोत छैन (गम्भीर जीवाणु संक्रमण / नवजात सेप्सिस र मेनिन्जाइटिस हटाउनुपर्ने: समूह B स्ट्रेप्टोकोकस, एस्केरिचिया कोलाई, लिस्टेरिया मोनोसाइटोजेनिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our sixteen-day-old newborn son has a rectal temperature of 38.4°C and is feeding poorly today, though we cannot see an obvious ear or throat infection.",
@@ -1375,6 +1521,14 @@
         "38-hour-old term newborn girl (gestational age 39 weeks) born to an O-positive mother with A-positive infant blood type and positive Direct Antiglobulin (Coombs) Test, presenting with yellow scleral and skin icterus extending down to the abdomen/thighs",
         "Total serum bilirubin (TSB) is elevated at 15.8 mg/dL at 38 hours of life (above the AAP phototherapy threshold for 38h term neurotoxicity-risk infant), conjugated/direct bilirubin normal at 0.4 mg/dL (unconjugated ABO hemolytic hyperbilirubinemia)",
         "Alert, good tone, breastfeeding; no drug allergies"
+      ],
+      "history_ne": [
+        "जन्मेको 38 घण्टाकी पूर्णकालीन नवजात बालिका (गर्भावस्था अवधि 39 हप्ता), O-सकारात्मक आमाबाट जन्मेकी, बालिकाको रक्त समूह A-सकारात्मक र डाइरेक्ट एन्टिग्लोबुलिन (कुम्ब्स) टेस्ट सकारात्मक, आँखाको सेतो भाग र छाला पहेँलो भई पेट/तिघ्रासम्म फैलिएको कमला",
+        "जन्मेको 38 घण्टामा कुल सीरम बिलिरुबिन (TSB) 15.8 mg/dL बढेको (38 घण्टाको पूर्णकालीन, न्यूरोटक्सिसिटी जोखिम भएको शिशुको AAP फोटोथेरापी सीमाभन्दा माथि), कन्जुगेटेड/डाइरेक्ट बिलिरुबिन सामान्य 0.4 mg/dL (अनकन्जुगेटेड ABO हेमोलाइटिक हाइपरबिलिरुबिनेमिया)",
+        "सचेत, मांसपेशीको बल (टोन) राम्रो, स्तनपान गर्दै; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our thirty-eight-hour-old newborn daughter has yellow skin down to her thighs, her total unconjugated bilirubin is 15.8 mg/dL, and her Coombs test is positive from ABO blood group incompatibility.",
@@ -1450,6 +1604,14 @@
         "5-week-old full-term baby boy presenting with persistent jaundice since 2 weeks of age, dark tea-colored urine staining diapers, and pale clay-colored (acholic) stools",
         "Exam shows mild hepatomegaly; labs reveal elevated total bilirubin 8.6 mg/dL with markedly elevated DIRECT (conjugated) bilirubin of 6.2 mg/dL (>20% of total), elevated GGT (540 U/L), and alkaline phosphatase; abdominal ultrasound shows absent/atretic gallbladder and 'triangular cord sign' (Extrahepatic Biliary Atresia)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "5 हप्ताको पूर्णकालीन बालकमा 2 हप्ताको उमेरदेखि कायम रहेको कमला, ड्यापरमा दाग लाग्ने गाढा चिया रङको पिसाब, र फिक्का माटोजस्तो (पित्तविहीन) दिसा",
+        "परीक्षणमा हल्का कलेजो बढेको; प्रयोगशालामा कुल बिलिरुबिन 8.6 mg/dL बढेकोसाथै डाइरेक्ट (कन्जुगेटेड) बिलिरुबिन 6.2 mg/dL (>कुलको 20%) उल्लेखनीय रूपमा बढेको, GGT (540 U/L) र अल्कालाइन फस्फाटेज बढेको; पेटको अल्ट्रासाउन्डमा पित्तथैली नभएको/सङ्कुचित भएको र 'त्रिकोणीय डोरी संकेत' (एक्स्ट्राहेपाटिक बिलियरी एट्रेसिया)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our five-week-old baby boy still has jaundice along with dark tea-colored urine and pale clay-colored stools, and his blood test showed a high direct conjugated bilirubin of 6.2 mg/dL.",
@@ -1525,6 +1687,14 @@
         "5-year-old boy presenting with acute-onset limp and mild-to-moderate right hip/anterior thigh pain starting this morning 1 week after a mild viral upper respiratory cold",
         "Crucial Kocher criteria evaluation (0/4 positive): completely afebrile (37.1°C), able to bear weight on the right leg with a limp, normal WBC (8,200/uL), normal ESR (10 mm/hr), and normal CRP (2 mg/L); hip ultrasound shows a small symmetric reactive joint effusion (Transient / Toxic Synovitis of the Hip)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "हल्का भाइरल माथिल्लो श्वासमार्ग रुघाखोकीको 1 हप्तापछि 5 वर्षीय बालकमा आज बिहान सुरु भएको अचानक लङ्गडा र हल्कादेखि मध्यम दाहिने कम्मर/तिघ्राको अगाडिको भागमा दुखाइ",
+        "महत्त्वपूर्ण कोचर मापदण्ड मूल्याङ्कन (0/4 सकारात्मक): पूर्ण रूपमा ज्वरो छैन (37.1°C), लङ्गडा गर्दै दाहिने खुट्टामा वजन धान्न सक्ने, WBC सामान्य (8,200/uL), ESR सामान्य (10 mm/hr), र CRP सामान्य (2 mg/L); कम्मरको अल्ट्रासाउन्डमा सानो सममित प्रतिक्रियात्मक जोर्नी जल (ट्रान्सिएन्ट / टक्सिक साइनोभाइटिस अफ द हिप)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, a week after a mild cold, our five-year-old son woke up limping with mild right hip pain, though he has no fever, can still walk with a limp, and has completely normal white blood cell count, ESR, and CRP.",
@@ -1600,6 +1770,14 @@
         "4-year-old boy presenting with 24 hours of high fever (39.4°C), toxic irritable appearance, complete refusal to bear weight or move his left leg, and holding his left hip fixed in flexion, abduction, and external rotation ('FABER' position to maximize joint capsule volume)",
         "All 4 Kocher criteria positive (4/4 -> >99% probability of Septic Arthritis): Fever 39.4°C (>38.5°C), completely non-weight-bearing, WBC 18,900/uL (>12,000), and ESR 66 mm/hr (>40 mm/hr) with CRP 98 mg/L; hip ultrasound shows a large turbid left hip joint effusion (Septic Arthritis of the Hip — Staphylococcus aureus)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "4 वर्षीय बालकमा 24 घण्टादेखि उच्च ज्वरो (39.4°C), विषाक्त चिडचिडिएको देखिने, वजन धान्न वा बायाँ खुट्टा चलाउन पूर्ण रूपमा इन्कार, र बायाँ कम्मर नम्रता (फ्लेक्सन), बाहिर सार्ने (एबडक्सन) र बाहिर घुमाउने (एक्सटर्नल रोटेसन) मा स्थिर राखेको ('FABER' मुद्रा, जोर्नी क्याप्सुलको आयतन बढाउन)",
+        "सबै 4 कोचर मापदण्ड सकारात्मक (4/4 -> सेप्टिक आर्थ्राइटिसको >99% सम्भावना): ज्वरो 39.4°C (>38.5°C), पूर्ण रूपमा वजन नधान्ने, WBC 18,900/uL (>12,000), र ESR 66 mm/hr (>40 mm/hr) साथमा CRP 98 mg/L; कम्मरको अल्ट्रासाउन्डमा ठूलो धमिलो बायाँ कम्मर जोर्नी जल (कम्मरको सेप्टिक आर्थ्राइटिस — स्टाफिलोकोकस अरियस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for twenty-four hours our four-year-old son has had a 39.4°C fever, screams if we touch his left leg, refuses to stand, and holds his left hip bent outward, with a white blood cell count of 18,900 and ESR of 66.",
@@ -1675,6 +1853,14 @@
         "Obese 13-year-old boy (BMI 33 kg/m2) presenting with 3 weeks of dull aching left anterior thigh and referred knee pain and an antalgic limp without history of major trauma",
         "Pathognomonic physical exam sign: passive flexion of the left hip causes obligatory external rotation of the thigh (Drehmann sign) with severely limited internal rotation; AP and frog-leg lateral pelvis X-rays show posterior-inferior displacement of the femoral epiphysis ('ice cream scoop slipping off the cone' / Klein's line failing to intersect the epiphysis) (Slipped Capital Femoral Epiphysis — SCFE)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "मोटो 13 वर्षीय बालक (BMI 33 kg/m2) मा 3 हप्तादेखि हल्का बोझिलो बायाँ तिघ्राको अगाडिको भाग दुखाइ र घुँडामा सर्ने दुखाइ, र ठूलो चोटपटकको इतिहास बिना दुखाइका कारण लङ्गडा",
+        "रोगसूचक शारीरिक परीक्षण संकेत: बायाँ कम्मर निष्क्रिय रूपमा नम्राउँदा तिघ्रा अनिवार्य रूपमा बाहिर घुम्ने (ड्रेहम्यान संकेत), भित्र घुमाउन गम्भीर सीमित; AP र फ्रग-लेग ल्याटरल पेल्भिस एक्स-रे मा फिमोरल एपिफिसिस पछाडि-तल सरेको ('आइसक्रिमको स्कूप कोनबाट चिप्लिएको' / क्लाइन रेखाले एपिफिसिसलाई नछुने) (स्लिप्ड क्यापिटल फिमोरल एपिफिसिस — SCFE)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our thirteen-year-old son has had a dull ache in his left thigh and knee with a limp for three weeks without injury, and when you bent his left hip his leg automatically rotated outward, with an 'ice cream slipping off the cone' on his hip X-ray.",
@@ -1750,6 +1936,14 @@
         "2-year-old girl brought in after her father pulled her upward by her extended right hand to prevent her from stepping off a curb 45 minutes ago",
         "Holding her right arm limp at her side with the elbow slightly flexed and forearm PRONATED ('pseudoparalysis'), refusing to use the right hand to reach for toys, with NO swelling, NO bruising, NO focal bony tenderness over the clavicle/humerus/wrist, and completely afebrile (Nursemaid's Elbow / Annular Ligament Radial Head Subluxation)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "45 मिनेटअघि कर्बबाट तल नओर्लिन भनी बुबाले उनको सिधा दाहिने हातबाट माथि तानेपछि 2 वर्षीया बालिकालाई ल्याइएको",
+        "दाहिने हातलाई शरीरको छेउमा निर्जीव रूपमा झुण्ड्याएर, कुहिनो अलिकति नम्राई र अग्रबाहु भित्र घुमाएको ('स्युडोप्यारालाइसिस') अवस्थामा, खेलौना लिन दाहिने हात प्रयोग गर्न इन्कार, सुन्निने छैन, नीलो दाग छैन, कलरबोन/ह्युमरस/मणिबन्धको हड्डीमा स्थानीय दुखाइ छैन, र पूर्ण रूपमा ज्वरो छैन (नर्समेड एल्बो / एन्युलर लिगामेन्ट रेडियल हेड सब्लक्सेसन)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, forty-five minutes ago I lifted our two-year-old daughter by her outstretched right hand at a street curb, and since then she refuses to move her right arm and holds it straight down with her palm turned inward, with no swelling or bruising.",
@@ -1825,6 +2019,14 @@
         "4-year-old boy presenting 1 week after a mild viral URI with generalized pitting edema—prominent periorbital swelling upon waking in the morning, scrotal edema, ascites, and bilateral lower-extremity pitting edema",
         "Labs confirm classic childhood Nephrotic Syndrome: nephrotic-range proteinuria (urine protein/creatinine ratio 6.4 mg/mg, 4+ dipstick protein, NO hematuria or RBC casts), severe hypoalbuminemia (serum albumin 1.6 g/dL), hyperlipidemia (total cholesterol 360 mg/dL), normal serum creatinine (0.4 mg/dL), and normal C3/C4 complement (Minimal Change Disease — >85% of childhood cases)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "हल्का भाइरल माथिल्लो श्वासमार्ग संक्रमणको 1 हप्तापछि 4 वर्षीय बालकमा सामान्यीकृत दबाउँदा खोपिल्टो पर्ने सुन्निने — बिहान ब्युँझँदा आँखा वरपर उल्लेखनीय सुन्निने, अण्डकोष सुन्निने, उदरजल (जलोदर), र दुवैतर्फ तल्लो अङ्गमा दबाउँदा खोपिल्टो पर्ने सुन्निने",
+        "प्रयोगशालाले शास्त्रीय बाल्यकालको नेफ्रोटिक सिन्ड्रोम पुष्टि गरेको: नेफ्रोटिक स्तरको प्रोटिनुरिया (पिसाब प्रोटिन/क्रिएटिनिन अनुपात 6.4 mg/mg, डिपस्टिक प्रोटिन 4+, रगत वा RBC कास्ट छैन), गम्भीर हाइपोएल्बुमिनेमिया (सीरम एल्बुमिन 1.6 g/dL), हाइपरलिपिडेमिया (कुल कोलेस्ट्रोल 360 mg/dL), सीरम क्रिएटिनिन सामान्य (0.4 mg/dL), र C3/C4 कम्प्लिमेन्ट सामान्य (मिनिमल चेन्ज डिजिज — बाल्यकालका >85% केस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our four-year-old son woke up with puffy swollen eyes, swollen legs, and belly fluid, and his tests showed heavy 4+ urine protein, very low blood albumin of 1.6 g/dL, high cholesterol, normal kidney creatinine, and no blood in his urine.",
@@ -1900,6 +2102,14 @@
         "8-year-old boy presenting 2 weeks after an untreated streptococcal throat infection (or impetigo) with dark tea/cola-colored urine, mild periorbital puffiness, and new-onset hypertension (138/90 mmHg — >99th percentile for age)",
         "Urinalysis shows gross hematuria with dysmorphic RBCs and pathognomonic RED BLOOD CELL CASTS plus mild proteinuria; labs reveal elevated creatinine (1.3 mg/dL), positive ASO / anti-DNase B titers, and markedly LOW serum C3 complement with NORMAL C4 (Acute Post-Streptococcal Glomerulonephritis — PSGN)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "उपचार नगरिएको स्ट्रेप्टोकोकल घाँटी संक्रमण (वा इम्पेटिगो) को 2 हप्तापछि 8 वर्षीय बालकमा गाढा चिया/कोकाकोला रङको पिसाब, आँखा वरपर हल्का सुन्निने, र नयाँ सुरु भएको उच्च रक्तचाप (138/90 mmHg — उमेरअनुसार >99 औं पर्सेन्टाइल)",
+        "पिसाब परीक्षणमा असामान्य आकारका RBC सहित देखिने रगत (ग्रोस हेमोचुरिया), रोगसूचक रातो रक्त कोष कास्ट, र हल्का प्रोटिनुरिया; प्रयोगशालामा क्रिएटिनिन बढेको (1.3 mg/dL), ASO / एन्टि-DNase B टाइटर सकारात्मक, र सीरम C3 कम्प्लिमेन्ट उल्लेखनीय रूपमा कम तर C4 सामान्य (तीव्र पोस्ट-स्ट्रेप्टोकोकल ग्लोमेरुलोनेफ्राइटिस — PSGN)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, two weeks after a sore throat, our eight-year-old son developed dark cola-colored urine, mild eye puffiness, and high blood pressure of 138 over 90, with red blood cell casts in his urine and low C3 complement.",
@@ -1975,6 +2185,14 @@
         "20-month-old girl presenting with 2 days of unexplained high fever (39.0°C), irritability, and foul-smelling urine without cough, rhinorrhea, or diarrhea",
         "Alert, tolerating oral fluids well without vomiting or sepsis; catheterized urinalysis shows positive leukocyte esterase, positive nitrites, and >50 WBC/hpf, with catheterized urine culture growing Escherichia coli (>100,000 CFU/mL) (First Febrile Urinary Tract Infection / Pyelonephritis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "20 महिनाकी बालिकामा 2 दिनदेखि कारण नखुलेको उच्च ज्वरो (39.0°C), चिडचिडापन, र गन्धयुक्त पिसाब, खोकी, नाक बग्ने वा दिसा नभएको",
+        "सचेत, बान्ता वा सेप्सिस बिना मुखबाट तरल पदार्थ राम्ररी सहन सक्दै; क्याथेटरबाट लिएको पिसाब परीक्षणमा ल्युकोसाइट एस्टरेज सकारात्मक, नाइट्राइट सकारात्मक, र >50 WBC/hpf, क्याथेटर पिसाब कल्चरमा एस्केरिचिया कोलाई (>100,000 CFU/mL) बढेको (पहिलो ज्वरोजन्य पिसाब संक्रमण / पाइलोनेफ्राइटिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our twenty-month-old daughter has had a 39.0°C fever for two days with no cold symptoms, and her catheterized urine test showed positive nitrites, leukocyte esterase, and E. coli bacteria.",
@@ -2050,6 +2268,14 @@
         "Unvaccinated 5-year-old boy presenting with 4 days of high fever (39.8°C), harsh barking cough, profuse runny nose (coryza), and red watery conjunctivitis ('3 Cs'), followed TODAY at the peak of fever by a confluent erythematous maculopapular rash starting behind the ears and hairline and spreading downward from head to toe (cephalocaudal spread)",
         "Buccal mucosa exam reveals tiny bluish-white 'grains of sand' papules on an erythematous base opposite the lower molars (pathognomonic Koplik spots) (Measles / Rubeola)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "खोप नलिएको 5 वर्षीय बालकमा 4 दिनदेखि उच्च ज्वरो (39.8°C), कर्कश कुकुरजस्तो भुक्ने खोकी, प्रचुर नाक बग्ने (कोराइजा), र रातो पानी बग्ने आँखाको पर्दामा रातोपन ('तीन सी' लक्षण); आज ज्वरो चुलिएको बेला कान पछाडि र कपालको रेखाबाट सुरु भई टाउकोबाट खुट्टासम्म तल फैलिएको मिलेर बनेको रातो म्याकुलोप्यापुल दाना (टाउकोदेखि खुट्टातर्फ फैलिने)",
+        "गालाको भित्री श्लेष्मा परीक्षणमा तल्लो दाढ़ाको भित्रपट्टि रातो आधारमा साना निलो-सेतो 'बालुवाका दाना' जस्ता दाना (रोगसूचक कोप्लिक दाग) (दादुरा / रुबिओला)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our unvaccinated five-year-old son has had a 39.8°C fever, cough, runny nose, and red watery eyes for four days, and today at peak fever developed white spots inside his cheeks and a red rash spreading downward from his hairline to his body.",
@@ -2125,6 +2351,14 @@
         "Unvaccinated, previously healthy, immunocompetent 6-year-old girl presenting with 2 days of low-grade fever (38.1°C) and an intensely pruritic rash starting on the scalp/face/trunk and spreading centrifugally, showing lesions in ALL stages simultaneously (erythematous macules, papules, clear 'dewdrop on a rose petal' vesicles, pustules, and crusted scabs)",
         "Clear lungs, alert, no secondary bacterial cellulitis or cerebellar ataxia (Uncomplicated Primary Varicella / Chickenpox — Varicella-Zoster Virus)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "खोप नलिएकी, पहिले स्वस्थ, प्रतिरक्षा सक्षम 6 वर्षीया बालिकामा 2 दिनदेखि हल्का ज्वरो (38.1°C) र अत्यधिक चिलाउने दाना, टाउकोको छाला/अनुहार/धड़बाट सुरु भई बाहिरतिर फैलिने, सबै अवस्थाका घाउहरू (रातो दाग, दाना, स्पष्ट 'गुलाबको पाँखुरामाथि ओसको थोपा' जस्ता फोका, पीप भरिएका फोका, र पपडी जमेका खत) एकैसाथ देखिने",
+        "फोक्सो सफा, सचेत, दोस्रो पटक भएको जीवाणुजन्य सेलुलाइटिस वा सेरिबेलर एट्याक्सिया छैन (जटिलता नभएको प्राथमिक भेरिसेला / चेचनपोक्स — भेरिसेला-जोस्टर भाइरस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our unvaccinated six-year-old daughter has a mild fever of 38.1°C and an itchy rash on her scalp, face, and body showing red bumps, clear 'dewdrop' blisters, and crusted scabs all at the same time.",
@@ -2200,6 +2434,14 @@
         "5-month-old partially immunized infant presenting after 1 week of mild afebrile cold symptoms with severe, repetitive staccato coughing fits (paroxysms) ending in a forceful inspiratory 'whoop', facial redness/cyanosis during cough spells, and post-tussive vomiting",
         "Completely afebrile (36.9°C) between episodes; CBC shows marked leukocytosis (WBC 28,500/uL) with striking absolute lymphocytosis (76% lymphocytes); nasopharyngeal PCR positive for Bordetella pertussis (Whooping Cough)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "आंशिक खोप लिएको 5 महिनाको शिशु, 1 हप्तादेखि ज्वरो नभएको हल्का रुघाखोकी लक्षणपछि गम्भीर, बारम्बार छोटो-छोटो टुक्रिएर आउने खोकीका झोकाहरू (प्यारोक्सिस्म), अन्त्यमा जोरसँग सास भित्र तान्दा 'हुप' आवाज, खोकी लाग्दा अनुहार रातो हुने/नीलो हुने, र खोकीपछि बान्ता",
+        "झोकाहरूबीच पूर्ण रूपमा ज्वरो छैन (36.9°C); CBC मा उल्लेखनीय ल्युकोसाइटोसिस (WBC 28,500/uL) र त्यसमा पनि निरपेक्ष लिम्फोसाइटोसिस (76% लिम्फोसाइट); नाक-ग्रसनी PCR मा बोर्डेटेला पर्टुसिस सकारात्मक (हपिङ कफ)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our five-month-old baby boy has no fever, but has violent repetitive coughing fits that turn his face red, end with a high-pitched 'whoop' gasp and vomiting, and show high white blood cells with 76% lymphocytes and positive Bordetella pertussis PCR.",
@@ -2275,6 +2517,14 @@
         "5-year-old girl presenting with 3 localized, superficial, painless eroded papules/vesicles around her nose and mouth covered by thick, golden-yellow 'honey-colored' crusts after scratching an insect bite",
         "Completely afebrile (36.9°C), well-appearing, no surrounding spreading cellulitis, no systemic toxicity, and limited to 3 small localized lesions (Localized Non-bullous Impetigo — Staphylococcus aureus / Streptococcus pyogenes)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "कीराले टोकेको ठाउँ कोरेपछि 5 वर्षीया बालिकाको नाक र मुख वरपर 3 वटा स्थानीय, सतही, दुखाइ नहुने घर्षित दाना/फोका, बाक्लो सुनौलो-पहेँलो 'मह जस्तो' पपडीले ढाकेको",
+        "पूर्ण रूपमा ज्वरो छैन (36.9°C), राम्रो देखिने, वरपर फैलिने सेलुलाइटिस छैन, प्रणालीगत विषाक्तता छैन, र 3 साना स्थानीय घाउमा सीमित (स्थानीय नन-बुलस इम्पेटिगो — स्टाफिलोकोकस अरियस / स्ट्रेप्टोकोकस पाइोजेनिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after scratching a bug bite near her nose, our five-year-old daughter developed three localized sores around her mouth covered with thick golden 'honey-colored' crusts, with no fever.",
@@ -2350,6 +2600,14 @@
         "4-year-old girl with a family history of asthma and allergic rhinitis presenting with chronic, intensely pruritic, dry erythematous scaly plaques in the antecubital and popliteal flexural creases for 6 months",
         "Completely afebrile, no honey-colored crusts or weeping pustules (no secondary bacterial impetiginization), no punched-out vesicles (no eczema herpeticum) (Pediatric Atopic Dermatitis / Eczema)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "दम र एलर्जिक राइनाइटिसको पारिवारिक इतिहास भएकी 4 वर्षीया बालिकामा 6 महिनादेखि कुहिनाको भित्री मोड र घुँडाको पछाडिको मोडमा दीर्घकालीन, अत्यधिक चिलाउने, सुख्खा रातो पपडी भएका प्लाक",
+        "पूर्ण रूपमा ज्वरो छैन, मह रङको पपडी वा पानी बग्ने पीप भरिएका फोका छैन (दोस्रो पटक जीवाणुजन्य इम्पेटिगाइजेसन छैन), प्वाल परेजस्ता फोका छैनन् (एक्जिमा हर्पेटिकम छैन) (बाल्यकालको एटोपिक डर्माटाइटिस / एक्जिमा)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "धुलोको कण (माइट) मा एलर्जी"
       ]
     },
     "dialogue": "Doctor, our four-year-old daughter has asthma in the family and for six months has had intensely itchy, dry red scaly patches in the bends of her elbows and behind her knees, with no oozing crusts or fever.",
@@ -2425,6 +2683,14 @@
         "22-month-old boy presenting with 6 months of chronic foul-smelling, bulky pale greasy stools (steatorrhea), progressive abdominal distension ('pot belly'), irritability, muscle wasting of the buttocks, and weight dropping from the 60th percentile to below the 5th percentile (Failure to Thrive) starting after wheat/barley cereals were introduced at 9 months",
         "Labs show iron-deficiency anemia (Hb 9.6 g/dL, MCV 68 fL), markedly elevated Anti-Tissue Transglutaminase IgA (anti-tTG IgA >10x upper limit of normal), positive anti-endomysial IgA, and normal total serum IgA (Celiac Disease / Gluten-Sensitive Enteropathy)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "22 महिनाको बालकमा 9 महिनामा गहुँ/जौका अन्न सुरु गरेपछि 6 महिनादेखि दीर्घकालीन गन्धयुक्त, ठूलो मात्राको फिक्का चिल्लो दिसा (स्टिएटोरिया), बिस्तारै बिग्रँदै गएको पेट फुल्ने ('भाँडो पेट'), चिडचिडापन, नितम्बको मांसपेशी सुक्ने, र तौल 60 औं पर्सेन्टाइलबाट 5 औं पर्सेन्टाइलभन्दा तल झर्ने (वृद्धि विफलता)",
+        "प्रयोगशालामा फलाम कमी एनिमिया (Hb 9.6 g/dL, MCV 68 fL), उल्लेखनीय रूपमा बढेको एन्टि-टिस्यु ट्रान्सग्लुटामिनेज IgA (एन्टि-tTG IgA सामान्यको माथिल्लो सीमाभन्दा >10 गुणा), सकारात्मक एन्टि-एन्डोमाइसियल IgA, र कुल सीरम IgA सामान्य (सिलियाक रोग / ग्लुटेन-संवेदनशील इन्टेरोप्याथी)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after starting wheat and barley foods, our twenty-two-month-old son developed bulky foul-smelling greasy stools, a bloated belly, irritability, and weight loss below the 5th percentile, with strongly positive anti-tTG IgA antibodies and normal total IgA.",
@@ -2500,6 +2766,14 @@
         "6-week-old happy, thriving, well-appearing infant girl (gaining weight along the 60th percentile) fed cow's-milk-based infant formula who presents with streaks of bright red blood and mucus in loose stools for 5 days",
         "Completely afebrile, soft non-tender abdomen, no bilious vomiting, no abdominal distension/pneumatosis (NEC excluded), and no anal fissure (Cow's Milk Protein-Induced Allergic Proctocolitis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "गाईको दूधमा आधारित शिशु फर्मुला खाने 6 हप्ताकी खुसी, राम्रोसँग बढ्दै गरेकी, स्वस्थ देखिने शिशु (60 औं पर्सेन्टाइलमा तौल बढ्दै) मा 5 दिनदेखि पातलो दिसामा चम्किलो रातो रगत र सिँगानका धर्का",
+        "पूर्ण रूपमा ज्वरो छैन, पेट नरम र दुखाइ नभएको, पित्तयुक्त बान्ता छैन, पेट फुल्ने/आन्द्राको भित्तामा हावा (न्यूमाटोसिस) छैन (NEC हटाइएको), र गुद्वारमा दरार छैन (गाईको दूध प्रोटिनले उत्पन्न गरेको एलर्जिक प्रोक्टोकोलाइटिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "गाईको दूधको प्रोटिनमा एलर्जी"
       ]
     },
     "dialogue": "Doctor, our six-week-old formula-fed baby girl is happy, afebrile, and gaining weight well with a soft belly, but for five days her stools have had mucus and streaks of bright red blood.",
@@ -2575,6 +2849,14 @@
         "15-year-old boy who woke from sleep 2 hours ago with sudden-onset, excruciating left testicular pain, nausea, and one episode of vomiting, without urinary dysuria or urethral discharge",
         "Exam shows an exquisitely tender, swollen, high-riding left testis lying horizontally ('bell-clapper deformity'), negative Prehn's sign (elevation does NOT relieve pain), and ABSENT left cremasteric reflex (Acute Testicular Torsion)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "15 वर्षीय बालक 2 घण्टाअघि निद्राबाट ब्युँझँदा अचानक सुरु भएको असह्य बायाँ अण्डकोष दुखाइ, वाकवाकी, र एक पटक बान्ता, पिसाब गर्दा पोल्ने वा मूत्रमार्गबाट स्राव नभएको",
+        "परीक्षणमा अत्यन्त दुखाइ हुने, सुन्निएको, माथि सरेको बायाँ अण्डकोष तेर्सो अवस्थामा ('घण्टीको भित्री भागजस्तो विकृति'), प्रेह्न साइन नकारात्मक (उचाल्दा दुखाइ कम हुँदैन), र बायाँ क्रेमास्टेरिक रिफ्लेक्स अनुपस्थित (तीव्र अण्डकोष मरोड)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, two hours ago I woke up with sudden excruciating left testicle pain and nausea without painful urination, and my left testicle is swollen, high-riding, and lacks a cremasteric reflex.",
@@ -2650,6 +2932,14 @@
         "48-hour-old healthy, vigorous, afebrile full-term newborn boy who developed blotchy erythematous macules with central 1–2 mm yellow-white papules/pustules ('flea-bitten' appearance) scattered over his face, trunk, and proximal limbs, sparing the palms and soles",
         "Feeding eagerly, normal tone, completely afebrile; Wright stain of pustule contents shows abundant EOSINOPHILS without bacteria or multinucleated giant cells (Erythema Toxicum Neonatorum)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "48 घण्टाका स्वस्थ, चुस्त, ज्वरो नभएका पूर्णकालीन नवजात बालकमा अनुहार, धड़ र नजिकका अङ्गहरूमा छरिएका, बीचमा 1–2 mm पहेँलो-सेतो दाना/पीप भरिएका फोकासहित थोप्लाथोप्ला रातो दाग ('कीराले टोकेको' जस्तो देखिने), हत्केला र पैताला बचेको",
+        "तृष्णापूर्वक दूध पिउँदै, मांसपेशीको बल सामान्य, पूर्ण रूपमा ज्वरो छैन; फोकाको सामग्रीको राइट स्टेनमा प्रचुर इओसिनोफिल देखिन्छ, जीवाणु वा बहुकेन्द्रीयका विशाल कोषहरू छैनन् (एरिथेमा टक्सिकम नियोनेटोरम)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our two-day-old healthy, afebrile newborn son developed red blotches with tiny yellowish-white bumps on his chest and face that spare his palms and soles, while he feeds and acts completely normally.",
@@ -2725,6 +3015,14 @@
         "4-year-old toilet-training girl presenting with 4 months of infrequent hard painful pellet stools every 4–5 days, stool-withholding behavior (standing on tiptoes crossing legs), and new involuntary liquid stool staining in her underwear (overflow encopresis)",
         "Abdominal exam reveals palpable soft fecal masses in the left lower quadrant; normal spine/sacrum without sacral dimple/tuft, normal lower-extremity reflexes/tone, normal anal sphincter placement, and normal growth along 50th percentile (Functional Constipation with Overflow Encopresis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "शौचालय तालिम लिँदै गरेकी 4 वर्षीया बालिकामा 4 महिनादेखि हरेक 4–5 दिनमा कम पटक आउने, कडा, दुखाइ हुने साना गोलीजस्ता दिसा, दिसा रोक्ने व्यवहार (पैतालाको टुप्पोमा उभिएर खुट्टा क्रस गर्ने), र नयाँ अनियन्त्रित रूपमा पातलो दिसाले भित्री वस्त्र भिजाउने (ओभरफ्लो इन्कोप्रेसिस)",
+        "पेट परीक्षणमा बायाँ तल्लो भागमा महसुस हुने नरम दिसाका पिण्डहरू; मेरुदण्ड/स्याक्रम सामान्य, स्याक्रल खाडल/रौंको झुप्पा छैन, तल्लो अङ्गको रिफ्लेक्स/मांसपेशीको बल सामान्य, गुद्वारको स्फिंक्टरको स्थिति सामान्य, र वृद्धि 50 औं पर्सेन्टाइलमा सामान्य (कार्यात्मक कब्जियतसहित ओभरफ्लो इन्कोप्रेसिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, since starting toilet training four months ago, our four-year-old daughter passes painful hard pebble stools once every four to five days, crosses her legs to hold stool in, and now leaks liquid stool stains in her underwear, with a normal spine and growth.",
@@ -2800,6 +3098,14 @@
         "7-year-old boy (>=5 years old) who has never achieved a 6-month period of nighttime dryness, wetting the bed 4 nights per week, with completely normal daytime bladder control, normal growth, and a father who also wet the bed until age 8",
         "Completely normal physical/neurologic/spine exam, no constipation, no polydipsia/polyuria, and completely normal urinalysis (specific gravity 1.022, negative glucose, protein, leukocyte esterase, and nitrites) (Primary Monosymptomatic Nocturnal Enuresis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "7 वर्षीय बालक (>=5 वर्ष उमेर) जसले कहिल्यै 6 महिनाको रातको सुख्खा अवधि हासिल गर्न सकेको छैन, हप्तामा 4 रात ओछ्यान भिजाउने, दिनको पिसाब नियन्त्रण पूर्ण रूपमा सामान्य, वृद्धि सामान्य, र बुबाले पनि 8 वर्षको उमेरसम्म ओछ्यान भिजाएका थिए",
+        "शारीरिक/न्यूरोलजिक/मेरुदण्ड परीक्षण पूर्ण रूपमा सामान्य, कब्जियत छैन, धेरै तिर्खा/धेरै पिसाब छैन, र पिसाब परीक्षण पूर्ण रूपमा सामान्य (विशिष्ट गुरुत्व 1.022, ग्लुकोज, प्रोटिन, ल्युकोसाइट एस्टरेज र नाइट्राइट नकारात्मक) (प्राथमिक मोनोसिम्प्टोम्याटिक निशाचर पिसाब बिग्रने रोग)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our seven-year-old son wets the bed four nights a week just like his dad did as a child, though he is completely dry during the day, has no constipation, and has a completely normal urinalysis.",
@@ -2875,6 +3181,14 @@
         "11-year-old girl presenting with recurrent episodic bifrontal/temporal throbbing headaches lasting 4–6 hours twice a month for 6 months, accompanied by nausea, photophobia, and phonophobia, relieved completely by sleeping in a dark quiet room, with a mother who has migraines",
         "Crucial red-flag screen completely NEGATIVE: no early-morning awakening headaches, no headaches worsened by coughing/Valsalva/lying flat, no progressive worsening, no focal neurologic deficits, and normal funduscopic exam without papilledema (Pediatric Migraine without Aura)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "11 वर्षीया बालिकामा 6 महिनादेखि महिनामा दुई पटक 4–6 घण्टा रहने, दुवै निधार/कन्पटीमा धड्किने दोहोरिने टाउको दुखाइ, साथमा वाकवाकी, उज्यालो र आवाज सहन नसक्ने, अँध्यारो शान्त कोठामा सुतेपछि पूर्ण रूपमा कम हुने, र आमालाई पनि माइग्रेन भएको",
+        "महत्त्वपूर्ण खतराका संकेत स्क्रिनिङ पूर्ण रूपमा नकारात्मक: बिहान सबेरै ब्युँझँदा टाउको दुख्ने छैन, खोक्दा/भाल्साल्भा/सुत्दा बढ्ने टाउको दुखाइ छैन, बिस्तारै बिग्रँदै गएको छैन, केन्द्रित न्यूरोलजिक कमी छैन, र फन्डोस्कोपी परीक्षण सामान्य, प्यापिलिडिमा छैन (औरा बिनाको बाल्यकालको माइग्रेन)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our eleven-year-old daughter gets throbbing forehead headaches with nausea and sensitivity to light and sound twice a month that go away completely after resting in a dark quiet room, with a completely normal eye and neurologic exam.",
@@ -2950,6 +3264,14 @@
         "3-year-old boy who swallowed ~25 tablets of his pregnant mother's 325 mg Ferrous Sulfate (65 mg elemental iron/tablet = ~108 mg/kg elemental iron, well above the >60 mg/kg severe toxicity threshold) 2 hours ago",
         "Presenting with severe hemorrhagic vomiting, bloody diarrhea, abdominal pain, tachycardia (HR 148 bpm), and hypotension (84/50 mmHg); labs show high anion-gap metabolic acidosis (pH 7.21, lactate 5.4 mmol/L) and markedly elevated serum iron level of 640 mcg/dL (>500 mcg/dL), with radiopaque pills visible in the stomach on abdominal X-ray (Acute Iron Poisoning)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "3 वर्षीय बालकले 2 घण्टाअघि गर्भवती आमाको 325 mg फेरस सल्फेटका लगभग 25 ट्याब्लेट (प्रति ट्याब्लेट 65 mg तात्विक फलाम = लगभग 108 mg/kg तात्विक फलाम, गम्भीर विषाक्तताको >60 mg/kg सीमाभन्दा निकै माथि) निलेको",
+        "गम्भीर रगत मिसिएको बान्ता, रगत मिसिएको दिसा, पेट दुखाइ, छिटो मुटुको धड्कन (HR 148 bpm), र रक्तचाप कम (84/50 mmHg) लिएर आएको; प्रयोगशालामा उच्च एनायन ग्याप मेटाबोलिक एसिडोसिस (pH 7.21, ल्याक्टेट 5.4 mmol/L) र सीरम फलाम 640 mcg/dL (>500 mcg/dL) उल्लेखनीय रूपमा बढेको, पेटको एक्स-रे मा पेटमा देखिने (रेडियोपेक) चक्कीहरू (तीव्र फलाम विषाक्तता)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, two hours ago our three-year-old son swallowed about twenty-five of his mother's prenatal iron tablets and now has bloody vomiting, bloody diarrhea, low blood pressure of 84 over 50, metabolic acidosis, and a serum iron of 640 mcg/dL.",
@@ -3025,6 +3347,14 @@
         "3-year-old boy living in an old pre-1978 house with peeling paint and pica behavior (eating paint chips/soil) presenting with chronic constipation, intermittent colicky abdominal pain, irritability, and speech delay",
         "CBC shows microcytic anemia (Hb 9.2 g/dL, MCV 66 fL) with coarse BASOPHILIC STIPPLING of red blood cells on peripheral smear; venous blood lead level (BLL) is markedly elevated at 54 mcg/dL (>=45 mcg/dL), with no acute encephalopathy (alert, no seizures or papilledema) (Pediatric Lead Poisoning / Plumbism)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "1978 भन्दा पहिलेको पुरानो घरमा बस्ने, घरको रङ उखेलिएको र पिका व्यवहार (रङको टुक्रा/माटो खाने) भएको 3 वर्षीय बालकमा दीर्घकालीन कब्जियत, आउने-जाने पेट बाउँडिने दुखाइ, चिडचिडापन, र बोली ढिलो हुने",
+        "CBC मा सूक्ष्मकायिक एनिमिया (Hb 9.2 g/dL, MCV 66 fL), पेरिफेरल स्मियरमा रातो रक्तकोषमा मोटा बेसोफिलिक स्टिप्लिङ; शिराको रक्त सिसा स्तर (BLL) 54 mcg/dL (>=45 mcg/dL) उल्लेखनीय रूपमा बढेको, तीव्र इन्सेफ्यालोप्याथी छैन (सचेत, झट्का वा प्यापिलिडिमा छैन) (बाल्यकालको सिसा विषाक्तता / प्लम्बिज्म)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our three-year-old son eats peeling paint chips in our old house and has constipation, belly cramps, and speech delay, with basophilic stippling on his blood smear and a venous blood lead level of 54 mcg/dL without seizures.",
@@ -3100,6 +3430,14 @@
         "10-year-old girl presenting with 3 weeks of polyuria, polydipsia, secondary nocturnal enuresis, and 4 kg weight loss, now with 12 hours of nausea, vomiting, abdominal pain, deep rapid Kussmaul respirations, and fruity acetone breath",
         "Alert (GCS 15) with moderate dehydration; labs confirm new-onset Type 1 Diabetes Mellitus in Diabetic Ketoacidosis (DKA): blood glucose 468 mg/dL, arterial/venous pH 7.16, serum HCO3 9 mEq/L, anion gap 26 mEq/L, positive serum beta-hydroxybutyrate, and serum potassium 4.6 mEq/L",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "10 वर्षीया बालिकामा 3 हप्तादेखि धेरै पिसाब लाग्ने, धेरै तिर्खा लाग्ने, दोस्रो पटक सुरु भएको रातको पिसाब बिग्रने, र 4 kg तौल घट्ने, हाल 12 घण्टादेखि वाकवाकी, बान्ता, पेट दुखाइ, गहिरो छिटो कुस्माउल श्वास, र फलफूलको एसिटोन जस्तो मुखको गन्ध",
+        "सचेत (GCS 15), मध्यम जलवियोजन; प्रयोगशालाले नयाँ पहिचान भएको टाइप 1 मधुमेह मेलिटसलाई डायबेटिक कीटोएसिडोसिस (DKA) मा पुष्टि गरेको: रक्त शर्करा 468 mg/dL, धमनी/शिरा pH 7.16, सीरम HCO3 9 mEq/L, एनायन ग्याप 26 mEq/L, सीरम बिटा-हाइड्रोक्सिब्युटाइरेट सकारात्मक, र सीरम पोटासियम 4.6 mEq/L",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, after three weeks of excessive thirst, frequent urination, and weight loss, our ten-year-old daughter developed vomiting, belly pain, deep rapid Kussmaul breathing, fruity breath, a blood sugar of 468 mg/dL, pH of 7.16, and ketones.",
@@ -3175,6 +3513,14 @@
         "2-week-old full-term newborn boy recalled because his state newborn heel-prick blood spot screen flagged elevated TSH, now confirmed on venous serum testing with markedly high TSH (98 mIU/L) and low free T4 (0.38 ng/dL)",
         "Physical exam shows subtle early features: large anterior and posterior fontanelles, mild umbilical hernia, prolonged unconjugated jaundice, mild macroglossia, and hypotonia (Congenital Hypothyroidism — thyroid dysgenesis)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "राज्यको नवजात एडीको रगत थोपाको स्क्रिनमा TSH बढेको संकेत गरेपछि पुनः बोलाइएको 2 हप्ताका पूर्णकालीन नवजात बालक, अहिले शिराको सीरम परीक्षणले TSH उल्लेखनीय रूपमा उच्च (98 mIU/L) र फ्री T4 कम (0.38 ng/dL) पुष्टि गरेको",
+        "शारीरिक परीक्षणमा सूक्ष्म प्रारम्भिक लक्षणहरू: अगाडि र पछाडिको तालु ठूलो, हल्का नाइटो पिलो, लामो समय रहेको अनकन्जुगेटेड कमला, हल्का जिब्रो ठूलो हुने (म्याक्रोग्लोसिया), र मांसपेशीको बल कम (हाइपोटोनिया) (जन्मजात थाइरोइड कमी — थाइरोइड डिसजेनेसिस)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our two-week-old newborn son's newborn screen flagged an elevated TSH, confirmed today with a venous TSH of 98 mIU/L and low free T4 of 0.38 ng/dL, along with a large posterior fontanelle, mild umbilical hernia, and prolonged newborn jaundice.",
@@ -3250,6 +3596,14 @@
         "12-day-old newborn girl born with ambiguous genitalia (clitoromegaly and fused labia majora) presenting in acute shock with vomiting, lethargy, hypotension (66/38 mmHg), and poor perfusion",
         "Emergent labs show classic salt-wasting adrenal crisis: severe hyponatremia (Na 119 mEq/L), severe hyperkalemia (K 7.2 mEq/L), hypoglycemia (blood glucose 38 mg/dL), metabolic acidosis, markedly elevated 17-hydroxyprogesterone (17-OHP), low cortisol, and low aldosterone (Salt-Wasting 21-Hydroxylase Deficiency Congenital Adrenal Hyperplasia — CAH)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "अस्पष्ट जननेन्द्रिय (भगांकुर ठूलो र लेबिया मेजरा जोडिएको) लिएर जन्मेकी 12 दिनकी नवजात बालिका, बान्ता, सुस्ती, रक्तचाप कम (66/38 mmHg), र कम रक्तप्रवाहसहित तीव्र सकमा आएकी",
+        "आकस्मिक प्रयोगशाला परीक्षणमा शास्त्रीय नुन बग्ने एड्रिनल क्राइसिस: गम्भीर हाइपोनेट्रेमिया (Na 119 mEq/L), गम्भीर हाइपरकालेमिया (K 7.2 mEq/L), रक्त शर्करा कमी (रक्त शर्करा 38 mg/dL), मेटाबोलिक एसिडोसिस, 17-हाइड्रोक्सिप्रोजेस्टेरोन (17-OHP) उल्लेखनीय रूपमा बढेको, कोर्टिसोल कम, र एल्डोस्टेरोन कम (नुन बग्ने 21-हाइड्रोक्सिलेज कमी जन्मजात एड्रिनल हाइपरप्लासिया — CAH)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our twelve-day-old newborn daughter was born with ambiguous genitalia and just crashed with vomiting, lethargy, low blood pressure of 66 over 38, blood sugar of 38, low sodium of 119, high potassium of 7.2, and elevated 17-hydroxyprogesterone.",
@@ -3325,6 +3679,14 @@
         "3-year-old otherwise healthy, playful boy whose mother noticed a large, smooth, firm, painless unilateral mass in his left flank/abdomen while bathing him",
         "Crucial exam contrast vs. Neuroblastoma: the mass is smooth, well-circumscribed, and DOES NOT cross the midline, child is well-appearing with mild hypertension (116/74 mmHg) and microscopic hematuria; abdominal ultrasound and contrast CT confirm a solid intrarenal mass arising from the left kidney with a 'claw sign' (Wilms Tumor / Nephroblastoma)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "अन्यथा स्वस्थ, खेल्ने 3 वर्षीय बालक, आमाले नुहाउँदा बायाँ कम्मर/पेटमा ठूलो, चिल्लो, कडा, दुखाइ नहुने एकतर्फी पिण्ड देखेकी",
+        "न्यूरोब्लास्टोमासँगको महत्त्वपूर्ण परीक्षण भिन्नता: पिण्ड चिल्लो, स्पष्ट सीमा भएको, र मध्यरेखा पार गर्दैन, बालक राम्रो देखिने, हल्का उच्च रक्तचाप (116/74 mmHg) र सूक्ष्म हेमोचुरिया; पेटको अल्ट्रासाउन्ड र कन्ट्रास्ट CT ले बायाँ मिर्गौलाबाट उत्पन्न भएको ठोस इन्ट्रारेनल पिण्ड र 'पञ्जाजस्तो संकेत' पुष्टि गरेको (विल्म्स ट्युमर / नेफ्रोब्लास्टोमा)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, while bathing our three-year-old son, I felt a large, smooth, painless lump on the left side of his belly that does not cross the midline, and his ultrasound showed a solid mass growing inside his left kidney.",
@@ -3400,6 +3762,14 @@
         "5-year-old boy presenting with 3 weeks of progressive pallor, fatigue, easy bruising/petechiae on his legs, recurrent low-grade fever (38.3°C), generalized lymphadenopathy, hepatosplenomegaly, and refusal to walk due to deep bone/shin pain",
         "CBC shows pancytopenia/bicytopenia with circulating lymphoblasts: Hb 7.2 g/dL, platelets 26,000/uL, WBC 42,000/uL with 68% lymphoblasts on peripheral smear; normal serum potassium/uric acid/creatinine currently (Acute Lymphoblastic Leukemia — ALL)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "5 वर्षीय बालकमा 3 हप्तादेखि बिग्रँदै गएको शरीर फिक्का देखिने, थकान, खुट्टामा सजिलै नीलो दाग/पेटेकिया, दोहोरिने हल्का ज्वरो (38.3°C), सामान्यीकृत लिम्फ नोड बढेको, कलेजो र प्लिहा बढेको, र हड्डी/पिंडुलीको गहिरो दुखाइका कारण हिँड्न इन्कार",
+        "CBC मा रगतमा लिम्फोब्लास्टसहित प्यानसाइटोपेनिया/बाइसाइटोपेनिया: Hb 7.2 g/dL, प्लेटलेट 26,000/uL, WBC 42,000/uL र पेरिफेरल स्मियरमा 68% लिम्फोब्लास्ट; हाल सीरम पोटासियम/युरिक एसिड/क्रिएटिनिन सामान्य (तीव्र लिम्फोब्लास्टिक ल्युकेमिया — ALL)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for three weeks our five-year-old son has looked pale and tired with leg bruises, low fevers, swollen neck glands, and bone pain making him refuse to walk, and his blood test showed low hemoglobin of 7.2, platelets of 26,000, and 68% lymphoblasts.",
@@ -3475,6 +3845,14 @@
         "4-year-old previously healthy, vigorous girl presenting 10 days after a mild viral upper respiratory cold with sudden-onset generalized pinpoint red petechiae and scattered skin bruises (ecchymoses), with NO mucosal wet bleeding (no epistaxis, gum bleeding, hematuria, or melena)",
         "Completely afebrile, NO hepatosplenomegaly, NO lymphadenopathy, and NO bone pain; CBC shows isolated severe thrombocytopenia (platelets 18,000/uL) with completely NORMAL hemoglobin (12.4 g/dL), normal WBC (7,600/uL), and large platelets on peripheral smear without blasts (Acute Pediatric Immune Thrombocytopenia — ITP)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "पहिले स्वस्थ, चुस्त 4 वर्षीया बालिका, हल्का भाइरल माथिल्लो श्वासमार्ग रुघाखोकीको 10 दिनपछि अचानक सामान्यीकृत सूक्ष्म राता पेटेकिया र छरिएका छालाका नीलो दाग (एकिमोसेस), श्लेष्माबाट रगत बग्ने छैन (नाकबाट रगत बग्ने, गिँजा बग्ने, पिसाबमा रगत, वा कालो दिसा छैन)",
+        "पूर्ण रूपमा ज्वरो छैन, कलेजो-प्लिहा बढेको छैन, लिम्फ नोड बढेको छैन, र हड्डी दुखाइ छैन; CBC मा एकल गम्भीर थ्रोम्बोसाइटोपेनिया (प्लेटलेट 18,000/uL), हिमोग्लोबिन पूर्ण रूपमा सामान्य (12.4 g/dL), WBC सामान्य (7,600/uL), र पेरिफेरल स्मियरमा ब्लास्ट बिना ठूला प्लेटलेट (तीव्र बाल्यकालको प्रतिरक्षा थ्रोम्बोसाइटोपेनिया — ITP)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, ten days after a mild cold, our four-year-old daughter broke out in tiny red skin spots and bruises with no nosebleeds, no fever, no swollen glands, and a platelet count of 18,000 with completely normal red and white blood cells.",
@@ -3550,6 +3928,14 @@
         "9-day-old full-term newborn boy born via vaginal delivery presenting with 2 days of bilateral eyelid swelling, conjunctival erythema, and mucopurulent watery-to-purulent eye discharge starting at Day 7 of life",
         "Clear corneas without corneal ulceration/clouding, afebrile, feeding well; conjunctival nucleic acid amplification test (NAAT) positive for Chlamydia trachomatis (Chlamydial Ophthalmia Neonatorum)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "योनि मार्गबाट जन्मेको 9 दिनको पूर्णकालीन नवजात बालकमा जन्मको 7 औं दिनदेखि सुरु भएको 2 दिनदेखि दुवै आँखाको पलक सुन्निने, आँखाको पर्दा रातो हुने, र सिँगान-पीप मिसिएको पानीदेखि पीपसम्मको आँखाको स्राव",
+        "आँखाको कर्निया स्पष्ट, कर्नियामा घाउ/धमिलोपन छैन, ज्वरो छैन, राम्ररी दूध खाँदै; आँखाको पर्दाको न्यूक्लिक एसिड एम्प्लिफिकेसन टेस्ट (NAAT) मा क्लामिडिया ट्राकोमाटिस सकारात्मक (क्लामिडियल ओफ्थाल्मिया नियोनेटोरम)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, our nine-day-old newborn son developed swollen eyelids and sticky mucopurulent discharge in both eyes starting at seven days of age, with clear corneas and a positive conjunctival test for Chlamydia trachomatis.",
@@ -3625,6 +4011,14 @@
         "20-month-old developmentally normal boy brought in after 3 stereotypical episodes triggered whenever he is frustrated, angry, or bumped his head: he cries vigorously, holds his breath in forced expiration, turns deeply cyanotic/blue around the lips, loses consciousness briefly for 15 seconds with limpness, and then gasps and wakes up completely normal within seconds",
         "Completely normal cardiac exam (no murmur, normal 12-lead ECG with normal QTc 395 ms, excluding Long QT syndrome), normal neurologic exam, and mild iron-deficiency anemia (Hb 10.2 g/dL, ferritin 9 ng/mL) (Cyanotic Breath-Holding Spells)",
         "No drug allergies"
+      ],
+      "history_ne": [
+        "विकास सामान्य रहेको 20 महिनाको बालक, जब पनि रिसाउँदा, झर्को लाग्दा वा टाउको ठोक्किने बेला 3 पटक उस्तै खालको घटना भएपछि ल्याइएको: जोरसँग रुन्छ, जोरसँग सास बाहिर फाल्दै सास रोक्छ, ओठ वरपर गाढा नीलो हुन्छ, 15 सेकेन्ड जति निर्जीव भई होस हराउँछ, र त्यसपछि हुक्का हानेर केही सेकेन्डमै पूर्ण रूपमा सामान्य भई ब्युँझिन्छ",
+        "मुटुको परीक्षण पूर्ण रूपमा सामान्य (मर्मर छैन, 12-लीड ECG सामान्य, QTc सामान्य 395 ms, लङ QTc सिन्ड्रोम हटाइएको), न्यूरोलजिक परीक्षण सामान्य, र हल्का फलाम कमी एनिमिया (Hb 10.2 g/dL, फेरिटिन 9 ng/mL) (नीलो पर्ने सास रोक्ने झोका)",
+        "औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, whenever our twenty-month-old son gets angry or frustrated, he cries hard, holds his breath breathing out, turns blue around his lips, passes out limp for fifteen seconds, and then wakes right back up completely normal, with a normal ECG and mild low iron.",
@@ -3700,6 +4094,14 @@
         "6-year-old schoolgirl waking up crying every night for 1 week with intense perianal and vulvar itching (nocturnal pruritus ani) while female worms migrate out of the anus to lay eggs",
         "Early-morning transparent adhesive cellulose 'Scotch tape test' pressed against the perianal skin reveals characteristic oval, flattened-on-one-side ('bean-shaped') eggs of Enterobius vermicularis (Pinworm)",
         "Completely afebrile, normal weight, no diarrhea or anemia; no drug allergies"
+      ],
+      "history_ne": [
+        "6 वर्षीया स्कुल जाने बालिका 1 हप्तादेखि हरेक राति उठेर रुँदै, गुद्वार वरपर र योनि बाहिरको भागमा अत्यधिक चिलाउने (रातको गुद्वार चिलाउने), जुन बेला पोथी कृमिहरू अण्डा राख्न गुद्वारबाट बाहिर निस्कन्छन्",
+        "बिहान सबेरै गुद्वार वरपरको छालामा पारदर्शी टाँसिने सेलुलोज 'स्कच टेप टेस्ट' टाँस्दा इन्टेरोबियस भर्मिकुलारिस (पिनवर्म) का विशिष्ट अण्डाकार, एकातर्फ चेप्टिएका ('सिमी आकारका') अण्डाहरू देखिन्छन्",
+        "पूर्ण रूपमा ज्वरो छैन, तौल सामान्य, दिसा वा एनिमिया छैन; औषधिको एलर्जी छैन"
+      ],
+      "allergies_ne": [
+        "कुनै औषधि एलर्जी नभएको"
       ]
     },
     "dialogue": "Doctor, for a week our six-year-old daughter has woken up every night with intense itching around her bottom, and her morning perianal Scotch tape test showed bean-shaped Enterobius pinworm eggs.",
