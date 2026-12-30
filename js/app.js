@@ -11,7 +11,6 @@ import {
   localizeSpecialty,
   localizeDifficulty,
   localizeSex,
-  localizeRank,
   localizeFrequency,
   localizeMealTiming,
   localizeDuration,
@@ -141,13 +140,20 @@ const TICK_POLL_MS = 500; // timer loop resolution (each entry is anchored to it
 const START_REPUTATION = 50;
 const START_FUNDS = 500;
 
-const RANKS = [
-  { min: 95, title: 'Chief of Medicine', cls: 'rank-top' },
-  { min: 80, title: 'Senior Consultant', cls: '' },
-  { min: 60, title: 'Attending Physician', cls: '' },
-  { min: 35, title: 'Junior Resident', cls: '' },
-  { min: 0, title: 'Doctor on Probation', cls: 'rank-low' }
+const CAREER_RANKS = [
+  { key: 'Medical Intern', minCured: 0, cls: 'career-rank-1' },
+  { key: 'Junior Resident', minCured: 5, cls: 'career-rank-2' },
+  { key: 'Senior Resident', minCured: 20, cls: 'career-rank-3' },
+  { key: 'Consultant Physician', minCured: 50, cls: 'career-rank-4' },
+  { key: 'Chief of Medicine', minCured: 100, cls: 'career-rank-5' }
 ];
+
+const PROFILE_STORAGE_KEY = 'drbishnu_clinic_profile_v1';
+const LEADERBOARD_STORAGE_KEY = 'drbishnu_clinic_leaderboard_v1';
+const LEADERBOARD_ENDPOINT = (typeof window !== 'undefined' && window.CLINIC_LEADERBOARD_ENDPOINT) || 'api/leaderboard';
+const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+const RECOVERY_CODE_RE = /^DR-[A-Z0-9]{4}$/;
+const RECOVERY_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 
 const STATUS_META = {
   improving: { badge: 'Improving', full: 'Improving', icon: '✔', resultTitle: 'Patient Improving' },
@@ -183,10 +189,6 @@ function ageGroupOf(age) {
   if (age < 13) return 'child';
   if (age >= 60) return 'senior';
   return 'adult';
-}
-
-function rankFor(reputation) {
-  return RANKS.find((r) => reputation >= r.min) || RANKS[RANKS.length - 1];
 }
 
 function durationToDays(duration) {
@@ -260,14 +262,19 @@ const state = {
   openPearlId: null,
   reviewReason: null,
   reviewKind: 'quit',
-  loadError: null
+  loadError: null,
+  profile: null,
+  profileModalOpen: false,
+  profileTab: 'profile',
+  lastProfileFocus: null,
+  shiftCareerCounted: false,
+  leaderboard: { top: [], rank: null, entry: null, source: '', loaded: false, loading: false }
 };
 
 const L = {
   specialty: (v) => localizeSpecialty(v, state.lang),
   difficulty: (v) => localizeDifficulty(v, state.lang),
   sex: (v) => localizeSex(v, state.lang),
-  rank: (v) => localizeRank(v, state.lang),
   freq: (v) => localizeFrequency(v, state.lang),
   meal: (v) => localizeMealTiming(v, state.lang),
   dur: (v) => localizeDuration(v, state.lang),
@@ -284,19 +291,737 @@ const els = {};
 const ELEMENT_IDS = [
   'screen-start', 'screen-clinic', 'screen-review',
   'doctorRoster', 'selectedDoctorPreview', 'specialtyFilter', 'filterHint', 'startBtn', 'rosterCount',
-  'hudAvatar', 'hudDocName', 'hudRank', 'repValue', 'repBar', 'repFill', 'fundsValue', 'curedValue', 'compValue', 'fatValue', 'muteBtn', 'quitBtn',
+  'hudWho', 'hudAvatar', 'hudDocName', 'hudRank', 'repValue', 'repBar', 'repFill', 'fundsValue', 'curedValue', 'compValue', 'fatValue', 'muteBtn', 'quitBtn',
   'clinicStage', 'sceneContainer', 'caseChip', 'caseSpecialty', 'caseDifficulty', 'pauseBanner', 'pauseText',
   'speechArea', 'speechBubble', 'speechPatientName', 'speakingIndicator', 'dialogueText', 'replayBtn', 'chartToggleBtn',
   'chartDrawer', 'chartBackdrop', 'chartCloseBtn', 'chartCloseBottomBtn', 'chartBody',
   'rxPanel', 'rxLocked', 'rxForm', 'rxPatientChip', 'diagnosisOptions', 'medOptions', 'freqSelect', 'mealSelect', 'durSelect', 'warningOptions', 'rxError', 'prescribeBtn', 'rxResult',
   'trackerList', 'trackerEmpty', 'trackerCount',
   'pearlModal', 'pearlCloseBtn', 'pearlContent',
+  'profileModal', 'profileCloseBtn', 'profileTabBtn', 'leaderboardTabBtn', 'profilePanel', 'leaderboardPanel', 'profileModalTitle',
+  'startProfileChip', 'restoreToggle', 'restoreForm', 'restoreCodeInput', 'restoreSubmitBtn', 'restoreError',
   'toast',
   'reviewBadge', 'reviewEyebrow', 'reviewTitle', 'reviewReason', 'reviewStats', 'playAgainBtn', 'postmortemSub', 'reviewList'
 ];
 
 function cacheEls() {
   for (const id of ELEMENT_IDS) els[id] = $id(id);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Player profile, recovery codes + leaderboard                       */
+/* ------------------------------------------------------------------ */
+
+function readStorageJSON(key) {
+  try {
+    const raw = localStorage.getItem(key);
+    return raw ? JSON.parse(raw) : null;
+  } catch { return null; }
+}
+
+function writeStorageJSON(key, value) {
+  try { localStorage.setItem(key, JSON.stringify(value)); return true; }
+  catch { return false; }
+}
+
+function toNonNegInt(value) {
+  const n = Number(value);
+  return Number.isFinite(n) && n > 0 ? Math.floor(n) : 0;
+}
+
+function cleanDoctorName(value, fallback = 'Dr. Bishnu Acharya') {
+  const text = String(value === null || value === undefined ? '' : value)
+    .replace(/[\u0000-\u001f\u007f]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .slice(0, 40);
+  return text || fallback;
+}
+
+function normalizeProfile(raw) {
+  if (!raw || typeof raw !== 'object') return null;
+  const playerId = String(raw.playerId || '').trim().toLowerCase();
+  const recoveryCode = String(raw.recoveryCode || '').trim().toUpperCase();
+  if (!UUID_RE.test(playerId) || !RECOVERY_CODE_RE.test(recoveryCode)) return null;
+  const totalCured = toNonNegInt(raw.totalCured);
+  const totalCases = Math.max(totalCured, toNonNegInt(raw.totalCases));
+  const correctDiagnoses = Math.min(toNonNegInt(raw.correctDiagnoses), totalCases);
+  const bestReputation = clamp(Math.round(Number(raw.bestReputation) || 0), 0, 100);
+  const lastReputation = clamp(Math.round(Number(raw.lastReputation) || 0), 0, 100);
+  return {
+    playerId,
+    doctorName: cleanDoctorName(raw.doctorName),
+    recoveryCode,
+    totalCured,
+    totalCases,
+    correctDiagnoses,
+    shiftsCompleted: toNonNegInt(raw.shiftsCompleted),
+    bestReputation: Math.max(bestReputation, lastReputation),
+    lastReputation,
+    createdAt: Number(raw.createdAt) || Date.now(),
+    updatedAt: Number(raw.updatedAt) || Date.now()
+  };
+}
+
+function profilePayload(profile) {
+  return {
+    playerId: profile.playerId,
+    doctorName: profile.doctorName,
+    recoveryCode: profile.recoveryCode,
+    totalCured: profile.totalCured,
+    totalCases: profile.totalCases,
+    correctDiagnoses: profile.correctDiagnoses,
+    shiftsCompleted: profile.shiftsCompleted,
+    bestReputation: profile.bestReputation,
+    lastReputation: profile.lastReputation
+  };
+}
+
+function generatePlayerId() {
+  if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') return crypto.randomUUID();
+  const bytes = new Uint8Array(16);
+  if (typeof crypto !== 'undefined' && typeof crypto.getRandomValues === 'function') crypto.getRandomValues(bytes);
+  else for (let i = 0; i < bytes.length; i++) bytes[i] = Math.floor(Math.random() * 256);
+  bytes[6] = (bytes[6] & 0x0f) | 0x40;
+  bytes[8] = (bytes[8] & 0x3f) | 0x80;
+  const hex = [...bytes].map((b) => b.toString(16).padStart(2, '0'));
+  return `${hex.slice(0, 4).join('')}-${hex.slice(4, 6).join('')}-${hex.slice(6, 8).join('')}-${hex.slice(8, 10).join('')}-${hex.slice(10, 16).join('')}`;
+}
+
+function generateRecoveryCode() {
+  const bytes = new Uint8Array(4);
+  if (typeof crypto !== 'undefined' && typeof crypto.getRandomValues === 'function') crypto.getRandomValues(bytes);
+  else for (let i = 0; i < bytes.length; i++) bytes[i] = Math.floor(Math.random() * 256);
+  let code = 'DR-';
+  for (let i = 0; i < 4; i++) code += RECOVERY_ALPHABET[bytes[i] % RECOVERY_ALPHABET.length];
+  return code;
+}
+
+function doctorWithTitle(name) {
+  const clean = String(name || '').trim() || 'Doctor';
+  return /^(?:dr\.?|डा\.?)\s/i.test(clean) ? clean : `Dr. ${clean}`;
+}
+
+function careerRankFor(profileOrCured) {
+  const cured = typeof profileOrCured === 'number'
+    ? Math.max(0, profileOrCured)
+    : Math.max(0, Number(profileOrCured && profileOrCured.totalCured) || 0);
+  let idx = 0;
+  for (let i = 0; i < CAREER_RANKS.length; i++) {
+    if (cured >= CAREER_RANKS[i].minCured) idx = i;
+  }
+  const rank = CAREER_RANKS[idx];
+  return { index: idx + 1, key: rank.key, title: t(`careerRank.${rank.key}`), cls: rank.cls, minCured: rank.minCured };
+}
+
+function nextCareerRank(profile) {
+  const cured = Math.max(0, Number(profile && profile.totalCured) || 0);
+  for (const rank of CAREER_RANKS) {
+    if (cured < rank.minCured) {
+      return { key: rank.key, remaining: rank.minCured - cured };
+    }
+  }
+  return null;
+}
+
+function loadStoredProfile() {
+  return normalizeProfile(readStorageJSON(PROFILE_STORAGE_KEY));
+}
+
+function saveProfile() {
+  if (!state.profile) return;
+  state.profile.updatedAt = Date.now();
+  writeStorageJSON(PROFILE_STORAGE_KEY, state.profile);
+}
+
+function ensureProfileForShift(doctorName) {
+  const name = cleanDoctorName(doctorName);
+  let profile = normalizeProfile(state.profile) || loadStoredProfile();
+  if (profile) {
+    profile.doctorName = name;
+  } else {
+    const now = Date.now();
+    profile = {
+      playerId: generatePlayerId(),
+      doctorName: name,
+      recoveryCode: generateRecoveryCode(),
+      totalCured: 0,
+      totalCases: 0,
+      correctDiagnoses: 0,
+      shiftsCompleted: 0,
+      bestReputation: 0,
+      lastReputation: 0,
+      createdAt: now,
+      updatedAt: now
+    };
+  }
+  state.profile = profile;
+  saveProfile();
+  localLeaderboardUpsert(profile);
+  state.leaderboard = localLeaderboardSnapshot(profile.playerId);
+  updateProfileChips();
+  return profile;
+}
+
+function localizeDigits(value, lang = state.lang) {
+  const text = String(value);
+  if (lang !== 'ne') return text;
+  return text.replace(/[0-9]/g, (digit) => '०१२३४५६७८९'[Number(digit)]);
+}
+
+function profileGlobalRank(fallback) {
+  const rank = Number(state.leaderboard && state.leaderboard.rank);
+  return Number.isFinite(rank) && rank > 0 ? Math.floor(rank) : fallback;
+}
+
+function updateHudRankBadge() {
+  const badge = els.hudRank;
+  const who = els.hudWho;
+  if (!state.profile) {
+    if (badge) { badge.hidden = true; badge.textContent = ''; }
+    if (who) {
+      const label = t('profile.chipAria');
+      who.setAttribute('aria-label', label);
+      who.title = label;
+    }
+    return;
+  }
+  const rank = careerRankFor(state.profile);
+  const globalRank = profileGlobalRank(rank.index);
+  const displayRank = localizeDigits(globalRank);
+  const name = doctorWithTitle(state.profile.doctorName);
+  if (badge) {
+    badge.textContent = `🏆 #${displayRank} • ${rank.title}`;
+    badge.hidden = false;
+  }
+  if (who) {
+    const label = t('profile.hudAria', { name, rank: displayRank, title: rank.title });
+    who.setAttribute('aria-label', label);
+    who.title = `${t('profile.chipAria')} — ${rank.title}`;
+  }
+}
+
+function updateProfileChips() {
+  updateHudRankBadge();
+  document.querySelectorAll('[data-profile-chip]').forEach((chip) => {
+    if (!state.profile) { chip.hidden = true; chip.textContent = ''; return; }
+    const rank = careerRankFor(state.profile);
+    const displayRank = localizeDigits(profileGlobalRank(rank.index));
+    const name = doctorWithTitle(state.profile.doctorName);
+    chip.hidden = false;
+    chip.innerHTML = `<span aria-hidden="true">🩺</span>` +
+      `<span class="profile-chip-name">${escapeHTML(name)}</span>` +
+      `<span class="profile-chip-dot" aria-hidden="true">•</span>` +
+      `<span class="profile-chip-rank">#${escapeHTML(displayRank)} ${escapeHTML(rank.title)}</span>`;
+    chip.setAttribute('aria-label', `${t('profile.chipAria')}: ${name}, #${displayRank} ${rank.title}`);
+    chip.title = `${t('profile.chipAria')} — ${rank.title}`;
+  });
+}
+
+function applyProfileToStartRoster() {
+  const profile = state.profile;
+  if (!profile) return;
+  const name = profile.doctorName;
+  const matched = DOCTORS.find((d) => d.name.toLowerCase() === name.toLowerCase());
+  if (matched) {
+    state.selectedDoctorId = matched.id;
+    state.doctorNames[matched.id] = matched.lockedName ? matched.name : name;
+    if (matched.defaultSpecialty) state.specialty = matched.defaultSpecialty;
+    return;
+  }
+  let doc = DOCTORS.find((d) => d.id === state.selectedDoctorId && !d.lockedName);
+  if (!doc) doc = DOCTORS.find((d) => !d.lockedName) || DOCTORS[0];
+  state.selectedDoctorId = doc.id;
+  state.doctorNames[doc.id] = name;
+  if (doc.defaultSpecialty) state.specialty = doc.defaultSpecialty;
+}
+
+/* Local fallback leaderboard (used when the serverless API is unavailable) */
+function readLocalLeaderboardStore() {
+  const raw = readStorageJSON(LEADERBOARD_STORAGE_KEY);
+  return raw && typeof raw === 'object' && !Array.isArray(raw) ? raw : {};
+}
+
+function localLeaderboardUpsert(profile) {
+  const incoming = normalizeProfile(profile);
+  if (!incoming) return;
+  const store = readLocalLeaderboardStore();
+  const existing = normalizeProfile(store[incoming.playerId]);
+  const merged = existing ? {
+    ...incoming,
+    totalCured: Math.max(existing.totalCured, incoming.totalCured),
+    totalCases: Math.max(existing.totalCases, incoming.totalCases),
+    correctDiagnoses: Math.max(existing.correctDiagnoses, incoming.correctDiagnoses),
+    shiftsCompleted: Math.max(existing.shiftsCompleted, incoming.shiftsCompleted),
+    bestReputation: Math.max(existing.bestReputation, incoming.bestReputation),
+    createdAt: existing.createdAt
+  } : incoming;
+  merged.totalCases = Math.max(merged.totalCases, merged.totalCured);
+  merged.correctDiagnoses = Math.min(merged.correctDiagnoses, merged.totalCases);
+  store[incoming.playerId] = merged;
+  writeStorageJSON(LEADERBOARD_STORAGE_KEY, store);
+}
+
+function publicLeaderboardEntry(profile, rank) {
+  return {
+    playerId: profile.playerId,
+    doctorName: cleanDoctorName(profile.doctorName),
+    totalCured: toNonNegInt(profile.totalCured),
+    totalCases: toNonNegInt(profile.totalCases),
+    correctDiagnoses: toNonNegInt(profile.correctDiagnoses),
+    shiftsCompleted: toNonNegInt(profile.shiftsCompleted),
+    bestReputation: clamp(Math.round(Number(profile.bestReputation) || 0), 0, 100),
+    lastReputation: clamp(Math.round(Number(profile.lastReputation) || 0), 0, 100),
+    rank: rank === null || rank === undefined ? null : rank
+  };
+}
+
+function localLeaderboardSnapshot(playerId) {
+  const store = readLocalLeaderboardStore();
+  const profiles = Object.values(store).map(normalizeProfile).filter(Boolean);
+  if (state.profile) {
+    const self = normalizeProfile(state.profile);
+    if (self) {
+      const idx = profiles.findIndex((p) => p.playerId === self.playerId);
+      if (idx === -1) profiles.push(self); else profiles[idx] = self;
+    }
+  }
+  const sorted = profiles.sort((a, b) =>
+    (b.totalCured - a.totalCured)
+    || (b.bestReputation - a.bestReputation)
+    || (b.totalCases - a.totalCases)
+    || a.doctorName.localeCompare(b.doctorName));
+  const ranked = sorted.map((p, i) => ({ ...p, rank: i + 1 }));
+  const mine = playerId ? ranked.find((p) => p.playerId === playerId) : null;
+  return {
+    ok: true,
+    top: ranked.slice(0, 25).map((p) => publicLeaderboardEntry(p, p.rank)),
+    rank: mine ? mine.rank : null,
+    entry: mine ? publicLeaderboardEntry(mine, mine.rank) : null,
+    source: 'local',
+    loaded: true,
+    loading: false
+  };
+}
+
+function leaderboardFromApi(data) {
+  const top = (Array.isArray(data.top) ? data.top : []).map((e, i) => {
+    const entry = publicLeaderboardEntry({ ...e, doctorName: cleanDoctorName(e.doctorName) }, e.rank || i + 1);
+    entry.playerId = String(e.playerId || '').toLowerCase();
+    return entry;
+  }).filter((e) => UUID_RE.test(e.playerId));
+  const entry = data.entry ? publicLeaderboardEntry({ ...data.entry, doctorName: cleanDoctorName(data.entry.doctorName) }, data.rank ?? data.entry.rank) : null;
+  if (entry) entry.playerId = String(data.entry.playerId || '').toLowerCase();
+  return {
+    ok: true,
+    top,
+    rank: data.rank ?? null,
+    entry,
+    source: 'server',
+    loaded: true,
+    loading: false,
+    persistent: data.persistent !== false
+  };
+}
+
+function localLookupProfileByCode(code) {
+  const want = String(code || '').trim().toUpperCase();
+  if (!RECOVERY_CODE_RE.test(want)) return null;
+  if (state.profile && state.profile.recoveryCode === want) return normalizeProfile(state.profile);
+  const stored = loadStoredProfile();
+  if (stored && stored.recoveryCode === want) return stored;
+  for (const item of Object.values(readLocalLeaderboardStore())) {
+    const p = normalizeProfile(item);
+    if (p && p.recoveryCode === want) return p;
+  }
+  return null;
+}
+
+async function fetchWithTimeout(url, options = {}, timeoutMs = 8000) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    return await fetch(url, { ...options, signal: controller.signal });
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+function recordCareerOutcome(ev) {
+  if (!state.profile) return;
+  const p = state.profile;
+  p.totalCases += 1;
+  if (ev.diagnosisOK === true) p.correctDiagnoses += 1;
+  if (ev.status === 'improving') p.totalCured += 1;
+  p.lastReputation = clamp(Math.round(state.reputation), 0, 100);
+  p.bestReputation = Math.max(p.bestReputation || 0, p.lastReputation);
+  saveProfile();
+  updateProfileChips();
+  if (ev.status === 'improving') syncProfileToLeaderboard();
+}
+
+function finalizeCareerShift() {
+  if (!state.profile || state.shiftCareerCounted) return;
+  state.shiftCareerCounted = true;
+  const p = state.profile;
+  p.shiftsCompleted += 1;
+  p.lastReputation = clamp(Math.round(state.reputation), 0, 100);
+  p.bestReputation = Math.max(p.bestReputation || 0, p.lastReputation);
+  saveProfile();
+  updateProfileChips();
+  syncProfileToLeaderboard();
+}
+
+async function syncProfileToLeaderboard({ showLoading = false } = {}) {
+  const profile = state.profile;
+  if (!profile) return;
+  localLeaderboardUpsert(profile);
+  const panelVisible = () => state.profileModalOpen && state.profileTab === 'leaderboard';
+  if (showLoading && panelVisible()) {
+    state.leaderboard.loading = true;
+    renderLeaderboardPanel();
+  }
+  const payload = profilePayload(profile);
+  try {
+    const res = await fetchWithTimeout(LEADERBOARD_ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify(payload)
+    });
+    const data = await res.json().catch(() => null);
+    if (res.ok && data && data.ok && data.persistent !== false) {
+      state.leaderboard = leaderboardFromApi(data);
+      updateProfileChips();
+      if (panelVisible()) renderLeaderboardPanel();
+      return;
+    }
+  } catch { /* offline fallback below */ }
+  state.leaderboard = localLeaderboardSnapshot(state.profile ? state.profile.playerId : null);
+  state.leaderboard.loading = false;
+  state.leaderboard.loaded = true;
+  updateProfileChips();
+  if (panelVisible()) renderLeaderboardPanel();
+}
+
+async function refreshLeaderboard({ showLoading = false } = {}) {
+  const playerId = state.profile ? state.profile.playerId : null;
+  const panelVisible = () => state.profileModalOpen && state.profileTab === 'leaderboard';
+  if (panelVisible() && (showLoading || !state.leaderboard.loaded)) {
+    state.leaderboard.loading = true;
+    renderLeaderboardPanel();
+  }
+  try {
+    const url = `${LEADERBOARD_ENDPOINT}${playerId ? `?playerId=${encodeURIComponent(playerId)}` : ''}`;
+    const res = await fetchWithTimeout(url, { headers: { Accept: 'application/json' } });
+    const data = await res.json().catch(() => null);
+    if (res.ok && data && data.ok && data.persistent !== false) {
+      state.leaderboard = leaderboardFromApi(data);
+    } else {
+      state.leaderboard = localLeaderboardSnapshot(playerId);
+    }
+  } catch {
+    state.leaderboard = localLeaderboardSnapshot(playerId);
+  }
+  state.leaderboard.loading = false;
+  state.leaderboard.loaded = true;
+  updateProfileChips();
+  if (panelVisible()) renderLeaderboardPanel();
+}
+
+function profileStatHTML(labelKey, value) {
+  return `<div class="profile-stat"><span>${escapeHTML(t(labelKey))}</span><strong>${escapeHTML(String(value))}</strong></div>`;
+}
+
+function renderProfilePanel() {
+  if (!els.profilePanel) return;
+  const p = state.profile;
+  let body;
+  if (!p) {
+    body = `<div class="lb-empty">${escapeHTML(t('profile.noProfile'))}</div>`;
+  } else {
+    const rank = careerRankFor(p);
+    const next = nextCareerRank(p);
+    const progress = next
+      ? t('profile.nextRank', { remaining: next.remaining, rank: t(`careerRank.${next.key}`) })
+      : t('profile.maxRank');
+    body = `
+      <div class="profile-hero">
+        <div class="profile-avatar" aria-hidden="true">🩺</div>
+        <div class="profile-hero-info">
+          <div class="profile-hero-name">${escapeHTML(doctorWithTitle(p.doctorName))}</div>
+          <span class="career-badge ${rank.cls}">#${rank.index} ${escapeHTML(rank.title)}</span>
+          <span class="profile-next-rank">${escapeHTML(progress)}</span>
+        </div>
+      </div>
+      <div class="recovery-card">
+        <div class="recovery-card-main">
+          <span class="recovery-label">${escapeHTML(t('profile.recoveryLabel'))}</span>
+          <code class="recovery-code">${escapeHTML(p.recoveryCode)}</code>
+        </div>
+        <button type="button" class="btn btn-soft btn-sm" data-copy-code="${escapeHTML(p.recoveryCode)}">📋 ${escapeHTML(t('profile.copyCode'))}</button>
+        <p class="recovery-hint">${escapeHTML(t('profile.recoveryHint'))}</p>
+      </div>
+      <div class="profile-stats">
+        ${profileStatHTML('profile.stat.cured', p.totalCured)}
+        ${profileStatHTML('profile.stat.cases', p.totalCases)}
+        ${profileStatHTML('profile.stat.diagnoses', p.correctDiagnoses)}
+        ${profileStatHTML('profile.stat.shifts', p.shiftsCompleted)}
+        ${profileStatHTML('profile.stat.bestRep', `${p.bestReputation}%`)}
+        ${profileStatHTML('profile.stat.lastRep', `${p.lastReputation}%`)}
+      </div>`;
+  }
+  els.profilePanel.innerHTML = `${body}
+    <div class="profile-restore-box">
+      <h3>${escapeHTML(t('profile.restoreTitle'))}</h3>
+      <p>${escapeHTML(t('profile.restoreDesc'))}</p>
+      <form id="profileRestoreForm" class="restore-form" autocomplete="off" novalidate>
+        <div class="restore-row">
+          <input id="profileRestoreInput" class="restore-input" type="text" maxlength="7" placeholder="${escapeHTML(t('restore.placeholder'))}" aria-label="${escapeHTML(t('restore.inputAria'))}" spellcheck="false" autocomplete="off" />
+          <button type="submit" class="btn btn-soft btn-sm">${escapeHTML(t('profile.restoreButton'))}</button>
+        </div>
+        <p id="profileRestoreError" class="restore-error" role="alert" hidden></p>
+      </form>
+    </div>`;
+}
+
+function leaderboardRankBadgeHTML(rank) {
+  const numeric = Number(rank);
+  if (Number.isInteger(numeric) && numeric >= 1 && numeric <= 3) {
+    const medalClass = ['gold', 'silver', 'bronze'][numeric - 1];
+    const medal = ['🥇', '🥈', '🥉'][numeric - 1];
+    return `<span class="lb-rank lb-rank--${medalClass}"><span class="lb-medal" aria-hidden="true">${medal}</span> #${numeric}</span>`;
+  }
+  const text = rank === null || rank === undefined ? '—' : `#${rank}`;
+  return `<span class="lb-rank">${escapeHTML(String(text))}</span>`;
+}
+
+function leaderboardRowHTML(entry, isYou) {
+  const numberOr = (v) => toNonNegInt(v);
+  const youBadge = isYou ? `<span class="lb-you-badge">${escapeHTML(t('leaderboard.you'))}</span>` : '';
+  return `<div class="lb-row${isYou ? ' is-you' : ''}" data-player-id="${escapeHTML(entry.playerId || '')}">
+    ${leaderboardRankBadgeHTML(entry.rank)}
+    <span class="lb-doctor">
+      <span class="lb-name">${escapeHTML(doctorWithTitle(entry.doctorName))}</span>
+      ${youBadge}
+    </span>
+    <span class="lb-cured"><strong>${numberOr(entry.totalCured)}</strong><small>${escapeHTML(t('leaderboard.cured'))}</small></span>
+    <span class="lb-rep"><strong>${clamp(Math.round(Number(entry.bestReputation) || 0), 0, 100)}%</strong><small>${escapeHTML(t('leaderboard.bestRep'))}</small></span>
+  </div>`;
+}
+
+function renderLeaderboardPanel() {
+  if (!els.leaderboardPanel) return;
+  const data = state.leaderboard || {};
+  if (data.loading) {
+    els.leaderboardPanel.innerHTML = `<div class="lb-state">${escapeHTML(t('leaderboard.loading'))}</div>`;
+    return;
+  }
+  const myId = state.profile ? state.profile.playerId : null;
+  const top = Array.isArray(data.top) ? data.top : [];
+  const myEntry = data.entry || (state.profile ? state.profile : null);
+  const topHasMe = Boolean(myId && top.some((e) => e.playerId === myId));
+  const rankedEntry = myEntry ? publicLeaderboardEntry(myEntry, data.rank ?? myEntry.rank) : null;
+  const pinMine = Boolean(myId && rankedEntry && !topHasMe);
+  const sourceNote = data.source === 'local'
+    ? `<p class="lb-note">${escapeHTML(t('leaderboard.offline'))}</p>`
+    : '';
+  const rows = top.length
+    ? `<div class="lb-row lb-row--head">
+        <span class="lb-head-rank">${escapeHTML(t('leaderboard.rank'))}</span>
+        <span class="lb-head-doctor">${escapeHTML(t('leaderboard.doctor'))}</span>
+        <span class="lb-head-cured">${escapeHTML(t('leaderboard.cured'))}</span>
+        <span class="lb-head-rep">${escapeHTML(t('leaderboard.bestRep'))}</span>
+      </div>`
+      + `<div class="lb-list">${top.map((e) => leaderboardRowHTML(e, e.playerId === myId)).join('')}</div>`
+    : `<div class="lb-empty">${escapeHTML(t('leaderboard.empty'))}</div>`;
+  const pinned = pinMine
+    ? `<div class="lb-pinned-wrap">
+        <div class="lb-pinned-note">${escapeHTML(t('leaderboard.pinnedNote'))}</div>
+        ${leaderboardRowHTML(rankedEntry, true)}
+      </div>`
+    : '';
+  els.leaderboardPanel.innerHTML = `
+    <div class="lb-toolbar">
+      <div class="lb-toolbar-title">
+        <h3>${escapeHTML(t('leaderboard.title'))}</h3>
+        <p>${escapeHTML(t('leaderboard.subtitle'))}</p>
+      </div>
+      <button type="button" class="btn btn-ghost btn-sm" data-refresh-leaderboard>${escapeHTML(t('leaderboard.refresh'))}</button>
+    </div>
+    ${sourceNote}
+    ${rows}
+    ${pinned}`;
+}
+
+async function copyRecoveryCode(code) {
+  const text = String(code || '');
+  let ok = false;
+  try {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      await navigator.clipboard.writeText(text);
+      ok = true;
+    }
+  } catch { ok = false; }
+  if (!ok) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      ok = document.execCommand('copy');
+      ta.remove();
+    } catch { ok = false; }
+  }
+  showToast(t(ok ? 'profile.copied' : 'profile.copyFailed'));
+}
+
+async function restoreProfileByCode(rawCode, errorEl) {
+  const setError = (key) => {
+    const message = key ? t(key) : '';
+    if (errorEl) {
+      errorEl.textContent = message;
+      errorEl.hidden = !message;
+    } else if (message) {
+      showToast(message);
+    }
+  };
+  setError(null);
+  let code = String(rawCode || '').trim().toUpperCase().replace(/[^A-Z0-9-]/g, '');
+  if (/^[A-Z0-9]{4}$/.test(code)) code = `DR-${code}`;
+  if (!RECOVERY_CODE_RE.test(code)) { setError('restore.invalid'); return false; }
+
+  let restored = null;
+  try {
+    const res = await fetchWithTimeout(`${LEADERBOARD_ENDPOINT}?code=${encodeURIComponent(code)}`, {
+      headers: { Accept: 'application/json' }
+    });
+    const data = await res.json().catch(() => null);
+    if (res.ok && data && data.ok && data.profile) {
+      restored = normalizeProfile({ ...data.profile, recoveryCode: data.profile.recoveryCode || code });
+    }
+  } catch { /* fall back to local lookup */ }
+  if (!restored) restored = localLookupProfileByCode(code);
+  if (!restored) { setError('restore.notFound'); return false; }
+
+  applyRestoredProfile(restored);
+  return true;
+}
+
+function applyRestoredProfile(profile) {
+  const normalized = normalizeProfile(profile);
+  if (!normalized) return;
+  state.profile = normalized;
+  saveProfile();
+  localLeaderboardUpsert(normalized);
+  applyProfileToStartRoster();
+  renderDoctorRoster();
+  renderSelectedPreview();
+  if (state.cases.length) populateSpecialtyFilter();
+  if (els.restoreForm) els.restoreForm.hidden = true;
+  if (els.restoreToggle) els.restoreToggle.setAttribute('aria-expanded', 'false');
+  if (els.restoreError) els.restoreError.hidden = true;
+  state.leaderboard = localLeaderboardSnapshot(normalized.playerId);
+  updateProfileChips();
+  if (state.profileModalOpen) {
+    renderProfilePanel();
+    if (state.profileTab === 'leaderboard') renderLeaderboardPanel();
+  }
+  showToast(t('restore.success', { name: doctorWithTitle(normalized.doctorName) }));
+  syncProfileToLeaderboard();
+}
+
+function openProfileModal(tab = 'profile') {
+  if (!els.profileModal) return;
+  state.lastProfileFocus = document.activeElement;
+  state.profileModalOpen = true;
+  els.profileModal.hidden = false;
+  document.body.style.overflow = 'hidden';
+  switchProfileTab(tab, { refresh: tab === 'leaderboard' });
+  try { els.profileCloseBtn?.focus(); } catch { /* ignore */ }
+}
+
+function closeProfileModal() {
+  if (!state.profileModalOpen && (!els.profileModal || els.profileModal.hidden)) return;
+  state.profileModalOpen = false;
+  if (els.profileModal) els.profileModal.hidden = true;
+  if (!els.pearlModal || els.pearlModal.hidden) document.body.style.overflow = '';
+  const focus = state.lastProfileFocus;
+  state.lastProfileFocus = null;
+  if (focus && document.contains(focus) && typeof focus.focus === 'function') {
+    try { focus.focus(); } catch { /* ignore */ }
+  }
+}
+
+function switchProfileTab(tab, { refresh = false } = {}) {
+  const nextTab = tab === 'leaderboard' ? 'leaderboard' : 'profile';
+  state.profileTab = nextTab;
+  if (els.profilePanel) els.profilePanel.hidden = nextTab !== 'profile';
+  if (els.leaderboardPanel) els.leaderboardPanel.hidden = nextTab !== 'leaderboard';
+  document.querySelectorAll('[data-profile-tab]').forEach((btn) => {
+    const active = btn.dataset.profileTab === nextTab;
+    btn.classList.toggle('active', active);
+    btn.setAttribute('aria-selected', String(active));
+    btn.setAttribute('tabindex', active ? '0' : '-1');
+  });
+  if (nextTab === 'profile') {
+    renderProfilePanel();
+  } else if (refresh || !state.leaderboard.loaded) {
+    if (state.profile) syncProfileToLeaderboard({ showLoading: true });
+    else refreshLeaderboard({ showLoading: true });
+  } else {
+    renderLeaderboardPanel();
+  }
+}
+
+function bindProfileEvents() {
+  const openProfileFromTrigger = () => {
+    if (state.audio) state.audio.chime('click');
+    openProfileModal('profile');
+  };
+  document.querySelectorAll('[data-profile-chip]').forEach((chip) => {
+    chip.addEventListener('click', openProfileFromTrigger);
+  });
+  if (els.hudWho) {
+    els.hudWho.addEventListener('click', openProfileFromTrigger);
+    els.hudWho.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter' && e.key !== ' ' && e.key !== 'Spacebar') return;
+      e.preventDefault();
+      openProfileFromTrigger();
+    });
+  }
+  if (els.profileCloseBtn) els.profileCloseBtn.addEventListener('click', closeProfileModal);
+  if (els.profileModal) {
+    els.profileModal.addEventListener('click', (e) => {
+      if (e.target === els.profileModal) { closeProfileModal(); return; }
+      const tabBtn = e.target.closest && e.target.closest('[data-profile-tab]');
+      if (tabBtn) {
+        if (state.audio) state.audio.chime('click');
+        switchProfileTab(tabBtn.dataset.profileTab, { refresh: true });
+        return;
+      }
+      const copyBtn = e.target.closest && e.target.closest('[data-copy-code]');
+      if (copyBtn) { copyRecoveryCode(copyBtn.dataset.copyCode); return; }
+      const refreshBtn = e.target.closest && e.target.closest('[data-refresh-leaderboard]');
+      if (refreshBtn) {
+        if (state.audio) state.audio.chime('click');
+        if (state.profile) syncProfileToLeaderboard({ showLoading: true });
+        else refreshLeaderboard({ showLoading: true });
+      }
+    });
+    els.profileModal.addEventListener('submit', (e) => {
+      if (!e.target || e.target.id !== 'profileRestoreForm') return;
+      e.preventDefault();
+      const input = $id('profileRestoreInput');
+      const err = $id('profileRestoreError');
+      restoreProfileByCode(input ? input.value : '', err);
+    });
+    els.profileModal.addEventListener('input', (e) => {
+      if (e.target && e.target.id === 'profileRestoreInput') e.target.value = e.target.value.toUpperCase();
+    });
+  }
 }
 
 /* ------------------------------------------------------------------ */
@@ -311,6 +1036,7 @@ function applyStaticLanguage() {
   document.querySelectorAll('[data-i18n]').forEach((node) => { node.textContent = t(node.dataset.i18n); });
   document.querySelectorAll('[data-i18n-html]').forEach((node) => { node.innerHTML = t(node.dataset.i18nHtml); });
   document.querySelectorAll('[data-i18n-title]').forEach((node) => { node.title = t(node.dataset.i18nTitle); });
+  document.querySelectorAll('[data-i18n-placeholder]').forEach((node) => { node.setAttribute('placeholder', t(node.dataset.i18nPlaceholder)); });
   document.querySelectorAll('[data-i18n-aria-label]').forEach((node) => { node.setAttribute('aria-label', t(node.dataset.i18nAriaLabel)); });
   document.querySelectorAll('[data-lang-btn]').forEach((btn) => {
     const active = btn.dataset.langBtn === lang;
@@ -384,6 +1110,11 @@ function refreshDynamicLanguage() {
     els.specialtyFilter.innerHTML = `<option value="ALL">${escapeHTML(t('start.loadingCases'))}</option>`;
   }
   if (state.loadError) showLoadError(state.loadError);
+  updateProfileChips();
+  if (state.profileModalOpen) {
+    if (state.profileTab === 'profile') renderProfilePanel();
+    else renderLeaderboardPanel();
+  }
 
   const screen = document.body.dataset.screen;
   if (screen === 'clinic') refreshClinicLanguage();
@@ -407,14 +1138,21 @@ async function init() {
     try { history.replaceState(null, ''); } catch { /* ignore */ }
   }
   state.audio = new ClinicAudio();
+  state.profile = loadStoredProfile();
+  if (state.profile) {
+    applyProfileToStartRoster();
+    state.leaderboard = localLeaderboardSnapshot(state.profile.playerId);
+  }
   applyStaticLanguage();
   bindStartEvents();
   bindClinicEvents();
   bindGlobalEvents();
+  bindProfileEvents();
 
   els.rosterCount.textContent = t(DOCTORS.length === 1 ? 'start.doctorCountOne' : 'start.doctorCount', { count: DOCTORS.length });
   renderDoctorRoster();
   renderSelectedPreview();
+  updateProfileChips();
   els.specialtyFilter.disabled = true;
   els.specialtyFilter.innerHTML = `<option value="ALL">${escapeHTML(t('start.loadingCases'))}</option>`;
   els.startBtn.disabled = true;
@@ -577,6 +1315,27 @@ function renderSelectedPreview() {
 
 function bindStartEvents() {
   els.startBtn.addEventListener('click', startGame);
+  if (els.restoreToggle && els.restoreForm) {
+    els.restoreToggle.addEventListener('click', () => {
+      const opening = els.restoreForm.hidden;
+      els.restoreForm.hidden = !opening;
+      els.restoreToggle.setAttribute('aria-expanded', String(opening));
+      if (els.restoreError) els.restoreError.hidden = true;
+      if (opening) {
+        state.audio.chime('click');
+        if (els.restoreCodeInput) els.restoreCodeInput.focus();
+      }
+    });
+    els.restoreForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      restoreProfileByCode(els.restoreCodeInput ? els.restoreCodeInput.value : '', els.restoreError);
+    });
+    if (els.restoreCodeInput) {
+      els.restoreCodeInput.addEventListener('input', () => {
+        els.restoreCodeInput.value = els.restoreCodeInput.value.toUpperCase();
+      });
+    }
+  }
   els.specialtyFilter.addEventListener('change', () => {
     state.specialty = els.specialtyFilter.value;
     updateFilterHint();
@@ -675,6 +1434,8 @@ function startGame() {
 
   const doc = DOCTORS.find((d) => d.id === state.selectedDoctorId) || DOCTORS[0];
   state.doctor = { ...doc, name: doctorDisplayName(doc.id) };
+  ensureProfileForShift(state.doctor.name);
+  state.shiftCareerCounted = false;
   state.filteredCases = state.cases.filter((c) => state.specialty === 'ALL' || c.specialty === state.specialty);
   if (!state.filteredCases.length) state.filteredCases = [...state.cases];
   state.bag = [];
@@ -736,9 +1497,7 @@ function updateHUD(bumped) {
   els.compValue.textContent = String(state.complications);
   els.fatValue.textContent = String(state.fatalities);
 
-  const rank = rankFor(rep);
-  els.hudRank.textContent = L.rank(rank.title);
-  els.hudRank.className = `rank-chip ${rank.cls}`.trim();
+  updateHudRankBadge();
 
   if (bumped) {
     const node = bumped === 'cured' ? els.curedValue.closest('.stat') : bumped === 'complications' ? els.compValue.closest('.stat') : els.fatValue.closest('.stat');
@@ -1866,6 +2625,7 @@ function applyOutcome(caseData, med, sel, ev) {
   else if (ev.status === 'worsening') { state.complications++; bumped = 'complications'; }
   else { state.fatalities++; bumped = 'fatalities'; }
   updateHUD(bumped);
+  recordCareerOutcome(ev);
 
   // Patient facial expression reacts to the outcome.
   const fig = state.patientLayer?.querySelector('.patient-figure');
@@ -2577,6 +3337,7 @@ function showReview(reason, kind = 'gameover') {
 
   state.reviewReason = reason;
   state.reviewKind = kind;
+  finalizeCareerShift();
   renderReviewScreen();
   showScreen('review');
   if (kind === 'gameover') state.audio.chime('gameover'); else state.audio.chime('warning');
@@ -2624,8 +3385,10 @@ function resetToStart() {
   clearAllClinicTimers();
   if (state.speechToken) state.speechToken++;
   state.audio.cancelSpeech();
+  closeProfileModal();
   closePearl();
   closeChart();
+  state.shiftCareerCounted = false;
   state.over = true;
   state.current = null;
   state.tracker = [];
@@ -2652,6 +3415,7 @@ function resetToStart() {
   renderDoctorRoster();
   renderSelectedPreview();
   if (state.cases.length) populateSpecialtyFilter();
+  updateProfileChips();
   showScreen('start');
 }
 
@@ -2734,7 +3498,8 @@ function bindGlobalEvents() {
 
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape') return;
-    if (!els.pearlModal.hidden) closePearl();
+    if (state.profileModalOpen) closeProfileModal();
+    else if (!els.pearlModal.hidden) closePearl();
     else if (!els.chartDrawer.hidden) closeChart();
   });
 

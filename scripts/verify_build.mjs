@@ -51,6 +51,7 @@ const REQUIRED_FILES = [
   'js/data/i18n.js',
   'js/data/doctors.js',
   'api/feedback.js',
+  'api/leaderboard.js',
   'vercel.json'
 ];
 
@@ -75,7 +76,7 @@ const ESM_FILES = [
   'js/data/doctors.js',
   'scripts/verify_build.mjs'
 ];
-const CJS_FILES = ['api/feedback.js'];
+const CJS_FILES = ['api/feedback.js', 'api/leaderboard.js'];
 
 function syntaxErrorOutput(err) {
   const raw = err && err.stderr ? String(err.stderr) : String((err && err.message) || err);
@@ -223,6 +224,34 @@ try {
   check(res.statusCode === 405, 'api/feedback.js loads and rejects non-POST requests (HTTP 405)');
 } catch (err) {
   fail(`api/feedback.js smoke test failed: ${err.message}`);
+}
+
+try {
+  const handler = require(join(ROOT, 'api/leaderboard.js'));
+  if (typeof handler !== 'function') throw new Error('api/leaderboard.js does not export a handler function');
+
+  const makeRes = () => ({
+    statusCode: 0,
+    headers: {},
+    body: '',
+    setHeader(key, value) { this.headers[String(key).toLowerCase()] = value; },
+    end(chunk) { if (chunk !== undefined) this.body += String(chunk); }
+  });
+
+  const resMethod = makeRes();
+  await handler({ method: 'DELETE', headers: {}, socket: { remoteAddress: '127.0.0.1' } }, resMethod);
+  check(resMethod.statusCode === 405, 'api/leaderboard.js loads and rejects non-GET/POST requests (HTTP 405)');
+
+  const resGet = makeRes();
+  await handler({ method: 'GET', url: '/api/leaderboard', headers: {}, socket: { remoteAddress: '127.0.0.1' } }, resGet);
+  let getOk = false;
+  try {
+    const payload = JSON.parse(resGet.body);
+    getOk = resGet.statusCode === 200 && payload && payload.ok === true && Array.isArray(payload.top);
+  } catch { getOk = false; }
+  check(getOk, 'api/leaderboard.js GET returns a leaderboard payload (HTTP 200)');
+} catch (err) {
+  fail(`api/leaderboard.js smoke test failed: ${err.message}`);
 }
 
 /* ------------------------------------------------------------------ */

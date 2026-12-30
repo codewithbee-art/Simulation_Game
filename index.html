@@ -159,10 +159,17 @@
           </div>
         </div>
         <div class="start-header-side">
-          <div class="lang-switch lang-switch--start" role="group" aria-label="Language" data-i18n-aria-label="lang.aria">
-            <button type="button" class="lang-btn active" data-lang-btn="en" aria-pressed="true" data-i18n="lang.en">English</button>
-            <span class="lang-sep" aria-hidden="true">|</span>
-            <button type="button" class="lang-btn" data-lang-btn="ne" aria-pressed="false" lang="ne" data-i18n="lang.ne">नेपाली</button>
+          <div class="start-header-tools">
+            <a class="main-site-btn" href="https://drbishnuacharya.com" target="_blank" rel="noopener noreferrer">
+              <span class="main-site-arrow" aria-hidden="true">←</span>
+              <span data-i18n="nav.mainWebsite">Main Website</span>
+            </a>
+            <button type="button" id="startProfileChip" class="profile-chip" data-profile-chip aria-haspopup="dialog" hidden></button>
+            <div class="lang-switch lang-switch--start" role="group" aria-label="Language" data-i18n-aria-label="lang.aria">
+              <button type="button" class="lang-btn active" data-lang-btn="en" aria-pressed="true" data-i18n="lang.en">English</button>
+              <span class="lang-sep" aria-hidden="true">|</span>
+              <button type="button" class="lang-btn" data-lang-btn="ne" aria-pressed="false" lang="ne" data-i18n="lang.ne">नेपाली</button>
+            </div>
           </div>
           <div class="disclaimer" role="note">
             <span class="disclaimer-icon" aria-hidden="true">⚕</span>
@@ -181,6 +188,19 @@
             <span class="pill pill-teal" id="rosterCount">5 doctors</span>
           </div>
           <div id="doctorRoster" class="doctor-roster" role="radiogroup" aria-label="Doctor roster" data-i18n-aria-label="start.rosterAria"></div>
+          <div class="restore-box">
+            <button type="button" id="restoreToggle" class="restore-toggle" aria-expanded="false" aria-controls="restoreForm">
+              <span aria-hidden="true">🔁</span>
+              <span data-i18n="restore.toggle">Returning from another device? Restore with code</span>
+            </button>
+            <form id="restoreForm" class="restore-form" hidden autocomplete="off" novalidate>
+              <div class="restore-row">
+                <input id="restoreCodeInput" class="restore-input" type="text" maxlength="7" placeholder="DR-XXXX" data-i18n-placeholder="restore.placeholder" aria-label="Recovery code" data-i18n-aria-label="restore.inputAria" spellcheck="false" autocomplete="off" />
+                <button id="restoreSubmitBtn" class="btn btn-soft btn-sm" type="submit" data-i18n="restore.button">Restore</button>
+              </div>
+              <p id="restoreError" class="restore-error" role="alert" hidden></p>
+            </form>
+          </div>
         </section>
 
         <aside class="panel launch-panel" aria-labelledby="launchTitle">
@@ -220,12 +240,12 @@
     <section id="screen-clinic" class="screen clinic-screen" hidden aria-label="Main clinic consultation room" data-i18n-aria-label="clinic.aria">
       <header class="hud">
         <div class="hud-doc">
-          <div id="hudAvatar" class="hud-avatar"></div>
-          <div class="hud-doc-text">
-            <span class="hud-label" data-i18n="hud.onDuty">On duty</span>
-            <div class="hud-name-row">
+          <div id="hudWho" class="hud-who" role="button" tabindex="0" aria-haspopup="dialog" data-i18n-aria-label="profile.chipAria">
+            <div id="hudAvatar" class="hud-avatar" aria-hidden="true"></div>
+            <div class="hud-doc-text">
+              <span class="hud-label" data-i18n="hud.onDuty">On duty</span>
               <strong id="hudDocName">Dr. Bishnu Acharya</strong>
-              <span id="hudRank" class="rank-chip">Attending</span>
+              <span id="hudRank" class="hud-rank-badge" hidden></span>
             </div>
           </div>
         </div>
@@ -437,6 +457,23 @@
       <div class="modal pearl-modal" role="dialog" aria-modal="true" aria-labelledby="pearlTitle">
         <button id="pearlCloseBtn" class="icon-btn modal-close" type="button" aria-label="Close clinical pearl" data-i18n-aria-label="pearl.close">×</button>
         <div id="pearlContent"></div>
+      </div>
+    </div>
+
+    <!-- Doctor Profile + Global Leaderboard Modal -->
+    <div id="profileModal" class="modal-backdrop" hidden>
+      <div class="modal profile-modal" role="dialog" aria-modal="true" aria-labelledby="profileModalTitle">
+        <button id="profileCloseBtn" class="icon-btn modal-close" type="button" aria-label="Close profile" data-i18n-aria-label="profile.close">×</button>
+        <div class="profile-modal-head">
+          <p class="eyebrow" data-i18n="profile.kicker">Doctor Profile</p>
+          <h2 id="profileModalTitle" data-i18n="profile.modalTitle">Doctor Profile</h2>
+        </div>
+        <div class="profile-tabs" role="tablist" aria-label="Profile sections" data-i18n-aria-label="profile.tabsAria">
+          <button id="profileTabBtn" class="profile-tab active" type="button" role="tab" aria-selected="true" aria-controls="profilePanel" data-profile-tab="profile" data-i18n="profile.tabProfile">My Profile &amp; Progress</button>
+          <button id="leaderboardTabBtn" class="profile-tab" type="button" role="tab" aria-selected="false" aria-controls="leaderboardPanel" data-profile-tab="leaderboard" data-i18n="profile.tabLeaderboard">Global Leaderboard</button>
+        </div>
+        <section id="profilePanel" class="profile-panel" role="tabpanel" aria-labelledby="profileTabBtn"></section>
+        <section id="leaderboardPanel" class="profile-panel" role="tabpanel" aria-labelledby="leaderboardTabBtn" hidden></section>
       </div>
     </div>
 
