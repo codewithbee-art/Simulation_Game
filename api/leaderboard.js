@@ -76,27 +76,44 @@ function memoryPipeline(commands) {
   });
 }
 
-async function kvPipeline(commands) {
-  if (!HAS_KV) return memoryPipeline(commands);
+async function kvCommand(command, args = []) {
+  // Upstash Redis REST single-command format: POST [command, ...stringArgs] to the base URL.
+  const body = [String(command), ...args.map((arg) => String(arg))];
   const options = {
     method: 'POST',
-    headers: { Authorization: `Bearer ${KV_TOKEN}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify(commands)
+    headers: {
+      Authorization: `Bearer ${KV_TOKEN}`,
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify(body)
   };
   if (typeof AbortSignal !== 'undefined' && typeof AbortSignal.timeout === 'function') {
     options.signal = AbortSignal.timeout(12000);
   }
   const response = await fetch(KV_URL, options);
-  if (!response.ok) throw new Error(`KV request failed with HTTP ${response.status}`);
-  const data = await response.json();
-  if (!Array.isArray(data)) {
-    if (data && data.error) throw new Error(String(data.error));
-    throw new Error('Unexpected KV response');
+  const responseText = await response.text();
+  let data = null;
+  try { data = responseText ? JSON.parse(responseText) : null; } catch { data = null; }
+  if (!response.ok || (data && data.error)) {
+    const detail = `[leaderboard] Redis request failed (${body[0]}): HTTP ${response.status} ${responseText}`;
+    console.error(detail);
+    throw new Error(detail);
   }
-  return data.map((item) => {
-    if (item && item.error) throw new Error(String(item.error));
-    return item && Object.prototype.hasOwnProperty.call(item, 'result') ? item.result : null;
-  });
+  if (!data || typeof data !== 'object') {
+    throw new Error(`Unexpected KV response (HTTP ${response.status}): ${responseText}`);
+  }
+  return Object.prototype.hasOwnProperty.call(data, 'result') ? data.result : null;
+}
+
+async function kvPipeline(commands) {
+  if (!HAS_KV) return memoryPipeline(commands);
+  const results = [];
+  for (const entry of commands) {
+    if (!Array.isArray(entry) || !entry.length) { results.push(null); continue; }
+    const [command, ...args] = entry;
+    results.push(await kvCommand(command, args));
+  }
+  return results;
 }
 
 /* Helpers */

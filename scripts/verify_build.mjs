@@ -206,7 +206,8 @@ try {
 }
 
 /* ------------------------------------------------------------------ */
-/* 5. Serverless feedback handler smoke test (no network, no secrets)  */
+/* 5. Serverless feedback + leaderboard handler smoke tests            */
+/*    (no network, no secrets; mocks global fetch for the KV path)     */
 /* ------------------------------------------------------------------ */
 
 try {
@@ -226,32 +227,261 @@ try {
   fail(`api/feedback.js smoke test failed: ${err.message}`);
 }
 
-try {
-  const handler = require(join(ROOT, 'api/leaderboard.js'));
-  if (typeof handler !== 'function') throw new Error('api/leaderboard.js does not export a handler function');
-
-  const makeRes = () => ({
+const KV_ENV_KEYS = [
+  'STORAGE_KV_REST_API_URL', 'STORAGE_KV_REST_API_TOKEN',
+  'KV_REST_API_URL', 'KV_REST_API_TOKEN',
+  'UPSTASH_REDIS_REST_URL', 'UPSTASH_REDIS_REST_TOKEN'
+];
+const savedKvEnv = Object.fromEntries(KV_ENV_KEYS.map((key) => [key, process.env[key]]));
+function restoreKvEnv() {
+  for (const key of KV_ENV_KEYS) {
+    if (savedKvEnv[key] === undefined) delete process.env[key];
+    else process.env[key] = savedKvEnv[key];
+  }
+}
+function freshLeaderboardHandler() {
+  const abs = join(ROOT, 'api/leaderboard.js');
+  const resolved = require.resolve(abs);
+  delete require.cache[resolved];
+  return require(abs);
+}
+function makeRes() {
+  return {
     statusCode: 0,
     headers: {},
     body: '',
     setHeader(key, value) { this.headers[String(key).toLowerCase()] = value; },
     end(chunk) { if (chunk !== undefined) this.body += String(chunk); }
-  });
+  };
+}
+async function callLeaderboard(handler, req) {
+  const res = makeRes();
+  await handler({
+    headers: {},
+    socket: { remoteAddress: '127.0.0.1' },
+    ...req
+  }, res);
+  return res;
+}
+function parseResBody(res) {
+  try { return JSON.parse(res.body); } catch { return null; }
+}
 
-  const resMethod = makeRes();
-  await handler({ method: 'DELETE', headers: {}, socket: { remoteAddress: '127.0.0.1' } }, resMethod);
+/* 5a. Without KV env vars: in-memory fallback */
+try {
+  for (const key of KV_ENV_KEYS) delete process.env[key];
+  const handler = freshLeaderboardHandler();
+
+  const resMethod = await callLeaderboard(handler, { method: 'DELETE' });
   check(resMethod.statusCode === 405, 'api/leaderboard.js loads and rejects non-GET/POST requests (HTTP 405)');
 
-  const resGet = makeRes();
-  await handler({ method: 'GET', url: '/api/leaderboard', headers: {}, socket: { remoteAddress: '127.0.0.1' } }, resGet);
-  let getOk = false;
-  try {
-    const payload = JSON.parse(resGet.body);
-    getOk = resGet.statusCode === 200 && payload && payload.ok === true && Array.isArray(payload.top);
-  } catch { getOk = false; }
-  check(getOk, 'api/leaderboard.js GET returns a leaderboard payload (HTTP 200)');
+  const resGet = await callLeaderboard(handler, { method: 'GET', url: '/api/leaderboard' });
+  const getPayload = parseResBody(resGet);
+  check(
+    resGet.statusCode === 200 && getPayload && getPayload.ok === true && Array.isArray(getPayload.top) && getPayload.storage === 'memory',
+    'api/leaderboard.js GET works without KV env vars (memory fallback, HTTP 200)'
+  );
+
+  const playerId = '22222222-2222-4222-8222-222222222222';
+  const resPost = await callLeaderboard(handler, {
+    method: 'POST',
+    url: '/api/leaderboard',
+    headers: { 'content-type': 'application/json' },
+    body: {
+      playerId,
+      doctorName: 'Dr. Build Test',
+      recoveryCode: 'DR-BUIL',
+      totalCured: 3,
+      totalCases: 4,
+      correctDiagnoses: 3,
+      shiftsCompleted: 1,
+      bestReputation: 80,
+      lastReputation: 80
+    }
+  });
+  const postPayload = parseResBody(resPost);
+  check(
+    resPost.statusCode === 200 && postPayload && postPayload.ok === true
+      && postPayload.profile && postPayload.profile.playerId === playerId && postPayload.rank === 1,
+    'api/leaderboard.js POST + GET works without KV env vars (memory fallback)'
+  );
+
+  const resMine = await callLeaderboard(handler, {
+    method: 'GET',
+    url: `/api/leaderboard?playerId=${encodeURIComponent(playerId)}`
+  });
+  const minePayload = parseResBody(resMine);
+  check(
+    resMine.statusCode === 200 && minePayload && minePayload.rank === 1
+      && minePayload.entry && minePayload.entry.playerId === playerId,
+    'api/leaderboard.js reports player rank without KV env vars'
+  );
 } catch (err) {
-  fail(`api/leaderboard.js smoke test failed: ${err.message}`);
+  fail(`api/leaderboard.js no-KV test failed: ${err.message}`);
+}
+
+/* 5b. With mock KV env vars: verify Upstash single-command REST POSTs */
+try {
+  delete process.env.KV_REST_API_URL;
+  delete process.env.KV_REST_API_TOKEN;
+  delete process.env.UPSTASH_REDIS_REST_URL;
+  delete process.env.UPSTASH_REDIS_REST_TOKEN;
+  process.env.STORAGE_KV_REST_API_URL = 'https://mock-kv.example/';
+  process.env.STORAGE_KV_REST_API_TOKEN = 'mock-token';
+  const handler = freshLeaderboardHandler();
+
+  const calls = [];
+  const values = new Map();
+  const scores = new Map();
+  const originalFetch = globalThis.fetch;
+  const originalConsoleError = console.error;
+  const makeResponse = (status, text) => ({
+    ok: status >= 200 && status < 300,
+    status,
+    async text() { return text; }
+  });
+  const sortScoreMap = (map) => [...map.entries()]
+    .sort((a, b) => (b[1] - a[1]) || b[0].localeCompare(a[0]));
+
+  globalThis.fetch = async (url, options = {}) => {
+    const rawBody = String(options.body ?? '');
+    const parsed = JSON.parse(rawBody);
+    calls.push({
+      url: String(url),
+      method: options.method,
+      headers: options.headers || {},
+      parsed,
+      rawBody
+    });
+    const [rawCommand, ...rawArgs] = parsed;
+    const command = String(rawCommand).toUpperCase();
+    const args = rawArgs.map(String);
+    let result = null;
+    switch (command) {
+      case 'GET':
+        result = values.has(args[0]) ? values.get(args[0]) : null;
+        break;
+      case 'SET':
+        values.set(args[0], args[1]);
+        result = 'OK';
+        break;
+      case 'MGET':
+        result = args.map((key) => (values.has(key) ? values.get(key) : null));
+        break;
+      case 'ZADD': {
+        const map = scores.get(args[0]) || new Map();
+        map.set(args[2], Number(args[1]));
+        scores.set(args[0], map);
+        result = 1;
+        break;
+      }
+      case 'ZREVRANGE': {
+        const sorted = sortScoreMap(scores.get(args[0]) || new Map());
+        const start = Number(args[1]) || 0;
+        const stop = Number(args[2]);
+        result = sorted.slice(start, stop === -1 ? undefined : stop + 1).map(([member]) => member);
+        break;
+      }
+      case 'ZREVRANK': {
+        const sorted = sortScoreMap(scores.get(args[0]) || new Map());
+        const idx = sorted.findIndex(([member]) => member === args[1]);
+        result = idx === -1 ? null : idx;
+        break;
+      }
+      case 'ZCARD':
+        result = (scores.get(args[0]) || new Map()).size;
+        break;
+      default:
+        throw new Error(`Unexpected Redis command in mock: ${command}`);
+    }
+    return makeResponse(200, JSON.stringify({ result }));
+  };
+
+  try {
+    const resGet = await callLeaderboard(handler, { method: 'GET', url: '/api/leaderboard' });
+    const getPayload = parseResBody(resGet);
+
+    const playerId = '33333333-3333-4333-8333-333333333333';
+    const resPost = await callLeaderboard(handler, {
+      method: 'POST',
+      url: '/api/leaderboard',
+      headers: { 'content-type': 'application/json' },
+      body: {
+        playerId,
+        doctorName: 'Dr. KV Test',
+        recoveryCode: 'DR-KVTT',
+        totalCured: 4,
+        totalCases: 5,
+        correctDiagnoses: 4,
+        shiftsCompleted: 1,
+        bestReputation: 85,
+        lastReputation: 85
+      }
+    });
+    const postPayload = parseResBody(resPost);
+
+    const resMine = await callLeaderboard(handler, {
+      method: 'GET',
+      url: `/api/leaderboard?playerId=${encodeURIComponent(playerId)}`
+    });
+    const minePayload = parseResBody(resMine);
+
+    const requestShapeOk = calls.length > 0 && calls.every((call) => {
+      const auth = call.headers.Authorization || call.headers.authorization;
+      const contentType = call.headers['Content-Type'] || call.headers['content-type'];
+      return call.url === 'https://mock-kv.example'
+        && call.method === 'POST'
+        && auth === 'Bearer mock-token'
+        && contentType === 'application/json'
+        && Array.isArray(call.parsed)
+        && call.parsed.length >= 1
+        && call.parsed.every((part) => typeof part === 'string');
+    });
+    check(
+      requestShapeOk,
+      'api/leaderboard.js sends Upstash single-command POST bodies with string args to the base URL'
+    );
+
+    const commands = new Set(calls.map((call) => String(call.parsed[0]).toUpperCase()));
+    const expectedCommands = ['GET', 'SET', 'MGET', 'ZADD', 'ZREVRANGE', 'ZREVRANK', 'ZCARD'];
+    check(
+      expectedCommands.every((cmd) => commands.has(cmd)),
+      `api/leaderboard.js KV path exercises ${expectedCommands.join(', ')} via single-command REST`
+    );
+
+    check(
+      resGet.statusCode === 200 && getPayload && getPayload.ok === true
+        && getPayload.storage === 'kv' && getPayload.persistent === true,
+      'api/leaderboard.js GET works with mock KV env vars (persistent, HTTP 200)'
+    );
+    check(
+      resPost.statusCode === 200 && postPayload && postPayload.ok === true
+        && postPayload.profile && postPayload.profile.playerId === playerId && postPayload.rank === 1,
+      'api/leaderboard.js POST works with mock KV env vars'
+    );
+    check(
+      resMine.statusCode === 200 && minePayload && minePayload.ok === true
+        && minePayload.rank === 1 && minePayload.entry && minePayload.entry.playerId === playerId,
+      'api/leaderboard.js GET player rank works with mock KV env vars'
+    );
+
+    const errorLogs = [];
+    console.error = (...args) => { errorLogs.push(args.map(String).join(' ')); };
+    globalThis.fetch = async () => makeResponse(400, 'ERR exact-upstash-400-body');
+    const resErr = await callLeaderboard(handler, { method: 'GET', url: '/api/leaderboard' });
+    const logText = errorLogs.join('\n');
+    check(
+      resErr.statusCode === 502 && logText.includes('HTTP 400') && logText.includes('ERR exact-upstash-400-body'),
+      'api/leaderboard.js logs exact KV HTTP status and response text on failure'
+    );
+  } finally {
+    globalThis.fetch = originalFetch;
+    console.error = originalConsoleError;
+  }
+} catch (err) {
+  fail(`api/leaderboard.js mock-KV test failed: ${err.message}`);
+} finally {
+  restoreKvEnv();
 }
 
 /* ------------------------------------------------------------------ */
